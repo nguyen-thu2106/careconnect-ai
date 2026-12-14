@@ -1,5 +1,0 @@
-{
-  "note": "The original runner declared gemini_calls=0, but two legacy refund-conflict tests accidentally called the external semantic API and failed. The final run mocks only that intent classification in those two tests; application corrective code is unchanged.",
-  "unexpected_external_classification_calls": 2,
-  "first_run_not_offline_acceptance": true
-}
