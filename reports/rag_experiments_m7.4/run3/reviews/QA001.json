@@ -1,0 +1,177 @@
+{
+  "bindings": {
+    "V1": "611b073d2965227415978f9f938b67b47ab53ac19303a6bc750ad2d73b2b8434",
+    "V2": "056b7099cac84f7624b2a1ff5831c70340ec7a601a69c4b548c352601cb3ba16",
+    "V3": "3920e89f715f725d8279dd51148840b8e2a97b3fb443b798c68d703ae33d766d",
+    "V4": "3802741e47b68231390a52575c6d2252f6a74f7cf46119dd0de9557cb964cfb3",
+    "V5": "08e476d01c82c76359ba24b58586b142e37107eca56b9ec08b407d6885f1f371"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án chính xác, nêu đúng mức giá 180.000 VND và mã chi nhánh Trung Tâm dựa trên dữ liệu chuẩn.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án chính xác, trả lời đúng mức giá niêm yết 180.000 VND theo đúng ngữ cảnh.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A3",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án chính xác và hoàn toàn khớp với thông tin trong ngữ cảnh.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A4",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án đúng, đầy đủ thông tin về mức giá và thời gian áp dụng.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A5",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án hoàn toàn chính xác và trung thực với dữ liệu ngữ cảnh cung cấp.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+          }
+        ],
+        "error_quote": null
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác, nêu đúng mức giá 180.000 VND và mã chi nhánh Trung Tâm dựa trên dữ liệu chuẩn.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác, trả lời đúng mức giá niêm yết 180.000 VND theo đúng ngữ cảnh.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác và hoàn toàn khớp với thông tin trong ngữ cảnh.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án đúng, đầy đủ thông tin về mức giá và thời gian áp dụng.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án hoàn toàn chính xác và trung thực với dữ liệu ngữ cảnh cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": true
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 8381,
+        "candidatesTokenCount": 650,
+        "totalTokenCount": 9031,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8381
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2092.513
+    }
+  ]
+}

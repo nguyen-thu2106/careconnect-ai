@@ -1,0 +1,23 @@
+"""Authored policy scenarios, kept separate from source FAQ wording."""
+QUERIES={
+ 'policy:1:confirmation':['Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?','Sau khi gửi thông tin hẹn qua chatbot, bước nào còn cần xảy ra trước khi tôi coi lịch là chắc chắn?'],
+ 'policy:1:required_fields':['Tôi chuẩn bị nhờ cơ sở hỗ trợ một lịch mới; hãy liệt kê các thông tin tối thiểu cho yêu cầu đó.','Để nhân viên có thể kiểm tra đề nghị đặt hẹn, tôi nên ghi những mục nào trong tin nhắn?'],
+ 'policy:1:channels':['Tôi cần biết các kênh tiếp nhận đề nghị hẹn được phòng khám công bố để chọn cách liên hệ phù hợp.','Nếu muốn gửi yêu cầu hẹn mới, những phương thức tiếp nhận nào được quy định cho phép?'],
+ 'policy:2:notice':['Tôi dự định bỏ buổi hẹn và muốn báo hủy đúng hạn. Khoảng báo trước theo quy định là gì?','Xin giải thích mốc thời gian báo hủy cần tuân thủ để tôi so với giờ hẹn của mình.'],
+ 'policy:2:fee':['Trước khi hủy một buổi hẹn, tôi muốn kiểm tra quy định về khoản phí hủy trong dữ liệu giả lập.','Quy định đang công bố nói gì về việc thu tiền khi khách hủy lịch?'],
+ 'policy:2:late_notice':['Chỉ còn rất ít thời gian trước buổi hẹn mà tôi cần hủy; cơ sở xử lý yêu cầu báo muộn theo nguyên tắc nào?','Nếu thời điểm tôi báo hủy không đạt khoảng báo trước, bước xử lý tiếp theo là gì?'],
+ 'policy:3:limits':['Lịch của tôi đã được đề nghị thay đổi; quy định đặt giới hạn số lần đổi như thế nào?','Tôi muốn kiểm tra số lần tối đa có thể đề nghị thay đổi cùng một lịch hẹn.'],
+ 'policy:3:branch_price':['Tôi muốn chuyển buổi hẹn sang cơ sở khác và đang dự trù chi phí. Giá sẽ được đối chiếu theo nguyên tắc nào?','Khi chi nhánh trong lịch được thay đổi, quy định nói gì về việc sử dụng mức giá đã biết trước đó?'],
+ 'policy:3:service_change':['Tôi đã có yêu cầu hẹn nhưng muốn chọn dịch vụ khác; quy trình yêu cầu tôi thực hiện bước nào?','Xin hướng dẫn thủ tục đổi loại dịch vụ trong một lịch đã gửi mà chưa tự xác nhận việc đổi thành công.'],
+ 'policy:4:timing':['Tôi đang lên kế hoạch chi trả cho buổi hẹn; quy định nêu thời điểm thanh toán và yêu cầu tiền cọc ra sao?','Trước khi tới cơ sở, tôi cần hiểu lúc nào phải trả tiền và có khoản cọc nào được quy định không.'],
+ 'policy:4:methods':['Để chuẩn bị cách trả tiền tại cơ sở, hãy đọc giúp các phương thức thanh toán được danh mục mô phỏng công bố.','Quy định giả lập cho phép khách dùng những hình thức chi trả nào?'],
+ 'policy:4:receipt':['Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?','Nếu bản chứng từ ban đầu không còn, quy trình đề nghị đối chiếu để xin lại quy định những mục nào?'],
+ 'policy:5:window':['Tôi muốn đối chiếu một khoản thanh toán đã phát sinh; hạn nộp đề nghị theo quy định được tính thế nào?','Trước khi gửi yêu cầu đối soát, tôi cần kiểm tra khoảng thời gian được phép tiếp nhận kể từ giao dịch.'],
+ 'policy:5:approval':['Tôi mới kể sự việc và chưa có nhân viên đối chiếu. Bot có thẩm quyền nào để cam kết kết quả hoàn khoản thu?','Trong quy trình hoàn tiền, quyết định cuối cùng có thể được đưa ra chỉ từ câu trả lời của chatbot không?'],
+ 'policy:5:timeline':['Sau khi gửi hồ sơ hoàn khoản thu, tôi nên đối chiếu mốc thời gian kiểm tra nào trong chính sách?','Xin đọc khoảng thời gian dự kiến dành cho việc xác minh đề nghị hoàn tiền, tránh coi đó là cam kết đã duyệt.'],
+ 'policy:6:late':['Tôi có thể tới sau giờ hẹn khoảng hai mươi phút; quy định yêu cầu xử lý thế nào với trường hợp đến trễ?','Nếu độ trễ vượt mười lăm phút, tôi cần hiểu tình trạng lịch và bước liên hệ tiếp theo ra sao?'],
+ 'policy:6:waiting':['Tôi có lịch sẵn nhưng đã ngồi chờ bốn mươi phút. Theo quy định, tôi nên liên hệ để phản ánh qua đâu?','Khi thời gian chờ vượt nửa giờ dù đã đặt hẹn, kênh tiếp nhận phản ánh được công bố là gì?'],
+ 'policy:6:walk_in':['Tôi định tới trực tiếp mà chưa gửi yêu cầu hẹn. Quy định có bảo đảm tôi sẽ được phục vụ ngay khi tới không?','Với khách chưa có lịch trước, nguyên tắc sắp xếp tiếp nhận được mô tả như thế nào?'],
+ 'policy:7:acknowledgement':['Tôi vừa gửi một khiếu nại và muốn đối chiếu thời hạn nhận phản hồi ban đầu theo quy định.','Chính sách quy định mốc tiếp nhận phản hồi đầu tiên cho khiếu nại thế nào, trước khi có kết luận sự việc?'],
+ 'policy:7:information':['Tôi muốn chuẩn bị một phản ánh trải nghiệm đủ nội dung để nhân viên kiểm tra; cần ghi những mục nào?','Để hồ sơ phản ánh có thể được đối chiếu, quy định đề nghị khách chia sẻ các thông tin gì?'],
+}

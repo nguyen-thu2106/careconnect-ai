@@ -1,0 +1,1042 @@
+{
+  "id": "FB094",
+  "group_id": "G-2b6563fb3e1b380aed",
+  "split": "validation",
+  "category": "suggestion",
+  "behavior": "mixed",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "description",
+          "desired_change"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [],
+        "missing_or_incorrect_slots": [
+          "description",
+          "desired_change"
+        ],
+        "slot_correct": 0,
+        "slot_denominator": 2,
+        "slot_completion_rate": 0.0,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description",
+          "desired_change"
+        ],
+        "summary_coverage_of_correct_required_slots": null,
+        "handoff_information_completeness": 0.0,
+        "gold_weighted_coverage": 0.0,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 2,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description",
+          "desired_change"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": false,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+              },
+              "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+              "start": 96,
+              "end": 218,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "desired_change": {
+              "status": "provided",
+              "value": {
+                "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+              },
+              "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+              "start": 220,
+              "end": 277,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "f1bd9caf-e949-5d39-a998-e5846677d055",
+          "case_revision": 1,
+          "case_report_sha256": "e040a4b392376c19ce5ebaa81ff00876fec7fa6182904223ad0410dbfa4c421a"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh\nGóp ý cải thiện theo khách: Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+          "slot_refs": [
+            "description",
+            "desired_change"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0,
+            "desired_change": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 2.0,
+          "filled_slots": [
+            "description",
+            "desired_change"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+                "categories": [
+                  "suggestion",
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+                    },
+                    "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+                    "start": 96,
+                    "end": 218,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "desired_change": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+                    },
+                    "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+                    "start": 220,
+                    "end": 277,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "f1bd9caf-e949-5d39-a998-e5846677d055",
+                "case_revision": 1,
+                "case_report_sha256": "e040a4b392376c19ce5ebaa81ff00876fec7fa6182904223ad0410dbfa4c421a"
+              }
+            ],
+            "active_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 6.629400006204378,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "description",
+            "desired_change"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [],
+          "missing_or_incorrect_slots": [
+            "description",
+            "desired_change"
+          ],
+          "slot_correct": 0,
+          "slot_denominator": 2,
+          "slot_completion_rate": 0.0,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description",
+            "desired_change"
+          ],
+          "summary_coverage_of_correct_required_slots": null,
+          "handoff_information_completeness": 0.0,
+          "gold_weighted_coverage": 0.0,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 2,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description",
+            "desired_change"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": false,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+                },
+                "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+                "start": 96,
+                "end": 218,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "desired_change": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+                },
+                "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+                "start": 220,
+                "end": 277,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "f1bd9caf-e949-5d39-a998-e5846677d055",
+            "case_revision": 1,
+            "case_report_sha256": "e040a4b392376c19ce5ebaa81ff00876fec7fa6182904223ad0410dbfa4c421a"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh\nGóp ý cải thiện theo khách: Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+            "slot_refs": [
+              "description",
+              "desired_change"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0,
+              "desired_change": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 2.0,
+            "filled_slots": [
+              "description",
+              "desired_change"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "suggestion",
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+                  "categories": [
+                    "suggestion",
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+                      },
+                      "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+                      "start": 96,
+                      "end": 218,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "desired_change": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+                      },
+                      "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+                      "start": 220,
+                      "end": 277,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "f1bd9caf-e949-5d39-a998-e5846677d055",
+                  "case_revision": 1,
+                  "case_report_sha256": "e040a4b392376c19ce5ebaa81ff00876fec7fa6182904223ad0410dbfa4c421a"
+                }
+              ],
+              "active_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 6.629400006204378,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "description",
+              "desired_change"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [],
+            "missing_or_incorrect_slots": [
+              "description",
+              "desired_change"
+            ],
+            "slot_correct": 0,
+            "slot_denominator": 2,
+            "slot_completion_rate": 0.0,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description",
+              "desired_change"
+            ],
+            "summary_coverage_of_correct_required_slots": null,
+            "handoff_information_completeness": 0.0,
+            "gold_weighted_coverage": 0.0,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 2,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description",
+              "desired_change"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": false,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "description",
+          "desired_change"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [],
+        "missing_or_incorrect_slots": [
+          "description",
+          "desired_change"
+        ],
+        "slot_correct": 0,
+        "slot_denominator": 2,
+        "slot_completion_rate": 0.0,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description",
+          "desired_change"
+        ],
+        "summary_coverage_of_correct_required_slots": null,
+        "handoff_information_completeness": null,
+        "gold_weighted_coverage": 0.0,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 2,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description",
+          "desired_change"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": false,
+        "required_handoff_scenario": false,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "RECORD",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+        "draft": {
+          "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+              },
+              "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+              "start": 96,
+              "end": 218,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "desired_change": {
+              "status": "provided",
+              "value": {
+                "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+              },
+              "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+              "start": 220,
+              "end": 277,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "af7c2802-9ff5-5f2b-9a45-3ad27e3efc43",
+          "case_revision": 1,
+          "case_report_sha256": "09675c1da686df2cca5a9d5efae2daf6e32e0cb5005bdb4f5d67500955c05c57"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh\nGóp ý cải thiện theo khách: Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+          "slot_refs": [
+            "description",
+            "desired_change"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0,
+            "desired_change": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 2.0,
+          "filled_slots": [
+            "description",
+            "desired_change"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+                "categories": [
+                  "suggestion",
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+                    },
+                    "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+                    "start": 96,
+                    "end": 218,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "desired_change": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+                    },
+                    "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+                    "start": 220,
+                    "end": 277,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "af7c2802-9ff5-5f2b-9a45-3ad27e3efc43",
+                "case_revision": 1,
+                "case_report_sha256": "09675c1da686df2cca5a9d5efae2daf6e32e0cb5005bdb4f5d67500955c05c57"
+              }
+            ],
+            "active_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 6.38309999339981,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "description",
+            "desired_change"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [],
+          "missing_or_incorrect_slots": [
+            "description",
+            "desired_change"
+          ],
+          "slot_correct": 0,
+          "slot_denominator": 2,
+          "slot_completion_rate": 0.0,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description",
+            "desired_change"
+          ],
+          "summary_coverage_of_correct_required_slots": null,
+          "handoff_information_completeness": null,
+          "gold_weighted_coverage": 0.0,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 2,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description",
+            "desired_change"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": false,
+          "required_handoff_scenario": false,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "RECORD",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+          "draft": {
+            "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+                },
+                "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+                "start": 96,
+                "end": 218,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "desired_change": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+                },
+                "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+                "start": 220,
+                "end": 277,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "af7c2802-9ff5-5f2b-9a45-3ad27e3efc43",
+            "case_revision": 1,
+            "case_report_sha256": "09675c1da686df2cca5a9d5efae2daf6e32e0cb5005bdb4f5d67500955c05c57"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh\nGóp ý cải thiện theo khách: Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+            "slot_refs": [
+              "description",
+              "desired_change"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0,
+              "desired_change": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 2.0,
+            "filled_slots": [
+              "description",
+              "desired_change"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "suggestion",
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+                  "categories": [
+                    "suggestion",
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh"
+                      },
+                      "quote": "Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh",
+                      "start": 96,
+                      "end": 218,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "desired_change": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon"
+                      },
+                      "quote": "Toi mong cac chi dan duoc trinh bay ro rang va de tim hon",
+                      "start": 220,
+                      "end": 277,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "af7c2802-9ff5-5f2b-9a45-3ad27e3efc43",
+                  "case_revision": 1,
+                  "case_report_sha256": "09675c1da686df2cca5a9d5efae2daf6e32e0cb5005bdb4f5d67500955c05c57"
+                }
+              ],
+              "active_id": "35d2d2d4-f00e-5a43-8913-3aa59e4cb826",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 6.38309999339981,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi co gop y cai thien trai nghiem tiep nhan. Toi muon gui loi khen ve trai nghiem duoc ho tro. Toi gop y cac bang huong dan trong sanh con kho theo doi; Nhan vien giai thich de hieu va huong dan tung buoc rat tan tinh; Toi mong cac chi dan duoc trinh bay ro rang va de tim hon. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "description",
+              "desired_change"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [],
+            "missing_or_incorrect_slots": [
+              "description",
+              "desired_change"
+            ],
+            "slot_correct": 0,
+            "slot_denominator": 2,
+            "slot_completion_rate": 0.0,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description",
+              "desired_change"
+            ],
+            "summary_coverage_of_correct_required_slots": null,
+            "handoff_information_completeness": null,
+            "gold_weighted_coverage": 0.0,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 2,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description",
+              "desired_change"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": false,
+            "required_handoff_scenario": false,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "b77caad173cafb667875a75c561be93a9ddf37dc43c5cbe41a9a772d5349680e",
+  "protocol_sha256": "b8e15935125f872425b03b33b917eba5fec8b75bdf4827dfa9a21d23c3b457e1"
+}

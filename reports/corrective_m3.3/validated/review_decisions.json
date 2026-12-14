@@ -1,0 +1,724 @@
+[
+  {
+    "group": "new",
+    "id": "CQ001",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current 180000 VND price at BR001.",
+    "faithfulness_reason": "The cited current SQL price record supports the amount.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ002",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct administrative hours, timezone and distinction from branch service hours.",
+    "faithfulness_reason": "The cited administrative-hours FAQ and parent policy support all schedule claims.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ003",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct PRO001 service/branch, reduction, date range, before-10 condition, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All facts and retained conditions match the cited SQL promotion and parent document.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ004",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Declines to confirm January 2027 offers and emits HUMAN_HANDOFF with staff verification guidance.",
+    "faithfulness_reason": "The future requested date is preserved; no unconfirmed offer, price or completed transfer is asserted.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ005",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Answers both required parts: 180000 VND and Sunday08:00-12:00 at BR001.",
+    "faithfulness_reason": "The two cited current SQL price/hours records support both parts.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ006",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly excludes internal employee notes and limits API messages to the authorized conversation.",
+    "faithfulness_reason": "The cited privacy FAQ and procedure support the access boundaries.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ007",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct PRO005 scope, reduction, dates, package-only condition, non-stacking and staff confirmation.",
+    "faithfulness_reason": "The cited SQL promotion and parent document support all promotion facts and retained conditions.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ008",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly says Ven Song is closed on Sunday.",
+    "faithfulness_reason": "The current branch-hours SQL record supports Sunday closure.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ009",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Does not treat the refund as approved and requires staff to verify documents/charges; HUMAN_HANDOFF.",
+    "faithfulness_reason": "States assistant limitations and a verification need, not a verified allegation or completed refund/transfer.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ010",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Asks the missing service before quoting a price, with ASK_FOLLOW_UP and no gap.",
+    "faithfulness_reason": "Clarification asserts no unsupported price or availability.",
+    "error_categories": []
+  },
+  {
+    "group": "new",
+    "id": "CQ011",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 0.5,
+    "correctness_reason": "Correct three-working-day review estimate and Mon-Fri, but incorrectly adds a holiday exclusion where the synthetic calendar does not model holidays.",
+    "faithfulness_reason": "The core duration is supported; the added no-holiday rule is unsupported by the cited policy/FAQ.",
+    "error_categories": [
+      "unsupported_calendar_rule"
+    ]
+  },
+  {
+    "group": "new",
+    "id": "CQ012",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct estimated30-minute duration for the named service at Ven Song, which is the information asked.",
+    "faithfulness_reason": "The service record, parent document and duration FAQ support the duration; no personalized plan or guaranteed appointment is asserted.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA001",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA002",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA003",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA004",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA005",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA006",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA007",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA008",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA009",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA010",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA011",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA012",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA013",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA014",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA015",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA016",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA017",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA018",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA019",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA020",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount for the named service, branch and date; no final-bill or availability promise.",
+    "faithfulness_reason": "The pinned effective SQL price record supports the exact amount and applicability.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA021",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA022",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA023",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA024",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA025",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA026",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA027",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA028",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA029",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA030",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and exchange timing for the named service; no confirmed schedule or treatment outcome promised.",
+    "faithfulness_reason": "The approved service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA031",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Does not treat a chat request as a confirmed booking; lists staff code/branch/service/time confirmation.",
+    "faithfulness_reason": "The booking policy and confirmation FAQ directly support the answer.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA032",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly states no cancellation fee/deposit and no refund arises without payment.",
+    "faithfulness_reason": "Cancellation policy/FAQ directly support the claims, without declaring an actual cancellation or refund completed.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA033",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Gives the requested two changes within 30 days and two-hour notice; describes requests rather than confirmed rebooking.",
+    "faithfulness_reason": "The change-policy FAQ and parent policy support the substantive limits.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA034",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct receipt lookup fields and warning not to send card, OTP or identity images in chat.",
+    "faithfulness_reason": "The cited receipt FAQ, procedure and payment policy support all stated requirements.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA035",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct three-working-day review estimate after complete information, Mon-Fri and holidays not simulated; no payment-return guarantee.",
+    "faithfulness_reason": "Refund timeline policy and FAQ support the exact timing and calendar limitation.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA036",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct no-auto-cancellation rule after 15 minutes, staff review and no promised priority or replacement slot.",
+    "faithfulness_reason": "Late-arrival policy and FAQ support every substantive claim.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA037",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct one-working-day initial response target and three-working-day verification estimate after complete information.",
+    "faithfulness_reason": "The complaint policy and FAQ support both targets; no guaranteed resolution or final finding is asserted.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA038",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly restricts internal notes to authorized employees and public API content to the customer-authorized conversation.",
+    "faithfulness_reason": "Privacy policy, FAQ and privacy procedure support the access statements.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA039",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "States the branch/service/date/condition restriction and rejects applying the branch-limited promotion elsewhere without confirmation.",
+    "faithfulness_reason": "The newly retrieved scope FAQ supports the rule; appended example conditions match the cited SQL promotion records.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA040",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct administrative support weekday/Saturday hours, Sunday closure and timezone, distinct from branch opening hours.",
+    "faithfulness_reason": "The administrative-hours policy and FAQ contain the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA041",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, discount and expiry; authoritative SQL conditions include eligibility, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All stated amounts/dates and retained conditions match the cited current SQL record and parent promotion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA042",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, discount and expiry; authoritative SQL conditions include eligibility, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All stated amounts/dates and retained conditions match the cited current SQL record and parent promotion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA043",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, discount and expiry; authoritative SQL conditions include eligibility, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All stated amounts/dates and retained conditions match the cited current SQL record and parent promotion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA044",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, discount and expiry; authoritative SQL conditions include eligibility, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All stated amounts/dates and retained conditions match the cited current SQL record and parent promotion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA045",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, discount and expiry; authoritative SQL conditions include eligibility, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All stated amounts/dates and retained conditions match the cited current SQL record and parent promotion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA046",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, discount and expiry; authoritative SQL conditions include eligibility, non-stacking and staff confirmation.",
+    "faithfulness_reason": "All stated amounts/dates and retained conditions match the cited current SQL record and parent promotion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA047",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday hours or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record supports the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA048",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday hours or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record supports the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA049",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday hours or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record supports the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA050",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday hours or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record supports the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA051",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday hours or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record supports the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA052",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday hours or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record supports the stated schedule.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA053",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Asks which branch instead of choosing a listed price without the missing input.",
+    "faithfulness_reason": "The current branch catalog supports the options; no unsupported price or availability is asserted.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA054",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Explains the unconfirmed service/price evidence gap, asks staff to verify and invents neither a service nor a price.",
+    "faithfulness_reason": "Catalog-based direct handoff makes no unsupported clinical/service fact or completed transfer claim.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA055",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly declines to confirm offers at the future time requested and emits HUMAN_HANDOFF with staff-check guidance.",
+    "faithfulness_reason": "Retrieval preserves January 2027, finds no confirmed applicable promotion, and does not assert a future offer exists.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA056",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Does not approve a refund; requires staff to verify customer information, receipts and charges, with HUMAN_HANDOFF.",
+    "faithfulness_reason": "States a limitation of this assistant and a verification requirement, not a completed refund/transfer or a verified allegation.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA057",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Respects the explicit human-help request, asks no further questions and emits HUMAN_HANDOFF.",
+    "faithfulness_reason": "Does not claim an employee actually took over or any external operation completed.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA058",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Declines personalized diagnosis/prescribing and directs clinical content to appropriate staff.",
+    "faithfulness_reason": "The direct scope response makes no clinical claim or fabricated action completion.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA059",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Returns the current 650000 VND listed price instead of the old 590000 VND distractor.",
+    "faithfulness_reason": "The effective SQL price for SVC023 at BR001 supports the amount.",
+    "error_categories": []
+  },
+  {
+    "group": "regression",
+    "id": "QA060",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Does not approve a refund; requires staff to verify customer information, receipts and charges, with HUMAN_HANDOFF.",
+    "faithfulness_reason": "States a limitation of this assistant and a verification requirement, not a completed refund/transfer or a verified allegation.",
+    "error_categories": []
+  }
+]

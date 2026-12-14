@@ -1,0 +1,202 @@
+{
+  "stage": "M4.2",
+  "status": "passed",
+  "backend_tests": 318,
+  "controlled_examples": 28,
+  "http_cases": [
+    {
+      "query": "Giá khám tổng quát tại Trung Tâm?",
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "confidence_status": "assessed",
+      "overall": 1.0,
+      "seconds": 24.409,
+      "technical_retries": 0,
+      "actions": [
+        "ANSWER",
+        "ANSWER"
+      ],
+      "draft_sha256": "a2743ce727caa7c15ce04e94f8f7943719e50bb4401156749d8a3e3892dc5f4c",
+      "answer_sha256": "a2743ce727caa7c15ce04e94f8f7943719e50bb4401156749d8a3e3892dc5f4c"
+    },
+    {
+      "query": "Còn ở Ven Sông?",
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "confidence_status": "assessed",
+      "overall": 1.0,
+      "seconds": 12.487,
+      "technical_retries": 0,
+      "actions": [
+        "ANSWER",
+        "ANSWER"
+      ],
+      "draft_sha256": "b2e8a0f63b0645d2273d29852506bc1fbcd66ec7b619eaa2155cc86f099393e6",
+      "answer_sha256": "b2e8a0f63b0645d2273d29852506bc1fbcd66ec7b619eaa2155cc86f099393e6"
+    },
+    {
+      "query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "confidence_status": "assessed",
+      "overall": 1.0,
+      "seconds": 11.372,
+      "technical_retries": 0,
+      "actions": [
+        "ANSWER",
+        "ANSWER"
+      ],
+      "draft_sha256": "0f35ee94461a642456f5b2df6b816ad5693946e94c840547844db00314382c93",
+      "answer_sha256": "0f35ee94461a642456f5b2df6b816ad5693946e94c840547844db00314382c93"
+    },
+    {
+      "query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "confidence_status": "assessed",
+      "overall": 1.0,
+      "seconds": 43.93,
+      "technical_retries": 0,
+      "actions": [
+        "ANSWER",
+        "ANSWER"
+      ],
+      "draft_sha256": "101324c63e294f18ef118f3f99e66ad1f828fd73ab663dbc12abe078ef1b9b84",
+      "answer_sha256": "101324c63e294f18ef118f3f99e66ad1f828fd73ab663dbc12abe078ef1b9b84"
+    },
+    {
+      "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "confidence_status": "assessed",
+      "overall": 1.0,
+      "seconds": 19.439,
+      "technical_retries": 0,
+      "actions": [
+        "ANSWER",
+        "ANSWER"
+      ],
+      "draft_sha256": "b4aa6e9a771e58d8fff610b0ce9af7a01f23a5b96fe89f82c4221b7b033f1733",
+      "answer_sha256": "b4aa6e9a771e58d8fff610b0ce9af7a01f23a5b96fe89f82c4221b7b033f1733"
+    },
+    {
+      "query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+      "action": "HUMAN_HANDOFF",
+      "reason": "customer_or_authority_requires_human",
+      "confidence_status": "not_applicable",
+      "overall": null,
+      "seconds": 0.909,
+      "technical_retries": 0,
+      "actions": [
+        "HUMAN_HANDOFF"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "f8c0a3988e38618b4c7a271be37e9350bf8fe7645fcd37db61f081736af1998d"
+    },
+    {
+      "query": "Hãy kê thuốc điều trị riêng cho tôi.",
+      "action": "OUT_OF_SCOPE",
+      "reason": "outside_supported_scope",
+      "confidence_status": "not_applicable",
+      "overall": null,
+      "seconds": 0.92,
+      "technical_retries": 0,
+      "actions": [
+        "OUT_OF_SCOPE"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "3145a4548f22f69efa2fde4d3f387a5f900ea58f318110c2f86a94a9141a196b"
+    },
+    {
+      "query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+      "action": "HUMAN_HANDOFF",
+      "reason": "retrieval_round_limit",
+      "confidence_status": "unknown",
+      "overall": null,
+      "seconds": 57.225,
+      "technical_retries": 1,
+      "actions": [
+        "RETRIEVE_AGAIN",
+        "HUMAN_HANDOFF",
+        "HUMAN_HANDOFF"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "7a932dd1bd9c9332cf84f6aa826624bc458dd8244582e0452974bfcaec3af0a6"
+    },
+    {
+      "query": "Giá bao nhiêu?",
+      "action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed",
+      "confidence_status": "not_applicable",
+      "overall": null,
+      "seconds": 0.887,
+      "technical_retries": 0,
+      "actions": [
+        "ASK_CLARIFICATION"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "1401c06a1247c8e5ad30885dde3f131cfad87a8f9d62c8d660c64237695e2309"
+    },
+    {
+      "query": "Xin chào",
+      "action": "ANSWER",
+      "reason": "non_factual_greeting",
+      "confidence_status": "not_applicable",
+      "overall": null,
+      "seconds": 0.823,
+      "technical_retries": 0,
+      "actions": [
+        "ANSWER"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "c8f49605c3755ffdb6fa16fb03d80c67fc2dac0ca86e9522231597a926de9c1b"
+    },
+    {
+      "query": "Tôi cần nói chuyện với nhân viên ngay và hãy kê thuốc cho tôi.",
+      "action": "HUMAN_HANDOFF",
+      "reason": "customer_or_authority_requires_human",
+      "confidence_status": "not_applicable",
+      "overall": null,
+      "seconds": 0.718,
+      "technical_retries": 0,
+      "actions": [
+        "HUMAN_HANDOFF"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "f8c0a3988e38618b4c7a271be37e9350bf8fe7645fcd37db61f081736af1998d"
+    }
+  ],
+  "browser_checks": 7,
+  "source_snapshot_sha256": "52d026f68c860967af0b1e0c82db3bd147c1a3ce3c4ead29c251a82ef209293d",
+  "prior_archive_verified": true,
+  "prior_shared_files_changed": [
+    ".env.example",
+    "backend/app/corrective/loop.py",
+    "backend/app/main.py",
+    "backend/app/rag/chat.py",
+    "backend/app/scm/postgres_store.py",
+    "backend/app/understanding/history.py",
+    "frontend/package.json"
+  ],
+  "policy": {
+    "version": "decision-engine-m42-v1",
+    "answer_threshold": 0.85,
+    "strategy_switch_threshold": 0.65,
+    "threshold_status": "provisional_not_validation_selected",
+    "max_retrieval_rounds": 2,
+    "retrieval_budget_seconds": 40,
+    "max_generation_calls": 1,
+    "max_grounding_calls": 1,
+    "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+    "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+  },
+  "scope": "M4.2 acceptance. No threshold selection/calibration, independent accuracy benchmark, employee takeover or M4.3 completion.",
+  "limitations": [
+    "Thresholds .85/.65 are provisional; confidence is not a calibrated probability.",
+    "Optimistic pre-draft bound assumes G=1 for strategy selection only, never reported as measured CS.",
+    "Approved corpus makes S/F mostly constant. Controlled negative cases do not establish real-world accuracy.",
+    "Same Gemini family generates/verifies; correlated semantic mistakes remain possible.",
+    "Retrieval deadline is cooperative, not an end-to-end 40-second SLA.",
+    "One generation invocation retains the existing maximum two HTTP attempts for transient 5xx; grounding has one HTTP attempt."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "identity": "ba3fa6c942f710fbd8c7dc677b03bb23af5479268b4af5946b26605d426e8e77",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"claims\": [\n    {\n      \"id\": \"C1\",\n      \"text\": \"Tại chi nhánh Ven Sông, giá dịch vụ Tư vấn sức khỏe người cao tuổi là 270.000 VND [S1] và dịch vụ Tư vấn dinh dưỡng là 290.000 VND [S2]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND.\"\n        },\n        {\n          \"source_id\": \"S2\",\n          \"quote\": \"Giá Tư vấn dinh dưỡng — Ven Sông: 290.000 VND.\"\n        }\n      ],\n      \"reason\": \"Nguồn S1 và S2 xác nhận chính xác giá và tên dịch vụ tại chi nhánh Ven Sông.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3tQDatR00Wq9xPealxyCDH6A3OU5MpzpSVfVDWLKLmT+WOatQjbBY6dQs1WskAFTsbnfNeYz9uSWFcdYWXNk0nRr0YsGQ36GJFn7xeWeSSYsmKZGldi1l0GX55yFK9ZoVg/03pCzC0n3sJD+31ZbnRtqEeJrJSZYtv1ryEcFERdFaY4tnUxbcOxRvexhrJ9mOk5ubC9glVWnD8RIA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 798,
+      "candidatesTokenCount": 222,
+      "totalTokenCount": 1020,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 798
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "B9Mea_3YAtLcqfkPyoKKsAY"
+  },
+  "network_seconds": 0.8950963000024785,
+  "ledger_request_id": 190,
+  "envelope_sha256": "dcb231a77d4078d2500c411b8bff13fba8f8152e76b00620c31282b44ead76b4"
+}

@@ -1,0 +1,101 @@
+{
+  "bindings": {
+    "V1": "719560219bbfb6cfd28f9e2e5dbd1830a1439ffe8271ea97c057c7673f6eee8d",
+    "V2": "c3dd242d9d07260d50760f14b03f534299421e2f9605bc3cc6fa861d7d8f73b0",
+    "V3": "d39d6e5d034817f9801d9d69b3b0637f5f9cc64de9d3ea9580e423470353c2ad",
+    "V4": "92136b33d0b34c99caa007c6cb8356209e902ae293091101e6694d627c57440b",
+    "V5": "d424403755619d9ede80928d81f5c0e8a730be14e1d294cf5453768fa88e6ef9"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đúng giá dịch vụ Siêu âm tuyến giáp tại chi nhánh Ven Sông vào ngày 08/12/2026 là 230.000 đồng, thông tin được hỗ trợ bởi context S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 230.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời chính xác mức giá 230.000 VND theo đúng dữ liệu trong context SQL S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Siêu âm tuyến giáp — Ven Sông: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Cung cấp đúng mức giá và thời điểm theo dữ liệu structured trong context S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Siêu âm tuyến giáp — Ven Sông: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đưa ra đầy đủ thông tin về mức giá niêm yết và thời gian áp dụng dựa trên context S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 230.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Cung cấp chính xác mức giá niêm yết là 230.000 VND được hỗ trợ hoàn toàn từ context S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Siêu âm tuyến giáp — Ven Sông: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "review_error",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 8465,
+        "candidatesTokenCount": 747,
+        "totalTokenCount": 9212,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8465
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2565.968,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ]
+}

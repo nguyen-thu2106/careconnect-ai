@@ -1,0 +1,643 @@
+{
+  "id": "CQ005",
+  "split": "dev",
+  "query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+  "group": "new",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:02:32.232547+00:00",
+  "result": {
+    "answer": "Giá khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1]. Giờ mở cửa vào Chủ nhật tại chi nhánh Trung Tâm là từ 08:00 đến 12:00 [S2].",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "version": 1,
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 6,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "12:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-6",
+        "version": 1,
+        "title": "Giờ hoạt động Trung Tâm, Chủ nhật",
+        "content": "Giờ hoạt động Trung Tâm, Chủ nhật: 08:00–12:00.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S2",
+        "subquestion_ids": [
+          2
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-PRI001",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "REC-HOURS-BR001-6",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001",
+    "as_of": "2026-12-09",
+    "latency_ms": 4076,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?\nGiờ mở cửa Chủ nhật ở chi nhánh Trung Tâm là gì?",
+      "intents": [
+        "PRICE",
+        "HOURS"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+          "branch_id": "BR001",
+          "service_id": "SVC001",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "SQL"
+        },
+        {
+          "intent": "HOURS",
+          "query": "Giờ mở cửa Chủ nhật ở chi nhánh Trung Tâm là gì?",
+          "branch_id": "BR001",
+          "service_id": null,
+          "requested_date": null,
+          "weekday": 6,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-09",
+      "topic_query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corrective_ms": 1867,
+        "generation_ms": 932
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1,
+              2
+            ],
+            "fingerprint": "6137fb3f64acc66bb1dfed1df966e6b6ce6124443c581daf33bedb437bcad017",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "current_listed_price",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1"
+                      ],
+                      "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                    }
+                  ]
+                },
+                {
+                  "part": 2,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "branch_opening_hours",
+                      "status": "supported",
+                      "source_ids": [
+                        "S2"
+                      ],
+                      "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "http_attempts": 0
+              }
+            },
+            "executions": [
+              {
+                "requested_strategy": "SQL",
+                "executed_channels": [
+                  "SQL"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "service_prices",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {},
+                "fusion": null,
+                "candidate_count": 0,
+                "timings": {
+                  "sql_ms": 323,
+                  "fusion_ms": 0,
+                  "rerank_ms": 8
+                },
+                "branch_id": "BR001",
+                "service_id": "SVC001",
+                "rerank": {
+                  "executed": false,
+                  "reason": "no_candidates_or_budget",
+                  "fallback": "rrf"
+                },
+                "round": 1,
+                "part": 1
+              },
+              {
+                "requested_strategy": "SQL",
+                "executed_channels": [
+                  "SQL"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "working_hours",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {},
+                "fusion": null,
+                "candidate_count": 0,
+                "timings": {
+                  "sql_ms": 247,
+                  "fusion_ms": 0,
+                  "rerank_ms": 6
+                },
+                "branch_id": "BR001",
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "no_candidates_or_budget",
+                  "fallback": "rrf"
+                },
+                "round": 1,
+                "part": 2
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 1867,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 0,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          },
+          {
+            "part": 2,
+            "intent": "HOURS",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 323,
+            "fusion_ms": 0,
+            "rerank_ms": 8
+          },
+          "branch_id": "BR001",
+          "service_id": "SVC001",
+          "rerank": {
+            "executed": false,
+            "reason": "no_candidates_or_budget",
+            "fallback": "rrf"
+          },
+          "round": 1,
+          "part": 1
+        },
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "working_hours",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 247,
+            "fusion_ms": 0,
+            "rerank_ms": 6
+          },
+          "branch_id": "BR001",
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "no_candidates_or_budget",
+            "fallback": "rrf"
+          },
+          "round": 1,
+          "part": 2
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 1267,
+        "candidatesTokenCount": 97,
+        "totalTokenCount": 1364,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1267
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "version": 1,
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 6,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "12:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-6",
+        "version": 1,
+        "title": "Giờ hoạt động Trung Tâm, Chủ nhật",
+        "content": "Giờ hoạt động Trung Tâm, Chủ nhật: 08:00–12:00.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S2",
+        "subquestion_ids": [
+          2
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 140,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "review": {
+    "status": "sufficient",
+    "parts": [
+      {
+        "part": 1,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "current_listed_price",
+            "status": "supported",
+            "source_ids": [
+              "S1"
+            ],
+            "reason": "Exact approved current SQL lookup for the requested entity/scope."
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "branch_opening_hours",
+            "status": "supported",
+            "source_ids": [
+              "S2"
+            ],
+            "reason": "Exact approved current SQL lookup for the requested entity/scope."
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "conflicts": [],
+    "irrelevant_parts": [],
+    "rejected_sources": [],
+    "context_budget_ok": true,
+    "semantic": {
+      "http_attempts": 0
+    }
+  },
+  "trace": {
+    "policy": "corrective-loop-v1",
+    "max_rounds": 2,
+    "rounds": [
+      {
+        "round": 1,
+        "target_parts": [
+          1,
+          2
+        ],
+        "fingerprint": "6137fb3f64acc66bb1dfed1df966e6b6ce6124443c581daf33bedb437bcad017",
+        "review": {
+          "status": "sufficient",
+          "parts": [
+            {
+              "part": 1,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "current_listed_price",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1"
+                  ],
+                  "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                }
+              ]
+            },
+            {
+              "part": 2,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "branch_opening_hours",
+                  "status": "supported",
+                  "source_ids": [
+                    "S2"
+                  ],
+                  "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "conflicts": [],
+          "irrelevant_parts": [],
+          "rejected_sources": [],
+          "context_budget_ok": true,
+          "semantic": {
+            "http_attempts": 0
+          }
+        },
+        "executions": [
+          {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "service_prices",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 323,
+              "fusion_ms": 0,
+              "rerank_ms": 8
+            },
+            "branch_id": "BR001",
+            "service_id": "SVC001",
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "working_hours",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 247,
+              "fusion_ms": 0,
+              "rerank_ms": 6
+            },
+            "branch_id": "BR001",
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 2
+          }
+        ]
+      }
+    ],
+    "stop_reason": "sufficient",
+    "retrieval_budget_seconds": 40,
+    "elapsed_ms": 1867,
+    "remaining_rerank_pairs": 8,
+    "semantic_http_calls": 0,
+    "technical_degradation": false,
+    "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T02:02:35.372940+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 929.409,
+      "usage": {
+        "promptTokenCount": 1267,
+        "candidatesTokenCount": 97,
+        "totalTokenCount": 1364
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 4087,
+  "finished_at": "2026-12-09T02:02:36.318960+00:00"
+}

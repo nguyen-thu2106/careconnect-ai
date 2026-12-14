@@ -1,0 +1,323 @@
+{
+  "id": "QA023",
+  "split": "development",
+  "group_id": "G-ce557d8821fe2cbb9c",
+  "query": "Ngày 08/12/2026, nếu chọn Siêu âm tuyến giáp tại Ven Sông thì mức niêm yết nào được dùng?",
+  "history": [],
+  "as_of": "2026-12-12",
+  "category": "services_prices",
+  "source_path": "reports/rag_experiments_m7.4/run2/cases/QA023/V5.json",
+  "source_sha256": "7729ea01e0a5af8902b1be5a579c19027629b1f854192f9c743b1be4432a88d7",
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI035",
+      "record_table": "service_prices",
+      "record": {
+        "price": "230000",
+        "currency": "VND",
+        "price_id": "PRI035",
+        "branch_id": "BR002",
+        "service_id": "SVC018",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI035",
+      "version": 1,
+      "title": "Giá Siêu âm tuyến giáp — Ven Sông",
+      "content": "Giá Siêu âm tuyến giáp — Ven Sông: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 35,
+        "physical_line_end": 36
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-08",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Ngày 08/12/2026, nếu chọn Siêu âm tuyến giáp tại Ven Sông thì mức niêm yết nào được dùng?",
+    "rewritten_query": "Giá Siêu âm tuyến giáp ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+    "intents": [
+      "PRICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC018",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "branch": {
+        "value": "BR002",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "date": {
+        "value": "2026-12-08",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "PRICE",
+        "query": "Giá Siêu âm tuyến giáp ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+        "branch_id": "BR002",
+        "service_id": "SVC018",
+        "requested_date": "2026-12-08",
+        "weekday": null,
+        "strategy": "SQL"
+      }
+    ],
+    "strategy": "SQL",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "corrective-router-v1"
+    },
+    "anchor_date": "2026-12-12",
+    "topic_query": "Ngày 08/12/2026, nếu chọn Siêu âm tuyến giáp tại Ven Sông thì mức niêm yết nào được dùng?",
+    "topic_source_message_id": 1
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Siêu âm tuyến giáp tại chi nhánh Ven Sông là 230.000 VND [S1]",
+          "start": 0,
+          "end": 103,
+          "category": "money",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Giá Siêu âm tuyến giáp — Ven Sông: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc."
+            }
+          ],
+          "reason": "Nguồn S1 xác nhận vào ngày 08/12/2026 (nằm trong khoảng từ 2026-12-01 đến chưa có ngày kết thúc), mức giá niêm yết cho dịch vụ Siêu âm tuyến giáp tại chi nhánh Ven Sông chính xác là 230.000 VND.",
+          "method": "semantic_entailment"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "current_listed_price",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-PRI035",
+            "version": 1,
+            "as_of": "2026-12-08",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "9e49a23a0a59a579f280419699a2c79deb56596452c267a9f31e5cb6ae503c3a"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Siêu âm tuyến giáp tại chi nhánh Ven Sông là 230.000 VND [S1].",
+      "draft_sha256": "10d9d1193169300867316d771100d55fbfdcf44473c8134ab91bb82dcf7a8a4e",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 624,
+          "candidatesTokenCount": 246,
+          "totalTokenCount": 870,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 624
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 887
+      },
+      "latency_ms": 905,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER",
+      "decision": {
+        "policy": {
+          "version": "decision-engine-m42-v1",
+          "answer_threshold": 0.85,
+          "strategy_switch_threshold": 0.65,
+          "threshold_status": "provisional_not_validation_selected",
+          "max_retrieval_rounds": 2,
+          "retrieval_budget_seconds": 40,
+          "max_generation_calls": 1,
+          "max_grounding_calls": 1,
+          "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+          "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+        },
+        "history": [
+          {
+            "action": "ANSWER",
+            "reason": "evidence_ready_for_verification",
+            "phase": "evidence",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": true,
+            "round": 1,
+            "remaining_retrieval_rounds": 1,
+            "remaining_seconds": 39.789,
+            "target_parts": [],
+            "strategy": "target_missing",
+            "optimistic_score_bound": 1.0,
+            "measured_confidence": null,
+            "gates": [],
+            "component_availability": {
+              "relevance": true,
+              "coverage": true,
+              "grounding": false,
+              "reliability": true,
+              "freshness": true
+            }
+          },
+          {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        ],
+        "final": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      }
+    }
+  },
+  "published_action": "ANSWER",
+  "published_answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Siêu âm tuyến giáp tại chi nhánh Ven Sông là 230.000 VND [S1].",
+  "draft": {
+    "answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Siêu âm tuyến giáp tại chi nhánh Ven Sông là 230.000 VND [S1].",
+    "action": "ANSWER",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  "state": "canonical_draft",
+  "features": {
+    "cosine": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part",
+      "extraction_ms": 0.006299989763647318
+    },
+    "reranker": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part"
+    },
+    "llm_self": {
+      "value": null,
+      "reason": "not_computed"
+    },
+    "weighted": {
+      "value": 1.0,
+      "reason": null,
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "interpretation": "heuristic_not_probability",
+      "gates": [],
+      "original_assessment_ms": 905,
+      "shared_pre_draft_review_cost_excluded": true
+    }
+  },
+  "label": null,
+  "collection_status": "completed",
+  "binding": "56510560c99fc76256920b54c8e126033307e848247ed9e626d06adb8988e163",
+  "label_status": "pending_judge",
+  "source_kind": "archived_m74_v5",
+  "reranker_feature_origin": {
+    "path": "reports/confidence_experiments_m7.5/run1/cases/QA023.json",
+    "sha256": "aeabf2b1cdd8929bb43aa6391a31ee32d7d89b2f8a918ae9f341cf104bf834e8",
+    "scoring_function_ast_identical": true,
+    "draft_context_binding_identical": true
+  }
+}

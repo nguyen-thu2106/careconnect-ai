@@ -1,0 +1,446 @@
+{
+  "id": "RET032",
+  "split": "dev",
+  "dataset": "regression",
+  "query": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+    "rewritten_query": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+    "intents": [
+      "POLICY"
+    ],
+    "slots": {
+      "branch": {
+        "value": "BR003",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "POLICY",
+        "query": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+        "branch_id": "BR003",
+        "service_id": null,
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "gemini_intents",
+    "analyzer_metadata": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 227,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 245,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 227
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1015,
+      "http_attempts": 1,
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-121",
+        "version": 1,
+        "chunk_id": "e517a0f3-c027-5e16-9bfd-4f0cd7e2c0bb",
+        "chunk_ids": [
+          "016d3bd6-24ea-59b7-9798-0565df1bc0f9",
+          "1f84b4bc-cbe5-5d8b-bf16-c5f7b91f0004",
+          "e517a0f3-c027-5e16-9bfd-4f0cd7e2c0bb",
+          "c371afe5-7ea9-5149-961e-5f2d7c61766f"
+        ],
+        "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?",
+        "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?\n\n## Trả lời\n\nCó thang máy lên khu tiếp nhận tầng hai và 10 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR003",
+        "source": "knowledge_base/faq/faq121.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 208,
+          "display_char_end": 346,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 8,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.27405020594596863,
+          "bm25": 16.019218
+        },
+        "rrf_score": 0.031099324975891997,
+        "rerank_score": 0.8360423445701599,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-BR003",
+        "version": 1,
+        "chunk_id": "0c118075-9da5-5862-b1c1-f41a9363e98f",
+        "chunk_ids": [
+          "f0880d3b-3607-5d76-80b3-1f713f33403c",
+          "823b8763-01ef-5809-9311-af8904744916",
+          "86d5e34a-7a61-5fcb-a1d0-c5a04ca6a9f4",
+          "0c118075-9da5-5862-b1c1-f41a9363e98f",
+          "ae52f7f6-54bd-5335-9e25-aa057479809b",
+          "86c16f82-054a-56b5-8920-c68c6f2ff60f"
+        ],
+        "title": "Chi nhánh Bắc An",
+        "content": "# Chi nhánh Bắc An\n\n## Địa điểm\n\nChi nhánh Bắc An: Lô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh. Đây không phải địa chỉ cơ sở y tế thật.\n\n## Giờ hoạt động\n\nMúi giờ Asia/Ho_Chi_Minh; day_of_week 0 là thứ Hai, 6 là Chủ nhật.\n\n| Ngày | Mở | Đóng | Nghỉ |\n| --- | --- | --- | --- |\n| 0 | 09:00 | 18:00 | false |\n| 1 | 09:00 | 18:00 | false |\n| 2 | 09:00 | 18:00 | false |\n| 3 | 09:00 | 18:00 | false |\n| 4 | 09:00 | 18:00 | false |\n| 5 | 09:00 | 13:00 | false |\n| 6 | — | — | true |\n\n## Liên hệ và tiếp cận\n\nEmail mô phỏng: bacan@careconnect.example. Không có số điện thoại công khai trong dữ liệu. Có thang máy lên khu tiếp nhận tầng hai và 10 chỗ để xe máy giả lập.\n\n## Tiếp nhận cuối ngày\n\nNgừng tiếp nhận yêu cầu đến trực tiếp trước giờ đóng cửa 20 phút. Nhân viên xác nhận giờ hẹn phù hợp với thời lượng dịch vụ; không cam kết còn suất từ giờ mở cửa.\n\n## Dịch vụ có trong danh mục tại chi nhánh\n\nTư vấn nội tổng quát; Tư vấn da liễu; Tư vấn sức khỏe trẻ em; Tư vấn sức khỏe người cao tuổi; Tư vấn sức khỏe phụ nữ; Tư vấn sức khỏe định kỳ; Xét nghiệm công thức máu; Xét nghiệm đường huyết; Xét nghiệm chức năng thận; Xét nghiệm lipid máu; Siêu âm bụng; Siêu âm tuyến giáp; X-quang ngực; Gói kiểm tra tổng quát nâng cao.\n\nĐổi chi nhánh phải đối chiếu giá mới theo DOC-POL-003.",
+        "source": "knowledge_base/clinic_information/br003.md",
+        "locator": {
+          "line_end": 64,
+          "line_start": 29,
+          "source_line_end": 64,
+          "display_char_end": 758,
+          "source_line_start": 30,
+          "display_char_start": 575,
+          "raw_block_line_end": 26,
+          "raw_block_line_start": 24
+        },
+        "as_of": "2026-12-08",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 15.438572
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": -0.9459081292152405,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-118",
+        "version": 1,
+        "chunk_id": "bba2cf66-4702-5ba3-8ba0-8ee5e4c88350",
+        "chunk_ids": [
+          "be621aa3-fa51-5a9f-ab1c-200cf4a7f68d",
+          "179f6aeb-46a2-5313-85b7-28a799e5dab5",
+          "bba2cf66-4702-5ba3-8ba0-8ee5e4c88350",
+          "6cfe8f9d-636f-56aa-b9e4-925a8e7c4e6d"
+        ],
+        "title": "Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "content": "# Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?\n\n## Câu hỏi\n\nBắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?\n\n## Trả lời\n\nChi nhánh Bắc An 09:00–18:00 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-0",
+        "source": "knowledge_base/faq/faq118.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 220,
+          "display_char_end": 369,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.32561662793159485
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": -4.019191741943359,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-165",
+        "version": 1,
+        "chunk_id": "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+        "chunk_ids": [
+          "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+          "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+          "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+          "2a8aa5ae-013d-551b-bdf5-a90013b94a57"
+        ],
+        "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-003, PRO003, DOC-POL-009",
+        "source": "knowledge_base/faq/faq165.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 24,
+          "source_line_end": 38
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 9
+        },
+        "channel_scores": {
+          "dense": 0.3694991171360016,
+          "bm25": 6.3589964
+        },
+        "rrf_score": 0.030886196246139225,
+        "rerank_score": -4.361857891082764,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-117",
+        "version": 1,
+        "chunk_id": "0c1e7bda-cc08-5fb2-b9f2-a8586fa2cc6c",
+        "chunk_ids": [
+          "a5bf3d89-aadf-5b90-889d-978138d4257d",
+          "e43dbb2a-6aea-53d7-95f3-b6038ce2c705",
+          "0c1e7bda-cc08-5fb2-b9f2-a8586fa2cc6c",
+          "4a47633a-5a85-569e-aa49-093ff9d455d4"
+        ],
+        "title": "Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?",
+        "content": "# Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?\n\n## Câu hỏi\n\nChi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?\n\n## Trả lời\n\nLô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.\n\n## Nguồn đối chiếu\n\nDOC-BR003, BR003",
+        "source": "knowledge_base/faq/faq117.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 328,
+          "source_line_start": 23,
+          "display_char_start": 206,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 3
+        },
+        "channel_scores": {
+          "bm25": 9.114513
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": -4.37521505355835,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 7538,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 8,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 15,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 1127,
+        "bm25_ms": 1052,
+        "fusion_ms": 0,
+        "rerank_ms": 7873
+      },
+      "branch_id": "BR003",
+      "service_id": null,
+      "rrf_documents": [
+        "DOC-FAQ-124",
+        "DOC-FAQ-121",
+        "DOC-FAQ-165",
+        "DOC-FAQ-122",
+        "DOC-FAQ-169",
+        "DOC-BR003",
+        "DOC-FAQ-117",
+        "DOC-FAQ-118",
+        "DOC-FAQ-158",
+        "DOC-FAQ-119",
+        "DOC-FAQ-094",
+        "DOC-FAQ-160",
+        "DOC-FAQ-145",
+        "DOC-FAQ-120",
+        "DOC-FAQ-142"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 8,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          -7.028339862823486,
+          0.8360423445701599,
+          -4.361857891082764,
+          -4.945664882659912,
+          -5.945877552032471,
+          -0.9459081292152405,
+          -4.37521505355835,
+          -4.019191741943359
+        ],
+        "inference_ms": 7865,
+        "rss_mib": 2520.9,
+        "worker_load_ms": 4924
+      },
+      "ranked_documents": [
+        "DOC-FAQ-121",
+        "DOC-BR003",
+        "DOC-FAQ-118",
+        "DOC-FAQ-165",
+        "DOC-FAQ-117",
+        "DOC-FAQ-122",
+        "DOC-FAQ-169",
+        "DOC-FAQ-124",
+        "DOC-FAQ-158",
+        "DOC-FAQ-119",
+        "DOC-FAQ-094",
+        "DOC-FAQ-160",
+        "DOC-FAQ-145",
+        "DOC-FAQ-120",
+        "DOC-FAQ-142"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "missing_required_lookup": [],
+    "parts": [
+      {
+        "part": 1,
+        "intent": "POLICY",
+        "sql_records_found": 0,
+        "sql_records_in_context": 0,
+        "text_candidates": 15
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1239,
+    "aggregation_ms": 9
+  },
+  "status": "succeeded",
+  "total_ms": 12582,
+  "ranked_documents": [
+    "DOC-FAQ-121",
+    "DOC-BR003",
+    "DOC-FAQ-118",
+    "DOC-FAQ-165",
+    "DOC-FAQ-117"
+  ],
+  "rrf_documents": [
+    "DOC-FAQ-124",
+    "DOC-FAQ-121",
+    "DOC-FAQ-165",
+    "DOC-FAQ-122",
+    "DOC-FAQ-169"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

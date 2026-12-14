@@ -1,0 +1,569 @@
+{
+  "id": "QA286",
+  "variant": "V1",
+  "split": "development",
+  "category": "ambiguous",
+  "group_id": "G-e21df5b998355880d1",
+  "identity": "864125bff95b52971ce0af34f20200371263e6c827c26ad18300db14dab9ca36",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Tại chi nhánh Ven Sông, dịch vụ Tư vấn sức khỏe người cao tuổi có mức giá niêm yết là 270.000 đồng [S1]. Tuy nhiên, với dịch vụ Tư vấn dinh dưỡng, tài liệu hiện chưa cung cấp mức giá cụ thể tại chi nhánh này, bạn vui lòng liên hệ nhân viên để được hỗ trợ thêm.",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ASK_FOLLOW_UP"
+  },
+  "latency_ms": 1423.078,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3649,
+        "candidatesTokenCount": 114,
+        "totalTokenCount": 3763,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3649
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 962.906,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tại Ven Sông, tôi đang phân vân Tư vấn sức khỏe người cao tuổi với Tư vấn dinh dưỡng. Dịch vụ tôi sẽ chọn có giá bao nhiêu?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-022",
+        "version": 1,
+        "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "chunk_ids": [
+          "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+          "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+          "13fd269b-94a7-55bc-a521-19e41a085f24",
+          "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+        "source": "knowledge_base/faq/faq022.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 238,
+          "source_line_start": 24,
+          "display_char_start": 158,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.8053233623504639
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-034",
+        "version": 1,
+        "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "chunk_ids": [
+          "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+          "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+          "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+          "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+        "source": "knowledge_base/faq/faq034.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 224,
+          "source_line_start": 24,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.7591311931610107
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-023",
+        "version": 1,
+        "chunk_id": "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+        "chunk_ids": [
+          "3554fcf0-4ee1-5d42-8a09-41ff0d420660",
+          "d3ef266c-c811-5573-90bf-042c1834a226",
+          "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+          "36c7df4c-7b0a-5b60-8db6-16182e1cde3e"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, PRI011, PRI012, DOC-POL-001",
+        "source": "knowledge_base/faq/faq023.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 418,
+          "source_line_start": 25,
+          "display_char_start": 238,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.743855893611908
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-027",
+        "version": 1,
+        "chunk_id": "e5d05112-737c-514b-83f7-00292357f0e5",
+        "chunk_ids": [
+          "477f04ce-4a83-5c4e-9b09-9d11d0e2729e",
+          "9eb31463-0022-5426-aae9-d7c482d2783c",
+          "e5d05112-737c-514b-83f7-00292357f0e5",
+          "d3dcf175-66d1-5266-9916-42b16435c9f9"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn dinh dưỡng tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, PRI013, PRI014, DOC-POL-001",
+        "source": "knowledge_base/faq/faq027.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 382,
+          "source_line_start": 25,
+          "display_char_start": 212,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.7334198355674744
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-010",
+        "version": 1,
+        "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "chunk_ids": [
+          "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+          "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+          "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+          "b091e9d2-8d06-5fed-80c0-af301c000211"
+        ],
+        "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+        "source": "knowledge_base/faq/faq010.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 206,
+          "source_line_start": 24,
+          "display_char_start": 142,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.6996159553527832
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Tại chi nhánh Ven Sông, dịch vụ Tư vấn sức khỏe người cao tuổi có mức giá niêm yết là 270.000 đồng [S1]. Tuy nhiên, với dịch vụ Tư vấn dinh dưỡng, tài liệu hiện chưa cung cấp mức giá cụ thể tại chi nhánh này, bạn vui lòng liên hệ nhân viên để được hỗ trợ thêm.",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ASK_FOLLOW_UP"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3649,
+        "candidatesTokenCount": 114,
+        "totalTokenCount": 3763,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3649
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-022",
+      "version": 1,
+      "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+      "chunk_ids": [
+        "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+        "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "13fd269b-94a7-55bc-a521-19e41a085f24",
+        "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+      "source": "knowledge_base/faq/faq022.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 238,
+        "source_line_start": 24,
+        "display_char_start": 158,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.8053233623504639
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-034",
+      "version": 1,
+      "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+      "chunk_ids": [
+        "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+        "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+        "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+      "source": "knowledge_base/faq/faq034.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.7591311931610107
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-023",
+      "version": 1,
+      "chunk_id": "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+      "chunk_ids": [
+        "3554fcf0-4ee1-5d42-8a09-41ff0d420660",
+        "d3ef266c-c811-5573-90bf-042c1834a226",
+        "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+        "36c7df4c-7b0a-5b60-8db6-16182e1cde3e"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, PRI011, PRI012, DOC-POL-001",
+      "source": "knowledge_base/faq/faq023.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 418,
+        "source_line_start": 25,
+        "display_char_start": 238,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.743855893611908
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-027",
+      "version": 1,
+      "chunk_id": "e5d05112-737c-514b-83f7-00292357f0e5",
+      "chunk_ids": [
+        "477f04ce-4a83-5c4e-9b09-9d11d0e2729e",
+        "9eb31463-0022-5426-aae9-d7c482d2783c",
+        "e5d05112-737c-514b-83f7-00292357f0e5",
+        "d3dcf175-66d1-5266-9916-42b16435c9f9"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn dinh dưỡng tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, PRI013, PRI014, DOC-POL-001",
+      "source": "knowledge_base/faq/faq027.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 382,
+        "source_line_start": 25,
+        "display_char_start": 212,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.7334198355674744
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-010",
+      "version": 1,
+      "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+      "chunk_ids": [
+        "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+        "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+        "b091e9d2-8d06-5fed-80c0-af301c000211"
+      ],
+      "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+      "source": "knowledge_base/faq/faq010.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 206,
+        "source_line_start": 24,
+        "display_char_start": 142,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.6996159553527832
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-022",
+    "DOC-FAQ-034",
+    "DOC-FAQ-023",
+    "DOC-FAQ-027",
+    "DOC-FAQ-010"
+  ],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

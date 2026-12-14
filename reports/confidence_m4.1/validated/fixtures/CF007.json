@@ -1,0 +1,199 @@
+{
+  "id": "CF007",
+  "draft": {
+    "answer": "Thời gian kiểm tra dự kiến là 3 ngày làm việc; không tính ngày lễ [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-139",
+        "version": 1,
+        "chunk_id": "644dbe59-7fc3-5b2b-bbe6-ca681e5b7d23",
+        "chunk_ids": [
+          "644dbe59-7fc3-5b2b-bbe6-ca681e5b7d23",
+          "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+          "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+          "2e413f89-5316-53b6-b00d-70e630401983"
+        ],
+        "title": "Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?",
+        "content": "# Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Câu hỏi\n\nMất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Trả lời\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq139.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 140,
+          "source_line_start": 22,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "curated_fixture"
+        ],
+        "channel_ranks": {
+          "curated_fixture": 1
+        },
+        "channel_scores": {},
+        "rrf_score": 0,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 403,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 0.5,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 0.85,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [
+        "unsupported_critical_claim"
+      ],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Thời gian kiểm tra dự kiến là 3 ngày làm việc",
+          "start": 0,
+          "end": 45,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát."
+            }
+          ],
+          "reason": "Nguồn S1 quy định rõ thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát.",
+          "method": "semantic_entailment"
+        },
+        {
+          "id": "C2",
+          "text": "không tính ngày lễ [S1]",
+          "start": 47,
+          "end": 70,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "unsupported",
+          "witnesses": [],
+          "reason": "The source does not model holidays; it does not establish a holiday-exclusion rule.",
+          "method": "calendar_guard"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "answer_to_question",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "DOC-FAQ-139",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "68c17cc1df44ddfd2286ca9852bd52bddb7a17ebc0e9a0431bb520565a2f70a3"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Thời gian kiểm tra dự kiến là 3 ngày làm việc; không tính ngày lễ [S1].",
+      "draft_sha256": "302dd42796985d8259dd9c54b64ec4cb7eafd563372c2dae8712b561965b6d47",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-flash-lite-latest",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 599,
+          "candidatesTokenCount": 145,
+          "totalTokenCount": 744,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 599
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 1117
+      },
+      "latency_ms": 1129
+    }
+  },
+  "expected": "unsupported",
+  "passed": true,
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T12:16:59.517604+00:00",
+      "http_status": 200,
+      "kind": "grounding",
+      "latency_ms": 1116.403,
+      "usage": {
+        "promptTokenCount": 599,
+        "candidatesTokenCount": 145,
+        "totalTokenCount": 744
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 1129,
+  "methodology": "Evaluator-only curated evidence. Expected verdict not supplied to assessor/model; controlled R/C are not retrieval accuracy."
+}

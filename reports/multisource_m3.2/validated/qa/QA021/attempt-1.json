@@ -1,0 +1,567 @@
+{
+  "id": "QA021",
+  "split": "dev",
+  "attempt": 1,
+  "query": "Một buổi Khám tổng quát ban đầu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "started_at": "2026-12-08T20:37:43.188214+00:00",
+  "result": {
+    "answer": "Một buổi Khám tổng quát ban đầu dự kiến kéo dài 30 phút [S1]. Thông tin sức khỏe tổng quát được trao đổi trong buổi hẹn và thông tin phát sinh sẽ được nhân viên xác nhận [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu",
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 16147,
+    "retrieval": [
+      {
+        "document_id": "REC-SVC001",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-FAQ-004",
+        "version": 1,
+        "chunk_id": "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+        "score": 6.001945972442627,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-001",
+        "version": 1,
+        "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+        "score": 5.8025102615356445,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-SVC001",
+        "version": 1,
+        "chunk_id": "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+        "score": 4.189518451690674,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-008",
+        "version": 1,
+        "chunk_id": "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+        "score": 2.5317251682281494,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-096",
+        "version": 1,
+        "chunk_id": "ba8ff20b-1d4f-5e75-852c-0980e9449e4e",
+        "score": 2.2947616577148438,
+        "retriever": "cross_encoder"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Một buổi Khám tổng quát ban đầu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "rewritten_query": "Thời lượng dự kiến của Khám tổng quát ban đầu là bao nhiêu phút?",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "SERVICE",
+          "query": "Thời lượng dự kiến của Khám tổng quát ban đầu là bao nhiêu phút?",
+          "branch_id": null,
+          "service_id": "SVC001",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1",
+        "administrative_disambiguation": true
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Một buổi Khám tổng quát ban đầu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corpus_validation_ms": 1796,
+        "aggregation_ms": 5,
+        "generation_ms": 3783
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "services",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 12,
+          "timings": {
+            "sql_ms": 167,
+            "dense_ms": 1085,
+            "bm25_ms": 2510,
+            "fusion_ms": 0,
+            "rerank_ms": 6597
+          },
+          "branch_id": null,
+          "service_id": "SVC001",
+          "rrf_documents": [
+            "DOC-FAQ-002",
+            "DOC-FAQ-001",
+            "DOC-SVC001",
+            "DOC-FAQ-003",
+            "DOC-FAQ-008",
+            "DOC-FAQ-004",
+            "DOC-FAQ-005",
+            "DOC-FAQ-096",
+            "DOC-SVC002",
+            "DOC-PRO-001",
+            "DOC-FAQ-069",
+            "DOC-FAQ-092"
+          ],
+          "rerank": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 8,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              -3.1310880184173584,
+              5.8025102615356445,
+              4.189518451690674,
+              -4.342074871063232,
+              2.5317251682281494,
+              6.001945972442627,
+              0.25908076763153076,
+              2.2947616577148438
+            ],
+            "inference_ms": 6586,
+            "rss_mib": 2481.0,
+            "worker_load_ms": 7847
+          },
+          "ranked_documents": [
+            "DOC-FAQ-004",
+            "DOC-FAQ-001",
+            "DOC-SVC001",
+            "DOC-FAQ-008",
+            "DOC-FAQ-096",
+            "DOC-FAQ-005",
+            "DOC-FAQ-002",
+            "DOC-FAQ-003",
+            "DOC-SVC002",
+            "DOC-PRO-001",
+            "DOC-FAQ-069",
+            "DOC-FAQ-092"
+          ]
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "SERVICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 12
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4310,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 4392,
+        "cachedContentTokenCount": 1912,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4310
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1912
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu",
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-004",
+        "version": 1,
+        "chunk_id": "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+        "chunk_ids": [
+          "04895dce-cac4-514f-a57b-b370d7e492cc",
+          "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+          "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+          "1c867deb-4a7e-548e-a6b1-59ec2e7e3542"
+        ],
+        "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, DOC-POL-010",
+        "source": "knowledge_base/faq/faq004.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 470,
+          "source_line_start": 23,
+          "display_char_start": 258,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 17.85772
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": 6.001945972442627,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-001",
+        "version": 1,
+        "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+        "chunk_ids": [
+          "9a86d691-f965-5140-a178-c6d043defada",
+          "1a303151-850b-5473-9076-a526b8e6decb",
+          "9f283dbc-3640-5d93-98f7-7aaca5d97383",
+          "becf65d4-1819-5a28-a57f-be78da0bcffd"
+        ],
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nKhám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, SVC001",
+        "source": "knowledge_base/faq/faq001.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.4928455054759979,
+          "bm25": 16.074627
+        },
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": 5.8025102615356445,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC001",
+        "version": 1,
+        "chunk_id": "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+        "chunk_ids": [
+          "5e6983bc-2d79-5de0-858e-73162603737d",
+          "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+          "bd4162e3-b15e-5394-aa37-fa94c3cd5a2f",
+          "1603bedc-664b-51c0-9c0b-260fb3050317",
+          "618fe4b7-fd0e-5f35-b4d3-205ec24a9827"
+        ],
+        "title": "Khám tổng quát ban đầu",
+        "content": "# Khám tổng quát ban đầu\n\n## Dịch vụ\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI001 | Trung Tâm | 180.000 đồng |\n| PRI002 | Ven Sông | 190.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc001.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 112,
+          "display_char_end": 301,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 42,
+          "source_line_end": 65
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.45829156041145325,
+          "bm25": 17.535063
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": 4.189518451690674,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-008",
+        "version": 1,
+        "chunk_id": "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+        "chunk_ids": [
+          "6d0c815f-7fa2-5001-bebe-2765f4b48fbc",
+          "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+          "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+          "62aaa13b-61fb-552a-a907-14518a42842a"
+        ],
+        "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, DOC-POL-010",
+        "source": "knowledge_base/faq/faq008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 254,
+          "display_char_end": 457,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.3837592303752899,
+          "bm25": 12.139455
+        },
+        "rrf_score": 0.030309988518943745,
+        "rerank_score": 2.5317251682281494,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-096",
+        "version": 1,
+        "chunk_id": "ba8ff20b-1d4f-5e75-852c-0980e9449e4e",
+        "chunk_ids": [
+          "ef90e61e-2f1c-5634-8f6d-5a6dafc17a80",
+          "b534671f-8549-51f1-98aa-65c982472fe6",
+          "ba8ff20b-1d4f-5e75-852c-0980e9449e4e",
+          "b2a2c4ea-7887-542c-99af-06016285a456"
+        ],
+        "title": "Dự kiến Gói kiểm tra tổng quát nâng cao mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Gói kiểm tra tổng quát nâng cao mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Gói kiểm tra tổng quát nâng cao mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC024, DOC-POL-010",
+        "source": "knowledge_base/faq/faq096.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 459,
+          "source_line_start": 23,
+          "display_char_start": 276,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 6
+        },
+        "channel_scores": {
+          "bm25": 12.442035
+        },
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 2.2947616577148438,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 8415,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T20:37:55.548553+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 1371.191
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T20:37:57.921731+00:00",
+      "http_status": 200,
+      "latency_ms": 1407.273,
+      "usage": {
+        "promptTokenCount": 4310,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 4392,
+        "cachedContentTokenCount": 1912
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 16160,
+  "finished_at": "2026-12-08T20:37:59.344073+00:00"
+}

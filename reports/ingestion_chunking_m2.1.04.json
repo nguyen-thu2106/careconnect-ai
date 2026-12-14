@@ -1,0 +1,1878 @@
+{
+  "stage": "M2.1.04",
+  "status": "passed",
+  "policy_version": "recursive-bkai-v1",
+  "generated_at": "2026-12-08T12:52:57.953528+00:00",
+  "elapsed_seconds": 12.005,
+  "manifest_sha256": "60a317e7268f451b9c05cd559d4c9cd92f0a6d1dae00e4cf243df1dd32e189b5",
+  "model_id": "bkai-foundation-models/vietnamese-bi-encoder",
+  "revision": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+  "max_tokens": 256,
+  "overlap_target": 32,
+  "special_tokens": 2,
+  "sources": 242,
+  "totals": {
+    "blocks": 337,
+    "structured_records": 100,
+    "empty_blocks_skipped": 0
+  },
+  "chunks": 1114,
+  "chunks_with_overlap": 0,
+  "token_counts": {
+    "min": 10,
+    "max": 151,
+    "median": 32
+  },
+  "coverage_check": "passed",
+  "database_writes": 0,
+  "embedding_calls": 0,
+  "model_weight_loads": 0,
+  "errors": [],
+  "examples": [
+    {
+      "chunk_id": "a091a5f8-fba5-59cd-8d01-1839edcc23ef",
+      "source_id": "CSV-BRANCHES",
+      "source_path": "structured_data/branches.csv",
+      "source_sha256": "07ff2d34734a31bdf86ea5298baec2c369ed5db2449f437bc8860ac419bd10da",
+      "block_index": 0,
+      "display_text": "{\"branch_id\": \"BR001\", \"name\": \"Trung Tâm\", \"address\": \"Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh\", \"phone\": \"\"}",
+      "embedding_text": "{ \" branch_id \" : \" BR001 \" , \" name \" : \" Trung_Tâm \" , \" address \" : \" Lô mô_phỏng A1 , khu Trung_Tâm , thành_phố giả lập An_Minh \" , \" phone \" : \" \" }",
+      "embedding_text_state": "word_segmented",
+      "token_count": 50,
+      "overlap_tokens": 0,
+      "core_char_start": 0,
+      "locator": {
+        "record_number": 1,
+        "physical_line_end": 2,
+        "display_char_start": 0,
+        "display_char_end": 127,
+        "raw_block_line_start": 1,
+        "raw_block_line_end": 1
+      },
+      "heading_path": [],
+      "record": {
+        "branch_id": "BR001",
+        "name": "Trung Tâm",
+        "address": "Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh",
+        "phone": ""
+      },
+      "policy": {
+        "version": "recursive-bkai-v1",
+        "max_tokens": 256,
+        "overlap_target": 32,
+        "model_id": "bkai-foundation-models/vietnamese-bi-encoder",
+        "revision": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+        "preprocessing_version": "nfc-pyvi-v1",
+        "segmenter_version": "0.1.1"
+      }
+    },
+    {
+      "chunk_id": "6400132e-06c6-5a63-bea4-a2a9a5170bfb",
+      "source_id": "CSV-SERVICE_PRICES",
+      "source_path": "structured_data/service_prices.csv",
+      "source_sha256": "de42ef3bfd5d40bf06b863648dc41e22d59f7f0a9a86d8987e6c84be7c5aef67",
+      "block_index": 0,
+      "display_text": "{\"price_id\": \"PRI001\", \"service_id\": \"SVC001\", \"branch_id\": \"BR001\", \"price\": \"180000\", \"currency\": \"VND\", \"effective_from\": \"2026-12-01\", \"effective_to\": \"\"}",
+      "embedding_text": "{ \" price_id \" : \" PRI001 \" , \" service_id \" : \" SVC001 \" , \" branch_id \" : \" BR001 \" , \" price \" : \" 180000 \" , \" currency \" : \" VND \" , \" effective_from \" : \" 2026 - 12 - 01 \" , \" effective_to \" : \" \" }",
+      "embedding_text_state": "word_segmented",
+      "token_count": 86,
+      "overlap_tokens": 0,
+      "core_char_start": 0,
+      "locator": {
+        "record_number": 1,
+        "physical_line_end": 2,
+        "display_char_start": 0,
+        "display_char_end": 158,
+        "raw_block_line_start": 1,
+        "raw_block_line_end": 1
+      },
+      "heading_path": [],
+      "record": {
+        "price_id": "PRI001",
+        "service_id": "SVC001",
+        "branch_id": "BR001",
+        "price": "180000",
+        "currency": "VND",
+        "effective_from": "2026-12-01",
+        "effective_to": ""
+      },
+      "policy": {
+        "version": "recursive-bkai-v1",
+        "max_tokens": 256,
+        "overlap_target": 32,
+        "model_id": "bkai-foundation-models/vietnamese-bi-encoder",
+        "revision": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+        "preprocessing_version": "nfc-pyvi-v1",
+        "segmenter_version": "0.1.1"
+      }
+    },
+    {
+      "chunk_id": "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+      "source_id": "DOC-POL-001",
+      "source_path": "knowledge_base/policies/pol001.md",
+      "source_sha256": "6f69ea7b7eebec997047cf4508b5cea9c5225fc4b25fd6a4223e3a344be3e096",
+      "block_index": 0,
+      "display_text": "# Đặt lịch\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "embedding_text": "# Đặt lịch > Dữ_liệu hoàn_toàn giả lập của CareConnect Clinic , chỉ dùng phát_triển và đánh_giá .",
+      "embedding_text_state": "word_segmented",
+      "token_count": 23,
+      "overlap_tokens": 0,
+      "core_char_start": 0,
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 0,
+        "display_char_end": 96,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 20,
+        "source_line_end": 22
+      },
+      "heading_path": [
+        "Đặt lịch"
+      ],
+      "record": null,
+      "policy": {
+        "version": "recursive-bkai-v1",
+        "max_tokens": 256,
+        "overlap_target": 32,
+        "model_id": "bkai-foundation-models/vietnamese-bi-encoder",
+        "revision": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+        "preprocessing_version": "nfc-pyvi-v1",
+        "segmenter_version": "0.1.1"
+      }
+    },
+    {
+      "chunk_id": "5e6983bc-2d79-5de0-858e-73162603737d",
+      "source_id": "DOC-SVC001",
+      "source_path": "knowledge_base/services/svc001.md",
+      "source_sha256": "7192b4516074fc5db462c2e222f9f531e6b10a1d7f694ad5f4beb5b538c56d77",
+      "block_index": 0,
+      "display_text": "# Khám tổng quát ban đầu\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "embedding_text": "# Khám tổng_quát ban_đầu > Dữ_liệu hoàn_toàn giả lập của CareConnect Clinic , chỉ dùng phát_triển và đánh_giá .",
+      "embedding_text_state": "word_segmented",
+      "token_count": 24,
+      "overlap_tokens": 0,
+      "core_char_start": 0,
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 0,
+        "display_char_end": 110,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 42,
+        "source_line_end": 44
+      },
+      "heading_path": [
+        "Khám tổng quát ban đầu"
+      ],
+      "record": null,
+      "policy": {
+        "version": "recursive-bkai-v1",
+        "max_tokens": 256,
+        "overlap_target": 32,
+        "model_id": "bkai-foundation-models/vietnamese-bi-encoder",
+        "revision": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+        "preprocessing_version": "nfc-pyvi-v1",
+        "segmenter_version": "0.1.1"
+      }
+    }
+  ],
+  "source_details": [
+    {
+      "source_id": "CSV-BRANCHES",
+      "path": "structured_data/branches.csv",
+      "source_sha256": "07ff2d34734a31bdf86ea5298baec2c369ed5db2449f437bc8860ac419bd10da",
+      "chunks": 3,
+      "warnings": []
+    },
+    {
+      "source_id": "CSV-WORKING_HOURS",
+      "path": "structured_data/working_hours.csv",
+      "source_sha256": "2b6a8d75a54dbce94e3efe487e3fea4eedc58e076f72fc4fcb6458c5c7fc43a1",
+      "chunks": 21,
+      "warnings": []
+    },
+    {
+      "source_id": "CSV-SERVICES",
+      "path": "structured_data/services.csv",
+      "source_sha256": "23be2cfc6d914d6439ec5423659866dec77e689d3f6d99314d982bf47f78998b",
+      "chunks": 25,
+      "warnings": []
+    },
+    {
+      "source_id": "CSV-SERVICE_PRICES",
+      "path": "structured_data/service_prices.csv",
+      "source_sha256": "de42ef3bfd5d40bf06b863648dc41e22d59f7f0a9a86d8987e6c84be7c5aef67",
+      "chunks": 45,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-001",
+      "path": "knowledge_base/policies/pol001.md",
+      "source_sha256": "6f69ea7b7eebec997047cf4508b5cea9c5225fc4b25fd6a4223e3a344be3e096",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-002",
+      "path": "knowledge_base/policies/pol002.md",
+      "source_sha256": "a1622980f0a33003e564b070681744fa7bdb915f2c3f45db1c3145a73113efc0",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-003",
+      "path": "knowledge_base/policies/pol003.md",
+      "source_sha256": "f7ec9dd464f25e82a6171fafb8c655396ad08962435e8253d70eacc48bc46c86",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-004",
+      "path": "knowledge_base/policies/pol004.md",
+      "source_sha256": "0fcfefe4e3aed9324d261440d0bc6cae52df0ca05afac3f8ef047292f6a7b415",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-005",
+      "path": "knowledge_base/policies/pol005.md",
+      "source_sha256": "9eaaef57037c8a77b8248456554a7b5338e2d1c3d0692f3abd1861a5ce80032e",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-006",
+      "path": "knowledge_base/policies/pol006.md",
+      "source_sha256": "e723d20ca2d7d17b295e45c150724f38c6d93e533d8730df4d929fa3faaa1a3a",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-007",
+      "path": "knowledge_base/policies/pol007.md",
+      "source_sha256": "a1a246851d9920c785b55405cff2829bdb17aa1c0cecca890df13b0905a978e2",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-008",
+      "path": "knowledge_base/policies/pol008.md",
+      "source_sha256": "b094e864b9b333d3ba067164b6cdd1398735c031886e0b70aeb56bca00324244",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-009",
+      "path": "knowledge_base/policies/pol009.md",
+      "source_sha256": "a95b639594782f8af05c5c16b5060cb7a74552469a41524ac64f035a1ffe82ac",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-010",
+      "path": "knowledge_base/policies/pol010.md",
+      "source_sha256": "5d911b276969ee785a7fdec4d551dc7d50c07e8f5e9748c0fa569eced1f32ace",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-011",
+      "path": "knowledge_base/policies/pol011.md",
+      "source_sha256": "f26227c4c8395a405949ce30f68986fd127a4b267844411856044fe064e1545a",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-POL-012",
+      "path": "knowledge_base/policies/pol012.md",
+      "source_sha256": "5c7110dfbd81c882718be477a9ce82d6ed50c1b918e30d221cce1f08aaae3bd6",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-001",
+      "path": "knowledge_base/procedures/proc001.md",
+      "source_sha256": "5f3065bce0bee3bd27f298ec46308799d335305295045d06fcccd7a1003c4056",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-002",
+      "path": "knowledge_base/procedures/proc002.md",
+      "source_sha256": "fd9168e8e3b7fcb4c5ce71e179e5951795c4e001a800c44e1327ca10999e722e",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-003",
+      "path": "knowledge_base/procedures/proc003.md",
+      "source_sha256": "751cf209dad2928c7988652b3267ee599595d9197a329fe1356ecae4f7b84df5",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-004",
+      "path": "knowledge_base/procedures/proc004.md",
+      "source_sha256": "c3a4c365ad50547ae8ba3bf593ad33a96a2eb125684bdaa033b042875bcb769e",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-005",
+      "path": "knowledge_base/procedures/proc005.md",
+      "source_sha256": "e4a2c837fe38acda4b0aa2f72223a538c07f1de25c96d96131ab1e52bfdc5167",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-006",
+      "path": "knowledge_base/procedures/proc006.md",
+      "source_sha256": "13470ffdcc4131e0a291fdfe4775dc9f57e25e77e413579ae9f7b5e37313d65e",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-007",
+      "path": "knowledge_base/procedures/proc007.md",
+      "source_sha256": "c3c8c687af0df6c14bca0715bd76c1f73564e641a9ccabe4bb071a778ffb7791",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-008",
+      "path": "knowledge_base/procedures/proc008.md",
+      "source_sha256": "7e57204bc1bd71c488040bdb4a55d7e38183cbb78dc10b328f0c882fd3689a24",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-009",
+      "path": "knowledge_base/procedures/proc009.md",
+      "source_sha256": "a4654670ea0766af7723c63a2110e111ac8b66c2dd480e43cdf2f94142ff994a",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PROC-010",
+      "path": "knowledge_base/procedures/proc010.md",
+      "source_sha256": "cc18493522e22647ec0444c07d73d34ab78865aa33a91363a7986787a4b068c5",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-BR001",
+      "path": "knowledge_base/clinic_information/br001.md",
+      "source_sha256": "468a3a8655a2357c5878952a34ead88d633a95b94851c4952d114a071b382fc5",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-BR002",
+      "path": "knowledge_base/clinic_information/br002.md",
+      "source_sha256": "13d12bcd145ed8ff737996ba54aadd04e739f2a3c9389e1fb6df4a7498b2fa42",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-BR003",
+      "path": "knowledge_base/clinic_information/br003.md",
+      "source_sha256": "091f6d604823bd72c26069e1a46cdbbe4e8320da1d6ee4af544825d1265d678e",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC001",
+      "path": "knowledge_base/services/svc001.md",
+      "source_sha256": "7192b4516074fc5db462c2e222f9f531e6b10a1d7f694ad5f4beb5b538c56d77",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC002",
+      "path": "knowledge_base/services/svc002.md",
+      "source_sha256": "a18dda9c3b526f753fb3653395d21bc1159497ab0ace84e8491ca1af812705dc",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC003",
+      "path": "knowledge_base/services/svc003.md",
+      "source_sha256": "3ec3220fe5895de2a365046c03cb05cde22d3ca63fc40471b297cb325e19a8bb",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC004",
+      "path": "knowledge_base/services/svc004.md",
+      "source_sha256": "b8df3a5a2c65e1886f6e5135e81203e182d8297e1896f186586800d6dab20fdc",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC005",
+      "path": "knowledge_base/services/svc005.md",
+      "source_sha256": "55c7552785537b9038b44f77f6dfa76eab687d75611961e3fe0b75848f27331d",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC006",
+      "path": "knowledge_base/services/svc006.md",
+      "source_sha256": "f4c2d136d50b771e61b209b182648e131de04bf42c0698c2966a5174649d909e",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC007",
+      "path": "knowledge_base/services/svc007.md",
+      "source_sha256": "74375f492d5b72e5bc3b2a75e22c8cf6fe8bc3ac53f085f717ca96453548e27e",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC008",
+      "path": "knowledge_base/services/svc008.md",
+      "source_sha256": "5f2ffca9492ca07327804527720bbe5f7b38e2661cd415c305ef66642f9c8455",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC009",
+      "path": "knowledge_base/services/svc009.md",
+      "source_sha256": "c49f7059daa078056942aa3bb2997cd663ed53480226741e4df95b7210019e2b",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC010",
+      "path": "knowledge_base/services/svc010.md",
+      "source_sha256": "4d2fac679885fce1bfb39d5da5055b07f7504fb6a58b642b08c76581a8c119dd",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC011",
+      "path": "knowledge_base/services/svc011.md",
+      "source_sha256": "8ece80f516f18058f0692c2368096e20a1cb7a09112373bbe2720950fc13f5e7",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC012",
+      "path": "knowledge_base/services/svc012.md",
+      "source_sha256": "4a6306b17bf63a3145ca6be9d2c76308a434861ebf480bacf23f11467a714fe9",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC013",
+      "path": "knowledge_base/services/svc013.md",
+      "source_sha256": "8d921b28ee8193d126912bee74f0d6cf72e14f9eb080ae874b41295c245b2dae",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC014",
+      "path": "knowledge_base/services/svc014.md",
+      "source_sha256": "6b4596eb37b9a89b8fa24dd2591a45eb0c87cd0c254e5f430e785c0795f55507",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC015",
+      "path": "knowledge_base/services/svc015.md",
+      "source_sha256": "2d1265e43942dd232a10bebf6b8fa96abc75e887499af2df7f2fed9c66c9be56",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC016",
+      "path": "knowledge_base/services/svc016.md",
+      "source_sha256": "0e0a2e93aa856a35c2561ed3d91d2b443a421a1b7030eabe8347e3972341c3da",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC017",
+      "path": "knowledge_base/services/svc017.md",
+      "source_sha256": "d2391c523f53a4911dabd0e13c60a0e83ce208925b242e2eb1c9749dc6493a9a",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC018",
+      "path": "knowledge_base/services/svc018.md",
+      "source_sha256": "e1d96af186f54b03288b45e68fb8dd209a701521499997b6785b4e3938a8ba94",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC019",
+      "path": "knowledge_base/services/svc019.md",
+      "source_sha256": "f325bb254c6a894bf15293d310f068a3649419fa0193b84677d31a93ecd36714",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC020",
+      "path": "knowledge_base/services/svc020.md",
+      "source_sha256": "39620fb129fc191afed34177467fd26e2313d642638ea50173ecbfe7a2583a0a",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC021",
+      "path": "knowledge_base/services/svc021.md",
+      "source_sha256": "cdfbfb880c44bb742bad76fadb2765a692083d46222ba776792437aee9e18182",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC022",
+      "path": "knowledge_base/services/svc022.md",
+      "source_sha256": "de9e67a937d0e81ca41fbd1e4c8f2f4d210a50f019bba4fe0382f2a26caf5663",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC023",
+      "path": "knowledge_base/services/svc023.md",
+      "source_sha256": "0ebc9ec67ad2d988cc08f89e4c00e1c9e73b86d2228763ac8d97450d7923d324",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC024",
+      "path": "knowledge_base/services/svc024.md",
+      "source_sha256": "ed7c06ba74f3fe48c657f2d961e0a0e7205611f0700b6a2f8cb6b4a57c129a4a",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-SVC025",
+      "path": "knowledge_base/services/svc025.md",
+      "source_sha256": "11032ce2c6277fcbb74cafd1a9532ac352e342e5520147b76e41091be023b519",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "CSV-PROMOTIONS",
+      "path": "structured_data/promotions.csv",
+      "source_sha256": "f42ab840d7f9729d5d124ed5e4de4c7ebb80ba38d03fe56714125e32bf953019",
+      "chunks": 6,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PRO-001",
+      "path": "knowledge_base/promotions/pro001.md",
+      "source_sha256": "7a6be7f9a363faca73770bfbe24b29a41c12c90438ecd52a6d8b5d47806b9165",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PRO-002",
+      "path": "knowledge_base/promotions/pro002.md",
+      "source_sha256": "c44dc1c85fada07a8ef9b55a7fb2ee13db71edb297d18812ae660379b534be47",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PRO-003",
+      "path": "knowledge_base/promotions/pro003.md",
+      "source_sha256": "ef9a633e8d532b82f2fee379debe651c216b214b94227e3ebb03417842701483",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PRO-004",
+      "path": "knowledge_base/promotions/pro004.md",
+      "source_sha256": "a038f656ba537b25069b7f6b9cf444e40cb3f8b28a3a7a3c9aff0080d78ee642",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PRO-005",
+      "path": "knowledge_base/promotions/pro005.md",
+      "source_sha256": "ff48a66f143b7cfe937b9cb539674cce49b4b20f28d6067c2b97c85f51bfd2e7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-PRO-006",
+      "path": "knowledge_base/promotions/pro006.md",
+      "source_sha256": "96683624ed535f2c5796c83b09b55e0eff501dd7fd4ddf92d1335e071c3ccfea",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-CLINIC",
+      "path": "knowledge_base/clinic_information/overview.md",
+      "source_sha256": "0ece3d9a7773252ab000d8e530ec1578368c98338d5ddbbb35751529a8ad90ba",
+      "chunks": 5,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-001",
+      "path": "knowledge_base/faq/faq001.md",
+      "source_sha256": "26ff2c43b2482b148dda11e52f09e779619b30b7f72a685abef4fb488825f333",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-002",
+      "path": "knowledge_base/faq/faq002.md",
+      "source_sha256": "287595d8be7394702b4732eb8e2049961a22affd35ec4ad16872d936b372b6ed",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-003",
+      "path": "knowledge_base/faq/faq003.md",
+      "source_sha256": "54a3e8c04b403676b35f9615d139de35ecfd17c96faefc720eaa0351cf670347",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-004",
+      "path": "knowledge_base/faq/faq004.md",
+      "source_sha256": "9b85daa5dbe8c19cc6b22ca5f71b5d2c169ba5f004890654abe7c93493345f59",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-005",
+      "path": "knowledge_base/faq/faq005.md",
+      "source_sha256": "be55113fe1d6cf3e32c4295c82d2f575b5581069156ba4045c43e7739bbcb1f3",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-006",
+      "path": "knowledge_base/faq/faq006.md",
+      "source_sha256": "9b33c3947222b1e11ab3268429f1af6fcdb48e12872fb2511cbea333fa3377ba",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-007",
+      "path": "knowledge_base/faq/faq007.md",
+      "source_sha256": "a9af1a6c12dc69c19eb74f2a63787434cc877917438483073d84582146b0b119",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-008",
+      "path": "knowledge_base/faq/faq008.md",
+      "source_sha256": "6b9f26419de70cd3b07c45caab46eaad6d9f06b76797a1f7278a007c3f5bff51",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-009",
+      "path": "knowledge_base/faq/faq009.md",
+      "source_sha256": "3c01243604e2bfa61b2a7f45568b161782fa476704ae3266404d3719b0677f97",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-010",
+      "path": "knowledge_base/faq/faq010.md",
+      "source_sha256": "69088677eaabf1ce859a2401287c1bcac323f992e6231518955f687ab0db4fdc",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-011",
+      "path": "knowledge_base/faq/faq011.md",
+      "source_sha256": "313b4bb3826ea2bd7336c5757c1070d36e1af5eceee61877d1dfa0b5a3011bd7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-012",
+      "path": "knowledge_base/faq/faq012.md",
+      "source_sha256": "554b1748530a603c002a5ae13091d80d4e758eafac125b5e9819ff4f7cc3dde8",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-013",
+      "path": "knowledge_base/faq/faq013.md",
+      "source_sha256": "b6bf1031727b54c62f134eee8622811daf7b23fdd25adc8d03a8bb58772afaef",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-014",
+      "path": "knowledge_base/faq/faq014.md",
+      "source_sha256": "b79af043f48edf66fe069e1c0247f91e2f4f990527426fe0beaf6f34289845dc",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-015",
+      "path": "knowledge_base/faq/faq015.md",
+      "source_sha256": "5f51d4bf3c4a2400d7efe0e3901d2abf4a0d90889c4691da65b3bdeeae9ed6b8",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-016",
+      "path": "knowledge_base/faq/faq016.md",
+      "source_sha256": "f56bbcf40cb3fe9e7099c609519f8398163e67163fa48377eb7b91d89d51e096",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-017",
+      "path": "knowledge_base/faq/faq017.md",
+      "source_sha256": "c195d616ae75b1f84b50e110ec6e7d2fbf9ea89dd7b2d8d5071ab1b525c91550",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-018",
+      "path": "knowledge_base/faq/faq018.md",
+      "source_sha256": "283b27834d8f2680af7d2e07edded41ca937d677f3bcab80500af0048a149492",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-019",
+      "path": "knowledge_base/faq/faq019.md",
+      "source_sha256": "9b44c64c6693d0bee141e3e1db92010e8b725a7c05b2a9c0d84a21902b1b4f01",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-020",
+      "path": "knowledge_base/faq/faq020.md",
+      "source_sha256": "5ede7444f6f564b3faf3f62fff6180d3cedd51da5d054dc6e5f7c01b4a511f4f",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-021",
+      "path": "knowledge_base/faq/faq021.md",
+      "source_sha256": "3bfe0fd641719d42662cdcd5d5aaa2a0e3ff189470152e74af14a24678044e99",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-022",
+      "path": "knowledge_base/faq/faq022.md",
+      "source_sha256": "c7a66f10ee4393b9296ccafe3643a1bf2657e57ae6a133d339b0510c5ff348a3",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-023",
+      "path": "knowledge_base/faq/faq023.md",
+      "source_sha256": "55281a0bd7ac04b42ccfe25b396e2fdec30381943f5039b1d10b00dc4477622c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-024",
+      "path": "knowledge_base/faq/faq024.md",
+      "source_sha256": "bbad09eb9fb27f7991b3022eee24e4b4689c148e73e30748af6188d92ea54f39",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-025",
+      "path": "knowledge_base/faq/faq025.md",
+      "source_sha256": "3393d33aa613ac43924f7ecc87f5ef179e6310b27f93e127fd705de66a7205ca",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-026",
+      "path": "knowledge_base/faq/faq026.md",
+      "source_sha256": "e4284836e5217d471b0373abc676e02d718d0c91a17ae4133e9fee1459068aa3",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-027",
+      "path": "knowledge_base/faq/faq027.md",
+      "source_sha256": "91f7d9cd92152d05e96cc5f48e47e72bc1fd6644d174f652350c3519e975831b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-028",
+      "path": "knowledge_base/faq/faq028.md",
+      "source_sha256": "0756cd5077436a1d09223f57e0771085060074b57bb0a06a816a97d422dbbfb0",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-029",
+      "path": "knowledge_base/faq/faq029.md",
+      "source_sha256": "fe518dddae3f0e162faf465086937ad81ea24c9dbd41d33aa8ad1e87c3b716eb",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-030",
+      "path": "knowledge_base/faq/faq030.md",
+      "source_sha256": "77c34dc2f499bfedf29a1d6acb7d52f2c59ed295c7591ba4ea22910f15a0b882",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-031",
+      "path": "knowledge_base/faq/faq031.md",
+      "source_sha256": "98d8850eee4867f3795f370f22318ab156bada31a8ce036e4e869235f88e1ada",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-032",
+      "path": "knowledge_base/faq/faq032.md",
+      "source_sha256": "0da4129d8b2a1e93573baca72f03ec4b84da45795fca0f54fb7f011741bb9027",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-033",
+      "path": "knowledge_base/faq/faq033.md",
+      "source_sha256": "728df4bebf590abd38c5d7bb3f7a606e176f8154b92be9b7439d1cd7f8548e92",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-034",
+      "path": "knowledge_base/faq/faq034.md",
+      "source_sha256": "2c6f8f43e1ca8b88d4794b0e79b834a9c00c266b05fa778c38844ffb1821cbd7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-035",
+      "path": "knowledge_base/faq/faq035.md",
+      "source_sha256": "831df6245f02072bd560e6e9e306bab7bad436a576101cdfe3a3ad9f90f0269c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-036",
+      "path": "knowledge_base/faq/faq036.md",
+      "source_sha256": "03a8052e3d92967f93b2e04777f603a84908546391b354602a786d0ff58f3b1a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-037",
+      "path": "knowledge_base/faq/faq037.md",
+      "source_sha256": "6cb1eea457b0e1649b7077e9067bbf86489c25ec7f6456fc2c2e432392311a36",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-038",
+      "path": "knowledge_base/faq/faq038.md",
+      "source_sha256": "ebab6f34bebf83b12f88e7cff0c4c58fcebfce35aee837e55a5b5ab922ab5a8b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-039",
+      "path": "knowledge_base/faq/faq039.md",
+      "source_sha256": "bbef43fbe2ffdb6d683a464172a4f2d1a7d864395da56b19f0b69a48eaa84b62",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-040",
+      "path": "knowledge_base/faq/faq040.md",
+      "source_sha256": "fee3eee35472ddd41ec5a52be7109e6d69367751c1755e4b6d77f702c554cd93",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-041",
+      "path": "knowledge_base/faq/faq041.md",
+      "source_sha256": "ffccea45eebb582754558270d06c3bd662e0cf8f4f65630a4cc1a22377c2e7a9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-042",
+      "path": "knowledge_base/faq/faq042.md",
+      "source_sha256": "5e9b3fed0adf0f66f27a2ee33ade075759098e2a5007fd68130cd95ea38337aa",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-043",
+      "path": "knowledge_base/faq/faq043.md",
+      "source_sha256": "2cce4792d0e915b010b16ee1433ec7c99103e5390187e0ed219ec59fdaebf594",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-044",
+      "path": "knowledge_base/faq/faq044.md",
+      "source_sha256": "d3f6dcbf090a17737796afd2b2a33734a076cc4305b6899b7f752417c43a17a6",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-045",
+      "path": "knowledge_base/faq/faq045.md",
+      "source_sha256": "f77f5c937e59c0af49f94e8a379f807d1f053075a82a21642aee29dead7bf3b7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-046",
+      "path": "knowledge_base/faq/faq046.md",
+      "source_sha256": "1d1e431f1a033af46b1930c3bd657681c7989f7e8a29162e90b663095ff77f5c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-047",
+      "path": "knowledge_base/faq/faq047.md",
+      "source_sha256": "e5d92c2bcab244fb0295af00427b6476000fc75cb153af7de0455a8c6810458e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-048",
+      "path": "knowledge_base/faq/faq048.md",
+      "source_sha256": "b12b7b4aec22db9130bfc4c4ff3efb662cea3d01b3246c0b063f8579940e947e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-049",
+      "path": "knowledge_base/faq/faq049.md",
+      "source_sha256": "1ba24753927b2b703b4bba05c87af39ad9df09f756c7f6486137a6f7a5f0c406",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-050",
+      "path": "knowledge_base/faq/faq050.md",
+      "source_sha256": "642c66f11200e50da339f1d09b29c0e1c23a496d21d12dc28d4693cb20211520",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-051",
+      "path": "knowledge_base/faq/faq051.md",
+      "source_sha256": "5d049713079450ae6e600d4021f35a346ac0351e0534d2e5e7b956cbad296ca9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-052",
+      "path": "knowledge_base/faq/faq052.md",
+      "source_sha256": "c82fe83423e2cb02b3ad3ccead85a9fa29a4f79f5a0e549e63396e6cca87c6b3",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-053",
+      "path": "knowledge_base/faq/faq053.md",
+      "source_sha256": "c055f0da46b62d30fd06b8f07057eae3cdfec32a169a4840c5d6e736f547d99a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-054",
+      "path": "knowledge_base/faq/faq054.md",
+      "source_sha256": "e32f26eac9e1b6080652ffc67ecdbeabc6672206d375d4f0284e81b7f7846d68",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-055",
+      "path": "knowledge_base/faq/faq055.md",
+      "source_sha256": "fbc10f5c3d9974072ffb977ecfd07036f79dc3b2fbdb798180517eb5d4a3c0a1",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-056",
+      "path": "knowledge_base/faq/faq056.md",
+      "source_sha256": "903a3595e273c181b9add42a76ccb61787bd7f7ff1acf41233203b6db34f5f19",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-057",
+      "path": "knowledge_base/faq/faq057.md",
+      "source_sha256": "3e1ff90aa80f22924e3491fcc815dbfbab7b2f8034b4ed1bb06cb73baa057123",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-058",
+      "path": "knowledge_base/faq/faq058.md",
+      "source_sha256": "0d70aae5f7b45c4404367e81c7b82d7f4c3a05925f6d7b1c56d35f38aff54870",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-059",
+      "path": "knowledge_base/faq/faq059.md",
+      "source_sha256": "7560d9d3b3a0a00bb1d6b64aae0912c649714025e90d96f9c502af0c32541a44",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-060",
+      "path": "knowledge_base/faq/faq060.md",
+      "source_sha256": "f94c22f7034495ebcea7bfd35347bb2069b86c68bf847257a9356fe31d83b7ad",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-061",
+      "path": "knowledge_base/faq/faq061.md",
+      "source_sha256": "863a4cd1bea22989b70aee7ecf32ecb80e14333a5d547e42f2c5fad07e377f50",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-062",
+      "path": "knowledge_base/faq/faq062.md",
+      "source_sha256": "44037d4e9020bd1b151f00a71e9cab878e03e0cc12944dd52ca5d058260a2df2",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-063",
+      "path": "knowledge_base/faq/faq063.md",
+      "source_sha256": "5ac40f87cffe82423e74e4ba6e51b49ec0ef2db78c729aec63a37604cc60d236",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-064",
+      "path": "knowledge_base/faq/faq064.md",
+      "source_sha256": "d18f0bc8c9480dcb9c941de02f9246bc0830e34f3a8231070ac6752cd1dc2fad",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-065",
+      "path": "knowledge_base/faq/faq065.md",
+      "source_sha256": "e2d679629c34318cd0ff2b92c4a0b53e8a691f6caec7e1084126ae481af8b93a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-066",
+      "path": "knowledge_base/faq/faq066.md",
+      "source_sha256": "9259b8860a6ca85010cc294c324eb93d53557865c90d23fd23c930fc35aed4d9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-067",
+      "path": "knowledge_base/faq/faq067.md",
+      "source_sha256": "763af4ecab43c97cbda316567194cd8b5cc485c081c6f4965f4f9edc25ace57d",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-068",
+      "path": "knowledge_base/faq/faq068.md",
+      "source_sha256": "eb166f1781ba2e4647b57e8b4b1200e12c365365abeda8ff68f8c7495ed5796f",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-069",
+      "path": "knowledge_base/faq/faq069.md",
+      "source_sha256": "22244fc19a0a3823cc251a29153889c61ff1342f2e405cef130eb35716fe7f73",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-070",
+      "path": "knowledge_base/faq/faq070.md",
+      "source_sha256": "e0754aaaf0486338cbd720215840638285215739ae271877765ab8e5609241a9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-071",
+      "path": "knowledge_base/faq/faq071.md",
+      "source_sha256": "9f581cfd16c8b5983613f9362293aed4e09ec361b5686b88f8a2386f7f372a09",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-072",
+      "path": "knowledge_base/faq/faq072.md",
+      "source_sha256": "0494df031531e3095a88317bd5a1c2e3e062ba3c7ee017f6c4510b0519a0b775",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-073",
+      "path": "knowledge_base/faq/faq073.md",
+      "source_sha256": "88d84d3a5eda5269490e051d647614c05e451b53a629d9e7381585318bbaad41",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-074",
+      "path": "knowledge_base/faq/faq074.md",
+      "source_sha256": "82cf8b50ab9f66f6c616d57ebc434d03f412b28308f1913a435f219a2d009f80",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-075",
+      "path": "knowledge_base/faq/faq075.md",
+      "source_sha256": "2b2157e91cbcad0ca8c97d7ef6d3b0f77f9b999921671fe348fbcbc491ad99c9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-076",
+      "path": "knowledge_base/faq/faq076.md",
+      "source_sha256": "fdcbdab55f9ce601be59c6d5d604c0181d1451c8b6588351abb1af37f21589d6",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-077",
+      "path": "knowledge_base/faq/faq077.md",
+      "source_sha256": "c24945873d4c2e187d276e0f0855caa582357cce99592ee84095b8edf32109c7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-078",
+      "path": "knowledge_base/faq/faq078.md",
+      "source_sha256": "88a52b47cc60df7cc3b3d7a52cf8bee495b435010a8a10a1d0d5eb7d931cc26e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-079",
+      "path": "knowledge_base/faq/faq079.md",
+      "source_sha256": "b18fb07ace1e7329c03c5d7c595e23f4ce6ebc68cc4a484be9966d353f976434",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-080",
+      "path": "knowledge_base/faq/faq080.md",
+      "source_sha256": "4268784f0881baa5e14867fb43c56d0070df1058d921f3230ef6a51cdf0cdc92",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-081",
+      "path": "knowledge_base/faq/faq081.md",
+      "source_sha256": "e1ed8e30bcd41dacd716155f4a529a83d629f2e9df6c88166c54ba3c3d112bf1",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-082",
+      "path": "knowledge_base/faq/faq082.md",
+      "source_sha256": "201539f90e1417fe888a410ffb88e139103c2863624e6c1faeca860cdf49bdf0",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-083",
+      "path": "knowledge_base/faq/faq083.md",
+      "source_sha256": "50b3e09ab8f330682dbc5984845706244d8047a4e7dc8e6e92e58537ab21ae5e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-084",
+      "path": "knowledge_base/faq/faq084.md",
+      "source_sha256": "0f64debfa1b4d51c47a69bd7b17b487c70c713dc031f9e7a8f1e9267f29b3b99",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-085",
+      "path": "knowledge_base/faq/faq085.md",
+      "source_sha256": "66dd95110e1f687174299d5dd81b63cbe2b1f01eb3be3e176cfa74cbb222f75d",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-086",
+      "path": "knowledge_base/faq/faq086.md",
+      "source_sha256": "ad1fdceb569bd2ed05285e86301db61cd3636932b73dd8c22b715c5294a23c2c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-087",
+      "path": "knowledge_base/faq/faq087.md",
+      "source_sha256": "3aecb69671911df7233ad4fb451ee9b3e189411c23389df42495c0daa1353e73",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-088",
+      "path": "knowledge_base/faq/faq088.md",
+      "source_sha256": "c27716c411b0b35785dca5e4285f7ece69baa6c89f361a43a96ff912a94e0174",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-089",
+      "path": "knowledge_base/faq/faq089.md",
+      "source_sha256": "cb5c14ef99b95bce42a93ed4442346c9fda95073d6a841bbaac14ca931b3f618",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-090",
+      "path": "knowledge_base/faq/faq090.md",
+      "source_sha256": "a173849c696d114490c73e3f6edb1cbe529c2f3c6d5dc881e20de00daf43934a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-091",
+      "path": "knowledge_base/faq/faq091.md",
+      "source_sha256": "200b33595e50b2194bdbef3f3756bc8801c1027deb06dbb4c0c2b822e944ebd4",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-092",
+      "path": "knowledge_base/faq/faq092.md",
+      "source_sha256": "78ba979e0c507ec8fc7114894b7196ff60d735becf04ee40bfc82549d5f06c9f",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-093",
+      "path": "knowledge_base/faq/faq093.md",
+      "source_sha256": "3ee0fe8d5f1d3da0f780fa203011207f1dba863fe93ab66c6c66697700b720f5",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-094",
+      "path": "knowledge_base/faq/faq094.md",
+      "source_sha256": "c5e25fd4c4109346247d13e2fc00868ee999a5a753709ce8085497a3a4cef5a8",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-095",
+      "path": "knowledge_base/faq/faq095.md",
+      "source_sha256": "b2ec19c712a57e69cf636f486af5a1985b79603c921f6fc9527c9f6d0b2b9f50",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-096",
+      "path": "knowledge_base/faq/faq096.md",
+      "source_sha256": "45fd78c6ff1083104889d729924592aef8315b611aab27e5fdbe332d09fa2626",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-097",
+      "path": "knowledge_base/faq/faq097.md",
+      "source_sha256": "280b3841aa49e77695dbee94c31b779401cb100dfba3c86198f636cbf47e68a4",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-098",
+      "path": "knowledge_base/faq/faq098.md",
+      "source_sha256": "b4c54b0dcf86fbfd6fe75f504b324925d685647b4c2fe907b41f31dedc282241",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-099",
+      "path": "knowledge_base/faq/faq099.md",
+      "source_sha256": "0659b3a4835d4ef02f18b7d89008f1d3e766d832818811d444dc932a74b29ec9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-100",
+      "path": "knowledge_base/faq/faq100.md",
+      "source_sha256": "778c2f2197560d562e17a1204fe7b331b9605d45ab713e9eba9a28308377f7fc",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-101",
+      "path": "knowledge_base/faq/faq101.md",
+      "source_sha256": "76033dbda2ebfd3f1e018978c196d53a86f0fc6eacc87d02f3daba2e94dc1f1b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-102",
+      "path": "knowledge_base/faq/faq102.md",
+      "source_sha256": "5df2bfcb638a43decf2c3049a40ec99a9ee8281fc3ee214ffd9c2a98608d88dc",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-103",
+      "path": "knowledge_base/faq/faq103.md",
+      "source_sha256": "8acaf5543292647db1d63d30e71f9892438a152a8879aeb430b0806b574ce8d6",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-104",
+      "path": "knowledge_base/faq/faq104.md",
+      "source_sha256": "1b9f9fb044718963489ffcf22eb7b5989a00b34e758efc852de86f131df8e431",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-105",
+      "path": "knowledge_base/faq/faq105.md",
+      "source_sha256": "c3c10360b5ac4055654aa1d0e3e4a074e79c70aa030ac160c8314c13e9a335d7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-106",
+      "path": "knowledge_base/faq/faq106.md",
+      "source_sha256": "1e5b5957db1da2fdc4b803b05b3bfbcf03944bf7d97ae23696027af3515ab697",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-107",
+      "path": "knowledge_base/faq/faq107.md",
+      "source_sha256": "a049f86a0638cf54adbf02d8d344efefb571affa5e905bcb4a7d818cf4468a6f",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-108",
+      "path": "knowledge_base/faq/faq108.md",
+      "source_sha256": "deacdbc52522a135c58d2227c4fae9e5be0f9d71a851d681e6fa125374c655e9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-109",
+      "path": "knowledge_base/faq/faq109.md",
+      "source_sha256": "05e91ddeaccac84825eb6ee6a6c7b215ec4abca061028e08b7162bf1f82c21f7",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-110",
+      "path": "knowledge_base/faq/faq110.md",
+      "source_sha256": "16a808caf0fcd6ad5e33cdfd458603c984ed2557dab53dbe6d3e90454772409c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-111",
+      "path": "knowledge_base/faq/faq111.md",
+      "source_sha256": "13d0ee4a2ee91c0334c5258a73a88c0d636b4ca7c7c0bf7876b8836d00d005ef",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-112",
+      "path": "knowledge_base/faq/faq112.md",
+      "source_sha256": "f46d9d15840e543dfa40e61dd63dbc4ebf6dac66347016cd1e83c5e63192674d",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-113",
+      "path": "knowledge_base/faq/faq113.md",
+      "source_sha256": "79a2708dd53b525119a7dfe350bfe5962adfbb468dd384c1b23eaffb3d34af6f",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-114",
+      "path": "knowledge_base/faq/faq114.md",
+      "source_sha256": "0d46b240aba58e682bdc96a1e8d8dc3261d2cfa4ff51f7c9073e17c17be14afd",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-115",
+      "path": "knowledge_base/faq/faq115.md",
+      "source_sha256": "076ef3c0505c08f2fbc2cd48dd253b73e60b8c112a5efbfc52af7a44af597d68",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-116",
+      "path": "knowledge_base/faq/faq116.md",
+      "source_sha256": "fc3c14ecca4beb24f794b119415a3bc456e19b6de0bd9bc7c26ecbc509b57ec6",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-117",
+      "path": "knowledge_base/faq/faq117.md",
+      "source_sha256": "6a118cb166b0f45f72398f93f5609ad51b82f9d9516e49c336dfaea727c55575",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-118",
+      "path": "knowledge_base/faq/faq118.md",
+      "source_sha256": "26e83c1e114d39eec9833eeadd76276e3737bd9e17a099ce11812ff092ed3923",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-119",
+      "path": "knowledge_base/faq/faq119.md",
+      "source_sha256": "4b7d083da629f4f04e89b1710a8ab9276d2306bc0e2a5bbb56348aff949ed216",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-120",
+      "path": "knowledge_base/faq/faq120.md",
+      "source_sha256": "9d4ddbe86f031e73b1e72b63867ee45f709de814edec7bfa3f7fb82cbb299894",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-121",
+      "path": "knowledge_base/faq/faq121.md",
+      "source_sha256": "84a2f7dbe9956771e0ff30a4a9fc503b1a482a79cf39e9046899e7cff9cd9cf3",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-122",
+      "path": "knowledge_base/faq/faq122.md",
+      "source_sha256": "190355a05ede950485134930ae9814b0627f814ec8ce70418e5146c407aa3d34",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-123",
+      "path": "knowledge_base/faq/faq123.md",
+      "source_sha256": "f01da6145e19ba6daa0cbab3191823f985dd408fa30a73a14231743146aa6dd9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-124",
+      "path": "knowledge_base/faq/faq124.md",
+      "source_sha256": "73ceaa7aa9d4d274019cfdd9798a85e7825880ca24921bbe6e9f940865ae8c6b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-125",
+      "path": "knowledge_base/faq/faq125.md",
+      "source_sha256": "fb19867091264e8501bb9d574700b1f99f2b1304dabccc1b1dac1bd59cdfba26",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-126",
+      "path": "knowledge_base/faq/faq126.md",
+      "source_sha256": "986ccecbb33b344567b8722e5b6f56793212838708ee95d9c29fab5f90bb124b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-127",
+      "path": "knowledge_base/faq/faq127.md",
+      "source_sha256": "436163886971a8b6a93011d8667e91328435bdd00254ff54fa90b00d20311ce9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-128",
+      "path": "knowledge_base/faq/faq128.md",
+      "source_sha256": "f52b01a67cc26f6880b4b0e4f6729b9f7263f5957bbc8ae8831126118a88d203",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-129",
+      "path": "knowledge_base/faq/faq129.md",
+      "source_sha256": "1c9b568d8658f2449348c5251d332d22aba1cf7502491be313349ebfa63cf609",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-130",
+      "path": "knowledge_base/faq/faq130.md",
+      "source_sha256": "be66869d2b34ec7a97e709f39b52fa89b9c71120565d49e35b18a30e3838f2a8",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-131",
+      "path": "knowledge_base/faq/faq131.md",
+      "source_sha256": "774d5ce6175a8d9472236b9b15bb44daf6010132f683dfd95a0443a5541bdb2a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-132",
+      "path": "knowledge_base/faq/faq132.md",
+      "source_sha256": "5fd74e14c92acde3bb65861493fdbb2a7257147303a35a840a338c779b6b962c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-133",
+      "path": "knowledge_base/faq/faq133.md",
+      "source_sha256": "c6ae496d13eb49b3ec0472097ed12b3dd39b1ed92a50f167c6f5d508ab4756ae",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-134",
+      "path": "knowledge_base/faq/faq134.md",
+      "source_sha256": "9f2dd303bc1da5553f8490a528634c822d2298e480bb9c3c3b19c513b952e5f9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-135",
+      "path": "knowledge_base/faq/faq135.md",
+      "source_sha256": "596b0f4f3d3ee24e38e8494c9c93c717f428bf1ddc3ef5d2c5b58046454cf3ab",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-136",
+      "path": "knowledge_base/faq/faq136.md",
+      "source_sha256": "41758f37f16b693a06c76778a815508e3dbbb5bdf72719494b81a0dc4a6d3b3a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-137",
+      "path": "knowledge_base/faq/faq137.md",
+      "source_sha256": "396e638faa5a1f5def60ebfaffc0af5ab3d0d3a19193542bbcaf8657fed6fa39",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-138",
+      "path": "knowledge_base/faq/faq138.md",
+      "source_sha256": "ce52eda42005496a0dbb85dbc2efbd6745716d06d38991e95315b9780aa681d1",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-139",
+      "path": "knowledge_base/faq/faq139.md",
+      "source_sha256": "ec9bf90156facd5f7d19529af8353ba4abaa75c566687a341b1be62d8b0e4a13",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-140",
+      "path": "knowledge_base/faq/faq140.md",
+      "source_sha256": "5cf1713ce17e4471f8096d9d4c77b73d3fb9df46443be1cea48d891e00b6c16b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-141",
+      "path": "knowledge_base/faq/faq141.md",
+      "source_sha256": "7386757adbefe736ad10d3741434e0d7eeda30720333dace140b83014019aa10",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-142",
+      "path": "knowledge_base/faq/faq142.md",
+      "source_sha256": "84c6089e023353a69e8dd3fb87eea848b1656be05758f597c91300f4c0ccd604",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-143",
+      "path": "knowledge_base/faq/faq143.md",
+      "source_sha256": "c8b580851268770460f8a0ff67b418ef46b467eb450bbb44dbe0883f914d4b6c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-144",
+      "path": "knowledge_base/faq/faq144.md",
+      "source_sha256": "d6ed5cdc73e41dd68cba962061163a4776730bf066ff9f8c7740db2a7a47ac65",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-145",
+      "path": "knowledge_base/faq/faq145.md",
+      "source_sha256": "bb283903b9f886346d26f16ac1b0e2e72f1af6e4cfd7324e530c81b1571c1bed",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-146",
+      "path": "knowledge_base/faq/faq146.md",
+      "source_sha256": "1f81050da9e86620da1e01ebd879323d35ebd14d15540b1e6a6b425fd27e08f9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-147",
+      "path": "knowledge_base/faq/faq147.md",
+      "source_sha256": "b18036829fe05be6a6fc79fc1eb0806a07036356eba3e30c87d301e0959c9ce2",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-148",
+      "path": "knowledge_base/faq/faq148.md",
+      "source_sha256": "f396ac05d40bf79e2ffe709e8b2dff7d23faa32c755087d623887bc33fb998fd",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-149",
+      "path": "knowledge_base/faq/faq149.md",
+      "source_sha256": "5d5b88ab8623135e62d883c512d4e7103a6f07bc28a2b2747c6a2e0cdcd45ed0",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-150",
+      "path": "knowledge_base/faq/faq150.md",
+      "source_sha256": "d0d8bc03ac17d5e51b3aa6c9bc6a39886916ea2cae86039b237da755bb97b072",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-151",
+      "path": "knowledge_base/faq/faq151.md",
+      "source_sha256": "eb04114373d54ca2f45027a32adfd22364d9fa456e1fef377e4d7fcc72bf211d",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-152",
+      "path": "knowledge_base/faq/faq152.md",
+      "source_sha256": "5ba06b4bf360be573ae024c93af4e263d674069254c4d227d47e3e3ca074a43b",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-153",
+      "path": "knowledge_base/faq/faq153.md",
+      "source_sha256": "c56244fdfd53d81b556634d499d03becfad46e844c5d12497a519958fc539273",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-154",
+      "path": "knowledge_base/faq/faq154.md",
+      "source_sha256": "768a918d62d93bd95ef2ad6ce42aaa5f13ecc835a8245ae671145bcc607345f3",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-155",
+      "path": "knowledge_base/faq/faq155.md",
+      "source_sha256": "66bcc20b1269781f5272ab3bcecdddc20920fb3033238f13302be97875d5129a",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-156",
+      "path": "knowledge_base/faq/faq156.md",
+      "source_sha256": "97aea67ba8a7079ce8f2651cbef445eecf60d2a765486ea3815f9eda99e164dc",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-157",
+      "path": "knowledge_base/faq/faq157.md",
+      "source_sha256": "532efc606d5ab4158deef0af4732dc64db752f53bad1afe4d2b29559c9bd9ab5",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-158",
+      "path": "knowledge_base/faq/faq158.md",
+      "source_sha256": "9478b0f44dc3997321ecbc4c82c525b0ec4013f5ab8e0a9941880781d1a0f658",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-159",
+      "path": "knowledge_base/faq/faq159.md",
+      "source_sha256": "0fbe8aa3656c3d48b3eee9806a1df824f7b502b6eda8481fd0174eae58e0f447",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-160",
+      "path": "knowledge_base/faq/faq160.md",
+      "source_sha256": "45430fa73acd2ed996638140536a688ff7acf2a9e90a47b460e78b41c5daea68",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-161",
+      "path": "knowledge_base/faq/faq161.md",
+      "source_sha256": "52b390265bdf5eaddef3c6bd161b85c0c66812ea213071543607cc6fa963a6d0",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-162",
+      "path": "knowledge_base/faq/faq162.md",
+      "source_sha256": "e453f1104af08655ed4169e46fda2581463c2c0d5d653600ad7296adef857fdd",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-163",
+      "path": "knowledge_base/faq/faq163.md",
+      "source_sha256": "ccc3db3eb12deb86e0cfd59757131a6e9993adfc67ffce8eaef7abfad1390e04",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-164",
+      "path": "knowledge_base/faq/faq164.md",
+      "source_sha256": "04cf35e7b88f2ea7f4c319920c8aa911a4cc1a997abe56bff9977e86b9fbc78d",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-165",
+      "path": "knowledge_base/faq/faq165.md",
+      "source_sha256": "03b2710b4285c6a73a5efa5448677e647a8175d31fcc05748a224ec3267dc487",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-166",
+      "path": "knowledge_base/faq/faq166.md",
+      "source_sha256": "d664cd4ee7cd448ecaee24f4746e94a5199e60d13684db1c6002fd6f94d73598",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-167",
+      "path": "knowledge_base/faq/faq167.md",
+      "source_sha256": "5e8eb382e572a7394e29fb39c27bdfca4643c7f9b9676911d0602911379a7e6e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-168",
+      "path": "knowledge_base/faq/faq168.md",
+      "source_sha256": "7e6942b863f43abe762bec28c0af90e6c4c64071e96fbb9c3d1964cf5195855c",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-169",
+      "path": "knowledge_base/faq/faq169.md",
+      "source_sha256": "f08925473a657d625724b2c80c8dcf7a472f171fc7a9f13a5576ca76f401f5e1",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-170",
+      "path": "knowledge_base/faq/faq170.md",
+      "source_sha256": "e0b47cbd52e94a032b3318cf5edf4cae9549ec75ae042736658e496f1de74b89",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-171",
+      "path": "knowledge_base/faq/faq171.md",
+      "source_sha256": "e5bfb5dcb94a58ee0c8780709df321df351453c45371de51641096cc42326c6e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-172",
+      "path": "knowledge_base/faq/faq172.md",
+      "source_sha256": "86dda5d054fbd442259e80bb5fdde81a8519728e037c79982ffb0a81e5e14096",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-173",
+      "path": "knowledge_base/faq/faq173.md",
+      "source_sha256": "0b20a3e3182a9e7f2d45ced0c9b611376afb462a8c069495a3a695cc980ff683",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-174",
+      "path": "knowledge_base/faq/faq174.md",
+      "source_sha256": "49dad5b41fd583e813408bbd2e748265cd14918a07174a19f478c4325d50565e",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-175",
+      "path": "knowledge_base/faq/faq175.md",
+      "source_sha256": "cdf0cd476c4f0467951bcedc387f7b2425ace7f4ac9982a1ab6f95d7a0fe5dc9",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-176",
+      "path": "knowledge_base/faq/faq176.md",
+      "source_sha256": "880ede024e3510db09a5cd296aa038b4e8becd9a43a27ebfde8abc81ca63b688",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-177",
+      "path": "knowledge_base/faq/faq177.md",
+      "source_sha256": "3e48a7c0e07baa05abc6f2c48d102c6277c475aafc66faad91820909b7bff714",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-178",
+      "path": "knowledge_base/faq/faq178.md",
+      "source_sha256": "95cb1b25c38eaf2cb288b057daa39cf17830ca7894bb6d1fc54bfe6a528b9382",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-179",
+      "path": "knowledge_base/faq/faq179.md",
+      "source_sha256": "8165c6e34fd54a0342b0993ada21c1829e9f9d90748ce6c322bda0b4c4b78324",
+      "chunks": 4,
+      "warnings": []
+    },
+    {
+      "source_id": "DOC-FAQ-180",
+      "path": "knowledge_base/faq/faq180.md",
+      "source_sha256": "24c993210b0243bccaee419946b889dbbe5ceaca5add19991e4ad22e157d9686",
+      "chunks": 4,
+      "warnings": []
+    }
+  ]
+}

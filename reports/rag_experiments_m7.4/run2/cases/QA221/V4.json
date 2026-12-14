@@ -1,0 +1,80 @@
+{
+  "id": "QA221",
+  "variant": "V4",
+  "split": "development",
+  "category": "missing",
+  "group_id": "G-d858dc8110b02fd3ec",
+  "identity": "df0af0749eb1c97c4aaf0692559a5f7db6b668ea9b432c947b87a2b4861d1a4a",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Bạn muốn hỏi giá dịch vụ nào?",
+    "action": "ASK_FOLLOW_UP",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 575,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi cần thông tin chính thức về biểu phí đặt xe của gói đặt xe Minh Ngọc; trong dữ liệu đã duyệt có xác nhận nào không?",
+      "rewritten_query": "Tôi cần thông tin chính thức về biểu phí đặt xe của gói đặt xe Minh Ngọc; trong dữ liệu đã duyệt có xác nhận nào không?",
+      "intents": [
+        "PRICE",
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [],
+      "strategy": "CLARIFY",
+      "requested_action": "ASK_FOLLOW_UP",
+      "missing": [
+        "service"
+      ],
+      "clarification": "Bạn muốn hỏi giá dịch vụ nào?",
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi cần thông tin chính thức về biểu phí đặt xe của gói đặt xe Minh Ngọc; trong dữ liệu đã duyệt có xác nhận nào không?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 15
+      },
+      "corrective": {
+        "rounds": [],
+        "stop_reason": "direct_action",
+        "semantic_http_calls": 0
+      },
+      "coverage": {},
+      "executions": []
+    }
+  },
+  "latency_ms": 575.018,
+  "http": [],
+  "executions": [],
+  "generation": null,
+  "context": [],
+  "retrieval_top_5": [],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 0
+  }
+}

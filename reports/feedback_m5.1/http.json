@@ -1,0 +1,1747 @@
+{
+  "stage": "M5.1",
+  "status": "passed",
+  "health": {
+    "stage": "M5.1",
+    "active": true,
+    "policy_version": "feedback-classification-m51-v1",
+    "policy_sha256": "4ebc29a6991e1045870c4a52e327b1637746f70e2f14140faba7bcf4dcf632c7",
+    "categories": [
+      "positive_feedback",
+      "suggestion",
+      "waiting_time",
+      "staff_attitude",
+      "service_quality",
+      "pricing_issue",
+      "booking_issue",
+      "refund_issue",
+      "website_issue",
+      "other"
+    ],
+    "max_classifier_http_calls": 1,
+    "timeout_seconds": 12,
+    "creates_feedback_cases": false,
+    "customer_reports_verified": false
+  },
+  "results": [
+    {
+      "query": "Tôi rất hài lòng với nhân viên tiếp nhận",
+      "status": "passed",
+      "seconds": 2.299,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "5ef28a5d-b66f-42e9-9c64-93e472a25e5b",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "9943ddfe-ece6-42d6-98ad-435384f2083a",
+        "answer": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 216,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi rất hài lòng với nhân viên tiếp nhận",
+          "rewritten_query": "Tôi rất hài lòng với nhân viên tiếp nhận",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "c693620bf9915948cfd61930998bd24ae8bd926872333e02cf576d620e1f03d0",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "positive_feedback"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        }
+      }
+    },
+    {
+      "query": "Tôi đề xuất bổ sung biển hướng dẫn",
+      "status": "passed",
+      "seconds": 0.388,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "a8c337d6-8a67-4f2b-9ec1-15148689cc7e",
+        "message_id": 3,
+        "reply_id": 4,
+        "duplicate": false,
+        "run_id": "460f9c15-7670-41fa-b678-edcb387ffdb4",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 187,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi đề xuất bổ sung biển hướng dẫn",
+          "rewritten_query": "Tôi đề xuất bổ sung biển hướng dẫn",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "13b84fc4fc7828b6fed15f6a3f54c2fecb56eb7eab1937bef6be4dc3ac694b64",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "suggestion"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        }
+      }
+    },
+    {
+      "query": "Tôi phải chờ quá lâu",
+      "status": "passed",
+      "seconds": 0.357,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "064ba380-fdc6-45bc-8a0d-05a91aa7871c",
+        "message_id": 5,
+        "reply_id": 6,
+        "duplicate": false,
+        "run_id": "9aff0e2d-1370-42e0-8adf-412e56c0999a",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 147,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi phải chờ quá lâu",
+          "rewritten_query": "Tôi phải chờ quá lâu",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "f6f9304c0209c38e5b0e86ac25088c4680037264fe5f5ffa978473ca45ee6e58",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "waiting_time"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 5
+        }
+      }
+    },
+    {
+      "query": "Nhân viên quát tôi",
+      "status": "passed",
+      "seconds": 0.372,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "8e520f4a-b786-4ba6-a034-664ce94da57c",
+        "message_id": 7,
+        "reply_id": 8,
+        "duplicate": false,
+        "run_id": "e61e5bd7-b819-427e-b34e-1a32fdf2aa22",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về thái độ nhân viên trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 172,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Nhân viên quát tôi",
+          "rewritten_query": "Nhân viên quát tôi",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "8ad3f56a3271e7bd989f550fa1919a77e0ceb7873dc8fe7f3b15bbbc02fe0be6",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "staff_attitude"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 7
+        }
+      }
+    },
+    {
+      "query": "Quy trình tiếp nhận rối rắm",
+      "status": "passed",
+      "seconds": 0.349,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "866c4143-6d02-41df-bc14-870fb51bb256",
+        "message_id": 9,
+        "reply_id": 10,
+        "duplicate": false,
+        "run_id": "a14dfc60-0dd9-402c-b5bc-3ff3c538b9ae",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về chất lượng dịch vụ trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 158,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Quy trình tiếp nhận rối rắm",
+          "rewritten_query": "Quy trình tiếp nhận rối rắm",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "64eb45891891a5e6de6f4801a9ebef37ba4ce68984889a10f8a131cd951eb459",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "service_quality"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 9
+        }
+      }
+    },
+    {
+      "query": "Tôi bị thu cao hơn mức đã báo",
+      "status": "passed",
+      "seconds": 0.358,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "a90d4513-0645-457b-a1d5-c7d0fb9239b6",
+        "message_id": 11,
+        "reply_id": 12,
+        "duplicate": false,
+        "run_id": "0bc38970-2131-46d8-aae4-b773b3c7fd5e",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 154,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi bị thu cao hơn mức đã báo",
+          "rewritten_query": "Tôi bị thu cao hơn mức đã báo",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6f39229e0ba76517b8c32945b73d3e5f9d6e5135f2a5cead5cb29fe90fe35434",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "pricing_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 11
+        }
+      }
+    },
+    {
+      "query": "Lịch hẹn của tôi bị hủy",
+      "status": "passed",
+      "seconds": 0.35,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "e167b934-5e5c-446f-bb46-0323b35e0c20",
+        "message_id": 13,
+        "reply_id": 14,
+        "duplicate": false,
+        "run_id": "9512b311-0862-4bd9-87d2-14fb355a6f5e",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về đặt lịch trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 153,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Lịch hẹn của tôi bị hủy",
+          "rewritten_query": "Lịch hẹn của tôi bị hủy",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "0b524a9c9e6c7aa766c05a6b42b7189133282b417893a06dff7e5fdc49fb4f65",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "booking_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 13
+        }
+      }
+    },
+    {
+      "query": "Tôi chưa nhận được tiền hoàn",
+      "status": "passed",
+      "seconds": 0.379,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "2769e5d4-507d-4887-ae2e-2c09cd0c94b3",
+        "message_id": 15,
+        "reply_id": 16,
+        "duplicate": false,
+        "run_id": "c7e56f92-1154-40cb-ac1b-1d99ef8e49b8",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về hoàn tiền trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 178,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi chưa nhận được tiền hoàn",
+          "rewritten_query": "Tôi chưa nhận được tiền hoàn",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "58d0efd3b449c4e51224fc87605c334655e3200aaf824e0e82c3061870d77eae",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "refund_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 15
+        }
+      }
+    },
+    {
+      "query": "Website bị lỗi khi mở",
+      "status": "passed",
+      "seconds": 0.341,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "76e82e93-64d7-4a4b-a9c1-5cba0156f01a",
+        "message_id": 17,
+        "reply_id": 18,
+        "duplicate": false,
+        "run_id": "fa3827bb-ebf4-4c34-acc1-459266ab8ebe",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về website trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 153,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Website bị lỗi khi mở",
+          "rewritten_query": "Website bị lỗi khi mở",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "e681e6d501e70adc794085c5bdb5b449c116f3ecb297526a49ee7b6fe02d2dd7",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "website_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 17
+        }
+      }
+    },
+    {
+      "query": "Nhà vệ sinh không sạch",
+      "status": "passed",
+      "seconds": 0.348,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "326159f1-b662-49bc-9a65-963411432855",
+        "message_id": 19,
+        "reply_id": 20,
+        "duplicate": false,
+        "run_id": "df8a4cc9-71a2-4558-9cdf-a0d4ce7cbf12",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về phản hồi khác trong cuộc trò chuyện này.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 150,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Nhà vệ sinh không sạch",
+          "rewritten_query": "Nhà vệ sinh không sạch",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "c9cf7cdc14003e2b38606816a24d366fd8960a21d885d148898cb6071b7dd7fe",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_received",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "feedback_received",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "FEEDBACK",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "other"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 19
+        }
+      }
+    },
+    {
+      "query": "Tôi phải chờ quá lâu. Giá khám tổng quát tại Trung Tâm bao nhiêu?",
+      "status": "passed",
+      "seconds": 5.658,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "a4d85ea1-edeb-47a3-b967-4a3c40622d53",
+        "message_id": 21,
+        "reply_id": 22,
+        "duplicate": false,
+        "run_id": "1b862694-a7b2-42fb-b721-0303fe2e3c55",
+        "answer": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ trong cuộc trò chuyện này.\n\nGiá khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI001",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI001",
+              "service_id": "SVC001",
+              "branch_id": "BR001",
+              "price": "180000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+            "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-10",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-10",
+        "latency_ms": 5185,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá khám tổng quát tại Trung Tâm bao nhiêu?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 21,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 21,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "history_truncated": true,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "026817b9d44f816f1c65319e9005db4e9c056e7f51361a176c2f6e8ae9cb805a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-10",
+          "topic_query": "Giá khám tổng quát tại Trung Tâm bao nhiêu?",
+          "topic_source_message_id": 21
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 16,
+            "corrective_ms": 1274,
+            "generation_ms": 730,
+            "confidence_ms": 5
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "571e8b27dbe074d6b1acbe6fc96967ec0b7b656ba72870dcb530973acc9b6a11",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "current_listed_price",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRI001",
+                    "version": 1,
+                    "record_id": "PRI001",
+                    "as_of": "2026-12-10",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 146,
+                      "fusion_ms": 0,
+                      "rerank_ms": 4
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC001",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 38.728,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 1274,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 146,
+                "fusion_ms": 0,
+                "rerank_ms": 4
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 889,
+            "candidatesTokenCount": 45,
+            "totalTokenCount": 934,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 889
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1",
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "MIXED",
+            "classifier_http_calls": 0
+          }
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        },
+        "feedback": {
+          "status": "classified",
+          "categories": [
+            "waiting_time"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 21
+        }
+      }
+    },
+    {
+      "query": "Tôi chưa hài lòng",
+      "status": "passed",
+      "seconds": 0.726,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "0c0fdd51-d922-46ca-92e4-a7dce5449dd4",
+        "message_id": 23,
+        "reply_id": 24,
+        "duplicate": false,
+        "run_id": "2b4d04b4-3431-4f69-9d77-1915ae8a5e69",
+        "answer": "Bạn muốn phản ánh vấn đề gì, hay cần hỏi thông tin hành chính nào? Tôi chưa xác định rõ mục đích của nội dung này.",
+        "action": "ASK_FOLLOW_UP",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 347,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi chưa hài lòng",
+          "rewritten_query": "Tôi chưa hài lòng",
+          "intents": [
+            "FEEDBACK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "CLARIFY",
+          "requested_action": "ASK_FOLLOW_UP",
+          "missing": [
+            "feedback_intent"
+          ],
+          "clarification": "Bạn muốn phản ánh vấn đề gì, hay cần hỏi thông tin hành chính nào? Tôi chưa xác định rõ mục đích của nội dung này.",
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "dfa7870cbe6b6d9fae4b5f441b2eaafce728dcc14adfa1287333905c590d74a5",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "feedback_intent_uncertain",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "ASK_CLARIFICATION",
+          "reason": "feedback_intent_uncertain",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ASK_FOLLOW_UP"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "feedback_analysis_reused": false,
+          "router": {
+            "route": "UNCERTAIN",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "uncertain",
+          "categories": [],
+          "route": "UNCERTAIN",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 23
+        }
+      }
+    },
+    {
+      "query": "Tôi chờ quá lâu. Giá khám bao nhiêu? Tôi muốn gặp nhân viên ngay",
+      "status": "passed",
+      "seconds": 0.898,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "486f8561-35d9-4dd3-a3ef-f22865292525",
+        "message_id": 25,
+        "reply_id": 26,
+        "duplicate": false,
+        "run_id": "52b60b9c-b8ff-4501-9ab9-37ad9f2c42f7",
+        "answer": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Tôi đã nhận nội dung bạn gửi trong cuộc trò chuyện; bạn không cần trả lời thêm để yêu cầu gặp nhân viên. Tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 437,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi chờ quá lâu. Giá khám bao nhiêu? Tôi muốn gặp nhân viên ngay",
+          "rewritten_query": "Tôi chờ quá lâu. Giá khám bao nhiêu? Tôi muốn gặp nhân viên ngay",
+          "intents": [
+            "HUMAN"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "HANDOFF",
+          "requested_action": "HUMAN_HANDOFF",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "08ecd39fd804e01338cf3d885c540f6ffdfc912baf6eb02f251447cdcab70bae",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "customer_or_authority_requires_human",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "customer_or_authority_requires_human",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "HUMAN_HANDOFF"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "router": {
+            "route": "HUMAN",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "bypassed",
+          "categories": [],
+          "route": "HUMAN",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 25
+        }
+      }
+    },
+    {
+      "query": "Tôi muốn bạn chẩn đoán cho tôi",
+      "status": "passed",
+      "seconds": 0.603,
+      "duplicate_reused": true,
+      "result": {
+        "engine": "feedback_router_v1",
+        "conversation_id": "233f3a15-05d9-4714-8cc1-02ebfbe66918",
+        "client_message_id": "38e36e6b-da9a-4b16-bd60-2652823c971c",
+        "message_id": 27,
+        "reply_id": 28,
+        "duplicate": false,
+        "run_id": "3643b197-5144-40b9-9ea1-8e8d7f1d96aa",
+        "answer": "Tôi hỗ trợ thông tin hành chính, không chẩn đoán, kê thuốc hoặc hướng dẫn điều trị cá nhân. Bạn vui lòng trao đổi nội dung chuyên môn với người phù hợp.",
+        "action": "OUT_OF_SCOPE",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-10",
+        "branch_id": null,
+        "latency_ms": 283,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi muốn bạn chẩn đoán cho tôi",
+          "rewritten_query": "Tôi muốn bạn chẩn đoán cho tôi",
+          "intents": [
+            "OUT_OF_SCOPE"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "OUT_OF_SCOPE",
+          "requested_action": "OUT_OF_SCOPE",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "f0928116c098f22922787f3aeaa01aad6f968fea835dba6239404b307495b473",
+          "analyzer": "rules",
+          "analyzer_metadata": {},
+          "anchor_date": "2026-12-10",
+          "topic_query": null,
+          "topic_source_message_id": null
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "outside_supported_scope",
+          "calibrated_probability": false,
+          "threshold_selected": false
+        },
+        "decision": {
+          "action": "OUT_OF_SCOPE",
+          "reason": "outside_supported_scope",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "OUT_OF_SCOPE"
+        },
+        "diagnostics": {
+          "pipeline": "feedback-router-m51-v1",
+          "analyzer_http_calls": 0,
+          "executions": [],
+          "timings": {},
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "router": {
+            "route": "OUT_OF_SCOPE",
+            "classifier_http_calls": 0
+          }
+        },
+        "feedback": {
+          "status": "bypassed",
+          "categories": [],
+          "route": "OUT_OF_SCOPE",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 27
+        }
+      }
+    }
+  ]
+}

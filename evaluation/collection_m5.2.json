@@ -1,0 +1,735 @@
+{
+  "stage": "M5.2",
+  "synthetic": true,
+  "split_unit": "conversation",
+  "conversations": [
+    {
+      "id": "waiting_time-dev",
+      "group_id": "waiting_time-dev",
+      "split": "development",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Hôm qua tại Trung Tâm tôi đã đặt lịch trước và chờ 90 phút",
+          "provided_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "staff_attitude-dev",
+      "group_id": "staff_attitude-dev",
+      "split": "development",
+      "categories": [
+        "staff_attitude"
+      ],
+      "turns": [
+        {
+          "query": "Hôm nay tại Ven Sông, nhân viên quát tôi ở quầy",
+          "provided_slots": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "pricing_issue-dev",
+      "group_id": "pricing_issue-dev",
+      "split": "development",
+      "categories": [
+        "pricing_issue"
+      ],
+      "turns": [
+        {
+          "query": "Tôi dùng dịch vụ khám tổng quát, được báo 180.000 đồng nhưng bị thu cao hơn",
+          "provided_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "service_quality-dev",
+      "group_id": "service_quality-dev",
+      "split": "development",
+      "categories": [
+        "service_quality"
+      ],
+      "turns": [
+        {
+          "query": "Hôm qua dịch vụ tư vấn dinh dưỡng phục vụ sơ sài",
+          "provided_slots": [
+            "service",
+            "incident_time",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "booking_issue-dev",
+      "group_id": "booking_issue-dev",
+      "split": "development",
+      "categories": [
+        "booking_issue"
+      ],
+      "turns": [
+        {
+          "query": "Tại Trung Tâm tôi đặt lịch cho 2026-12-09 lúc 14h nhưng lịch bị hủy",
+          "provided_slots": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "refund_issue-dev",
+      "group_id": "refund_issue-dev",
+      "split": "development",
+      "categories": [
+        "refund_issue"
+      ],
+      "turns": [
+        {
+          "query": "Dịch vụ tư vấn dinh dưỡng: tôi yêu cầu hoàn khoản thu nhưng chưa nhận được tiền hoàn",
+          "provided_slots": [
+            "service",
+            "refund_request",
+            "refund_status"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "website_issue-dev",
+      "group_id": "website_issue-dev",
+      "split": "development",
+      "categories": [
+        "website_issue"
+      ],
+      "turns": [
+        {
+          "query": "Hôm nay chức năng gửi biểu mẫu trên website báo lỗi khi bấm gửi",
+          "provided_slots": [
+            "function",
+            "incident_time",
+            "error_description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "suggestion-dev",
+      "group_id": "suggestion-dev",
+      "split": "development",
+      "categories": [
+        "suggestion"
+      ],
+      "turns": [
+        {
+          "query": "Tôi đề xuất thêm biển hướng dẫn đến quầy tiếp nhận",
+          "provided_slots": [
+            "description",
+            "desired_change"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "positive_feedback-dev",
+      "group_id": "positive_feedback-dev",
+      "split": "development",
+      "categories": [
+        "positive_feedback"
+      ],
+      "turns": [
+        {
+          "query": "Nhân viên hướng dẫn rất tận tình, tôi rất hài lòng",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "other-dev",
+      "group_id": "other-dev",
+      "split": "development",
+      "categories": [
+        "other"
+      ],
+      "turns": [
+        {
+          "query": "Điều hòa ở phòng chờ quá nóng",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "waiting_time-test",
+      "group_id": "waiting_time-test",
+      "split": "test",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Sáng nay ở Ven Sông tôi đến trực tiếp, đã chờ khoảng 45 phút",
+          "provided_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "staff_attitude-test",
+      "group_id": "staff_attitude-test",
+      "split": "test",
+      "categories": [
+        "staff_attitude"
+      ],
+      "turns": [
+        {
+          "query": "Hôm qua ở Bắc An, nhân viên tiếp nhận nói chuyện thô lỗ với tôi",
+          "provided_slots": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "pricing_issue-test",
+      "group_id": "pricing_issue-test",
+      "split": "test",
+      "categories": [
+        "pricing_issue"
+      ],
+      "turns": [
+        {
+          "query": "Tư vấn dinh dưỡng báo giá 200 nghìn đồng nhưng quầy tính phí khác",
+          "provided_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "service_quality-test",
+      "group_id": "service_quality-test",
+      "split": "test",
+      "categories": [
+        "service_quality"
+      ],
+      "turns": [
+        {
+          "query": "Hôm nay dịch vụ khám tổng quát thực hiện sơ sài",
+          "provided_slots": [
+            "service",
+            "incident_time",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "booking_issue-test",
+      "group_id": "booking_issue-test",
+      "split": "test",
+      "categories": [
+        "booking_issue"
+      ],
+      "turns": [
+        {
+          "query": "Ở Ven Sông, lịch tôi đặt cho 2026-12-10 lúc 09h không được xác nhận",
+          "provided_slots": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "refund_issue-test",
+      "group_id": "refund_issue-test",
+      "split": "test",
+      "categories": [
+        "refund_issue"
+      ],
+      "turns": [
+        {
+          "query": "Tôi đã yêu cầu hoàn tiền dịch vụ khám tổng quát, hiện vẫn đang chờ phản hồi",
+          "provided_slots": [
+            "service",
+            "refund_request",
+            "refund_status"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "website_issue-test",
+      "group_id": "website_issue-test",
+      "split": "test",
+      "categories": [
+        "website_issue"
+      ],
+      "turns": [
+        {
+          "query": "Sáng nay chức năng đăng nhập website bị treo, không mở được",
+          "provided_slots": [
+            "function",
+            "incident_time",
+            "error_description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "suggestion-test",
+      "group_id": "suggestion-test",
+      "split": "test",
+      "categories": [
+        "suggestion"
+      ],
+      "turns": [
+        {
+          "query": "Mong phòng khám bổ sung ghế ở khu vực tiếp nhận",
+          "provided_slots": [
+            "description",
+            "desired_change"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "positive_feedback-test",
+      "group_id": "positive_feedback-test",
+      "split": "test",
+      "categories": [
+        "positive_feedback"
+      ],
+      "turns": [
+        {
+          "query": "Tôi rất hài lòng vì nhân viên hướng dẫn chu đáo",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "other-test",
+      "group_id": "other-test",
+      "split": "test",
+      "categories": [
+        "other"
+      ],
+      "turns": [
+        {
+          "query": "Nhạc nền ở khu vực chờ quá ồn",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "followup-development",
+      "group_id": "followup-development",
+      "split": "development",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Hôm qua tôi đã đặt lịch trước và phải chờ 90 phút",
+          "provided_slots": [
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Trung Tâm",
+          "provided_slots": [
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "branch"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Không phải hôm qua, là sáng nay",
+          "provided_slots": [
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "branch"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "unknown-stop-development",
+      "group_id": "unknown-stop-development",
+      "split": "development",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Tôi phải chờ quá lâu",
+          "provided_slots": [],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi không nhớ",
+          "provided_slots": [],
+          "expected_pending": "incident_time",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi không muốn trả lời thêm",
+          "provided_slots": [],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": "STOP"
+        }
+      ]
+    },
+    {
+      "id": "pause-human-development",
+      "group_id": "pause-human-development",
+      "split": "development",
+      "categories": [
+        "staff_attitude"
+      ],
+      "turns": [
+        {
+          "query": "Nhân viên quát tôi",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Giá khám tổng quát bao nhiêu?",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "QA",
+          "stop": null
+        },
+        {
+          "query": "Tôi muốn gặp nhân viên ngay",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "HUMAN",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "limit-development",
+      "group_id": "limit-development",
+      "split": "development",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Tôi phải chờ quá lâu",
+          "provided_slots": [],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": "incident_time",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": "booking_type",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": "waiting_duration",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "followup-test",
+      "group_id": "followup-test",
+      "split": "test",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Hôm qua tôi đã đặt lịch trước và phải chờ 45 phút",
+          "provided_slots": [
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Ven Sông",
+          "provided_slots": [
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "branch"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Không phải hôm qua, là sáng nay",
+          "provided_slots": [
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "branch"
+          ],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "unknown-stop-test",
+      "group_id": "unknown-stop-test",
+      "split": "test",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Tôi phải chờ quá lâu",
+          "provided_slots": [],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi không nhớ",
+          "provided_slots": [],
+          "expected_pending": "incident_time",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi không muốn trả lời thêm",
+          "provided_slots": [],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": "STOP"
+        }
+      ]
+    },
+    {
+      "id": "pause-human-test",
+      "group_id": "pause-human-test",
+      "split": "test",
+      "categories": [
+        "staff_attitude"
+      ],
+      "turns": [
+        {
+          "query": "Nhân viên quát tôi",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Giá khám tổng quát bao nhiêu?",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "QA",
+          "stop": null
+        },
+        {
+          "query": "Tôi muốn gặp nhân viên ngay",
+          "provided_slots": [
+            "description"
+          ],
+          "expected_pending": null,
+          "route": "HUMAN",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "limit-test",
+      "group_id": "limit-test",
+      "split": "test",
+      "categories": [
+        "waiting_time"
+      ],
+      "turns": [
+        {
+          "query": "Tôi phải chờ quá lâu",
+          "provided_slots": [],
+          "expected_pending": "branch",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": "incident_time",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": "booking_type",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": "waiting_duration",
+          "route": "FEEDBACK",
+          "stop": null
+        },
+        {
+          "query": "Tôi vẫn chưa bổ sung thông tin",
+          "provided_slots": [],
+          "expected_pending": null,
+          "route": "FEEDBACK",
+          "stop": null
+        }
+      ]
+    }
+  ]
+}

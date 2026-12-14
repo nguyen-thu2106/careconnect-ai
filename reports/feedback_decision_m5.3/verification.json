@@ -1,0 +1,58 @@
+{
+  "stage": "M5.3",
+  "status": "passed",
+  "backend_tests": 496,
+  "controlled_cases": 40,
+  "http_completed": 10,
+  "http_provider_errors": 1,
+  "http_saved_cases": 4,
+  "browser_checks": 6,
+  "schema": "0004_m53",
+  "business_tables": 25,
+  "policy_sha256": "b44650184db3c89fc70eaa47551c6e65f1cb9b2b514cf967df73e699b9ebf081",
+  "core_m4_m51_m52_unchanged": true,
+  "prior_archives_verified": true,
+  "shared_files_changed": [
+    "backend/app/main.py",
+    "backend/app/db/models.py",
+    "backend/app/rag/chat.py",
+    "backend/app/scm/postgres_store.py",
+    "backend/app/understanding/history.py",
+    "backend/tests/test_corrective.py",
+    "backend/tests/test_corrective_engine.py",
+    "frontend/src/App.css",
+    "frontend/src/App.tsx",
+    "frontend/src/conversationApi.ts",
+    ".env.example",
+    "frontend/package.json",
+    "README.md",
+    "frontend/README.md"
+  ],
+  "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+  "corpus": {
+    "records": 100,
+    "documents": 337,
+    "chunks": 1114,
+    "dense": 1014,
+    "bm25": 1014
+  },
+  "live_summary": {
+    "stage": "M5.3",
+    "scope": "live_extractive_summary",
+    "cases": 3,
+    "passed": 3,
+    "status": "passed",
+    "source_unchanged": true,
+    "summary_http_calls": 3,
+    "fallbacks": 3,
+    "unavailable": 3,
+    "caveat": "Controlled fixtures and extractive clause coverage are not population accuracy or independent policy retrieval quality."
+  },
+  "release_source_sha256": "72e27c0641ad2e561d3eb48d705663d130bc3801e0df3ed88e6ff58e315ee0ac",
+  "limitations": [
+    "Controlled acceptance is not real-world accuracy.",
+    "Live Gemini summary had three 429s; successful fallback does not count as model success.",
+    "One live pure QA returned 503 gemini_quota; the failure is preserved. Policy guidance was not verified in the live website case.",
+    "ICS is not truth or factual confidence; no actual employee takeover or operational refund/booking execution in M5.3."
+  ]
+}

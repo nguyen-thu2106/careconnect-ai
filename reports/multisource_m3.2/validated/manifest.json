@@ -1,0 +1,48 @@
+{
+  "stage": "M3.2",
+  "created_at": "2026-12-08T20:24:13.326739+00:00",
+  "identity": {
+    "source_sha256": {
+      "backend\\app\\multisource\\__init__.py": "a7c1af0f4565e58a65b47c171de4f71c0e4bd188bca8260a26be408d1410efa4",
+      "backend\\app\\multisource\\bm25.py": "a50c9d59df3e55151f93d4ad2ed281bae67aa8b6ed3d4a2f689fe475845cd3fe",
+      "backend\\app\\multisource\\corpus.py": "93d39dfa3b2e676f89bdb80378f14ed04a3265f88bf348635e82c0ec868e716a",
+      "backend\\app\\multisource\\engine.py": "f4b25fa572422dd616568ce9e03af21b3fd3422d3f75a13ebbf8d9dc1eb37b3e",
+      "backend\\app\\multisource\\evidence.py": "c799e9fb78448a7261fcf323fbfbe33d07fc0bbbcf1d28e32ba8932cb91a1f52",
+      "backend\\app\\multisource\\fusion.py": "f36380251d4e0b55792d2870be04a5a6d27e157aadff9aa7e0d8e629a134bb28",
+      "backend\\app\\multisource\\planner.py": "2162df6ceeb9675776d1e6b3978f575e06d26a265bd0de3d12a6c81587ef1d8a",
+      "backend\\app\\multisource\\rerank.py": "d9ca0a980c3d76b61df29ff06345635462630177fbd30d4d975af098bd380b3e",
+      "backend\\app\\multisource\\retrieval.py": "7a5c905e42824870b8f7bc5f868b73105ebdefc71d6bb8b7df433852e18fcc74",
+      "backend\\app\\multisource\\sql.py": "f24ee597f2e4e75f105ad8424ea917bd2960a2a0edeea90ff69b3003a3c41760",
+      "backend\\app\\rag\\generation.py": "9a8df443b55674fb446abdd2d23912fd43c8880c77a35e6ee0f1558d47ebdff9",
+      "backend\\app\\understanding\\models.py": "358d4f7e17a8303e3378193ca228f19d6bb259ea05ed92506e186d6b6baeb53c",
+      "backend\\app\\understanding\\planner.py": "a442b3fc46576974c3735434ad1fee35d78ad217e171072be5d50894e0534acc",
+      "config\\embedding_model.json": "73d05d0a009370490ac39258cc5b2e4f3406a59cd075e3b1dc4dfc03c0133077",
+      "config\\reranker_model.json": "1991ebe97f8c083d9dad79b9bb48fcad3c4665fc969380c1f4b9ef2676df4733",
+      "datasets\\evaluation\\feedback_dataset.json": "f5ec8f03428848734ef98f259109bcedffe04a81ad77558ef62c595e96c03120",
+      "datasets\\evaluation\\qa_dataset.json": "630b5e0ac1aeff33a3fe81def434610a247e3e2522bcdba6332471a0360da649",
+      "datasets\\evaluation\\retrieval_dataset.json": "59631b720c621fd7c4c0a93736fe93c8617bafc121e06b844c67b976501b09eb",
+      "datasets\\source_manifest.json": "60a317e7268f451b9c05cd559d4c9cd92f0a6d1dae00e4cf243df1dd32e189b5",
+      "evaluation\\multisource_m3.2.json": "c3c768ff9dcf9745ec79aded4791965790321459cd71e71f93ba5d91223b81b1",
+      "scripts\\evaluate_multisource.py": "ed3a37e791e672c48661ee8ab956f8b707d26052c9d77a59e57073df38817002"
+    },
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "model": "gemini-flash-lite-latest",
+    "settings": {
+      "RERANK_ENABLED": "true",
+      "MULTISOURCE_TEXT_MODE": "hybrid",
+      "RAG_TOP_K": "5",
+      "RAG_MIN_SCORE": "0.25",
+      "RAG_CONTEXT_MAX_CHARS": "12000"
+    },
+    "measurement": "direct engine, sequential, warmed BKAI and pinned int8 cross-encoder; no app HTTP/persistence",
+    "limits": {
+      "dense": 10,
+      "bm25": 20,
+      "rrf_pool": 20,
+      "rrf_k": 60,
+      "rerank_pairs_per_turn": 8,
+      "rerank_deadline_seconds": 20
+    },
+    "test_policy": "Old M1.3 sets are regression, not unseen test. New M3.2 split labels frozen before first run."
+  }
+}

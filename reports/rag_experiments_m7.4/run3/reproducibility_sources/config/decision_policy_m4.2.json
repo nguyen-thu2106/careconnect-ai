@@ -1,0 +1,11 @@
+{
+  "version": "decision-engine-m42-v1",
+  "answer_threshold": 0.85,
+  "strategy_switch_threshold": 0.65,
+  "threshold_status": "provisional_not_validation_selected",
+  "max_retrieval_rounds": 2,
+  "retrieval_budget_seconds": 40,
+  "max_generation_calls": 1,
+  "max_grounding_calls": 1,
+  "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass."
+}

@@ -1,0 +1,178 @@
+{
+  "id": "AC076",
+  "split": "validation",
+  "variant": "strategy090",
+  "strategy_threshold": 0.9,
+  "query": "Quy định xử lý lịch hẹn khi khách đến trễ trên 15 phút là gì?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Quy định xử lý lịch hẹn khi khách đến trễ trên 15 phút là gì?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 16,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1301,
+              "bm25_ms": 1307,
+              "fusion_ms": 0,
+              "rerank_ms": 10270
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                2.112683057785034,
+                2.6420750617980957,
+                2.183743476867676,
+                -3.5091822147369385,
+                -2.0191309452056885,
+                -3.1096785068511963,
+                -1.700600504875183,
+                -5.840847969055176
+              ],
+              "inference_ms": 10259,
+              "rss_mib": 2505.7,
+              "worker_load_ms": 5707
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5020106434822083,
+            0.5679571628570557,
+            0.4816443622112274,
+            0.4765610992908478,
+            0.44224026799201965,
+            0.4391055107116699,
+            0.42079654335975647,
+            0.4058023691177368
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:01:56.451657+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1065.71,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 15969,
+      "cosine": 0.5679571628570557
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Quy định xử lý lịch hẹn khi khách đến trễ trên 15 phút là gì?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 16,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1791,
+              "bm25_ms": 1315,
+              "fusion_ms": 0,
+              "rerank_ms": 10640
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                2.112683057785034,
+                2.6420750617980957,
+                2.183743476867676,
+                -3.5091822147369385,
+                -2.0191309452056885,
+                -3.1096785068511963,
+                -1.700600504875183,
+                -5.840847969055176
+              ],
+              "inference_ms": 10628,
+              "rss_mib": 2505.4,
+              "worker_load_ms": 5707
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5020106434822083,
+            0.5679571628570557,
+            0.4816443622112274,
+            0.4765610992908478,
+            0.44224026799201965,
+            0.4391055107116699,
+            0.42079654335975647,
+            0.4058023691177368
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:02:12.795996+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 836.279,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 16128,
+      "cosine": 0.5679571628570557
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:02:13.654354+00:00"
+}

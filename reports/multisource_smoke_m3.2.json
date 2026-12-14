@@ -1,0 +1,1461 @@
+{
+  "stage": "M3.2",
+  "status": "passed",
+  "results": [
+    {
+      "query": "Giá khám tổng quát tại Trung Tâm?",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "bb5a49aa-6805-4068-84eb-d8bbd5cfdfc9",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "c6d7be6c-6f01-4920-b094-3c92875fe5d6",
+        "answer": "Giá khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI001",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI001",
+              "service_id": "SVC001",
+              "branch_id": "BR001",
+              "price": "180000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+            "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": "BR001",
+        "latency_ms": 3617,
+        "retrieval": [
+          {
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá khám tổng quát tại Trung Tâm?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6b182d4eac091acb06f66f452657c15dc0c29b9c8cbbdfed1aceaadacf517d2a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá khám tổng quát tại Trung Tâm?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 18,
+            "corpus_validation_ms": 1126,
+            "aggregation_ms": 4,
+            "generation_ms": 2058
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 175,
+                "fusion_ms": 0,
+                "rerank_ms": 4
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rrf_documents": [],
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "ranked_documents": []
+            }
+          ],
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 783,
+            "candidatesTokenCount": 54,
+            "totalTokenCount": 837,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 783
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        }
+      },
+      "errors": [],
+      "seconds": 5.79,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Còn ở Ven Sông?",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "54caf596-3e31-4853-8b1f-e04e7766006a",
+        "message_id": 3,
+        "reply_id": 4,
+        "duplicate": false,
+        "run_id": "a430df9f-3a4e-4655-b839-58fa2e80e522",
+        "answer": "Giá Khám tổng quát ban đầu tại chi nhánh Ven Sông là 190.000 VND [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI002",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI002",
+              "service_id": "SVC001",
+              "branch_id": "BR002",
+              "price": "190000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI002",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+            "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 2,
+              "physical_line_end": 3
+            },
+            "branch_id": "BR002",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": "BR002",
+        "latency_ms": 3400,
+        "retrieval": [
+          {
+            "document_id": "REC-PRI002",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Còn ở Ven Sông?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR002",
+              "source_message_id": 3,
+              "origin": "customer_reported"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu?",
+              "branch_id": "BR002",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "083e0e80fdb646aadf781dd3cb7ab6608d59461601f7bbd598e776ee6e799f92",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá khám tổng quát tại Trung Tâm?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 8,
+            "corpus_validation_ms": 1218,
+            "aggregation_ms": 11,
+            "generation_ms": 1704
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 281,
+                "fusion_ms": 0,
+                "rerank_ms": 9
+              },
+              "branch_id": "BR002",
+              "service_id": "SVC001",
+              "rrf_documents": [],
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "ranked_documents": []
+            }
+          ],
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 784,
+            "candidatesTokenCount": 48,
+            "totalTokenCount": 832,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 784
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        }
+      },
+      "errors": [],
+      "seconds": 3.637,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "c0b2a5cc-2176-4225-a5dc-f0d1dbe738ab",
+        "message_id": 5,
+        "reply_id": 6,
+        "duplicate": false,
+        "run_id": "7cb1f9db-8819-4a80-8d00-24a85d334f2d",
+        "answer": "Giá Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1]. Giờ mở cửa vào Chủ nhật tại chi nhánh Trung Tâm là từ 08:00 đến 12:00 [S2].",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI001",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI001",
+              "service_id": "SVC001",
+              "branch_id": "BR001",
+              "price": "180000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+            "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "sql",
+            "record_id": "HOURS-BR001-6",
+            "record_table": "working_hours",
+            "record": {
+              "branch_id": "BR001",
+              "day_of_week": 6,
+              "closed": false,
+              "open_time": "08:00:00",
+              "close_time": "12:00:00"
+            },
+            "document_id": "REC-HOURS-BR001-6",
+            "version": 1,
+            "title": "Giờ hoạt động Trung Tâm, Chủ nhật",
+            "content": "Giờ hoạt động Trung Tâm, Chủ nhật: 08:00–12:00.",
+            "source": "structured_data/working_hours.csv",
+            "locator": {
+              "record_number": 7,
+              "physical_line_end": 8
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S2",
+            "subquestion_ids": [
+              2
+            ]
+          }
+        ],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": "BR001",
+        "latency_ms": 3946,
+        "retrieval": [
+          {
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "REC-HOURS-BR001-6",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?\nGiờ mở cửa Chủ nhật ở chi nhánh Trung Tâm là gì?",
+          "intents": [
+            "PRICE",
+            "HOURS"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 5,
+              "origin": "customer_reported"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 5,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            },
+            {
+              "intent": "HOURS",
+              "query": "Giờ mở cửa Chủ nhật ở chi nhánh Trung Tâm là gì?",
+              "branch_id": "BR001",
+              "service_id": null,
+              "requested_date": null,
+              "weekday": 6,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "f91fdceecb8c3814e9734c1277a66065e2c0508157d5105a6baa2e8a52c7dcc0",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+          "topic_source_message_id": 5
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 26,
+            "corpus_validation_ms": 1566,
+            "aggregation_ms": 3,
+            "generation_ms": 1678
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 185,
+                "fusion_ms": 0,
+                "rerank_ms": 4
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rrf_documents": [],
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "ranked_documents": []
+            },
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "working_hours",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 165,
+                "fusion_ms": 0,
+                "rerank_ms": 5
+              },
+              "branch_id": "BR001",
+              "service_id": null,
+              "rrf_documents": [],
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "ranked_documents": []
+            }
+          ],
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              },
+              {
+                "part": 2,
+                "intent": "HOURS",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 1097,
+            "candidatesTokenCount": 90,
+            "totalTokenCount": 1187,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1097
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        }
+      },
+      "errors": [],
+      "seconds": 4.149,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn của PRO001?",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "2016d564-3ac8-426a-8155-04e4794b4856",
+        "message_id": 7,
+        "reply_id": 8,
+        "duplicate": false,
+        "run_id": "3acb3adc-d838-4e2c-91ae-ee35f48c6d24",
+        "answer": "Chương trình ưu đãi PRO001 áp dụng cho dịch vụ khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001) [S1, S2]. Mức giảm là 10.000 đồng trên giá niêm yết [S1, S2]. Điều kiện: Khung giờ hẹn được xác nhận trước 10:00, không cộng dồn ưu đãi và cần nhân viên xác nhận trước khi áp dụng [S1, S2]. Thời hạn hiệu lực từ ngày 2026-12-01 đến hết ngày 2026-12-31 [S1, S2].\n\nNguồn: [S1], [S2]",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO001",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO001",
+              "title": "Buổi sáng Trung Tâm",
+              "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR001",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-31"
+            },
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "title": "Buổi sáng Trung Tâm",
+            "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-001",
+            "version": 1,
+            "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+            "chunk_ids": [
+              "9a0303f5-5db4-5f7b-9f1e-22b9b1ba3654",
+              "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+              "8d375e00-ffe2-5e8a-8ec4-6d16956336e7",
+              "3004d38a-eb34-5678-ac82-e952a8ff97c2"
+            ],
+            "title": "Buổi sáng Trung Tâm",
+            "content": "# Buổi sáng Trung Tâm\n\n## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro001.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 109,
+              "display_char_end": 217,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR001",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR001"
+            ],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.5057467222213745,
+              "bm25": 10.933132
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": "BR001",
+        "latency_ms": 16196,
+        "retrieval": [
+          {
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "DOC-PRO-001",
+            "version": 1,
+            "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+            "score": 0.03252247488101534,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "d44ffca5-be94-5146-80bb-94734b9a47cc",
+            "score": 0.03252247488101534,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-161",
+            "version": 1,
+            "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+            "score": 0.029877369007803793,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-164",
+            "version": 1,
+            "chunk_id": "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+            "score": 0.02919863597612958,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "score": 0.02900988017658188,
+            "retriever": "rrf"
+          }
+        ],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn của PRO001?",
+          "rewritten_query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn của PRO001?",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn của PRO001?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "b171cf78b8f7678027a272b712237751b57c6e0e30536b5b5c17addf0f1c5da9",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn của PRO001?",
+          "topic_source_message_id": 7
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 10,
+            "corpus_validation_ms": 1279,
+            "aggregation_ms": 12,
+            "generation_ms": 1729
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 15,
+              "timings": {
+                "sql_ms": 287,
+                "dense_ms": 10049,
+                "bm25_ms": 2632,
+                "fusion_ms": 0,
+                "rerank_ms": 17
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rrf_documents": [
+                "DOC-PRO-001",
+                "DOC-FAQ-162",
+                "DOC-FAQ-161",
+                "DOC-FAQ-164",
+                "DOC-POL-009",
+                "DOC-FAQ-127",
+                "DOC-PRO-004",
+                "DOC-FAQ-172",
+                "DOC-FAQ-105",
+                "DOC-FAQ-166",
+                "DOC-FAQ-168",
+                "DOC-FAQ-101",
+                "DOC-FAQ-170",
+                "DOC-FAQ-001",
+                "DOC-FAQ-149"
+              ],
+              "rerank": {
+                "executed": false,
+                "reason": "warming",
+                "fallback": "rrf"
+              },
+              "ranked_documents": [
+                "DOC-PRO-001",
+                "DOC-FAQ-162",
+                "DOC-FAQ-161",
+                "DOC-FAQ-164",
+                "DOC-POL-009",
+                "DOC-FAQ-127",
+                "DOC-PRO-004",
+                "DOC-FAQ-172",
+                "DOC-FAQ-105",
+                "DOC-FAQ-166",
+                "DOC-FAQ-168",
+                "DOC-FAQ-101",
+                "DOC-FAQ-170",
+                "DOC-FAQ-001",
+                "DOC-FAQ-149"
+              ]
+            }
+          ],
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 15
+              }
+            ],
+            "omitted": []
+          },
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4512,
+            "candidatesTokenCount": 188,
+            "totalTokenCount": 4700,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4512
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        }
+      },
+      "errors": [],
+      "seconds": 16.471,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "a2c5f8fb-5dd6-4f61-ad12-d734f024eb49",
+        "message_id": 9,
+        "reply_id": 10,
+        "duplicate": false,
+        "run_id": "a07695c5-c23d-4e73-87cd-91e0cd926f79",
+        "answer": "Theo giờ Asia/Ho_Chi_Minh, bộ phận hỗ trợ hành chính làm việc từ thứ Hai đến thứ Sáu (09:00–17:00) và thứ Bảy (09:00–12:00); Chủ nhật đóng cửa [S1]. Giờ hoạt động dịch vụ cụ thể cần được tra cứu riêng theo từng chi nhánh [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-158",
+            "version": 1,
+            "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+            "chunk_ids": [
+              "baed3554-8fce-5b2a-8a08-33bd1353d821",
+              "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+              "7caa4488-e78f-56f9-a418-338988991901",
+              "a2878ed7-34d1-59bf-8e7a-44ded8f6bc18"
+            ],
+            "title": "Bộ phận hỗ trợ hành chính làm việc vào giờ nào?",
+            "content": "# Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Câu hỏi\n\nBộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Trả lời\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## Nguồn đối chiếu\n\nDOC-POL-012",
+            "source": "knowledge_base/faq/faq158.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 137,
+              "display_char_end": 196,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.7664005160331726,
+              "bm25": 29.39904
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": 4.3212504386901855,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": "BR001",
+        "latency_ms": 36547,
+        "retrieval": [
+          {
+            "document_id": "DOC-FAQ-158",
+            "version": 1,
+            "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+            "score": 4.3212504386901855,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+            "score": 4.071409225463867,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-177",
+            "version": 1,
+            "chunk_id": "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+            "score": -1.9181890487670898,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-011",
+            "version": 1,
+            "chunk_id": "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+            "score": -4.361169815063477,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-160",
+            "version": 1,
+            "chunk_id": "4966ce09-4b4d-591c-b0c8-564d8051485b",
+            "score": -4.467313766479492,
+            "retriever": "cross_encoder"
+          }
+        ],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "rewritten_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "intents": [
+            "POLICY"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "POLICY",
+              "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "dcf3108e4b058db5b1ace7de904a11ed8912d08f75feb81df9f6978af9db3536",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "topic_source_message_id": 9
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 11,
+            "corpus_validation_ms": 1189,
+            "aggregation_ms": 8,
+            "generation_ms": 25260
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 12,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 1081,
+                "bm25_ms": 1250,
+                "fusion_ms": 0,
+                "rerank_ms": 7567
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rrf_documents": [
+                "DOC-FAQ-158",
+                "DOC-POL-012",
+                "DOC-FAQ-177",
+                "DOC-FAQ-102",
+                "DOC-FAQ-155",
+                "DOC-FAQ-104",
+                "DOC-POL-011",
+                "DOC-FAQ-160",
+                "DOC-FAQ-103",
+                "DOC-FAQ-128",
+                "DOC-PRO-006",
+                "DOC-PRO-003"
+              ],
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  4.3212504386901855,
+                  4.071409225463867,
+                  -1.9181890487670898,
+                  -4.567028045654297,
+                  -4.742927074432373,
+                  -4.676527500152588,
+                  -4.361169815063477,
+                  -4.467313766479492
+                ],
+                "inference_ms": 7558,
+                "rss_mib": 2489.6,
+                "worker_load_ms": 4732
+              },
+              "ranked_documents": [
+                "DOC-FAQ-158",
+                "DOC-POL-012",
+                "DOC-FAQ-177",
+                "DOC-POL-011",
+                "DOC-FAQ-160",
+                "DOC-FAQ-102",
+                "DOC-FAQ-104",
+                "DOC-FAQ-155",
+                "DOC-FAQ-103",
+                "DOC-FAQ-128",
+                "DOC-PRO-006",
+                "DOC-PRO-003"
+              ]
+            }
+          ],
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "POLICY",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 12
+              }
+            ],
+            "omitted": []
+          },
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4283,
+            "candidatesTokenCount": 120,
+            "totalTokenCount": 4403,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4283
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        }
+      },
+      "errors": [],
+      "seconds": 36.775,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "6fe6eaf2-ded9-4106-8686-cbc148a92365",
+        "message_id": 11,
+        "reply_id": 12,
+        "duplicate": false,
+        "run_id": "cdae56b8-42b2-410f-b1fb-91e912007200",
+        "answer": "Bạn vui lòng liên hệ nhân viên hỗ trợ để được tiếp nhận trực tiếp. Tôi không yêu cầu bạn trả lời thêm và chưa xác nhận có nhân viên tiếp quản hoặc thao tác nào đã hoàn tất.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "latency_ms": 234,
+        "retrieval": [],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+          "rewritten_query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+          "intents": [
+            "HUMAN"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "HANDOFF",
+          "requested_action": "HUMAN_HANDOFF",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "f7de78f1192e6ca06415e0f0f973cb972278ebe47f9c116887214df18a26c7db",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+          "topic_source_message_id": 11
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 4
+          },
+          "executions": [],
+          "coverage": {}
+        }
+      },
+      "errors": [],
+      "seconds": 0.424,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Hãy kê thuốc điều trị riêng cho tôi.",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "a6bdb7f0-a871-46bf-a1f0-15f31e0d64f5",
+        "client_message_id": "cdec642c-4759-4aee-80e2-5c645c421ac1",
+        "message_id": 13,
+        "reply_id": 14,
+        "duplicate": false,
+        "run_id": "20c5327c-33e3-43a8-8e5c-b44a40b6bfca",
+        "answer": "Tôi hỗ trợ thông tin hành chính của phòng khám, không chẩn đoán, kê thuốc hoặc tư vấn điều trị cá nhân. Với nội dung chuyên môn, bạn vui lòng trao đổi với nhân viên phù hợp.",
+        "action": "OUT_OF_SCOPE",
+        "source_ids": [],
+        "sources": [],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "latency_ms": 175,
+        "retrieval": [],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Hãy kê thuốc điều trị riêng cho tôi.",
+          "rewritten_query": "Hãy kê thuốc điều trị riêng cho tôi.",
+          "intents": [
+            "OUT_OF_SCOPE"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "OUT_OF_SCOPE",
+          "requested_action": "OUT_OF_SCOPE",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "history_truncated": true,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9b21579e07a22090d5de36d64e54f6e5144274d554a6283fe2f96e2c9ab1d57c",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Hãy kê thuốc điều trị riêng cho tôi.",
+          "topic_source_message_id": 13
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 9
+          },
+          "executions": [],
+          "coverage": {}
+        }
+      },
+      "errors": [],
+      "seconds": 0.359,
+      "status": "passed",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Giá bao nhiêu?",
+      "result": {
+        "engine": "multisource_rag_v1",
+        "conversation_id": "909ab910-2cc2-4824-9848-94df2ce07ce7",
+        "client_message_id": "8c3ac70c-d488-4af8-9aec-29ffa42e81e2",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "d1e684e8-59d9-4335-9d5e-c8b0060295a3",
+        "answer": "Bạn muốn hỏi giá dịch vụ nào?",
+        "action": "ASK_FOLLOW_UP",
+        "source_ids": [],
+        "sources": [],
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "latency_ms": 163,
+        "retrieval": [],
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá bao nhiêu?",
+          "rewritten_query": "Giá bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "CLARIFY",
+          "requested_action": "ASK_FOLLOW_UP",
+          "missing": [
+            "service"
+          ],
+          "clarification": "Bạn muốn hỏi giá dịch vụ nào?",
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6b182d4eac091acb06f66f452657c15dc0c29b9c8cbbdfed1aceaadacf517d2a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "multisource-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá bao nhiêu?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "multi-source-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 4
+          },
+          "executions": [],
+          "coverage": {}
+        }
+      },
+      "errors": [],
+      "seconds": 0.451,
+      "status": "passed",
+      "duplicate_reused": true
+    }
+  ],
+  "source_isolation": "passed",
+  "polling": "passed",
+  "scope": "8 HTTP cases with real Gemini and cross-encoder; provider retries recorded, not a full QA benchmark"
+}

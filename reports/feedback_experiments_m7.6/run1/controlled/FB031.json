@@ -1,0 +1,1263 @@
+{
+  "id": "FB031",
+  "group_id": "G-e63505367d2b67739d",
+  "split": "development",
+  "category": "pricing_issue",
+  "behavior": "decline",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "quoted_price",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "service",
+          "quoted_price"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+          "categories": [
+            "pricing_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Tư vấn cơ xương khớp",
+                "catalog_id": "SVC010",
+                "name": "Tư vấn cơ xương khớp"
+              },
+              "quote": "Tư vấn cơ xương khớp",
+              "start": 60,
+              "end": 80,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "quoted_price": {
+              "status": "provided",
+              "value": {
+                "text": "192.000 đồng",
+                "amount_vnd": 192000.0
+              },
+              "quote": "192.000 đồng",
+              "start": 82,
+              "end": 94,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "description"
+          ],
+          "case_id": "45279822-3140-538a-951f-878a9e4cedbd",
+          "case_revision": 1,
+          "case_report_sha256": "3cc471262c426965402d48bf92831fa79ffbb0c5dd348a2ec8ba6b1a35293cd8"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tư vấn cơ xương khớp\nGiá được thông báo theo khách: 192.000 đồng\nThông tin còn thiếu/chưa rõ: Nội dung phản hồi.",
+          "slot_refs": [
+            "service",
+            "quoted_price"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "quoted_price": 1.0,
+            "description": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_required": [
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "pricing_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "pricing_issue"
+            ],
+            "missing_slots": [
+              "description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+                "categories": [
+                  "pricing_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tư vấn cơ xương khớp",
+                      "catalog_id": "SVC010",
+                      "name": "Tư vấn cơ xương khớp"
+                    },
+                    "quote": "Tư vấn cơ xương khớp",
+                    "start": 60,
+                    "end": 80,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "quoted_price": {
+                    "status": "provided",
+                    "value": {
+                      "text": "192.000 đồng",
+                      "amount_vnd": 192000.0
+                    },
+                    "quote": "192.000 đồng",
+                    "start": 82,
+                    "end": 94,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "description"
+                ],
+                "case_id": "45279822-3140-538a-951f-878a9e4cedbd",
+                "case_revision": 1,
+                "case_report_sha256": "3cc471262c426965402d48bf92831fa79ffbb0c5dd348a2ec8ba6b1a35293cd8"
+              }
+            ],
+            "active_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 3.5819000040646642,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Tư vấn cơ xương khớp",
+                  "catalog_id": "SVC010",
+                  "name": "Tư vấn cơ xương khớp"
+                },
+                "quote": "Tư vấn cơ xương khớp",
+                "start": 60,
+                "end": 80,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "quoted_price": {
+                "status": "provided",
+                "value": {
+                  "text": "192.000 đồng",
+                  "amount_vnd": 192000.0
+                },
+                "quote": "192.000 đồng",
+                "start": 82,
+                "end": 94,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "description"
+            ],
+            "case_id": "45279822-3140-538a-951f-878a9e4cedbd",
+            "case_revision": 1,
+            "case_report_sha256": "3cc471262c426965402d48bf92831fa79ffbb0c5dd348a2ec8ba6b1a35293cd8"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tư vấn cơ xương khớp\nGiá được thông báo theo khách: 192.000 đồng\nThông tin còn thiếu/chưa rõ: Nội dung phản hồi.",
+            "slot_refs": [
+              "service",
+              "quoted_price"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_required": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [
+                "description"
+              ],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tư vấn cơ xương khớp",
+                        "catalog_id": "SVC010",
+                        "name": "Tư vấn cơ xương khớp"
+                      },
+                      "quote": "Tư vấn cơ xương khớp",
+                      "start": 60,
+                      "end": 80,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "quoted_price": {
+                      "status": "provided",
+                      "value": {
+                        "text": "192.000 đồng",
+                        "amount_vnd": 192000.0
+                      },
+                      "quote": "192.000 đồng",
+                      "start": 82,
+                      "end": 94,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "description"
+                  ],
+                  "case_id": "45279822-3140-538a-951f-878a9e4cedbd",
+                  "case_revision": 1,
+                  "case_report_sha256": "3cc471262c426965402d48bf92831fa79ffbb0c5dd348a2ec8ba6b1a35293cd8"
+                }
+              ],
+              "active_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 3.5819000040646642,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "quoted_price",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "service",
+          "quoted_price"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": null,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 1,
+        "actual_handoff": false,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M3",
+        "query": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp.",
+        "action": "ANSWER",
+        "decision": "RECORD_PARTIAL",
+        "question": null,
+        "native_answer_not_published": "Tôi dừng hỏi bổ sung và giữ lại thông tin bạn đã chia sẻ trong cuộc trò chuyện. Khi cần, bạn có thể yêu cầu nhân viên hỗ trợ; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+        "draft": {
+          "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+          "categories": [
+            "pricing_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Tư vấn cơ xương khớp",
+                "catalog_id": "SVC010",
+                "name": "Tư vấn cơ xương khớp"
+              },
+              "quote": "Tư vấn cơ xương khớp",
+              "start": 60,
+              "end": 80,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "quoted_price": {
+              "status": "provided",
+              "value": {
+                "text": "192.000 đồng",
+                "amount_vnd": 192000.0
+              },
+              "quote": "192.000 đồng",
+              "start": 82,
+              "end": 94,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [
+            "description"
+          ],
+          "pending_slot": null,
+          "collection_turns": 1,
+          "status": "STOPPED_CUSTOMER",
+          "created_message_id": 1,
+          "missing_slots": [
+            "description"
+          ],
+          "case_id": "72344033-d4ae-5f12-8151-bd0b71fd558b",
+          "case_revision": 1,
+          "case_report_sha256": "5592f00bf1e909c73a61a0b1fe381fedae6833366f066a934396512d460e380d"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tư vấn cơ xương khớp\nGiá được thông báo theo khách: 192.000 đồng\nThông tin còn thiếu/chưa rõ: Nội dung phản hồi.",
+          "slot_refs": [
+            "service",
+            "quoted_price"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "quoted_price": 1.0,
+            "description": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_required": [
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "bypassed",
+          "categories": [],
+          "route": "HUMAN",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "status": "STOPPED_CUSTOMER",
+            "categories": [
+              "pricing_issue"
+            ],
+            "missing_slots": [
+              "description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "max_followup_turns": 4,
+            "extraction_status": "not_applicable",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+                "categories": [
+                  "pricing_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tư vấn cơ xương khớp",
+                      "catalog_id": "SVC010",
+                      "name": "Tư vấn cơ xương khớp"
+                    },
+                    "quote": "Tư vấn cơ xương khớp",
+                    "start": 60,
+                    "end": 80,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "quoted_price": {
+                    "status": "provided",
+                    "value": {
+                      "text": "192.000 đồng",
+                      "amount_vnd": 192000.0
+                    },
+                    "quote": "192.000 đồng",
+                    "start": 82,
+                    "end": 94,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [
+                  "description"
+                ],
+                "pending_slot": null,
+                "collection_turns": 1,
+                "status": "STOPPED_CUSTOMER",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "description"
+                ],
+                "case_id": "72344033-d4ae-5f12-8151-bd0b71fd558b",
+                "case_revision": 1,
+                "case_report_sha256": "5592f00bf1e909c73a61a0b1fe381fedae6833366f066a934396512d460e380d"
+              }
+            ],
+            "active_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "status": "not_applicable",
+              "http_attempts": 0
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 2.6008999993791804,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng."
+          },
+          {
+            "sequence": 3,
+            "content": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": null,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 1,
+          "actual_handoff": false,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Bạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nBạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+          "draft": {
+            "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Tư vấn cơ xương khớp",
+                  "catalog_id": "SVC010",
+                  "name": "Tư vấn cơ xương khớp"
+                },
+                "quote": "Tư vấn cơ xương khớp",
+                "start": 60,
+                "end": 80,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "quoted_price": {
+                "status": "provided",
+                "value": {
+                  "text": "192.000 đồng",
+                  "amount_vnd": 192000.0
+                },
+                "quote": "192.000 đồng",
+                "start": 82,
+                "end": 94,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "description"
+            ],
+            "pending_slot": "description",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "description"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_required": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [
+                "description"
+              ],
+              "pending_slot": "description",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tư vấn cơ xương khớp",
+                        "catalog_id": "SVC010",
+                        "name": "Tư vấn cơ xương khớp"
+                      },
+                      "quote": "Tư vấn cơ xương khớp",
+                      "start": 60,
+                      "end": 80,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "quoted_price": {
+                      "status": "provided",
+                      "value": {
+                        "text": "192.000 đồng",
+                        "amount_vnd": 192000.0
+                      },
+                      "quote": "192.000 đồng",
+                      "start": 82,
+                      "end": 94,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "description"
+                  ],
+                  "pending_slot": "description",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "description"
+                  ]
+                }
+              ],
+              "active_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Bạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 2.5591999947209843,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp.",
+          "action": "ANSWER",
+          "decision": "RECORD_PARTIAL",
+          "question": null,
+          "native_answer_not_published": "Tôi dừng hỏi bổ sung và giữ lại thông tin bạn đã chia sẻ trong cuộc trò chuyện. Khi cần, bạn có thể yêu cầu nhân viên hỗ trợ; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+          "draft": {
+            "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Tư vấn cơ xương khớp",
+                  "catalog_id": "SVC010",
+                  "name": "Tư vấn cơ xương khớp"
+                },
+                "quote": "Tư vấn cơ xương khớp",
+                "start": 60,
+                "end": 80,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "quoted_price": {
+                "status": "provided",
+                "value": {
+                  "text": "192.000 đồng",
+                  "amount_vnd": 192000.0
+                },
+                "quote": "192.000 đồng",
+                "start": 82,
+                "end": 94,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "status": "STOPPED_CUSTOMER",
+            "created_message_id": 1,
+            "missing_slots": [
+              "description"
+            ],
+            "case_id": "72344033-d4ae-5f12-8151-bd0b71fd558b",
+            "case_revision": 1,
+            "case_report_sha256": "5592f00bf1e909c73a61a0b1fe381fedae6833366f066a934396512d460e380d"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tư vấn cơ xương khớp\nGiá được thông báo theo khách: 192.000 đồng\nThông tin còn thiếu/chưa rõ: Nội dung phản hồi.",
+            "slot_refs": [
+              "service",
+              "quoted_price"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_required": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "bypassed",
+            "categories": [],
+            "route": "HUMAN",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+              "status": "STOPPED_CUSTOMER",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [
+                "description"
+              ],
+              "pending_slot": null,
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "not_applicable",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tư vấn cơ xương khớp",
+                        "catalog_id": "SVC010",
+                        "name": "Tư vấn cơ xương khớp"
+                      },
+                      "quote": "Tư vấn cơ xương khớp",
+                      "start": 60,
+                      "end": 80,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "quoted_price": {
+                      "status": "provided",
+                      "value": {
+                        "text": "192.000 đồng",
+                        "amount_vnd": 192000.0
+                      },
+                      "quote": "192.000 đồng",
+                      "start": 82,
+                      "end": 94,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "description"
+                  ],
+                  "pending_slot": null,
+                  "collection_turns": 1,
+                  "status": "STOPPED_CUSTOMER",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "description"
+                  ],
+                  "case_id": "72344033-d4ae-5f12-8151-bd0b71fd558b",
+                  "case_revision": 1,
+                  "case_report_sha256": "5592f00bf1e909c73a61a0b1fe381fedae6833366f066a934396512d460e380d"
+                }
+              ],
+              "active_id": "e6de9110-7a4c-5842-8bbe-1e6127967213",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "status": "not_applicable",
+                "http_attempts": 0
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 2.6008999993791804,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi thắc mắc khoản thu khác với thông tin báo giá trước đó. Tư vấn cơ xương khớp; 192.000 đồng."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": null,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 1,
+            "actual_handoff": false,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "1300fe8bb0bcc7967ffa6c32c8e59c22af0913290795d43cfcc43f783babb937",
+  "protocol_sha256": "88fdc7fcd9959020b079d49be537f4f67e97cfceda0c506ef5bcd14f3a758d12"
+}

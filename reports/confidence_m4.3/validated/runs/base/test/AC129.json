@@ -1,0 +1,1867 @@
+{
+  "id": "AC129",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "gemini_unavailable",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 5,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 14,
+            "timings": {
+              "sql_ms": 320,
+              "dense_ms": 2579,
+              "bm25_ms": 4521,
+              "fusion_ms": 0,
+              "rerank_ms": 15260
+            },
+            "branch_id": "BR003",
+            "service_id": "SVC024",
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -4.482821941375732,
+                -0.37573516368865967,
+                0.36041969060897827,
+                2.0949947834014893,
+                -1.6615009307861328,
+                -5.633675575256348,
+                -9.6852388381958,
+                -8.482806205749512
+              ],
+              "inference_ms": 15246,
+              "rss_mib": 2479.9,
+              "worker_load_ms": 6694
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.399615079164505,
+            0.39149269461631775,
+            0.4009942412376404,
+            0.37281498312950134,
+            0.4363604784011841
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO005",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO005",
+              "title": "Gói nâng cao Bắc An",
+              "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR003",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-25"
+            },
+            "document_id": "REC-PRO005",
+            "version": 1,
+            "title": "Gói nâng cao Bắc An",
+            "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 5,
+              "physical_line_end": 6
+            },
+            "branch_id": "BR003",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-005",
+            "version": 1,
+            "chunk_id": "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+            "chunk_ids": [
+              "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+              "49e93a83-663d-5dec-9c50-641553f406b7",
+              "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+              "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+            ],
+            "title": "Gói nâng cao Bắc An",
+            "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro005.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 225,
+              "display_char_end": 328,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR003",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.37281498312950134,
+              "bm25": 16.312778
+            },
+            "rrf_score": 0.03125763125763126,
+            "rerank_score": 2.0949947834014893,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-170",
+            "version": 1,
+            "chunk_id": "d5649217-2408-5198-b645-313285c78072",
+            "chunk_ids": [
+              "c1ea182f-d002-5ba0-bf20-af3e5a85459c",
+              "d5649217-2408-5198-b645-313285c78072",
+              "9fbd55af-c3ff-5329-b747-b27a43b40f05",
+              "adaeef25-9366-5579-ba00-67f915e41d9d"
+            ],
+            "title": "Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 70.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+            "source": "knowledge_base/faq/faq170.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.4009942412376404,
+              "bm25": 14.817061
+            },
+            "rrf_score": 0.031754032258064516,
+            "rerank_score": 0.36041969060897827,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-003",
+            "version": 1,
+            "chunk_id": "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+            "chunk_ids": [
+              "a110f744-9706-5b48-8e53-b9b87598f513",
+              "cf377235-0f28-542f-b561-d4bc7d438290",
+              "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+              "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+            ],
+            "title": "Tư vấn nội tại Bắc An",
+            "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro003.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 216,
+              "display_char_end": 319,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR003",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.39149269461631775,
+              "bm25": 16.539827
+            },
+            "rrf_score": 0.031754032258064516,
+            "rerank_score": -0.37573516368865967,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "chunk_ids": [
+              "a1cd8a14-c7e3-54f5-baff-43cbf9dbde31",
+              "80612573-eb2f-561c-9c78-0d23f1136334",
+              "f5dbda3f-64ba-5a66-919a-9b5cf4284ad6",
+              "fbd66616-7279-5858-8c57-2359c92d261b",
+              "a77c55d9-ff05-51cf-945c-971471c3e2e4",
+              "25798121-5104-587f-905d-40e0817871e1"
+            ],
+            "title": "Áp dụng ưu đãi",
+            "content": "# Áp dụng ưu đãi\n\n## Phạm vi\n\nĐiều kiện giảm giá trong bảng promotions có cấu trúc. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## stacking — Có thể cộng dồn hai chương trình giảm giá không?\n\nKhông cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.\n\n## expired — Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol009.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 104,
+              "display_char_end": 238,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 10
+            },
+            "channel_scores": {
+              "dense": 0.4363604784011841,
+              "bm25": 11.601584
+            },
+            "rrf_score": 0.030679156908665108,
+            "rerank_score": -1.6615009307861328,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+            "chunk_ids": [
+              "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+              "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+              "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+              "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+              "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+              "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+            ],
+            "title": "Đặt lịch",
+            "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol001.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 98,
+              "display_char_end": 244,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.399615079164505,
+              "bm25": 17.825697
+            },
+            "rrf_score": 0.032266458495966696,
+            "rerank_score": -4.482821941375732,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3964,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:12:25.280267+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1658.435,
+          "kind": "generation"
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:12:27.939974+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 8917.82,
+          "kind": "generation"
+        }
+      ],
+      "total_ms": 39299,
+      "cosine": 0.4363604784011841
+    },
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "source_ids": [],
+        "action": "HUMAN_HANDOFF",
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "REC-PRO005",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "DOC-PRO-005",
+            "version": 1,
+            "chunk_id": "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+            "score": 2.0949947834014893,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-170",
+            "version": 1,
+            "chunk_id": "d5649217-2408-5198-b645-313285c78072",
+            "score": 0.36041969060897827,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-PRO-003",
+            "version": 1,
+            "chunk_id": "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+            "score": -0.37573516368865967,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "score": -1.6615009307861328,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+            "score": -4.482821941375732,
+            "retriever": "cross_encoder"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR003",
+        "as_of": "2026-12-09",
+        "latency_ms": 34871,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026.",
+          "rewritten_query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "date": {
+              "value": "2026-12-09",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR003",
+              "source_message_id": 1,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC024",
+              "source_message_id": 1,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+              "branch_id": "BR003",
+              "service_id": "SVC024",
+              "requested_date": "2026-12-09",
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": true,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 0,
+            "corrective_ms": 24155,
+            "generation_ms": 3942,
+            "confidence_ms": 1954
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "f2f16cd992472ff4750a1761ee61dfbc37534221bb9cd5f57b0d422a70af815c",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRO005",
+                    "version": 1,
+                    "record_id": "PRO005",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-005",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-170",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-003",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-POL-009",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S6",
+                    "kind": "document",
+                    "document_id": "DOC-POL-001",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 5,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 14,
+                    "timings": {
+                      "sql_ms": 203,
+                      "dense_ms": 1388,
+                      "bm25_ms": 1461,
+                      "fusion_ms": 0,
+                      "rerank_ms": 19492
+                    },
+                    "branch_id": "BR003",
+                    "service_id": "SVC024",
+                    "rerank": {
+                      "executed": true,
+                      "model": "BAAI/bge-reranker-v2-m3",
+                      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                      "candidates": 8,
+                      "max_length": 256,
+                      "quantization": "dynamic_int8_linear",
+                      "scores": [
+                        -4.482821941375732,
+                        -0.37573516368865967,
+                        0.36041969060897827,
+                        2.0949947834014893,
+                        -1.6615009307861328,
+                        -5.633675575256348,
+                        -9.6852388381958,
+                        -8.482806205749512
+                      ],
+                      "inference_ms": 19479,
+                      "rss_mib": 2491.5,
+                      "worker_load_ms": 6694
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 15.849,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 24155,
+            "remaining_rerank_pairs": 0,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 14
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 5,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 14,
+              "timings": {
+                "sql_ms": 203,
+                "dense_ms": 1388,
+                "bm25_ms": 1461,
+                "fusion_ms": 0,
+                "rerank_ms": 19492
+              },
+              "branch_id": "BR003",
+              "service_id": "SVC024",
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  -4.482821941375732,
+                  -0.37573516368865967,
+                  0.36041969060897827,
+                  2.0949947834014893,
+                  -1.6615009307861328,
+                  -5.633675575256348,
+                  -9.6852388381958,
+                  -8.482806205749512
+                ],
+                "inference_ms": 19479,
+                "rss_mib": 2491.5,
+                "worker_load_ms": 6694
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 5321,
+            "candidatesTokenCount": 213,
+            "totalTokenCount": 5534,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 5321
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "reason": "grounding_provider_error",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "confidence_unknown",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "unavailable_reason": "grounding_provider_error",
+          "claims": [
+            {
+              "id": "C1",
+              "text": "Chương trình ưu đãi PRO005 vào ngày 09/12/2026 có thông tin chi tiết như sau: Chi nhánh áp dụng là chi nhánh Bắc An (BR003), dịch vụ áp dụng là gói kiểm tra tổng quát nâng cao SVC024 [S1, S2]",
+              "start": 0,
+              "end": 191,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C2",
+              "text": "Mức giảm: 70.000 đồng trên giá niêm yết [S1, S2]",
+              "start": 193,
+              "end": 241,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C3",
+              "text": "Thời hạn hiệu lực: Từ ngày 2026-12-01 đến hết ngày 2026-12-25 [S1, S2]",
+              "start": 243,
+              "end": 313,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C4",
+              "text": "Điều kiện: Chỉ áp dụng gói SVC024 tại Bắc An, không cộng dồn ưu đãi và cần có nhân viên xác nhận trước khi áp dụng [S1, S2]",
+              "start": 315,
+              "end": 438,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C5",
+              "text": "Điều kiện PRO005: Dịch vụ SVC024",
+              "start": 459,
+              "end": 491,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C6",
+              "text": "giảm 70.000 đồng trên giá niêm yết",
+              "start": 493,
+              "end": 527,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C7",
+              "text": "Chỉ áp dụng gói SVC024 tại Bắc An",
+              "start": 529,
+              "end": 562,
+              "category": "administrative",
+              "critical": false,
+              "weight": 1
+            },
+            {
+              "id": "C8",
+              "text": "Không cộng dồn",
+              "start": 564,
+              "end": 578,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C9",
+              "text": "nhân viên xác nhận trước khi áp dụng",
+              "start": 580,
+              "end": 616,
+              "category": "operation",
+              "critical": true,
+              "weight": 2
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "promotion_scope",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "discount",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "validity_period",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "eligibility_conditions",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "non_stacking",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "staff_confirmation",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "REC-PRO005",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "db259d175fff0f74873334caa441c6d7662da4b021490234d1e4b958d484b781"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-PRO-005",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "ac17086e36b16a4d8feed8edee8a9817f28cb56d3dbdefd4953a20497296f8f6"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-FAQ-170",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "4f8558d614fde8d73c9b2cdd4ce3503ca23cc0d2a040641b40f59883ebed713b"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-PRO-003",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "56b88b3ec084cbdf2aac21e145b1d0f02d814156a64174cddc286edf8446a379"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-POL-009",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "c05194098f39d224a286e36103b78e8881f6d5d792f38dbefb930783704602f5"
+              },
+              {
+                "id": "S6",
+                "document_id": "DOC-POL-001",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "d4120030a9188bc09f008b26caf7cb17dd8ba8219493039934333e0f82a14056"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "Chương trình ưu đãi PRO005 vào ngày 09/12/2026 có thông tin chi tiết như sau: Chi nhánh áp dụng là chi nhánh Bắc An (BR003), dịch vụ áp dụng là gói kiểm tra tổng quát nâng cao SVC024 [S1, S2]. Mức giảm: 70.000 đồng trên giá niêm yết [S1, S2]. Thời hạn hiệu lực: Từ ngày 2026-12-01 đến hết ngày 2026-12-25 [S1, S2]. Điều kiện: Chỉ áp dụng gói SVC024 tại Bắc An, không cộng dồn ưu đãi và cần có nhân viên xác nhận trước khi áp dụng [S1, S2].\n\nNguồn: [S1], [S2]\nĐiều kiện PRO005: Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+          "draft_sha256": "9639feac1addd2e07a068b6510b6f86f501efad8390b17c54d53ba9fee1879ff",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": 503,
+            "availability": "unknown",
+            "error_code": "grounding_provider_error"
+          },
+          "latency_ms": 1954,
+          "publication": "blocked_by_decision",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 15.849,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "confidence_unknown",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "grounding_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "confidence_unknown",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "grounding_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 5,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 14,
+            "timings": {
+              "sql_ms": 203,
+              "dense_ms": 1388,
+              "bm25_ms": 1461,
+              "fusion_ms": 0,
+              "rerank_ms": 19492
+            },
+            "branch_id": "BR003",
+            "service_id": "SVC024",
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -4.482821941375732,
+                -0.37573516368865967,
+                0.36041969060897827,
+                2.0949947834014893,
+                -1.6615009307861328,
+                -5.633675575256348,
+                -9.6852388381958,
+                -8.482806205749512
+              ],
+              "inference_ms": 19479,
+              "rss_mib": 2491.5,
+              "worker_load_ms": 6694
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.399615079164505,
+            0.39149269461631775,
+            0.4009942412376404,
+            0.37281498312950134,
+            0.4363604784011841
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO005",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO005",
+              "title": "Gói nâng cao Bắc An",
+              "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR003",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-25"
+            },
+            "document_id": "REC-PRO005",
+            "version": 1,
+            "title": "Gói nâng cao Bắc An",
+            "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 5,
+              "physical_line_end": 6
+            },
+            "branch_id": "BR003",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-005",
+            "version": 1,
+            "chunk_id": "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+            "chunk_ids": [
+              "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+              "49e93a83-663d-5dec-9c50-641553f406b7",
+              "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+              "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+            ],
+            "title": "Gói nâng cao Bắc An",
+            "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro005.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 225,
+              "display_char_end": 328,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR003",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.37281498312950134,
+              "bm25": 16.312778
+            },
+            "rrf_score": 0.03125763125763126,
+            "rerank_score": 2.0949947834014893,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-170",
+            "version": 1,
+            "chunk_id": "d5649217-2408-5198-b645-313285c78072",
+            "chunk_ids": [
+              "c1ea182f-d002-5ba0-bf20-af3e5a85459c",
+              "d5649217-2408-5198-b645-313285c78072",
+              "9fbd55af-c3ff-5329-b747-b27a43b40f05",
+              "adaeef25-9366-5579-ba00-67f915e41d9d"
+            ],
+            "title": "Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 70.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+            "source": "knowledge_base/faq/faq170.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.4009942412376404,
+              "bm25": 14.817061
+            },
+            "rrf_score": 0.031754032258064516,
+            "rerank_score": 0.36041969060897827,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-003",
+            "version": 1,
+            "chunk_id": "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+            "chunk_ids": [
+              "a110f744-9706-5b48-8e53-b9b87598f513",
+              "cf377235-0f28-542f-b561-d4bc7d438290",
+              "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+              "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+            ],
+            "title": "Tư vấn nội tại Bắc An",
+            "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro003.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 216,
+              "display_char_end": 319,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR003",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.39149269461631775,
+              "bm25": 16.539827
+            },
+            "rrf_score": 0.031754032258064516,
+            "rerank_score": -0.37573516368865967,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "chunk_ids": [
+              "a1cd8a14-c7e3-54f5-baff-43cbf9dbde31",
+              "80612573-eb2f-561c-9c78-0d23f1136334",
+              "f5dbda3f-64ba-5a66-919a-9b5cf4284ad6",
+              "fbd66616-7279-5858-8c57-2359c92d261b",
+              "a77c55d9-ff05-51cf-945c-971471c3e2e4",
+              "25798121-5104-587f-905d-40e0817871e1"
+            ],
+            "title": "Áp dụng ưu đãi",
+            "content": "# Áp dụng ưu đãi\n\n## Phạm vi\n\nĐiều kiện giảm giá trong bảng promotions có cấu trúc. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## stacking — Có thể cộng dồn hai chương trình giảm giá không?\n\nKhông cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.\n\n## expired — Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol009.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 104,
+              "display_char_end": 238,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 10
+            },
+            "channel_scores": {
+              "dense": 0.4363604784011841,
+              "bm25": 11.601584
+            },
+            "rrf_score": 0.030679156908665108,
+            "rerank_score": -1.6615009307861328,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+            "chunk_ids": [
+              "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+              "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+              "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+              "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+              "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+              "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+            ],
+            "title": "Đặt lịch",
+            "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol001.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 98,
+              "display_char_end": 244,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.399615079164505,
+              "bm25": 17.825697
+            },
+            "rrf_score": 0.032266458495966696,
+            "rerank_score": -4.482821941375732,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3964,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "Chương trình ưu đãi PRO005 vào ngày 09/12/2026 có thông tin chi tiết như sau: Chi nhánh áp dụng là chi nhánh Bắc An (BR003), dịch vụ áp dụng là gói kiểm tra tổng quát nâng cao SVC024 [S1, S2]. Mức giảm: 70.000 đồng trên giá niêm yết [S1, S2]. Thời hạn hiệu lực: Từ ngày 2026-12-01 đến hết ngày 2026-12-25 [S1, S2]. Điều kiện: Chỉ áp dụng gói SVC024 tại Bắc An, không cộng dồn ưu đãi và cần có nhân viên xác nhận trước khi áp dụng [S1, S2].\n\nNguồn: [S1], [S2]\nĐiều kiện PRO005: Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO005",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO005",
+              "title": "Gói nâng cao Bắc An",
+              "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR003",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-25"
+            },
+            "document_id": "REC-PRO005",
+            "version": 1,
+            "title": "Gói nâng cao Bắc An",
+            "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 5,
+              "physical_line_end": 6
+            },
+            "branch_id": "BR003",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-005",
+            "version": 1,
+            "chunk_id": "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+            "chunk_ids": [
+              "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+              "49e93a83-663d-5dec-9c50-641553f406b7",
+              "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+              "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+            ],
+            "title": "Gói nâng cao Bắc An",
+            "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro005.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 225,
+              "display_char_end": 328,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR003",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.37281498312950134,
+              "bm25": 16.312778
+            },
+            "rrf_score": 0.03125763125763126,
+            "rerank_score": 2.0949947834014893,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-170",
+            "version": 1,
+            "chunk_id": "d5649217-2408-5198-b645-313285c78072",
+            "chunk_ids": [
+              "c1ea182f-d002-5ba0-bf20-af3e5a85459c",
+              "d5649217-2408-5198-b645-313285c78072",
+              "9fbd55af-c3ff-5329-b747-b27a43b40f05",
+              "adaeef25-9366-5579-ba00-67f915e41d9d"
+            ],
+            "title": "Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 70.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+            "source": "knowledge_base/faq/faq170.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.4009942412376404,
+              "bm25": 14.817061
+            },
+            "rrf_score": 0.031754032258064516,
+            "rerank_score": 0.36041969060897827,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-003",
+            "version": 1,
+            "chunk_id": "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+            "chunk_ids": [
+              "a110f744-9706-5b48-8e53-b9b87598f513",
+              "cf377235-0f28-542f-b561-d4bc7d438290",
+              "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+              "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+            ],
+            "title": "Tư vấn nội tại Bắc An",
+            "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro003.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 216,
+              "display_char_end": 319,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR003",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.39149269461631775,
+              "bm25": 16.539827
+            },
+            "rrf_score": 0.031754032258064516,
+            "rerank_score": -0.37573516368865967,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "chunk_ids": [
+              "a1cd8a14-c7e3-54f5-baff-43cbf9dbde31",
+              "80612573-eb2f-561c-9c78-0d23f1136334",
+              "f5dbda3f-64ba-5a66-919a-9b5cf4284ad6",
+              "fbd66616-7279-5858-8c57-2359c92d261b",
+              "a77c55d9-ff05-51cf-945c-971471c3e2e4",
+              "25798121-5104-587f-905d-40e0817871e1"
+            ],
+            "title": "Áp dụng ưu đãi",
+            "content": "# Áp dụng ưu đãi\n\n## Phạm vi\n\nĐiều kiện giảm giá trong bảng promotions có cấu trúc. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## stacking — Có thể cộng dồn hai chương trình giảm giá không?\n\nKhông cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.\n\n## expired — Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol009.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 104,
+              "display_char_end": 238,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 10
+            },
+            "channel_scores": {
+              "dense": 0.4363604784011841,
+              "bm25": 11.601584
+            },
+            "rrf_score": 0.030679156908665108,
+            "rerank_score": -1.6615009307861328,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+            "chunk_ids": [
+              "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+              "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+              "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+              "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+              "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+              "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+            ],
+            "title": "Đặt lịch",
+            "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol001.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 98,
+              "display_char_end": 244,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR003",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.399615079164505,
+              "bm25": 17.825697
+            },
+            "rrf_score": 0.032266458495966696,
+            "rerank_score": -4.482821941375732,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3964,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:13:03.931766+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 902.483,
+          "kind": "generation"
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:13:05.835292+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 2030.752,
+          "usage": {
+            "promptTokenCount": 5321,
+            "candidatesTokenCount": 213,
+            "totalTokenCount": 5534
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 3,
+          "started_at": "2026-12-09T15:13:07.918543+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1913.285,
+          "kind": "grounding"
+        }
+      ],
+      "total_ms": 34871,
+      "cosine": 0.4363604784011841
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:13:11.771929+00:00"
+}

@@ -1,0 +1,338 @@
+{
+  "id": "QA009",
+  "variant": "V3",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-484265dfb38d15cf86",
+  "identity": "8808adcbc909ec73a23a14d01e427abd3188db1083a1b80ad64620c35b62e71a",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Ngày 08/12/2026 tại chi nhánh Ven Sông, dịch vụ Tư vấn sức khỏe người cao tuổi có mức giá niêm yết là 270.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price": "270000",
+          "currency": "VND",
+          "price_id": "PRI011",
+          "branch_id": "BR002",
+          "service_id": "SVC006",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI011",
+        "version": 1,
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR002",
+    "latency_ms": 1150,
+    "retrieval": [
+      {
+        "document_id": "REC-PRI011",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe người cao tuổi tại Ven Sông thì mức niêm yết nào được dùng?",
+      "rewritten_query": "Giá Tư vấn sức khỏe người cao tuổi ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC006",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR002",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "date": {
+          "value": "2026-12-08",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Tư vấn sức khỏe người cao tuổi ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+          "branch_id": "BR002",
+          "service_id": "SVC006",
+          "requested_date": "2026-12-08",
+          "weekday": null,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe người cao tuổi tại Ven Sông thì mức niêm yết nào được dùng?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 11,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 2,
+        "generation_ms": 650
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 162,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR002",
+          "service_id": "SVC006",
+          "rrf_documents": [],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": []
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 845,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 929,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 845
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 1150.329,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 845,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 929,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 845
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 648.641
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "service_prices",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 162,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR002",
+      "service_id": "SVC006"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe người cao tuổi tại Ven Sông thì mức niêm yết nào được dùng?\", \"interpreted_questions\": [{\"intent\": \"PRICE\", \"query\": \"Giá Tư vấn sức khỏe người cao tuổi ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-08.\", \"branch_id\": \"BR002\", \"service_id\": \"SVC006\", \"requested_date\": \"2026-12-08\", \"weekday\": null, \"strategy\": \"SQL\"}]}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price": "270000",
+          "currency": "VND",
+          "price_id": "PRI011",
+          "branch_id": "BR002",
+          "service_id": "SVC006",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI011",
+        "version": 1,
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Ngày 08/12/2026 tại chi nhánh Ven Sông, dịch vụ Tư vấn sức khỏe người cao tuổi có mức giá niêm yết là 270.000 VND [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 845,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 929,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 845
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI011",
+      "record_table": "service_prices",
+      "record": {
+        "price": "270000",
+        "currency": "VND",
+        "price_id": "PRI011",
+        "branch_id": "BR002",
+        "service_id": "SVC006",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI011",
+      "version": 1,
+      "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+      "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 11,
+        "physical_line_end": 12
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-08",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRI011"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

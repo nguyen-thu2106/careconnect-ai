@@ -1,0 +1,37 @@
+{
+  "identity": "9b1e0b01dc16bc2d43104cfeead7bae47ff04a6a6aa5a4024703c106b477b4b5",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"parts\": [\n    {\n      \"part\": 1,\n      \"relevance\": \"relevant\",\n      \"requirements\": [\n        {\n          \"id\": \"answer_to_question\",\n          \"status\": \"conflict\",\n          \"source_ids\": [\n            \"S1\",\n            \"S2\"\n          ],\n          \"reason\": \"Hai thông báo thử nghiệm S1 và S2 cùng phạm vi (development-4) đưa ra hai mốc thời hạn khác nhau (2 ngày làm việc và 5 ngày làm việc) cho cùng một yêu cầu nhận bản sao hướng dẫn, dẫn đến mâu thuẫn trực tiếp.\"\n        }\n      ]\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3vQCAYZN7xf6kfr9ZljeV0i8m9NTBHq8vu2QR1ylYdsyRvDLls9B2jUz9UOAsGsJhvyYaEzGgcOQ24JoNwmijETt7yFyeGZLtPWXz95ExsH78Hucu6xFJaa5uFx0LVePpyx6wJKJN8GbxzK8d8xjB0O4i1bzklqYGcWpwf+cr+Jurlsv9OK2J/PneOlUouZwxEkfKj+HP1mtMPCYdQ="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3213,
+      "candidatesTokenCount": 158,
+      "totalTokenCount": 3371,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3213
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "DNIea_XXJeWz694PsK5k"
+  },
+  "network_seconds": 1.052887500001816,
+  "ledger_request_id": 181,
+  "envelope_sha256": "b504eeb93f8f0266b55e235e4d618bb7a7a29bcff31f4333e53cae275acef2f6"
+}

@@ -1,0 +1,1005 @@
+{
+  "id": "QA026",
+  "split": "test",
+  "query": "Một buổi Tư vấn sức khỏe người cao tuổi trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "group": "regression",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:17:20.477344+00:00",
+  "result": {
+    "answer": "Buổi Tư vấn sức khỏe người cao tuổi có thời lượng dự kiến là 35 phút và thông tin được trao đổi trong buổi hẹn [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-SVC006",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-FAQ-024",
+        "version": 1,
+        "chunk_id": "e300f813-90ad-524b-a332-5eee4bc99345",
+        "score": 6.901689052581787,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "score": 6.172694683074951,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-SVC006",
+        "version": 1,
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "score": 6.010317802429199,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-SVC005",
+        "version": 1,
+        "chunk_id": "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+        "score": 1.1564689874649048,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "1bc3f21a-e484-5898-907f-8bc942225b98",
+        "score": 0.9278360605239868,
+        "retriever": "cross_encoder"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-08",
+    "latency_ms": 20025,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Một buổi Tư vấn sức khỏe người cao tuổi trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "rewritten_query": "Thời lượng dự kiến của Tư vấn sức khỏe người cao tuổi là bao nhiêu phút?",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC006",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "SERVICE",
+          "query": "Thời lượng dự kiến của Tư vấn sức khỏe người cao tuổi là bao nhiêu phút?",
+          "branch_id": null,
+          "service_id": "SVC006",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1",
+        "administrative_disambiguation": true
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Một buổi Tư vấn sức khỏe người cao tuổi trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 10,
+        "corrective_ms": 16597,
+        "generation_ms": 1482
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "73be0a60b61d4eb4de243390e13a4c790fd40d3ec8a802825c58eb484c2091bc",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "estimated_duration",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2",
+                        "S3",
+                        "S4"
+                      ],
+                      "reason": "Nguồn S1, S2, S3 và S4 đều nêu rõ thời lượng dự kiến của Tư vấn sức khỏe người cao tuổi (SVC006) là 35 phút."
+                    },
+                    {
+                      "id": "information_timing",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2",
+                        "S3",
+                        "S4"
+                      ],
+                      "reason": "Nguồn S1, S2, S3 và S4 đều nêu rõ thông tin được trao đổi trong buổi hẹn và thời gian chỉ là dự kiến."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-flash-lite-latest",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4421,
+                  "candidatesTokenCount": 222,
+                  "totalTokenCount": 4643,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4421
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1336
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-SVC006",
+                "version": 1,
+                "record_id": "SVC006",
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-FAQ-024",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-021",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-SVC006",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-SVC005",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S6",
+                "kind": "document",
+                "document_id": "DOC-FAQ-017",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "SQL",
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "services",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 13,
+                "timings": {
+                  "sql_ms": 370,
+                  "dense_ms": 2060,
+                  "bm25_ms": 1479,
+                  "fusion_ms": 0,
+                  "rerank_ms": 9772
+                },
+                "branch_id": null,
+                "service_id": "SVC006",
+                "rerank": {
+                  "executed": true,
+                  "model": "BAAI/bge-reranker-v2-m3",
+                  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                  "candidates": 8,
+                  "max_length": 256,
+                  "quantization": "dynamic_int8_linear",
+                  "scores": [
+                    6.010317802429199,
+                    6.172694683074951,
+                    0.9278360605239868,
+                    1.1564689874649048,
+                    -3.3636858463287354,
+                    -3.3319308757781982,
+                    -0.3835948705673218,
+                    6.901689052581787
+                  ],
+                  "inference_ms": 9759,
+                  "rss_mib": 2530.2,
+                  "worker_load_ms": 4765
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 16597,
+        "remaining_rerank_pairs": 0,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "SERVICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 13
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "services",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 13,
+          "timings": {
+            "sql_ms": 370,
+            "dense_ms": 2060,
+            "bm25_ms": 1479,
+            "fusion_ms": 0,
+            "rerank_ms": 9772
+          },
+          "branch_id": null,
+          "service_id": "SVC006",
+          "rerank": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 8,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              6.010317802429199,
+              6.172694683074951,
+              0.9278360605239868,
+              1.1564689874649048,
+              -3.3636858463287354,
+              -3.3319308757781982,
+              -0.3835948705673218,
+              6.901689052581787
+            ],
+            "inference_ms": 9759,
+            "rss_mib": 2530.2,
+            "worker_load_ms": 4765
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4672,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 4733,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4672
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-024",
+        "version": 1,
+        "chunk_id": "e300f813-90ad-524b-a332-5eee4bc99345",
+        "chunk_ids": [
+          "58f1523b-235e-50ae-af62-c93438490c39",
+          "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+          "e300f813-90ad-524b-a332-5eee4bc99345",
+          "eeb1e04a-ec09-5262-8734-046704dfa289"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, DOC-POL-010",
+        "source": "knowledge_base/faq/faq024.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 441,
+          "source_line_start": 23,
+          "display_char_start": 274,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 20.151262
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": 6.901689052581787,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "chunk_ids": [
+          "e4db15eb-ea54-5146-9f7f-37d5485ac946",
+          "8f9f2222-1140-5030-a716-e17e25a493de",
+          "2488a090-eda8-5aff-be21-f1f8578ac206",
+          "6ccff6f7-0e64-59f3-9bbc-2c6df9d5eac4"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, SVC006",
+        "source": "knowledge_base/faq/faq021.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 240,
+          "display_char_end": 373,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.698641836643219,
+          "bm25": 22.484133
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 6.172694683074951,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC006",
+        "version": 1,
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "chunk_ids": [
+          "0c4065ff-04e5-5eb9-afa2-d86617457167",
+          "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+          "376bbb24-aef2-5877-a6e3-8b3b16f2d0d0",
+          "7d0b3465-2175-5969-816d-c7e652e56904",
+          "01a3aa4d-6b79-51dc-8be5-58b40c64aa3d"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "content": "# Tư vấn sức khỏe người cao tuổi\n\n## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI011 | Ven Sông | 270.000 đồng |\n| PRI012 | Bắc An | 280.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc006.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 120,
+          "display_char_end": 253,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 42,
+          "source_line_end": 65
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7098793983459473,
+          "bm25": 24.350548
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 6.010317802429199,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC005",
+        "version": 1,
+        "chunk_id": "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+        "chunk_ids": [
+          "ac71fa35-3ce8-5223-a7b4-497a630bc959",
+          "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+          "bb197421-a5b1-5bc4-9fcf-6096a66c78fa",
+          "da032e61-0e0c-574e-9c64-6d6f55239cc8",
+          "bdb10b4b-beaf-51a2-bc4f-807f3c4edf66"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em",
+        "content": "# Tư vấn sức khỏe trẻ em\n\n## Dịch vụ\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI009 | Trung Tâm | 230.000 đồng |\n| PRI010 | Bắc An | 250.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc005.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 112,
+          "display_char_end": 305,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 42,
+          "source_line_end": 65
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.4964706301689148,
+          "bm25": 15.418646
+        },
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": 1.1564689874649048,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "1bc3f21a-e484-5898-907f-8bc942225b98",
+        "chunk_ids": [
+          "85993cac-8117-50f0-8e07-d9a352a360a4",
+          "a5eee8e7-f78e-59b1-8036-3880916b310a",
+          "1bc3f21a-e484-5898-907f-8bc942225b98",
+          "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+        "source": "knowledge_base/faq/faq017.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 224,
+          "display_char_end": 417,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.5257574915885925,
+          "bm25": 14.215947
+        },
+        "rrf_score": 0.030798389007344232,
+        "rerank_score": 0.9278360605239868,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 2939,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "review": {
+    "status": "sufficient",
+    "parts": [
+      {
+        "part": 1,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "estimated_duration",
+            "status": "supported",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "reason": "Nguồn S1, S2, S3 và S4 đều nêu rõ thời lượng dự kiến của Tư vấn sức khỏe người cao tuổi (SVC006) là 35 phút."
+          },
+          {
+            "id": "information_timing",
+            "status": "supported",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "reason": "Nguồn S1, S2, S3 và S4 đều nêu rõ thông tin được trao đổi trong buổi hẹn và thời gian chỉ là dự kiến."
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "conflicts": [],
+    "irrelevant_parts": [],
+    "rejected_sources": [],
+    "context_budget_ok": true,
+    "semantic": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4421,
+        "candidatesTokenCount": 222,
+        "totalTokenCount": 4643,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4421
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "http_attempts": 1,
+      "latency_ms": 1336
+    }
+  },
+  "trace": {
+    "policy": "corrective-loop-v1",
+    "max_rounds": 2,
+    "rounds": [
+      {
+        "round": 1,
+        "target_parts": [
+          1
+        ],
+        "fingerprint": "73be0a60b61d4eb4de243390e13a4c790fd40d3ec8a802825c58eb484c2091bc",
+        "review": {
+          "status": "sufficient",
+          "parts": [
+            {
+              "part": 1,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "estimated_duration",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S2",
+                    "S3",
+                    "S4"
+                  ],
+                  "reason": "Nguồn S1, S2, S3 và S4 đều nêu rõ thời lượng dự kiến của Tư vấn sức khỏe người cao tuổi (SVC006) là 35 phút."
+                },
+                {
+                  "id": "information_timing",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S2",
+                    "S3",
+                    "S4"
+                  ],
+                  "reason": "Nguồn S1, S2, S3 và S4 đều nêu rõ thông tin được trao đổi trong buổi hẹn và thời gian chỉ là dự kiến."
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "conflicts": [],
+          "irrelevant_parts": [],
+          "rejected_sources": [],
+          "context_budget_ok": true,
+          "semantic": {
+            "model": "gemini-flash-lite-latest",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 4421,
+              "candidatesTokenCount": 222,
+              "totalTokenCount": 4643,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 4421
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "http_attempts": 1,
+            "latency_ms": 1336
+          }
+        },
+        "evidence": [
+          {
+            "id": "S1",
+            "kind": "sql",
+            "document_id": "REC-SVC006",
+            "version": 1,
+            "record_id": "SVC006",
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S2",
+            "kind": "document",
+            "document_id": "DOC-FAQ-024",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S3",
+            "kind": "document",
+            "document_id": "DOC-FAQ-021",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S4",
+            "kind": "document",
+            "document_id": "DOC-SVC006",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S5",
+            "kind": "document",
+            "document_id": "DOC-SVC005",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S6",
+            "kind": "document",
+            "document_id": "DOC-FAQ-017",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "executions": [
+          {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "services",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 13,
+            "timings": {
+              "sql_ms": 370,
+              "dense_ms": 2060,
+              "bm25_ms": 1479,
+              "fusion_ms": 0,
+              "rerank_ms": 9772
+            },
+            "branch_id": null,
+            "service_id": "SVC006",
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                6.010317802429199,
+                6.172694683074951,
+                0.9278360605239868,
+                1.1564689874649048,
+                -3.3636858463287354,
+                -3.3319308757781982,
+                -0.3835948705673218,
+                6.901689052581787
+              ],
+              "inference_ms": 9759,
+              "rss_mib": 2530.2,
+              "worker_load_ms": 4765
+            },
+            "round": 1,
+            "part": 1
+          }
+        ]
+      }
+    ],
+    "stop_reason": "sufficient",
+    "retrieval_budget_seconds": 40,
+    "elapsed_ms": 16597,
+    "remaining_rerank_pairs": 0,
+    "semantic_http_calls": 1,
+    "technical_degradation": false,
+    "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T02:17:35.910453+00:00",
+      "http_status": 200,
+      "kind": "evaluation",
+      "latency_ms": 1335.209,
+      "usage": {
+        "promptTokenCount": 4421,
+        "candidatesTokenCount": 222,
+        "totalTokenCount": 4643
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-09T02:17:39.010819+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 1478.699,
+      "usage": {
+        "promptTokenCount": 4672,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 4733
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 20048,
+  "finished_at": "2026-12-09T02:17:40.525626+00:00"
+}

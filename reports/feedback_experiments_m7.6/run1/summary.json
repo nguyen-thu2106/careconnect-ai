@@ -1,0 +1,1923 @@
+{
+  "status": "incomplete_live_benchmark",
+  "planned_pairs": 120,
+  "modes": {
+    "controlled": {
+      "pairs_attempted": 120,
+      "arms": {
+        "baseline": {
+          "scheduled_arms": 120,
+          "terminal_scored": 120,
+          "statuses": {
+            "terminal": 120
+          },
+          "technically_degraded": 2,
+          "operational_payload": {
+            "cases": 120,
+            "slot_completion_rate_micro": 0.6242603550295858,
+            "slot_denominator": 338,
+            "slot_completion_rate_macro": 0.5508333333333333,
+            "summary_faithfulness_clause_support": 0.7275862068965517,
+            "summary_clause_denominator": 290,
+            "summary_zero_clause_cases": 6,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": 1.0583333333333333,
+            "customer_information_gap_proxy_mean": 0.4666666666666667,
+            "average_collection_turns_observed": 0,
+            "handoff_information_completeness": 0.5450980392156862,
+            "handoff_denominator": 120
+          },
+          "conditional_without_technical_degradation": {
+            "cases": 118,
+            "slot_completion_rate_micro": 0.6317365269461078,
+            "slot_denominator": 334,
+            "slot_completion_rate_macro": 0.5601694915254237,
+            "summary_faithfulness_clause_support": 0.7275862068965517,
+            "summary_clause_denominator": 290,
+            "summary_zero_clause_cases": 4,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": 1.0423728813559323,
+            "customer_information_gap_proxy_mean": 0.4576271186440678,
+            "average_collection_turns_observed": 0,
+            "handoff_information_completeness": 0.5543369890329013,
+            "handoff_denominator": 118
+          },
+          "censored_without_terminal": 0
+        },
+        "proposed": {
+          "scheduled_arms": 120,
+          "terminal_scored": 118,
+          "statuses": {
+            "terminal": 118,
+            "script_exhausted_without_terminal": 2
+          },
+          "technically_degraded": 0,
+          "operational_payload": {
+            "cases": 118,
+            "slot_completion_rate_micro": 0.6467065868263473,
+            "slot_denominator": 334,
+            "slot_completion_rate_macro": 0.5728813559322034,
+            "summary_faithfulness_clause_support": 0.7152317880794702,
+            "summary_clause_denominator": 302,
+            "summary_zero_clause_cases": 4,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": 1,
+            "customer_information_gap_proxy_mean": 0.3559322033898305,
+            "average_collection_turns_observed": 0.3728813559322034,
+            "handoff_information_completeness": 0.6963585434173669,
+            "handoff_denominator": 70
+          },
+          "conditional_without_technical_degradation": {
+            "cases": 118,
+            "slot_completion_rate_micro": 0.6467065868263473,
+            "slot_denominator": 334,
+            "slot_completion_rate_macro": 0.5728813559322034,
+            "summary_faithfulness_clause_support": 0.7152317880794702,
+            "summary_clause_denominator": 302,
+            "summary_zero_clause_cases": 4,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": 1,
+            "customer_information_gap_proxy_mean": 0.3559322033898305,
+            "average_collection_turns_observed": 0.3728813559322034,
+            "handoff_information_completeness": 0.6963585434173669,
+            "handoff_denominator": 70
+          },
+          "censored_without_terminal": 2
+        }
+      },
+      "by_split": {
+        "development": {
+          "baseline": {
+            "scheduled_arms": 60,
+            "terminal_scored": 60,
+            "statuses": {
+              "terminal": 60
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 60,
+              "slot_completion_rate_micro": 0.625,
+              "slot_denominator": 168,
+              "slot_completion_rate_macro": 0.5383333333333333,
+              "summary_faithfulness_clause_support": 0.7291666666666666,
+              "summary_clause_denominator": 144,
+              "summary_zero_clause_cases": 4,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.05,
+              "customer_information_gap_proxy_mean": 0.5,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5355555555555556,
+              "handoff_denominator": 60
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 60,
+              "slot_completion_rate_micro": 0.625,
+              "slot_denominator": 168,
+              "slot_completion_rate_macro": 0.5383333333333333,
+              "summary_faithfulness_clause_support": 0.7291666666666666,
+              "summary_clause_denominator": 144,
+              "summary_zero_clause_cases": 4,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.05,
+              "customer_information_gap_proxy_mean": 0.5,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5355555555555556,
+              "handoff_denominator": 60
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 60,
+            "terminal_scored": 60,
+            "statuses": {
+              "terminal": 60
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 60,
+              "slot_completion_rate_micro": 0.6428571428571429,
+              "slot_denominator": 168,
+              "slot_completion_rate_macro": 0.5522222222222222,
+              "summary_faithfulness_clause_support": 0.7105263157894737,
+              "summary_clause_denominator": 152,
+              "summary_zero_clause_cases": 4,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1,
+              "customer_information_gap_proxy_mean": 0.36666666666666664,
+              "average_collection_turns_observed": 0.4,
+              "handoff_information_completeness": 0.6745614035087719,
+              "handoff_denominator": 38
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 60,
+              "slot_completion_rate_micro": 0.6428571428571429,
+              "slot_denominator": 168,
+              "slot_completion_rate_macro": 0.5522222222222222,
+              "summary_faithfulness_clause_support": 0.7105263157894737,
+              "summary_clause_denominator": 152,
+              "summary_zero_clause_cases": 4,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1,
+              "customer_information_gap_proxy_mean": 0.36666666666666664,
+              "average_collection_turns_observed": 0.4,
+              "handoff_information_completeness": 0.6745614035087719,
+              "handoff_denominator": 38
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "validation": {
+          "baseline": {
+            "scheduled_arms": 30,
+            "terminal_scored": 30,
+            "statuses": {
+              "terminal": 30
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 30,
+              "slot_completion_rate_micro": 0.6777777777777778,
+              "slot_denominator": 90,
+              "slot_completion_rate_macro": 0.6044444444444445,
+              "summary_faithfulness_clause_support": 0.7439024390243902,
+              "summary_clause_denominator": 82,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.9666666666666667,
+              "customer_information_gap_proxy_mean": 0.3333333333333333,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5926143790849673,
+              "handoff_denominator": 30
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 30,
+              "slot_completion_rate_micro": 0.6777777777777778,
+              "slot_denominator": 90,
+              "slot_completion_rate_macro": 0.6044444444444445,
+              "summary_faithfulness_clause_support": 0.7439024390243902,
+              "summary_clause_denominator": 82,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.9666666666666667,
+              "customer_information_gap_proxy_mean": 0.3333333333333333,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5926143790849673,
+              "handoff_denominator": 30
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 30,
+            "terminal_scored": 30,
+            "statuses": {
+              "terminal": 30
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 30,
+              "slot_completion_rate_micro": 0.6888888888888889,
+              "slot_denominator": 90,
+              "slot_completion_rate_macro": 0.6155555555555555,
+              "summary_faithfulness_clause_support": 0.7380952380952381,
+              "summary_clause_denominator": 84,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.9333333333333333,
+              "customer_information_gap_proxy_mean": 0.26666666666666666,
+              "average_collection_turns_observed": 0.26666666666666666,
+              "handoff_information_completeness": 0.7376906318082789,
+              "handoff_denominator": 18
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 30,
+              "slot_completion_rate_micro": 0.6888888888888889,
+              "slot_denominator": 90,
+              "slot_completion_rate_macro": 0.6155555555555555,
+              "summary_faithfulness_clause_support": 0.7380952380952381,
+              "summary_clause_denominator": 84,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.9333333333333333,
+              "customer_information_gap_proxy_mean": 0.26666666666666666,
+              "average_collection_turns_observed": 0.26666666666666666,
+              "handoff_information_completeness": 0.7376906318082789,
+              "handoff_denominator": 18
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "test": {
+          "baseline": {
+            "scheduled_arms": 30,
+            "terminal_scored": 30,
+            "statuses": {
+              "terminal": 30
+            },
+            "technically_degraded": 2,
+            "operational_payload": {
+              "cases": 30,
+              "slot_completion_rate_micro": 0.5625,
+              "slot_denominator": 80,
+              "slot_completion_rate_macro": 0.5222222222222223,
+              "summary_faithfulness_clause_support": 0.703125,
+              "summary_clause_denominator": 64,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.1666666666666667,
+              "customer_information_gap_proxy_mean": 0.5333333333333333,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5166666666666666,
+              "handoff_denominator": 30
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 28,
+              "slot_completion_rate_micro": 0.5921052631578947,
+              "slot_denominator": 76,
+              "slot_completion_rate_macro": 0.5595238095238095,
+              "summary_faithfulness_clause_support": 0.703125,
+              "summary_clause_denominator": 64,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.1071428571428572,
+              "customer_information_gap_proxy_mean": 0.5,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5535714285714286,
+              "handoff_denominator": 28
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 30,
+            "terminal_scored": 28,
+            "statuses": {
+              "terminal": 28,
+              "script_exhausted_without_terminal": 2
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 28,
+              "slot_completion_rate_micro": 0.6052631578947368,
+              "slot_denominator": 76,
+              "slot_completion_rate_macro": 0.5714285714285714,
+              "summary_faithfulness_clause_support": 0.696969696969697,
+              "summary_clause_denominator": 66,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.0714285714285714,
+              "customer_information_gap_proxy_mean": 0.42857142857142855,
+              "average_collection_turns_observed": 0.42857142857142855,
+              "handoff_information_completeness": 0.7023809523809523,
+              "handoff_denominator": 14
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 28,
+              "slot_completion_rate_micro": 0.6052631578947368,
+              "slot_denominator": 76,
+              "slot_completion_rate_macro": 0.5714285714285714,
+              "summary_faithfulness_clause_support": 0.696969696969697,
+              "summary_clause_denominator": 66,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.0714285714285714,
+              "customer_information_gap_proxy_mean": 0.42857142857142855,
+              "average_collection_turns_observed": 0.42857142857142855,
+              "handoff_information_completeness": 0.7023809523809523,
+              "handoff_denominator": 14
+            },
+            "censored_without_terminal": 2
+          }
+        }
+      },
+      "by_behavior": {
+        "complete": {
+          "baseline": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.6416666666666666,
+              "handoff_denominator": 20
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.6416666666666666,
+              "handoff_denominator": 20
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.738095238095238,
+              "handoff_denominator": 14
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.738095238095238,
+              "handoff_denominator": 14
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "correction": {
+          "baseline": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.6416666666666666,
+              "handoff_denominator": 20
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.6416666666666666,
+              "handoff_denominator": 20
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.738095238095238,
+              "handoff_denominator": 14
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.6923076923076923,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.6416666666666666,
+              "summary_faithfulness_clause_support": 0.6923076923076923,
+              "summary_clause_denominator": 52,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.738095238095238,
+              "handoff_denominator": 14
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "decline": {
+          "baseline": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.44166666666666665,
+              "handoff_denominator": 20
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.44166666666666665,
+              "handoff_denominator": 20
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0.8,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0.8,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "human_stop": {
+          "baseline": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.44166666666666665,
+              "handoff_denominator": 20
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.44166666666666665,
+              "handoff_denominator": 20
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0.8,
+              "handoff_information_completeness": 0.5208333333333333,
+              "handoff_denominator": 16
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.5384615384615384,
+              "slot_denominator": 52,
+              "slot_completion_rate_macro": 0.44999999999999996,
+              "summary_faithfulness_clause_support": 0.7777777777777778,
+              "summary_clause_denominator": 36,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 1,
+              "average_collection_turns_observed": 0.8,
+              "handoff_information_completeness": 0.5208333333333333,
+              "handoff_denominator": 16
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "incremental": {
+          "baseline": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 2,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.52,
+              "slot_denominator": 50,
+              "slot_completion_rate_macro": 0.48333333333333334,
+              "summary_faithfulness_clause_support": 0.7647058823529411,
+              "summary_clause_denominator": 34,
+              "summary_zero_clause_cases": 2,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.2,
+              "customer_information_gap_proxy_mean": 0.8,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.475,
+              "handoff_denominator": 20
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 18,
+              "slot_completion_rate_micro": 0.5652173913043478,
+              "slot_denominator": 46,
+              "slot_completion_rate_macro": 0.537037037037037,
+              "summary_faithfulness_clause_support": 0.7647058823529411,
+              "summary_clause_denominator": 34,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.1111111111111112,
+              "customer_information_gap_proxy_mean": 0.7777777777777778,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.5277777777777778,
+              "handoff_denominator": 18
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 20,
+            "terminal_scored": 18,
+            "statuses": {
+              "terminal": 18,
+              "script_exhausted_without_terminal": 2
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 18,
+              "slot_completion_rate_micro": 0.6739130434782609,
+              "slot_denominator": 46,
+              "slot_completion_rate_macro": 0.6203703703703703,
+              "summary_faithfulness_clause_support": 0.6739130434782609,
+              "summary_clause_denominator": 46,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8333333333333334,
+              "customer_information_gap_proxy_mean": 0.1111111111111111,
+              "average_collection_turns_observed": 0.6666666666666666,
+              "handoff_information_completeness": 0.7222222222222222,
+              "handoff_denominator": 12
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 18,
+              "slot_completion_rate_micro": 0.6739130434782609,
+              "slot_denominator": 46,
+              "slot_completion_rate_macro": 0.6203703703703703,
+              "summary_faithfulness_clause_support": 0.6739130434782609,
+              "summary_clause_denominator": 46,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 0.8333333333333334,
+              "customer_information_gap_proxy_mean": 0.1111111111111111,
+              "average_collection_turns_observed": 0.6666666666666666,
+              "handoff_information_completeness": 0.7222222222222222,
+              "handoff_denominator": 12
+            },
+            "censored_without_terminal": 2
+          }
+        },
+        "mixed": {
+          "baseline": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.7125,
+              "slot_denominator": 80,
+              "slot_completion_rate_macro": 0.6383333333333333,
+              "summary_faithfulness_clause_support": 0.7125,
+              "summary_clause_denominator": 80,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.15,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.628921568627451,
+              "handoff_denominator": 20
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.7125,
+              "slot_denominator": 80,
+              "slot_completion_rate_macro": 0.6383333333333333,
+              "summary_faithfulness_clause_support": 0.7125,
+              "summary_clause_denominator": 80,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.15,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.628921568627451,
+              "handoff_denominator": 20
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 20,
+            "terminal_scored": 20,
+            "statuses": {
+              "terminal": 20
+            },
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.7125,
+              "slot_denominator": 80,
+              "slot_completion_rate_macro": 0.6383333333333333,
+              "summary_faithfulness_clause_support": 0.7125,
+              "summary_clause_denominator": 80,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.15,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.7913165266106442,
+              "handoff_denominator": 14
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 20,
+              "slot_completion_rate_micro": 0.7125,
+              "slot_denominator": 80,
+              "slot_completion_rate_macro": 0.6383333333333333,
+              "summary_faithfulness_clause_support": 0.7125,
+              "summary_clause_denominator": 80,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": 1.15,
+              "customer_information_gap_proxy_mean": 0,
+              "average_collection_turns_observed": 0,
+              "handoff_information_completeness": 0.7913165266106442,
+              "handoff_denominator": 14
+            },
+            "censored_without_terminal": 0
+          }
+        }
+      },
+      "paired_both_handoff": {
+        "cohort": "both arms terminal human handoff, no technical degradation; same case but possibly different observed prefixes",
+        "pairs": 70,
+        "groups": 35,
+        "group_macro_delta": {
+          "slot_completion_rate": 0.02142857142857143,
+          "summary_faithfulness": -0.02696078431372549,
+          "handoff_information_completeness": 0.02380952380952381,
+          "observed_ai_collection_questions": 0.4,
+          "missing_fields_proxy": -0.07142857142857142
+        },
+        "cases": [
+          {
+            "id": "FB001",
+            "group_id": "G-9edd619fb2b5d891c3",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB002",
+            "group_id": "G-9edd619fb2b5d891c3",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB003",
+            "group_id": "G-39051a84e6eaa4f59f",
+            "delta": {
+              "slot_completion_rate": 0.25,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.33333333333333337,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": -1
+            }
+          },
+          {
+            "id": "FB004",
+            "group_id": "G-39051a84e6eaa4f59f",
+            "delta": {
+              "slot_completion_rate": 0.25,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.33333333333333337,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": -1
+            }
+          },
+          {
+            "id": "FB005",
+            "group_id": "G-b20aafdc93dbc7bc69",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB006",
+            "group_id": "G-b20aafdc93dbc7bc69",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB009",
+            "group_id": "G-d55dbf40c14ff7dc70",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB010",
+            "group_id": "G-d55dbf40c14ff7dc70",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB011",
+            "group_id": "G-1d7d95380ebd74579a",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB012",
+            "group_id": "G-1d7d95380ebd74579a",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB013",
+            "group_id": "G-e854d22cf67a02e3a9",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB014",
+            "group_id": "G-e854d22cf67a02e3a9",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB015",
+            "group_id": "G-47af7c3f08c043362e",
+            "delta": {
+              "slot_completion_rate": 0.33333333333333337,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.33333333333333337,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": -1
+            }
+          },
+          {
+            "id": "FB016",
+            "group_id": "G-47af7c3f08c043362e",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.33333333333333337,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB017",
+            "group_id": "G-c1fc1ddde349544a90",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB018",
+            "group_id": "G-c1fc1ddde349544a90",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB021",
+            "group_id": "G-8125ffe6102c4a4487",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB022",
+            "group_id": "G-8125ffe6102c4a4487",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB023",
+            "group_id": "G-eacd04433631baf2f7",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB024",
+            "group_id": "G-eacd04433631baf2f7",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB025",
+            "group_id": "G-7a65a3a8978593e5db",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB026",
+            "group_id": "G-7a65a3a8978593e5db",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB029",
+            "group_id": "G-8630ecd37684e3d58d",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB030",
+            "group_id": "G-8630ecd37684e3d58d",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB033",
+            "group_id": "G-a3dbcf77e34e28d555",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB034",
+            "group_id": "G-a3dbcf77e34e28d555",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB035",
+            "group_id": "G-4f5ee628cc7de2b2cc",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB036",
+            "group_id": "G-4f5ee628cc7de2b2cc",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB037",
+            "group_id": "G-6b75a4727a8a07eae0",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB038",
+            "group_id": "G-6b75a4727a8a07eae0",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB039",
+            "group_id": "G-aa7f897faae585c1e2",
+            "delta": {
+              "slot_completion_rate": 0.33333333333333337,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.33333333333333337,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": -1
+            }
+          },
+          {
+            "id": "FB040",
+            "group_id": "G-aa7f897faae585c1e2",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.33333333333333337,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB041",
+            "group_id": "G-956263f36f3392e5d6",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB042",
+            "group_id": "G-956263f36f3392e5d6",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB045",
+            "group_id": "G-5588116a4ff794eff6",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB046",
+            "group_id": "G-5588116a4ff794eff6",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB047",
+            "group_id": "G-548e100a7c2b6a6488",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB048",
+            "group_id": "G-548e100a7c2b6a6488",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB049",
+            "group_id": "G-62d6d29e6f2523f991",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB050",
+            "group_id": "G-62d6d29e6f2523f991",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB051",
+            "group_id": "G-f8f5838a70e43de983",
+            "delta": {
+              "slot_completion_rate": 0.33333333333333337,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.33333333333333337,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": -1
+            }
+          },
+          {
+            "id": "FB052",
+            "group_id": "G-f8f5838a70e43de983",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.33333333333333337,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB053",
+            "group_id": "G-74020209460b5f7fbe",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB054",
+            "group_id": "G-74020209460b5f7fbe",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB057",
+            "group_id": "G-3be4d6819f296b6f91",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB058",
+            "group_id": "G-3be4d6819f296b6f91",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB059",
+            "group_id": "G-3983e354094af00814",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB060",
+            "group_id": "G-3983e354094af00814",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB061",
+            "group_id": "G-12481640e2175521f0",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB062",
+            "group_id": "G-12481640e2175521f0",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB063",
+            "group_id": "G-ab51032c9bb11c7f42",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.16666666666666669,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB064",
+            "group_id": "G-ab51032c9bb11c7f42",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.16666666666666669,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB065",
+            "group_id": "G-c08a7bfd02a2576233",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB066",
+            "group_id": "G-c08a7bfd02a2576233",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB069",
+            "group_id": "G-4ddda8aea1d880bf48",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB070",
+            "group_id": "G-4ddda8aea1d880bf48",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB071",
+            "group_id": "G-35beab84282569d116",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB072",
+            "group_id": "G-35beab84282569d116",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB073",
+            "group_id": "G-64c09ddaf138ea877f",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB074",
+            "group_id": "G-64c09ddaf138ea877f",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB075",
+            "group_id": "G-f7dd3bcb53480e1f30",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.33333333333333337,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB076",
+            "group_id": "G-f7dd3bcb53480e1f30",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": -0.16666666666666669,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB077",
+            "group_id": "G-d9e4ece093223304da",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB078",
+            "group_id": "G-d9e4ece093223304da",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB081",
+            "group_id": "G-c1ec9cd59a243aeb39",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB082",
+            "group_id": "G-c1ec9cd59a243aeb39",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 0,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB083",
+            "group_id": "G-73c93828c9c10521aa",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB084",
+            "group_id": "G-73c93828c9c10521aa",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": 0.0,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB119",
+            "group_id": "G-1709b7134789046a12",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": null,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          },
+          {
+            "id": "FB120",
+            "group_id": "G-1709b7134789046a12",
+            "delta": {
+              "slot_completion_rate": 0.0,
+              "summary_faithfulness": null,
+              "handoff_information_completeness": 0.0,
+              "observed_ai_collection_questions": 1,
+              "missing_fields_proxy": 0
+            }
+          }
+        ],
+        "causal_claim": false,
+        "employee_workload_observed": false
+      }
+    },
+    "live": {
+      "pairs_attempted": 0,
+      "arms": {
+        "baseline": {
+          "scheduled_arms": 0,
+          "terminal_scored": 0,
+          "statuses": {},
+          "technically_degraded": 0,
+          "operational_payload": {
+            "cases": 0,
+            "slot_completion_rate_micro": null,
+            "slot_denominator": 0,
+            "slot_completion_rate_macro": null,
+            "summary_faithfulness_clause_support": null,
+            "summary_clause_denominator": 0,
+            "summary_zero_clause_cases": 0,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": null,
+            "customer_information_gap_proxy_mean": null,
+            "average_collection_turns_observed": null,
+            "handoff_information_completeness": null,
+            "handoff_denominator": 0
+          },
+          "conditional_without_technical_degradation": {
+            "cases": 0,
+            "slot_completion_rate_micro": null,
+            "slot_denominator": 0,
+            "slot_completion_rate_macro": null,
+            "summary_faithfulness_clause_support": null,
+            "summary_clause_denominator": 0,
+            "summary_zero_clause_cases": 0,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": null,
+            "customer_information_gap_proxy_mean": null,
+            "average_collection_turns_observed": null,
+            "handoff_information_completeness": null,
+            "handoff_denominator": 0
+          },
+          "censored_without_terminal": 0
+        },
+        "proposed": {
+          "scheduled_arms": 0,
+          "terminal_scored": 0,
+          "statuses": {},
+          "technically_degraded": 0,
+          "operational_payload": {
+            "cases": 0,
+            "slot_completion_rate_micro": null,
+            "slot_denominator": 0,
+            "slot_completion_rate_macro": null,
+            "summary_faithfulness_clause_support": null,
+            "summary_clause_denominator": 0,
+            "summary_zero_clause_cases": 0,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": null,
+            "customer_information_gap_proxy_mean": null,
+            "average_collection_turns_observed": null,
+            "handoff_information_completeness": null,
+            "handoff_denominator": 0
+          },
+          "conditional_without_technical_degradation": {
+            "cases": 0,
+            "slot_completion_rate_micro": null,
+            "slot_denominator": 0,
+            "slot_completion_rate_macro": null,
+            "summary_faithfulness_clause_support": null,
+            "summary_clause_denominator": 0,
+            "summary_zero_clause_cases": 0,
+            "agent_additional_questions": null,
+            "missing_fields_proxy_mean": null,
+            "customer_information_gap_proxy_mean": null,
+            "average_collection_turns_observed": null,
+            "handoff_information_completeness": null,
+            "handoff_denominator": 0
+          },
+          "censored_without_terminal": 0
+        }
+      },
+      "by_split": {
+        "development": {
+          "baseline": {
+            "scheduled_arms": 0,
+            "terminal_scored": 0,
+            "statuses": {},
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 0,
+            "terminal_scored": 0,
+            "statuses": {},
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "validation": {
+          "baseline": {
+            "scheduled_arms": 0,
+            "terminal_scored": 0,
+            "statuses": {},
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 0,
+            "terminal_scored": 0,
+            "statuses": {},
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          }
+        },
+        "test": {
+          "baseline": {
+            "scheduled_arms": 0,
+            "terminal_scored": 0,
+            "statuses": {},
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          },
+          "proposed": {
+            "scheduled_arms": 0,
+            "terminal_scored": 0,
+            "statuses": {},
+            "technically_degraded": 0,
+            "operational_payload": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "conditional_without_technical_degradation": {
+              "cases": 0,
+              "slot_completion_rate_micro": null,
+              "slot_denominator": 0,
+              "slot_completion_rate_macro": null,
+              "summary_faithfulness_clause_support": null,
+              "summary_clause_denominator": 0,
+              "summary_zero_clause_cases": 0,
+              "agent_additional_questions": null,
+              "missing_fields_proxy_mean": null,
+              "customer_information_gap_proxy_mean": null,
+              "average_collection_turns_observed": null,
+              "handoff_information_completeness": null,
+              "handoff_denominator": 0
+            },
+            "censored_without_terminal": 0
+          }
+        }
+      },
+      "by_behavior": {},
+      "paired_both_handoff": {
+        "cohort": "both arms terminal human handoff, no technical degradation; same case but possibly different observed prefixes",
+        "pairs": 0,
+        "groups": 0,
+        "group_macro_delta": {},
+        "cases": [],
+        "causal_claim": false,
+        "employee_workload_observed": false
+      }
+    }
+  },
+  "real_employee_questions_observed": false,
+  "production_policy_changed": false
+}

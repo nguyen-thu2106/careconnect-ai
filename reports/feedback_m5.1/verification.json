@@ -1,0 +1,48 @@
+{
+  "stage": "M5.1",
+  "status": "passed",
+  "backend_tests": 383,
+  "http_cases": 14,
+  "browser_checks": 6,
+  "frontend": {
+    "build": "passed",
+    "lint": "passed",
+    "commands": [
+      "npm run build",
+      "npm run lint"
+    ],
+    "browser_command": "npm run test:e2e"
+  },
+  "policy_sha256": "4ebc29a6991e1045870c4a52e327b1637746f70e2f14140faba7bcf4dcf632c7",
+  "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+  "prior_archives_verified": true,
+  "changed_shared_files": [
+    ".env.example",
+    "backend/app/main.py",
+    "backend/app/rag/chat.py",
+    "backend/app/scm/postgres_store.py",
+    "backend/app/understanding/history.py",
+    "frontend/package.json"
+  ],
+  "first_test_exact_match": 0.95,
+  "first_test_route_accuracy": 0.95,
+  "post_test_correction_files": [
+    "backend/app/feedback/classifier.py"
+  ],
+  "new_independent_holdout_after_fix": false,
+  "source_archive_sha256": "db0558d81b712ccedb55f22a6d3c1448208ee05273565ea4205b86a9ad2ee1a5",
+  "schema": "0003_m41",
+  "business_tables": 25,
+  "corpus": {
+    "records": 100,
+    "documents": 337,
+    "chunks": 1114,
+    "dense": 1014,
+    "bm25": 1014
+  },
+  "caveats": [
+    "Synthetic benchmark; nearby variants share group; no independent new holdout after the documented fix.",
+    "Feedback is unverified customer opinion. No FeedbackCase creation, slot filling, refund processing or employee takeover.",
+    "M4.2 thresholds remain provisional .85/.65; confidence is not a probability."
+  ]
+}

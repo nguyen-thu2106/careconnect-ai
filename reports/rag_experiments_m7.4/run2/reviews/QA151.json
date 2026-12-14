@@ -1,0 +1,183 @@
+{
+  "bindings": {
+    "V1": "634748881123c723a732b05be5bd3119448c69e034c2e02580cded07a1d5b8eb",
+    "V2": "f9becf12a8db2f1c22a01ce2a5f67ca318f043bec17ca0bc440952d173d799e6",
+    "V3": "39e3f5f5ad824a555044c61313475a7cf305c0fd27324923309d6ebf8d6bae7b",
+    "V4": "9c1e812324e3393cc94c987af94d726eba9f074822c8fe19f7e38d796875c72b",
+    "V5": "7c081cc59191f0cde135facb8dda202273f23e6ada8f097c66cada9fcef2ad49"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng giá niêm yết của dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND dựa trên dữ liệu bảng giá.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác, đầy đủ thông tin về mức giá niêm yết.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án sử dụng tài liệu FAQ để cung cấp đúng mức giá 180.000 đồng tại chi nhánh Trung Tâm.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án đưa ra con số chính xác 180.000 đồng cho dịch vụ tại chi nhánh Trung Tâm phù hợp với ngữ cảnh.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác, tuân thủ đúng yêu cầu truy vấn giá niêm yết từ nguồn dữ liệu SQL.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "reviewed",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 8281,
+        "candidatesTokenCount": 677,
+        "totalTokenCount": 8958,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8281
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2265.621
+    }
+  ],
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng giá niêm yết của dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND dựa trên dữ liệu bảng giá.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác, đầy đủ thông tin về mức giá niêm yết.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án sử dụng tài liệu FAQ để cung cấp đúng mức giá 180.000 đồng tại chi nhánh Trung Tâm.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án đưa ra con số chính xác 180.000 đồng cho dịch vụ tại chi nhánh Trung Tâm phù hợp với ngữ cảnh.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác, tuân thủ đúng yêu cầu truy vấn giá niêm yết từ nguồn dữ liệu SQL.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    }
+  ],
+  "format_normalization": {
+    "only_top_level_array_vs_object": true,
+    "original_file_sha256": "f02fb4d06ca75e21b6e916d63fe260ab6ba679034268ba9f5db50a26cf9aba74",
+    "normalizer_sha256": "f168a4e45ab0c1ec5a6cc44d471b2d4b8175d00f0d4c05e44ae5d75b6f8775f2",
+    "raw_json_unchanged": true,
+    "action_guards_same_as_frozen_runner": true
+  }
+}

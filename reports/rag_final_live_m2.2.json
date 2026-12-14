@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "latest_backend_live": true,
+  "result": {
+    "engine": "baseline_rag_v1",
+    "conversation_id": "09e66230-f62c-4ed1-abed-66e4c221d310",
+    "client_message_id": "17ae563f-6840-4238-b1bc-5b9090e1034f",
+    "message_id": 1,
+    "reply_id": 2,
+    "duplicate": false,
+    "run_id": "4bbf5ad0-ab33-4746-ae0f-a62bc2415823",
+    "answer": "Chưa. Gửi yêu cầu qua chat hoặc email chỉ ghi nhận yêu cầu chứ chưa được xác nhận lịch hẹn. Lịch hẹn chỉ được xác nhận khi nhân viên gửi thông tin về mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không được suy ra xác nhận từ phản hồi tự động [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-125",
+        "chunk_id": "061490c3-1b8a-5e23-aced-78f88e9576d4",
+        "version": 1,
+        "title": "Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?",
+        "source": "knowledge_base/faq/faq125.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 224,
+          "display_char_end": 411,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.",
+        "score": 0.7123695015907288,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 32742,
+    "retrieval": [
+      {
+        "chunk_id": "061490c3-1b8a-5e23-aced-78f88e9576d4",
+        "document_id": "DOC-FAQ-125",
+        "version": 1,
+        "score": 0.7123695015907288
+      },
+      {
+        "chunk_id": "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+        "document_id": "DOC-POL-001",
+        "version": 1,
+        "score": 0.6442785859107971
+      },
+      {
+        "chunk_id": "3c187565-a994-540c-8100-d91a9c1b1471",
+        "document_id": "DOC-FAQ-125",
+        "version": 1,
+        "score": 0.5715661644935608
+      },
+      {
+        "chunk_id": "83ef2f04-e01c-5bf1-bc11-a693ac5a0c07",
+        "document_id": "DOC-PROC-006",
+        "version": 1,
+        "score": 0.5158458352088928
+      },
+      {
+        "chunk_id": "d3f5c07e-2afe-5f3b-809e-f2ce10001ad2",
+        "document_id": "DOC-PROC-009",
+        "version": 1,
+        "score": 0.5011281967163086
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 4044,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 2089,
+        "candidatesTokenCount": 102,
+        "totalTokenCount": 2191,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2089
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "duplicate_reused": true,
+  "health": {
+    "status": "ok",
+    "embedding_model": "bkai-foundation-models/vietnamese-bi-encoder",
+    "dimension": 768,
+    "embedding_loaded": true,
+    "gemini_configured": true,
+    "gemini_model": "gemini-flash-lite-latest",
+    "active_vectors": 1014
+  }
+}

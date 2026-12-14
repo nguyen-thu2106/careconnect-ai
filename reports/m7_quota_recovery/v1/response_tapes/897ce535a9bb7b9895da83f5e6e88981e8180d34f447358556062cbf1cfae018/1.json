@@ -1,0 +1,37 @@
+{
+  "identity": "97dacbb666297a8db8cc7be533d085616bc9d8e21f2d60028ba105896905db3f",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"is_feedback\": true,\n  \"categories\": [\n    \"waiting_time\",\n    \"booking_issue\"\n  ],\n  \"evidence\": [\n    {\n      \"start\": 21,\n      \"end\": 35,\n      \"quote\": \"phải chờ lâu.\",\n      \"category\": \"waiting_time\"\n    },\n    {\n      \"start\": 50,\n      \"end\": 71,\n      \"quote\": \"Tôi đã đặt lịch trước.\",\n      \"category\": \"booking_issue\"\n    }\n  ],\n  \"questions\": [],\n  \"needs_clarification\": false\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3stLRSdg+Fu1zXriNyWKKErVJsk6nJt0jzfvx2+0CmPUb+fNtj/+k/INvYGR+Coge5FSW3GSfKEdWZPkCjkEtXrjcewJLyyjIlAp1IUdJlfSn40Ru5Sl+aPg3E4awS5enFYzUAenIt6V2POS2CNBRZ/gAxljKySgQtOyisUgFBZyNxcbWCyxBTZwzEP3JJqdg+XNScGKAzCoA7fAIE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 801,
+      "candidatesTokenCount": 150,
+      "totalTokenCount": 951,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 801
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "ksYea5eOIZvF4t4Pv4ykgAc"
+  },
+  "network_seconds": 0.8521285000024363,
+  "ledger_request_id": 9,
+  "envelope_sha256": "3956fd6b8f37869f5cdd55d72856e161344ece3e46472de8657db92bfd69dcdc"
+}

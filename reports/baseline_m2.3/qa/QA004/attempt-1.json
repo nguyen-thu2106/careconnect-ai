@@ -1,0 +1,554 @@
+{
+  "id": "QA004",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:21:46.110302+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Tư vấn tai mũi họng tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Ngày 08/12/2026, dịch vụ Tư vấn tai mũi họng tại Trung Tâm có mức niêm yết là 240.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI007",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI007",
+          "service_id": "SVC004",
+          "branch_id": "BR001",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI007",
+        "title": "Giá Tư vấn tai mũi họng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Giá Tư vấn tai mũi họng — Trung Tâm: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 8176,
+    "retrieval": [
+      {
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "document_id": "DOC-FAQ-014",
+        "version": 1,
+        "score": 0.6680949330329895
+      },
+      {
+        "chunk_id": "ecf408fc-5465-5d11-8be4-8cd3c3250320",
+        "document_id": "DOC-FAQ-038",
+        "version": 1,
+        "score": 0.5013020634651184
+      },
+      {
+        "chunk_id": "1deff6d8-463d-52ef-b32e-48b9217a0361",
+        "document_id": "DOC-FAQ-013",
+        "version": 1,
+        "score": 0.48334330320358276
+      },
+      {
+        "chunk_id": "a1e1c275-9dae-5bfb-86b7-5016b32746cd",
+        "document_id": "DOC-FAQ-015",
+        "version": 1,
+        "score": 0.4827030599117279
+      },
+      {
+        "chunk_id": "244cc46a-7053-52d7-ba47-53c4ffebb250",
+        "document_id": "DOC-FAQ-013",
+        "version": 1,
+        "score": 0.47455641627311707
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 5864,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 2892,
+        "candidatesTokenCount": 79,
+        "totalTokenCount": 2971,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2892
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+      "document_id": "DOC-FAQ-014",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq014.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 148,
+        "display_char_end": 218,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.6680949330329895,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq014.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI007",
+          "DOC-SVC004",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-014",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ecf408fc-5465-5d11-8be4-8cd3c3250320",
+      "document_id": "DOC-FAQ-038",
+      "version": 1,
+      "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq038.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 149,
+        "display_char_end": 220,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.5013020634651184,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq038.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI019",
+          "DOC-SVC010",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-038",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "1deff6d8-463d-52ef-b32e-48b9217a0361",
+      "document_id": "DOC-FAQ-013",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq013.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 145,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.48334330320358276,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq013.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC004",
+          "SVC004"
+        ],
+        "document_id": "DOC-FAQ-013",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a1e1c275-9dae-5bfb-86b7-5016b32746cd",
+      "document_id": "DOC-FAQ-015",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn tai mũi họng ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn tai mũi họng ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq015.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 146,
+        "display_char_end": 214,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.4827030599117279,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn tai mũi họng ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq015.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC004",
+          "PRI007",
+          "PRI008",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-015",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "244cc46a-7053-52d7-ba47-53c4ffebb250",
+      "document_id": "DOC-FAQ-013",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nTư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq013.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 147,
+        "display_char_end": 216,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.47455641627311707,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq013.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC004",
+          "SVC004"
+        ],
+        "document_id": "DOC-FAQ-013",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI007",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI007",
+          "service_id": "SVC004",
+          "branch_id": "BR001",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI007",
+        "title": "Giá Tư vấn tai mũi họng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Giá Tư vấn tai mũi họng — Trung Tâm: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC004",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC004",
+          "name": "Tư vấn tai mũi họng",
+          "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC004",
+        "title": "Tư vấn tai mũi họng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-014",
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq014.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 148,
+          "display_char_end": 218,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.6680949330329895,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI019",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI019",
+          "service_id": "SVC010",
+          "branch_id": "BR001",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI019",
+        "title": "Giá Tư vấn cơ xương khớp — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 19,
+          "physical_line_end": 20
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Trung Tâm: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "title": "Tư vấn cơ xương khớp",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-038",
+        "chunk_id": "ecf408fc-5465-5d11-8be4-8cd3c3250320",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq038.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.5013020634651184,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-013",
+        "chunk_id": "1deff6d8-463d-52ef-b32e-48b9217a0361",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq013.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 145,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.48334330320358276,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-015",
+        "chunk_id": "a1e1c275-9dae-5bfb-86b7-5016b32746cd",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn tai mũi họng ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq015.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 146,
+          "display_char_end": 214,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn tai mũi họng ở chi nhánh nào?",
+        "score": 0.4827030599117279,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-013",
+        "chunk_id": "244cc46a-7053-52d7-ba47-53c4ffebb250",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq013.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 147,
+          "display_char_end": 216,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.47455641627311707,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      }
+    ],
+    "rejected": [],
+    "characters": 5864,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 117.493,
+    "retrieval_total_ms": 1273.682,
+    "retrieval_without_embedding_ms": 1156.189,
+    "context_ms": 1987.775,
+    "generation_ms": 4911.004,
+    "total_ms": 8176.367
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:21:49.377671+00:00",
+      "http_status": 200,
+      "latency_ms": 4904.922,
+      "usage": {
+        "promptTokenCount": 2892,
+        "candidatesTokenCount": 79,
+        "totalTokenCount": 2971
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:21:54.286445+00:00"
+}

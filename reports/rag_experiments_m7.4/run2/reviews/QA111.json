@@ -1,0 +1,177 @@
+{
+  "bindings": {
+    "V1": "c1d3d74c120ec954f5201b4e0ae90cb74268a71160c97ba9e599328c591888d5",
+    "V2": "160c820c7ce8ed386c624a3a5439579983152612275fe817e08496dab1f43726",
+    "V3": "9e8314cf7cc65017a6db1802db0030b1bbd4289851271ecdb0856ae5e0592a95",
+    "V4": "be7a36081ba1fdc52b3ddf374fa7c142813b7f9cdfdae1274de7028d485e0572",
+    "V5": "9002b671e9129417137fb44ef2e288658eea19026da074455052a9a3a45ee8db"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời đúng, đầy đủ các thông tin yêu cầu, bám sát context và không chứa thông tin sai lệch.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Trả lời đúng trọng tâm, sử dụng thông tin từ cả S1 và S3 một cách chính xác.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A3",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Trả lời đầy đủ, bổ sung thêm ý từ quy trình (S5) một cách chính xác và hợp lý.",
+        "witnesses": [
+          {
+            "source_id": "S5",
+            "quote": "Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A4",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Cô đọng, chính xác, sử dụng đúng nguồn S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A5",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Ngắn gọn, súc tích và hoàn toàn trung thành với context S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+          }
+        ],
+        "error_quote": null
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng, đầy đủ các thông tin yêu cầu, bám sát context và không chứa thông tin sai lệch.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đúng trọng tâm, sử dụng thông tin từ cả S1 và S3 một cách chính xác.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đầy đủ, bổ sung thêm ý từ quy trình (S5) một cách chính xác và hợp lý.",
+      "witnesses": [
+        {
+          "source_id": "S5",
+          "quote": "Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Cô đọng, chính xác, sử dụng đúng nguồn S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Ngắn gọn, súc tích và hoàn toàn trung thành với context S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": true
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 18810,
+        "candidatesTokenCount": 717,
+        "totalTokenCount": 19527,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18810
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2478.458
+    }
+  ]
+}

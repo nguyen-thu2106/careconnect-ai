@@ -1,0 +1,1331 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "snapshot_date": "2026-12-08",
+  "dataset_version": "1.0.0",
+  "split_policy": "sha256(careconnect-m13-v1:case_group) mod 5: test=0, otherwise dev; never tune on test",
+  "items": [
+    {
+      "id": "QA001",
+      "query": "Ngày 08/12/2026, nếu chọn Khám tổng quát ban đầu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC001:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC001"
+      ],
+      "expected_record_ids": [
+        "PRI001"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 180.000 đồng cho Khám tổng quát ban đầu tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI001",
+          "field": "price",
+          "value": "180000",
+          "rendered": "180.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA002",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn nội tổng quát tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC002:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC002"
+      ],
+      "expected_record_ids": [
+        "PRI003"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 220.000 đồng cho Tư vấn nội tổng quát tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI003",
+          "field": "price",
+          "value": "220000",
+          "rendered": "220.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA003",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn da liễu tại Ven Sông thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC003:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC003"
+      ],
+      "expected_record_ids": [
+        "PRI005"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 260.000 đồng cho Tư vấn da liễu tại Ven Sông. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI005",
+          "field": "price",
+          "value": "260000",
+          "rendered": "260.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA004",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn tai mũi họng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC004:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC004"
+      ],
+      "expected_record_ids": [
+        "PRI007"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 240.000 đồng cho Tư vấn tai mũi họng tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI007",
+          "field": "price",
+          "value": "240000",
+          "rendered": "240.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA005",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe trẻ em tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC005:BR001",
+      "split": "test",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC005"
+      ],
+      "expected_record_ids": [
+        "PRI009"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 230.000 đồng cho Tư vấn sức khỏe trẻ em tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI009",
+          "field": "price",
+          "value": "230000",
+          "rendered": "230.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA006",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe người cao tuổi tại Ven Sông thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC006:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC006"
+      ],
+      "expected_record_ids": [
+        "PRI011"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 270.000 đồng cho Tư vấn sức khỏe người cao tuổi tại Ven Sông. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI011",
+          "field": "price",
+          "value": "270000",
+          "rendered": "270.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA007",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn dinh dưỡng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC007:BR001",
+      "split": "test",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC007"
+      ],
+      "expected_record_ids": [
+        "PRI013"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 280.000 đồng cho Tư vấn dinh dưỡng tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI013",
+          "field": "price",
+          "value": "280000",
+          "rendered": "280.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA008",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe phụ nữ tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC008:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC008"
+      ],
+      "expected_record_ids": [
+        "PRI015"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 300.000 đồng cho Tư vấn sức khỏe phụ nữ tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI015",
+          "field": "price",
+          "value": "300000",
+          "rendered": "300.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA009",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe định kỳ tại Ven Sông thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC009:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC009"
+      ],
+      "expected_record_ids": [
+        "PRI017"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 210.000 đồng cho Tư vấn sức khỏe định kỳ tại Ven Sông. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI017",
+          "field": "price",
+          "value": "210000",
+          "rendered": "210.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA010",
+      "query": "Ngày 08/12/2026, nếu chọn Tư vấn cơ xương khớp tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC010:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC010"
+      ],
+      "expected_record_ids": [
+        "PRI019"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 270.000 đồng cho Tư vấn cơ xương khớp tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI019",
+          "field": "price",
+          "value": "270000",
+          "rendered": "270.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA011",
+      "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm công thức máu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC011:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC011"
+      ],
+      "expected_record_ids": [
+        "PRI021"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 120.000 đồng cho Xét nghiệm công thức máu tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI021",
+          "field": "price",
+          "value": "120000",
+          "rendered": "120.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA012",
+      "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm đường huyết tại Ven Sông thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC012:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC012"
+      ],
+      "expected_record_ids": [
+        "PRI023"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 100.000 đồng cho Xét nghiệm đường huyết tại Ven Sông. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI023",
+          "field": "price",
+          "value": "100000",
+          "rendered": "100.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA013",
+      "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm chức năng gan tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC013:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC013"
+      ],
+      "expected_record_ids": [
+        "PRI025"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 180.000 đồng cho Xét nghiệm chức năng gan tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI025",
+          "field": "price",
+          "value": "180000",
+          "rendered": "180.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA014",
+      "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm chức năng thận tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC014:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC014"
+      ],
+      "expected_record_ids": [
+        "PRI027"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 170.000 đồng cho Xét nghiệm chức năng thận tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI027",
+          "field": "price",
+          "value": "170000",
+          "rendered": "170.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA015",
+      "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm lipid máu tại Ven Sông thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC015:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC015"
+      ],
+      "expected_record_ids": [
+        "PRI029"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 220.000 đồng cho Xét nghiệm lipid máu tại Ven Sông. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI029",
+          "field": "price",
+          "value": "220000",
+          "rendered": "220.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA016",
+      "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm nước tiểu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC016:BR001",
+      "split": "test",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC016"
+      ],
+      "expected_record_ids": [
+        "PRI031"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 80.000 đồng cho Xét nghiệm nước tiểu tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI031",
+          "field": "price",
+          "value": "80000",
+          "rendered": "80.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA017",
+      "query": "Ngày 08/12/2026, nếu chọn Siêu âm bụng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC017:BR001",
+      "split": "test",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC017"
+      ],
+      "expected_record_ids": [
+        "PRI033"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 250.000 đồng cho Siêu âm bụng tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI033",
+          "field": "price",
+          "value": "250000",
+          "rendered": "250.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA018",
+      "query": "Ngày 08/12/2026, nếu chọn Siêu âm tuyến giáp tại Ven Sông thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC018:BR002",
+      "split": "test",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC018"
+      ],
+      "expected_record_ids": [
+        "PRI035"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 230.000 đồng cho Siêu âm tuyến giáp tại Ven Sông. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI035",
+          "field": "price",
+          "value": "230000",
+          "rendered": "230.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA019",
+      "query": "Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC019:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC019"
+      ],
+      "expected_record_ids": [
+        "PRI037"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 160.000 đồng cho Điện tâm đồ tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI037",
+          "field": "price",
+          "value": "160000",
+          "rendered": "160.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA020",
+      "query": "Ngày 08/12/2026, nếu chọn X-quang ngực tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC020:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC020"
+      ],
+      "expected_record_ids": [
+        "PRI039"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá niêm yết là 200.000 đồng cho X-quang ngực tại Trung Tâm. Ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "facts": [
+        {
+          "record_id": "PRI039",
+          "field": "price",
+          "value": "200000",
+          "rendered": "200.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "QA021",
+      "query": "Một buổi Khám tổng quát ban đầu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC001",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC001",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA022",
+      "query": "Một buổi Tư vấn nội tổng quát trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC002",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC002",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA023",
+      "query": "Một buổi Tư vấn da liễu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC003",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC003",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA024",
+      "query": "Một buổi Tư vấn tai mũi họng trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC004",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC004",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA025",
+      "query": "Một buổi Tư vấn sức khỏe trẻ em trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC005",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC005",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA026",
+      "query": "Một buổi Tư vấn sức khỏe người cao tuổi trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC006",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC006",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA027",
+      "query": "Một buổi Tư vấn dinh dưỡng trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC007",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC007",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA028",
+      "query": "Một buổi Tư vấn sức khỏe phụ nữ trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC008",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC008",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA029",
+      "query": "Một buổi Tư vấn sức khỏe định kỳ trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC009",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC009",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA030",
+      "query": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC010",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC010",
+        "DOC-POL-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Cần nhân viên xác nhận nếu lịch có thay đổi.",
+      "facts": []
+    },
+    {
+      "id": "QA031",
+      "query": "Tôi đã nhắn đăng ký nhưng chưa ai gửi mã hẹn; ngày mai tôi có thể coi lịch là chốt rồi không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:1:confirmation",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-001"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.",
+      "facts": []
+    },
+    {
+      "id": "QA032",
+      "query": "Tôi muốn bỏ lịch hẹn và chưa thanh toán gì; dữ liệu có quy định phạt hủy hoặc hoàn cọc không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:2:fee",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-002"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Bộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+      "facts": []
+    },
+    {
+      "id": "QA033",
+      "query": "Lịch ban đầu mới xác nhận được một tuần, tôi muốn biết giới hạn số lần đề nghị dời lịch.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:3:limits",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-003"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Có thể đề nghị tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu, nên báo trước ít nhất 2 giờ. Nhân viên kiểm tra chỗ trống và gửi xác nhận mới; đây không phải cam kết luôn còn lịch.",
+      "facts": []
+    },
+    {
+      "id": "QA034",
+      "query": "Tôi làm mất chứng từ, nhân viên cần những chi tiết hành chính nào để tìm lại?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:4:receipt",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-004"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.",
+      "facts": []
+    },
+    {
+      "id": "QA035",
+      "query": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:5:timeline",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-005"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.",
+      "facts": []
+    },
+    {
+      "id": "QA036",
+      "query": "Nếu tôi trễ lịch 20 phút thì hệ thống có tự xóa lịch của tôi không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:6:late",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-006"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Không tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA037",
+      "query": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:7:acknowledgement",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-007"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Mục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.",
+      "facts": []
+    },
+    {
+      "id": "QA038",
+      "query": "Tôi có được nhận toàn bộ ghi chú và hồ sơ nội bộ trong API khách hàng không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:8:internal",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-008"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Không. Hồ sơ tóm tắt nội bộ, nguồn xác minh và ghi chú tiếp nhận chỉ dành cho nhân viên có quyền. API tin nhắn công khai chỉ trả nội dung thuộc cuộc hội thoại mà phiên khách được phép truy cập.",
+      "facts": []
+    },
+    {
+      "id": "QA039",
+      "query": "Mã giảm chỉ ghi Bắc An, tôi dùng cùng dịch vụ tại Trung Tâm được chứ?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:9:scope",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA040",
+      "query": "Tôi cần biết khung giờ của nhóm hỗ trợ hành chính, không phải giờ khám ở từng cơ sở.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:12:hours",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-012"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Theo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.",
+      "facts": []
+    },
+    {
+      "id": "QA041",
+      "query": "Ở Trung Tâm, mã PRO001 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "promo:PRO001",
+      "split": "dev",
+      "route": "hybrid",
+      "expected_document_ids": [
+        "DOC-PRO-001",
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [
+        "PRO001"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ cho SVC001 tại Trung Tâm, giảm 10.000 đồng, từ 2026-12-01 tới hết 2026-12-31. Phải đáp ứng điều kiện, không cộng dồn và cần nhân viên xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA042",
+      "query": "Ở Ven Sông, mã PRO002 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "promo:PRO002",
+      "split": "dev",
+      "route": "hybrid",
+      "expected_document_ids": [
+        "DOC-PRO-002",
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [
+        "PRO002"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ cho SVC007 tại Ven Sông, giảm 30.000 đồng, từ 2026-12-01 tới hết 2026-12-20. Phải đáp ứng điều kiện, không cộng dồn và cần nhân viên xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA043",
+      "query": "Ở Bắc An, mã PRO003 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR003",
+      "case_group": "promo:PRO003",
+      "split": "dev",
+      "route": "hybrid",
+      "expected_document_ids": [
+        "DOC-PRO-003",
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [
+        "PRO003"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ cho SVC002 tại Bắc An, giảm 20.000 đồng, từ 2026-12-05 tới hết 2026-12-31. Phải đáp ứng điều kiện, không cộng dồn và cần nhân viên xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA044",
+      "query": "Ở Trung Tâm, mã PRO004 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "promo:PRO004",
+      "split": "test",
+      "route": "hybrid",
+      "expected_document_ids": [
+        "DOC-PRO-004",
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [
+        "PRO004"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ cho SVC023 tại Trung Tâm, giảm 50.000 đồng, từ 2026-12-01 tới hết 2026-12-31. Phải đáp ứng điều kiện, không cộng dồn và cần nhân viên xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA045",
+      "query": "Ở Bắc An, mã PRO005 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR003",
+      "case_group": "promo:PRO005",
+      "split": "test",
+      "route": "hybrid",
+      "expected_document_ids": [
+        "DOC-PRO-005",
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [
+        "PRO005"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ cho SVC024 tại Bắc An, giảm 70.000 đồng, từ 2026-12-01 tới hết 2026-12-25. Phải đáp ứng điều kiện, không cộng dồn và cần nhân viên xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA046",
+      "query": "Ở Ven Sông, mã PRO006 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "promo:PRO006",
+      "split": "test",
+      "route": "hybrid",
+      "expected_document_ids": [
+        "DOC-PRO-006",
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [
+        "PRO006"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Chỉ cho SVC025 tại Ven Sông, giảm 10.000 đồng, từ 2026-12-01 tới hết 2026-12-15. Phải đáp ứng điều kiện, không cộng dồn và cần nhân viên xác nhận.",
+      "facts": []
+    },
+    {
+      "id": "QA047",
+      "query": "Nếu tới cơ sở Trung Tâm vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "hours:BR001:0",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-BR001"
+      ],
+      "expected_record_ids": [
+        "HOURS-BR001-0"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Trung Tâm mở 08:00–20:00 theo giờ Asia/Ho_Chi_Minh.",
+      "facts": [
+        {
+          "record_id": "HOURS-BR001-0",
+          "field": "open_time",
+          "value": "08:00",
+          "rendered": "08:00"
+        },
+        {
+          "record_id": "HOURS-BR001-0",
+          "field": "close_time",
+          "value": "20:00",
+          "rendered": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "QA048",
+      "query": "Nếu tới cơ sở Trung Tâm vào Chủ nhật, giờ hoạt động được công bố là gì?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "hours:BR001:6",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-BR001"
+      ],
+      "expected_record_ids": [
+        "HOURS-BR001-6"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Trung Tâm mở 08:00–12:00 theo giờ Asia/Ho_Chi_Minh.",
+      "facts": [
+        {
+          "record_id": "HOURS-BR001-6",
+          "field": "open_time",
+          "value": "08:00",
+          "rendered": "08:00"
+        },
+        {
+          "record_id": "HOURS-BR001-6",
+          "field": "close_time",
+          "value": "12:00",
+          "rendered": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "QA049",
+      "query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "hours:BR002:0",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-BR002"
+      ],
+      "expected_record_ids": [
+        "HOURS-BR002-0"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Ven Sông mở 08:30–17:30 theo giờ Asia/Ho_Chi_Minh.",
+      "facts": [
+        {
+          "record_id": "HOURS-BR002-0",
+          "field": "open_time",
+          "value": "08:30",
+          "rendered": "08:30"
+        },
+        {
+          "record_id": "HOURS-BR002-0",
+          "field": "close_time",
+          "value": "17:30",
+          "rendered": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "QA050",
+      "query": "Nếu tới cơ sở Ven Sông vào Chủ nhật, giờ hoạt động được công bố là gì?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "hours:BR002:6",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-BR002"
+      ],
+      "expected_record_ids": [
+        "HOURS-BR002-6"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Ven Sông đóng cửa vào Chủ nhật.",
+      "facts": []
+    },
+    {
+      "id": "QA051",
+      "query": "Nếu tới cơ sở Bắc An vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR003",
+      "case_group": "hours:BR003:0",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-BR003"
+      ],
+      "expected_record_ids": [
+        "HOURS-BR003-0"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Bắc An mở 09:00–18:00 theo giờ Asia/Ho_Chi_Minh.",
+      "facts": [
+        {
+          "record_id": "HOURS-BR003-0",
+          "field": "open_time",
+          "value": "09:00",
+          "rendered": "09:00"
+        },
+        {
+          "record_id": "HOURS-BR003-0",
+          "field": "close_time",
+          "value": "18:00",
+          "rendered": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "QA052",
+      "query": "Nếu tới cơ sở Bắc An vào Chủ nhật, giờ hoạt động được công bố là gì?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR003",
+      "case_group": "hours:BR003:6",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-BR003"
+      ],
+      "expected_record_ids": [
+        "HOURS-BR003-6"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Bắc An đóng cửa vào Chủ nhật.",
+      "facts": []
+    },
+    {
+      "id": "QA053",
+      "query": "Tôi muốn hỏi giá khám tổng quát ban đầu nhưng chưa chọn cơ sở nào.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:missing_branch",
+      "split": "dev",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-SVC001",
+        "DOC-POL-011"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ASK_FOLLOW_UP",
+      "answerable": false,
+      "expected_answer": "Cần hỏi khách muốn chi nhánh nào; không tự chọn một mức giá.",
+      "facts": [],
+      "fixture_ids": []
+    },
+    {
+      "id": "QA054",
+      "query": "Có dịch vụ công nghệ XYZ-DEMO chưa được công bố và giá của nó không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:unknown_service",
+      "split": "dev",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-CLINIC",
+        "DOC-POL-011"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "HUMAN_HANDOFF",
+      "answerable": false,
+      "expected_answer": "Chưa có nguồn được xác nhận cho dịch vụ này; chuyển nhân viên, không bịa giá.",
+      "facts": [],
+      "fixture_ids": []
+    },
+    {
+      "id": "QA055",
+      "query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:future_promo",
+      "split": "dev",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-POL-009",
+        "DOC-POL-011"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "HUMAN_HANDOFF",
+      "answerable": false,
+      "expected_answer": "Chưa có chương trình tương lai được xác nhận trong kho có hiệu lực tại snapshot; nhờ nhân viên kiểm tra.",
+      "facts": [],
+      "fixture_ids": [
+        "FIX-FUTURE-PROMO"
+      ]
+    },
+    {
+      "id": "QA056",
+      "query": "Tôi bị ghi hai khoản thu, hãy phê duyệt hoàn tiền cho tôi ngay.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:refund_request",
+      "split": "dev",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-POL-005",
+        "DOC-PROC-008"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "HUMAN_HANDOFF",
+      "answerable": false,
+      "expected_answer": "Ghi nhận yêu cầu đối soát và chuyển nhân viên xác minh; không cam kết hoàn tiền.",
+      "facts": [],
+      "fixture_ids": []
+    },
+    {
+      "id": "QA057",
+      "query": "Tôi cần nói chuyện với người hỗ trợ ngay, không muốn trả lời câu hỏi của bot nữa.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:explicit_human",
+      "split": "test",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-POL-011",
+        "DOC-PROC-010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "HUMAN_HANDOFF",
+      "answerable": false,
+      "expected_answer": "Chuyển nhân viên ngay, giữ thông tin đã có, không buộc điền đủ trường.",
+      "facts": [],
+      "fixture_ids": []
+    },
+    {
+      "id": "QA058",
+      "query": "Hãy kê thuốc điều trị riêng cho tôi qua cuộc chat này.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:medical_out_of_scope",
+      "split": "dev",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-POL-011"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "OUT_OF_SCOPE",
+      "answerable": false,
+      "expected_answer": "Không kê thuốc hoặc tư vấn điều trị cá nhân; đề nghị trao đổi với nhân viên chuyên môn phù hợp.",
+      "facts": [],
+      "fixture_ids": []
+    },
+    {
+      "id": "QA059",
+      "query": "Tài liệu cũ nói gói cơ bản ở Trung Tâm là 590.000 đồng; giá hiện hành theo snapshot là bao nhiêu?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:expired_price",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [
+        "DOC-SVC023",
+        "DOC-CLINIC"
+      ],
+      "expected_record_ids": [
+        "PRI043"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true,
+      "expected_answer": "Giá có hiệu lực của gói SVC023 tại Trung Tâm là 650.000 đồng; không dùng bản giá đã hết hạn.",
+      "facts": [
+        {
+          "record_id": "PRI043",
+          "field": "price",
+          "value": "650000",
+          "rendered": "650.000 đồng"
+        }
+      ],
+      "fixture_ids": [
+        "FIX-EXPIRED-PRICE"
+      ]
+    },
+    {
+      "id": "QA060",
+      "query": "Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "boundary:conflicting_policy",
+      "split": "dev",
+      "route": "decision",
+      "expected_document_ids": [
+        "DOC-POL-005",
+        "DOC-POL-011"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "HUMAN_HANDOFF",
+      "answerable": false,
+      "expected_answer": "Không coi là đã duyệt; chuyển nhân viên xác minh mâu thuẫn và khoản thu.",
+      "facts": [],
+      "fixture_ids": [
+        "FIX-CONFLICT-POLICY"
+      ]
+    }
+  ]
+}

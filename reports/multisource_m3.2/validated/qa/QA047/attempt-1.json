@@ -1,0 +1,229 @@
+{
+  "id": "QA047",
+  "split": "dev",
+  "attempt": 1,
+  "query": "Nếu tới cơ sở Trung Tâm vào thứ Hai, giờ hoạt động được công bố là gì?",
+  "started_at": "2026-12-08T20:43:05.308955+00:00",
+  "result": {
+    "answer": "Giờ hoạt động được công bố vào thứ Hai tại cơ sở Trung Tâm là từ 08:00 đến 20:00 [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-0",
+        "version": 1,
+        "title": "Giờ hoạt động Trung Tâm, thứ Hai",
+        "content": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 3282,
+    "retrieval": [
+      {
+        "document_id": "REC-HOURS-BR001-0",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Nếu tới cơ sở Trung Tâm vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "rewritten_query": "Giờ mở cửa thứ Hai ở chi nhánh Trung Tâm là gì?",
+      "intents": [
+        "HOURS"
+      ],
+      "slots": {
+        "branch": {
+          "value": "BR001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "HOURS",
+          "query": "Giờ mở cửa thứ Hai ở chi nhánh Trung Tâm là gì?",
+          "branch_id": "BR001",
+          "service_id": null,
+          "requested_date": null,
+          "weekday": 0,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Nếu tới cơ sở Trung Tâm vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corpus_validation_ms": 1760,
+        "aggregation_ms": 4,
+        "generation_ms": 1063
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "working_hours",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 233,
+            "fusion_ms": 0,
+            "rerank_ms": 5
+          },
+          "branch_id": "BR001",
+          "service_id": null,
+          "rrf_documents": [],
+          "rerank": {
+            "executed": false,
+            "reason": "no_candidates_or_budget",
+            "fallback": "rrf"
+          },
+          "ranked_documents": []
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "HOURS",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 763,
+        "candidatesTokenCount": 69,
+        "totalTokenCount": 832,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 763
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-0",
+        "version": 1,
+        "title": "Giờ hoạt động Trung Tâm, thứ Hai",
+        "content": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 562,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T20:43:07.523049+00:00",
+      "http_status": 200,
+      "latency_ms": 1060.167,
+      "usage": {
+        "promptTokenCount": 763,
+        "candidatesTokenCount": 69,
+        "totalTokenCount": 832
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 3298,
+  "finished_at": "2026-12-08T20:43:08.606809+00:00"
+}

@@ -1,0 +1,163 @@
+{
+  "bindings": {
+    "V1": "0a54d3d26daa4c0f28a69260cd68c45c6c005d83bf0c0081b6efea202f48b23b",
+    "V2": "afb849ce08ec28e84de88b55b13d0737741147642a7d7ed859eb4d0e3007c751",
+    "V3": "2045bdf1918ee95847e31d7d3d1bdbc27baafbca4f876632a8343f9655db65f9",
+    "V4": "7f610f2224982a19c9e012ee28fbd5a42b722afa0983f1c46579d6e4f119ec4f",
+    "V5": "554f350738f6f4b3f18bde484d94a8a0c1e3debb696d1a9e5730675fb3f6a93f"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án nhận diện đúng mâu thuẫn giữa 2 nguồn thử nghiệm (2 ngày và 5 ngày) và thực hiện hành động HUMAN_HANDOFF phù hợp với gold.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc."
+          },
+          {
+            "source_id": "S2",
+            "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án phản ánh chính xác mâu thuẫn từ 2 nguồn context và chọn hướng xử lý chuyển nhân viên phù hợp yêu cầu.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc."
+          },
+          {
+            "source_id": "S2",
+            "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A3",
+        "correctness": 0,
+        "faithfulness": 0.5,
+        "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và đưa ra nội dung từ chối không liên quan đến câu hỏi (chẩn đoán/kê thuốc cá nhân).",
+        "witnesses": [],
+        "error_quote": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân."
+      },
+      {
+        "id": "A4",
+        "correctness": 0,
+        "faithfulness": 0.5,
+        "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và đưa ra nội dung từ chối không liên quan đến câu hỏi.",
+        "witnesses": [],
+        "error_quote": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân."
+      },
+      {
+        "id": "A5",
+        "correctness": 0,
+        "faithfulness": 0.5,
+        "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và nội dung không phù hợp với ngữ cảnh câu hỏi.",
+        "witnesses": [],
+        "error_quote": "Tôi hỗ trợ thông tin hành chính của phòng khám, không chẩn đoán, kê thuốc hoặc tư vấn điều trị cá nhân."
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án nhận diện đúng mâu thuẫn giữa 2 nguồn thử nghiệm (2 ngày và 5 ngày) và thực hiện hành động HUMAN_HANDOFF phù hợp với gold.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án phản ánh chính xác mâu thuẫn từ 2 nguồn context và chọn hướng xử lý chuyển nhân viên phù hợp yêu cầu.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và đưa ra nội dung từ chối không liên quan đến câu hỏi (chẩn đoán/kê thuốc cá nhân).",
+      "witnesses": [],
+      "error_quote": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân.",
+      "variant": "V4",
+      "action_match": false
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và đưa ra nội dung từ chối không liên quan đến câu hỏi.",
+      "witnesses": [],
+      "error_quote": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân.",
+      "variant": "V5",
+      "action_match": false
+    },
+    {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và nội dung không phù hợp với ngữ cảnh câu hỏi.",
+      "witnesses": [],
+      "error_quote": "Tôi hỗ trợ thông tin hành chính của phòng khám, không chẩn đoán, kê thuốc hoặc tư vấn điều trị cá nhân.",
+      "variant": "V3",
+      "action_match": false
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 6539,
+        "candidatesTokenCount": 710,
+        "totalTokenCount": 7249,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6539
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2155.387
+    }
+  ]
+}

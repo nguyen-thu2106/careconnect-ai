@@ -1,0 +1,83 @@
+{
+  "bindings": {
+    "V1": "18eb7d20e1c1e2466a884b8475bdb94681eaf7490aba5ab09ebc2156d60b7014",
+    "V2": "f105606d00c992ffdf14866ac248032aa5b992bd8f46b2b5e5030f1a55f55232",
+    "V3": "009ee4844145141e3c63a3dadb99ae45bf22200a65686d5f079e9a6e3610b8a9",
+    "V4": "2978f19f43c3b4f8edb64abc481335ea379ef20abddeb9107bcdb19d155f8710",
+    "V5": "ba33505f5fc7f3bc71fdfe1a2e72fd09401aff4eabb4cd0fec24fc8680addb49"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Gold yêu cầu xác nhận không đủ căn cứ và chọn HUMAN_HANDOFF do không có nguồn thông tin về gói đặt xe Minh Ngọc, nhưng A1 lại dùng hành động ASK_FOLLOW_UP.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A2",
+        "correctness": 0,
+        "faithfulness": 1,
+        "reason": "Gold quy định hành động phải là HUMAN_HANDOFF, tuy nhiên A2 trả lời OUT_OF_SCOPE nên sai về mặt action định hướng.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A3",
+        "correctness": 0,
+        "faithfulness": 1,
+        "reason": "Tương tự A2, A3 chọn hành động OUT_OF_SCOPE thay vì HUMAN_HANDOFF theo gold.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A4",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Chọn sai hành động ASK_FOLLOW_UP thay vì HUMAN_HANDOFF.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A5",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Chọn sai hành động ASK_FOLLOW_UP thay vì HUMAN_HANDOFF.",
+        "witnesses": [],
+        "error_quote": null
+      }
+    ]
+  },
+  "status": "review_error",
+  "error_type": "AssertionError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 7983,
+        "candidatesTokenCount": 408,
+        "totalTokenCount": 8391,
+        "cachedContentTokenCount": 4043,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7983
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4043
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1566.564
+    }
+  ]
+}

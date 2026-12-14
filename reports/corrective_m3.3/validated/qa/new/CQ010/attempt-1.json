@@ -1,0 +1,67 @@
+{
+  "id": "CQ010",
+  "split": "test",
+  "query": "Giá bao nhiêu?",
+  "group": "new",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:19:28.420586+00:00",
+  "result": {
+    "answer": "Bạn muốn hỏi giá dịch vụ nào?",
+    "action": "ASK_FOLLOW_UP",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-09",
+    "latency_ms": 177,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Giá bao nhiêu?",
+      "rewritten_query": "Giá bao nhiêu?",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {},
+      "subqueries": [],
+      "strategy": "CLARIFY",
+      "requested_action": "ASK_FOLLOW_UP",
+      "missing": [
+        "service"
+      ],
+      "clarification": "Bạn muốn hỏi giá dịch vụ nào?",
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-09",
+      "topic_query": "Giá bao nhiêu?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 4
+      },
+      "corrective": {
+        "rounds": [],
+        "stop_reason": "direct_action",
+        "semantic_http_calls": 0
+      },
+      "coverage": {},
+      "executions": []
+    }
+  },
+  "status": "succeeded",
+  "provider_attempts": [],
+  "total_ms": 177,
+  "finished_at": "2026-12-09T02:19:28.594149+00:00",
+  "context": {}
+}

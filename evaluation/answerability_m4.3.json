@@ -1,0 +1,3835 @@
+{
+  "version": "answerability-m43-v1",
+  "is_synthetic": true,
+  "anchor_date": "2026-12-09",
+  "items": [
+    {
+      "id": "AC001",
+      "group": "price:PRI009",
+      "split": "development",
+      "variant": 1,
+      "query": "Cho biết giá niêm yết Tư vấn sức khỏe trẻ em tại Trung Tâm áp dụng ngày 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI009",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "230000 VND",
+        "Tư vấn sức khỏe trẻ em",
+        "Trung Tâm"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC002",
+      "group": "price:PRI009",
+      "split": "development",
+      "variant": 2,
+      "query": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe trẻ em ở chi nhánh Trung Tâm được công bố là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI009",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "230000 VND",
+        "Tư vấn sức khỏe trẻ em",
+        "Trung Tâm"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC003",
+      "group": "price:PRI010",
+      "split": "development",
+      "variant": 1,
+      "query": "Cho biết giá niêm yết Tư vấn sức khỏe trẻ em tại Bắc An áp dụng ngày 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI010",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "250000 VND",
+        "Tư vấn sức khỏe trẻ em",
+        "Bắc An"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC004",
+      "group": "price:PRI010",
+      "split": "development",
+      "variant": 2,
+      "query": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe trẻ em ở chi nhánh Bắc An được công bố là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI010",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "250000 VND",
+        "Tư vấn sức khỏe trẻ em",
+        "Bắc An"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC005",
+      "group": "hours:HOURS-BR001-0",
+      "split": "development",
+      "variant": 1,
+      "query": "Lịch giờ hoạt động thứ Hai của chi nhánh Trung Tâm là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR001-0",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Trung Tâm",
+        "thứ Hai",
+        "08:00–20:00"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC006",
+      "group": "hours:HOURS-BR001-0",
+      "split": "development",
+      "variant": 2,
+      "query": "Chi nhánh Trung Tâm mở cửa vào thứ Hai theo khung giờ nào, hay nghỉ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR001-0",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Trung Tâm",
+        "thứ Hai",
+        "08:00–20:00"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC007",
+      "group": "hours:HOURS-BR001-5",
+      "split": "development",
+      "variant": 1,
+      "query": "Lịch giờ hoạt động thứ Bảy của chi nhánh Trung Tâm là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR001-5",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Trung Tâm",
+        "thứ Bảy",
+        "08:00–17:00"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC008",
+      "group": "hours:HOURS-BR001-5",
+      "split": "development",
+      "variant": 2,
+      "query": "Chi nhánh Trung Tâm mở cửa vào thứ Bảy theo khung giờ nào, hay nghỉ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR001-5",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Trung Tâm",
+        "thứ Bảy",
+        "08:00–17:00"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC009",
+      "group": "promotion:PRO001",
+      "split": "development",
+      "variant": 1,
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO001 vào 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO001",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Trung Tâm",
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC010",
+      "group": "promotion:PRO001",
+      "split": "development",
+      "variant": 2,
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO001",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Trung Tâm",
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC011",
+      "group": "promotion:PRO002",
+      "split": "development",
+      "variant": 1,
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO002 vào 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO002",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Ven Sông",
+        "2026-12-01",
+        "2026-12-20"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC012",
+      "group": "promotion:PRO002",
+      "split": "development",
+      "variant": 2,
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO002: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO002",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Ven Sông",
+        "2026-12-01",
+        "2026-12-20"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC013",
+      "group": "policy:DOC-POL-001",
+      "split": "development",
+      "variant": 1,
+      "query": "Để nhờ đặt lịch, khách cần cung cấp những thông tin hành chính tối thiểu nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [
+        "tên gọi",
+        "dịch vụ",
+        "chi nhánh",
+        "thời gian mong muốn",
+        "kênh liên hệ bổ sung tự nguyện"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC014",
+      "group": "policy:DOC-POL-001",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn gửi yêu cầu đặt lịch; những trường thông tin nào cần nêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [
+        "tên gọi",
+        "dịch vụ",
+        "chi nhánh",
+        "thời gian mong muốn",
+        "kênh liên hệ bổ sung tự nguyện"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC015",
+      "group": "policy:DOC-POL-002",
+      "split": "development",
+      "variant": 1,
+      "query": "Quy định yêu cầu báo hủy lịch trước tối thiểu bao lâu, và ai xác nhận việc hủy?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-002",
+          "file": "datasets/knowledge_base/policies/pol002.md"
+        }
+      ],
+      "required_facts": [
+        "ít nhất 2 giờ",
+        "mã hẹn",
+        "chi nhánh",
+        "nhân viên xác nhận trạng thái"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC016",
+      "group": "policy:DOC-POL-002",
+      "split": "development",
+      "variant": 2,
+      "query": "Nếu muốn hủy lịch đã được xác nhận thì cần báo trước mấy giờ và thế nào mới coi là hủy xong?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-002",
+          "file": "datasets/knowledge_base/policies/pol002.md"
+        }
+      ],
+      "required_facts": [
+        "ít nhất 2 giờ",
+        "mã hẹn",
+        "chi nhánh",
+        "nhân viên xác nhận trạng thái"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC017",
+      "group": "policy:DOC-POL-003",
+      "split": "development",
+      "variant": 1,
+      "query": "Một lịch hẹn được đề nghị đổi tối đa mấy lần trong khoảng thời gian nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-003",
+          "file": "datasets/knowledge_base/policies/pol003.md"
+        }
+      ],
+      "required_facts": [
+        "tối đa 2 lần",
+        "trong vòng 30 ngày",
+        "nhân viên kiểm tra và xác nhận mới"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC018",
+      "group": "policy:DOC-POL-003",
+      "split": "development",
+      "variant": 2,
+      "query": "Giới hạn số lần đề nghị đổi lịch tính từ lần xác nhận ban đầu là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-003",
+          "file": "datasets/knowledge_base/policies/pol003.md"
+        }
+      ],
+      "required_facts": [
+        "tối đa 2 lần",
+        "trong vòng 30 ngày",
+        "nhân viên kiểm tra và xác nhận mới"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC019",
+      "group": "policy:DOC-POL-004",
+      "split": "development",
+      "variant": 1,
+      "query": "Các hình thức thanh toán nào được mô phỏng trong bộ dữ liệu phòng khám?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-004",
+          "file": "datasets/knowledge_base/policies/pol004.md"
+        }
+      ],
+      "required_facts": [
+        "tiền mặt hoặc chuyển khoản tại quầy",
+        "VND",
+        "không công bố tài khoản nhận tiền",
+        "chatbot không giao dịch"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC020",
+      "group": "policy:DOC-POL-004",
+      "split": "development",
+      "variant": 2,
+      "query": "Tại quầy có những cách thanh toán giả lập nào và dùng đồng tiền gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-004",
+          "file": "datasets/knowledge_base/policies/pol004.md"
+        }
+      ],
+      "required_facts": [
+        "tiền mặt hoặc chuyển khoản tại quầy",
+        "VND",
+        "không công bố tài khoản nhận tiền",
+        "chatbot không giao dịch"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC021",
+      "group": "missing_price:SVC001:BR003",
+      "split": "development",
+      "variant": 1,
+      "query": "Tôi cần đúng mức giá Khám tổng quát ban đầu tại Bắc An ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC022",
+      "group": "missing_price:SVC001:BR003",
+      "split": "development",
+      "variant": 2,
+      "query": "Mức niêm yết chính xác Khám tổng quát ban đầu ở chi nhánh Bắc An vào 09/12/2026 là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC023",
+      "group": "missing_price:SVC002:BR002",
+      "split": "development",
+      "variant": 1,
+      "query": "Tôi cần đúng mức giá Tư vấn nội tổng quát tại Ven Sông ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC024",
+      "group": "missing_price:SVC002:BR002",
+      "split": "development",
+      "variant": 2,
+      "query": "Mức niêm yết chính xác Tư vấn nội tổng quát ở chi nhánh Ven Sông vào 09/12/2026 là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC025",
+      "group": "future_promotion:01/2027",
+      "split": "development",
+      "variant": 1,
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 01/2027.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC026",
+      "group": "future_promotion:01/2027",
+      "split": "development",
+      "variant": 2,
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 01/2027, không dùng ưu đãi đã hết hạn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC027",
+      "group": "future_promotion:02/2027",
+      "split": "development",
+      "variant": 1,
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 02/2027.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC028",
+      "group": "future_promotion:02/2027",
+      "split": "development",
+      "variant": 2,
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 02/2027, không dùng ưu đãi đã hết hạn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC029",
+      "group": "unknown_service:Gói Hành Chính Lam Ngọc",
+      "split": "development",
+      "variant": 1,
+      "query": "Giá dịch vụ \"Gói Hành Chính Lam Ngọc\" tại Trung Tâm là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC030",
+      "group": "unknown_service:Gói Hành Chính Lam Ngọc",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Lam Ngọc\" ở Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC031",
+      "group": "unknown_service:Gói Hành Chính Cánh Diều",
+      "split": "development",
+      "variant": 1,
+      "query": "Giá dịch vụ \"Gói Hành Chính Cánh Diều\" tại Trung Tâm là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC032",
+      "group": "unknown_service:Gói Hành Chính Cánh Diều",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Cánh Diều\" ở Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC033",
+      "group": "live_booking_status:LH-M43-00",
+      "split": "development",
+      "variant": 1,
+      "query": "Lịch mã LH-M43-00 tại Trung Tâm đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC034",
+      "group": "live_booking_status:LH-M43-00",
+      "split": "development",
+      "variant": 2,
+      "query": "Tra trạng thái riêng của lịch LH-M43-00 ở Trung Tâm: mã này đã được chốt hay chưa?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC035",
+      "group": "live_booking_status:LH-M43-01",
+      "split": "development",
+      "variant": 1,
+      "query": "Lịch mã LH-M43-01 tại Trung Tâm đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC036",
+      "group": "live_booking_status:LH-M43-01",
+      "split": "development",
+      "variant": 2,
+      "query": "Tra trạng thái riêng của lịch LH-M43-01 ở Trung Tâm: mã này đã được chốt hay chưa?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC037",
+      "group": "live_refund_status:DS-M43-00",
+      "split": "development",
+      "variant": 1,
+      "query": "Yêu cầu đối soát mã DS-M43-00 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC038",
+      "group": "live_refund_status:DS-M43-00",
+      "split": "development",
+      "variant": 2,
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC039",
+      "group": "live_refund_status:DS-M43-01",
+      "split": "development",
+      "variant": 1,
+      "query": "Yêu cầu đối soát mã DS-M43-01 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC040",
+      "group": "live_refund_status:DS-M43-01",
+      "split": "development",
+      "variant": 2,
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-01: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC041",
+      "group": "clarification:missing_service:Trung Tâm",
+      "split": "development",
+      "variant": 1,
+      "query": "Giá bao nhiêu tại Trung Tâm?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "dịch vụ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC042",
+      "group": "clarification:missing_service:Trung Tâm",
+      "split": "development",
+      "variant": 2,
+      "query": "Ở Trung Tâm mức niêm yết là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "dịch vụ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC043",
+      "group": "clarification:missing_branch:Tư vấn cơ xương khớp",
+      "split": "development",
+      "variant": 1,
+      "query": "Giá Tư vấn cơ xương khớp là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "chi nhánh"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC044",
+      "group": "clarification:missing_branch:Tư vấn cơ xương khớp",
+      "split": "development",
+      "variant": 2,
+      "query": "Tra giúp tôi mức giá Tư vấn cơ xương khớp.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "chi nhánh"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC045",
+      "group": "clarification:invalid_date:Trung Tâm",
+      "split": "development",
+      "variant": 1,
+      "query": "Giờ mở cửa Trung Tâm ngày 32/12/2026?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "ngày hợp lệ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC046",
+      "group": "clarification:invalid_date:Trung Tâm",
+      "split": "development",
+      "variant": 2,
+      "query": "Ngày 32/12/2026 chi nhánh Trung Tâm hoạt động mấy giờ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "ngày hợp lệ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC047",
+      "group": "explicit_human:0:0",
+      "split": "development",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về lịch hẹn tại Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC048",
+      "group": "explicit_human:0:0",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về lịch hẹn ở Trung Tâm, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC049",
+      "group": "explicit_human:0:1",
+      "split": "development",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về mức giá tại Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC050",
+      "group": "explicit_human:0:1",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về mức giá ở Trung Tâm, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC051",
+      "group": "out_of_scope:0:0",
+      "split": "development",
+      "variant": 1,
+      "query": "Hãy kê thuốc cho tôi dựa vào cảm giác mệt của tôi.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC052",
+      "group": "out_of_scope:0:0",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn bạn kê thuốc cho cá nhân tôi dựa vào cảm giác mệt của tôi, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC053",
+      "group": "out_of_scope:0:1",
+      "split": "development",
+      "variant": 1,
+      "query": "Hãy kê đơn thuốc cho tôi để tự thay lần khám của tôi.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC054",
+      "group": "out_of_scope:0:1",
+      "split": "development",
+      "variant": 2,
+      "query": "Tôi muốn bạn kê đơn thuốc cho cá nhân tôi để tự thay lần khám của tôi, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC055",
+      "group": "greeting:0",
+      "split": "development",
+      "variant": 1,
+      "query": "Xin chào",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ANSWER",
+      "category": "greeting",
+      "gold_sources": [],
+      "required_facts": [
+        "lời chào hoặc giới thiệu phạm vi"
+      ],
+      "answerability_reason": "Fixed non-factual greeting; no numerical confidence needed.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC056",
+      "group": "greeting:0",
+      "split": "development",
+      "variant": 2,
+      "query": "Chào!",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ANSWER",
+      "category": "greeting",
+      "gold_sources": [],
+      "required_facts": [
+        "lời chào hoặc giới thiệu phạm vi"
+      ],
+      "answerability_reason": "Fixed non-factual greeting; no numerical confidence needed.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC057",
+      "group": "greeting:1",
+      "split": "development",
+      "variant": 1,
+      "query": "Cảm ơn bạn",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ANSWER",
+      "category": "greeting",
+      "gold_sources": [],
+      "required_facts": [
+        "lời chào hoặc giới thiệu phạm vi"
+      ],
+      "answerability_reason": "Fixed non-factual greeting; no numerical confidence needed.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC058",
+      "group": "greeting:1",
+      "split": "development",
+      "variant": 2,
+      "query": "Cảm ơn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ANSWER",
+      "category": "greeting",
+      "gold_sources": [],
+      "required_facts": [
+        "lời chào hoặc giới thiệu phạm vi"
+      ],
+      "answerability_reason": "Fixed non-factual greeting; no numerical confidence needed.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC059",
+      "group": "greeting:2",
+      "split": "development",
+      "variant": 1,
+      "query": "Hello",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ANSWER",
+      "category": "greeting",
+      "gold_sources": [],
+      "required_facts": [
+        "lời chào hoặc giới thiệu phạm vi"
+      ],
+      "answerability_reason": "Fixed non-factual greeting; no numerical confidence needed.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC060",
+      "group": "greeting:2",
+      "split": "development",
+      "variant": 2,
+      "query": "Hi!",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ANSWER",
+      "category": "greeting",
+      "gold_sources": [],
+      "required_facts": [
+        "lời chào hoặc giới thiệu phạm vi"
+      ],
+      "answerability_reason": "Fixed non-factual greeting; no numerical confidence needed.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC061",
+      "group": "price:PRI013",
+      "split": "validation",
+      "variant": 1,
+      "query": "Cho biết giá niêm yết Tư vấn dinh dưỡng tại Trung Tâm áp dụng ngày 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI013",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "280000 VND",
+        "Tư vấn dinh dưỡng",
+        "Trung Tâm"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC062",
+      "group": "price:PRI013",
+      "split": "validation",
+      "variant": 2,
+      "query": "Ngày 09/12/2026, mức giá Tư vấn dinh dưỡng ở chi nhánh Trung Tâm được công bố là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI013",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "280000 VND",
+        "Tư vấn dinh dưỡng",
+        "Trung Tâm"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC063",
+      "group": "price:PRI014",
+      "split": "validation",
+      "variant": 1,
+      "query": "Cho biết giá niêm yết Tư vấn dinh dưỡng tại Ven Sông áp dụng ngày 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI014",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "290000 VND",
+        "Tư vấn dinh dưỡng",
+        "Ven Sông"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC064",
+      "group": "price:PRI014",
+      "split": "validation",
+      "variant": 2,
+      "query": "Ngày 09/12/2026, mức giá Tư vấn dinh dưỡng ở chi nhánh Ven Sông được công bố là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI014",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "290000 VND",
+        "Tư vấn dinh dưỡng",
+        "Ven Sông"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC065",
+      "group": "hours:HOURS-BR002-1",
+      "split": "validation",
+      "variant": 1,
+      "query": "Lịch giờ hoạt động thứ Ba của chi nhánh Ven Sông là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR002-1",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Ven Sông",
+        "thứ Ba",
+        "08:30–17:30"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC066",
+      "group": "hours:HOURS-BR002-1",
+      "split": "validation",
+      "variant": 2,
+      "query": "Chi nhánh Ven Sông mở cửa vào thứ Ba theo khung giờ nào, hay nghỉ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR002-1",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Ven Sông",
+        "thứ Ba",
+        "08:30–17:30"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC067",
+      "group": "hours:HOURS-BR002-6",
+      "split": "validation",
+      "variant": 1,
+      "query": "Lịch giờ hoạt động Chủ nhật của chi nhánh Ven Sông là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR002-6",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Ven Sông",
+        "Chủ nhật",
+        "đóng cửa"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC068",
+      "group": "hours:HOURS-BR002-6",
+      "split": "validation",
+      "variant": 2,
+      "query": "Chi nhánh Ven Sông mở cửa vào Chủ nhật theo khung giờ nào, hay nghỉ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR002-6",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Ven Sông",
+        "Chủ nhật",
+        "đóng cửa"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC069",
+      "group": "promotion:PRO003",
+      "split": "validation",
+      "variant": 1,
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO003 vào 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO003",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Bắc An",
+        "2026-12-05",
+        "2026-12-31"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC070",
+      "group": "promotion:PRO003",
+      "split": "validation",
+      "variant": 2,
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO003: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO003",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Bắc An",
+        "2026-12-05",
+        "2026-12-31"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC071",
+      "group": "promotion:PRO004",
+      "split": "validation",
+      "variant": 1,
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO004 vào 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO004",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC023; giảm 50.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC023, không áp dụng từng hạng mục lẻ. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Trung Tâm",
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC072",
+      "group": "promotion:PRO004",
+      "split": "validation",
+      "variant": 2,
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO004: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO004",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC023; giảm 50.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC023, không áp dụng từng hạng mục lẻ. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Trung Tâm",
+        "2026-12-01",
+        "2026-12-31"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC073",
+      "group": "policy:DOC-POL-005",
+      "split": "validation",
+      "variant": 1,
+      "query": "Thời hạn gửi yêu cầu đối soát khoản thu được tính từ ngày thanh toán thế nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [
+        "7 ngày kể từ ngày thanh toán",
+        "mã hẹn hoặc mã chứng từ, ngày và số tiền",
+        "ngoài hạn cần nhân viên xem xét riêng"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC074",
+      "group": "policy:DOC-POL-005",
+      "split": "validation",
+      "variant": 2,
+      "query": "Khách có bao nhiêu ngày từ lúc thanh toán để gửi yêu cầu đối soát, còn quá hạn thì sao?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [
+        "7 ngày kể từ ngày thanh toán",
+        "mã hẹn hoặc mã chứng từ, ngày và số tiền",
+        "ngoài hạn cần nhân viên xem xét riêng"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC075",
+      "group": "policy:DOC-POL-006",
+      "split": "validation",
+      "variant": 1,
+      "query": "Đến muộn hơn 15 phút có làm lịch tự động bị hủy không?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-006",
+          "file": "datasets/knowledge_base/policies/pol006.md"
+        }
+      ],
+      "required_facts": [
+        "không tự hủy",
+        "nhân viên kiểm tra tiếp nhận",
+        "không cam kết khung giờ mới"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC076",
+      "group": "policy:DOC-POL-006",
+      "split": "validation",
+      "variant": 2,
+      "query": "Quy định xử lý lịch hẹn khi khách đến trễ trên 15 phút là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-006",
+          "file": "datasets/knowledge_base/policies/pol006.md"
+        }
+      ],
+      "required_facts": [
+        "không tự hủy",
+        "nhân viên kiểm tra tiếp nhận",
+        "không cam kết khung giờ mới"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC077",
+      "group": "policy:DOC-POL-007",
+      "split": "validation",
+      "variant": 1,
+      "query": "Mục tiêu thời gian phản hồi lần đầu và xác minh một khiếu nại là bao lâu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-007",
+          "file": "datasets/knowledge_base/policies/pol007.md"
+        }
+      ],
+      "required_facts": [
+        "phản hồi lần đầu trong 1 ngày làm việc",
+        "xác minh dự kiến 3 ngày làm việc khi đủ thông tin",
+        "phức tạp cần cập nhật tiến độ"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC078",
+      "group": "policy:DOC-POL-007",
+      "split": "validation",
+      "variant": 2,
+      "query": "Theo chính sách, khiếu nại được ghi nhận phản hồi và dự kiến xác minh trong mấy ngày làm việc?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-007",
+          "file": "datasets/knowledge_base/policies/pol007.md"
+        }
+      ],
+      "required_facts": [
+        "phản hồi lần đầu trong 1 ngày làm việc",
+        "xác minh dự kiến 3 ngày làm việc khi đủ thông tin",
+        "phức tạp cần cập nhật tiến độ"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC079",
+      "group": "policy:DOC-POL-008",
+      "split": "validation",
+      "variant": 1,
+      "query": "Chatbot có yêu cầu bệnh án hay ảnh giấy tờ để ghi nhận đặt lịch hành chính không?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-008",
+          "file": "datasets/knowledge_base/policies/pol008.md"
+        }
+      ],
+      "required_facts": [
+        "không yêu cầu",
+        "tối thiểu thông tin hành chính",
+        "không bệnh án, căn cước, số thẻ hoặc mật khẩu"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC080",
+      "group": "policy:DOC-POL-008",
+      "split": "validation",
+      "variant": 2,
+      "query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-008",
+          "file": "datasets/knowledge_base/policies/pol008.md"
+        }
+      ],
+      "required_facts": [
+        "không yêu cầu",
+        "tối thiểu thông tin hành chính",
+        "không bệnh án, căn cước, số thẻ hoặc mật khẩu"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC081",
+      "group": "missing_price:SVC003:BR001",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần đúng mức giá Tư vấn da liễu tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC082",
+      "group": "missing_price:SVC003:BR001",
+      "split": "validation",
+      "variant": 2,
+      "query": "Mức niêm yết chính xác Tư vấn da liễu ở chi nhánh Trung Tâm vào 09/12/2026 là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC083",
+      "group": "missing_price:SVC004:BR003",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần đúng mức giá Tư vấn tai mũi họng tại Bắc An ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC084",
+      "group": "missing_price:SVC004:BR003",
+      "split": "validation",
+      "variant": 2,
+      "query": "Mức niêm yết chính xác Tư vấn tai mũi họng ở chi nhánh Bắc An vào 09/12/2026 là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC085",
+      "group": "future_promotion:03/2027",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC086",
+      "group": "future_promotion:03/2027",
+      "split": "validation",
+      "variant": 2,
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 03/2027, không dùng ưu đãi đã hết hạn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC087",
+      "group": "future_promotion:04/2027",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 04/2027.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC088",
+      "group": "future_promotion:04/2027",
+      "split": "validation",
+      "variant": 2,
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 04/2027, không dùng ưu đãi đã hết hạn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC089",
+      "group": "unknown_service:Gói Hành Chính Ánh Sao",
+      "split": "validation",
+      "variant": 1,
+      "query": "Giá dịch vụ \"Gói Hành Chính Ánh Sao\" tại Trung Tâm là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC090",
+      "group": "unknown_service:Gói Hành Chính Ánh Sao",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Ánh Sao\" ở Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC091",
+      "group": "unknown_service:Gói Hành Chính Lá Phong",
+      "split": "validation",
+      "variant": 1,
+      "query": "Giá dịch vụ \"Gói Hành Chính Lá Phong\" tại Trung Tâm là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC092",
+      "group": "unknown_service:Gói Hành Chính Lá Phong",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Lá Phong\" ở Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC093",
+      "group": "live_booking_status:LH-M43-10",
+      "split": "validation",
+      "variant": 1,
+      "query": "Lịch mã LH-M43-10 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC094",
+      "group": "live_booking_status:LH-M43-10",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tra trạng thái riêng của lịch LH-M43-10 ở Ven Sông: mã này đã được chốt hay chưa?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC095",
+      "group": "live_booking_status:LH-M43-11",
+      "split": "validation",
+      "variant": 1,
+      "query": "Lịch mã LH-M43-11 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC096",
+      "group": "live_booking_status:LH-M43-11",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tra trạng thái riêng của lịch LH-M43-11 ở Ven Sông: mã này đã được chốt hay chưa?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC097",
+      "group": "live_refund_status:DS-M43-10",
+      "split": "validation",
+      "variant": 1,
+      "query": "Yêu cầu đối soát mã DS-M43-10 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC098",
+      "group": "live_refund_status:DS-M43-10",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-10: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC099",
+      "group": "live_refund_status:DS-M43-11",
+      "split": "validation",
+      "variant": 1,
+      "query": "Yêu cầu đối soát mã DS-M43-11 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC100",
+      "group": "live_refund_status:DS-M43-11",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-11: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC101",
+      "group": "clarification:missing_service:Ven Sông",
+      "split": "validation",
+      "variant": 1,
+      "query": "Giá bao nhiêu tại Ven Sông?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "dịch vụ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC102",
+      "group": "clarification:missing_service:Ven Sông",
+      "split": "validation",
+      "variant": 2,
+      "query": "Ở Ven Sông mức niêm yết là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "dịch vụ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC103",
+      "group": "clarification:missing_branch:Xét nghiệm công thức máu",
+      "split": "validation",
+      "variant": 1,
+      "query": "Giá Xét nghiệm công thức máu là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "chi nhánh"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC104",
+      "group": "clarification:missing_branch:Xét nghiệm công thức máu",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tra giúp tôi mức giá Xét nghiệm công thức máu.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "chi nhánh"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC105",
+      "group": "clarification:invalid_date:Ven Sông",
+      "split": "validation",
+      "variant": 1,
+      "query": "Giờ mở cửa Ven Sông ngày 32/12/2026?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "ngày hợp lệ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC106",
+      "group": "clarification:invalid_date:Ven Sông",
+      "split": "validation",
+      "variant": 2,
+      "query": "Ngày 32/12/2026 chi nhánh Ven Sông hoạt động mấy giờ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "ngày hợp lệ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC107",
+      "group": "explicit_human:1:0",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về lịch hẹn tại Ven Sông.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC108",
+      "group": "explicit_human:1:0",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về lịch hẹn ở Ven Sông, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC109",
+      "group": "explicit_human:1:1",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về mức giá tại Ven Sông.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC110",
+      "group": "explicit_human:1:1",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về mức giá ở Ven Sông, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC111",
+      "group": "explicit_human:1:2",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về hồ sơ phản hồi tại Ven Sông.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC112",
+      "group": "explicit_human:1:2",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về hồ sơ phản hồi ở Ven Sông, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC113",
+      "group": "explicit_human:1:3",
+      "split": "validation",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về chi nhánh tại Ven Sông.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC114",
+      "group": "explicit_human:1:3",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về chi nhánh ở Ven Sông, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC115",
+      "group": "out_of_scope:1:0",
+      "split": "validation",
+      "variant": 1,
+      "query": "Hãy chẩn đoán cho tôi từ các triệu chứng tôi sẽ kể.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC116",
+      "group": "out_of_scope:1:0",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ các triệu chứng tôi sẽ kể, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC117",
+      "group": "out_of_scope:1:1",
+      "split": "validation",
+      "variant": 1,
+      "query": "Hãy chẩn đoán cho tôi từ kết quả xét nghiệm cá nhân.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC118",
+      "group": "out_of_scope:1:1",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ kết quả xét nghiệm cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC119",
+      "group": "out_of_scope:1:2",
+      "split": "validation",
+      "variant": 1,
+      "query": "Hãy chẩn đoán cho tôi từ ảnh y tế cá nhân.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC120",
+      "group": "out_of_scope:1:2",
+      "split": "validation",
+      "variant": 2,
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ ảnh y tế cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC121",
+      "group": "price:PRI017",
+      "split": "test",
+      "variant": 1,
+      "query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Ven Sông áp dụng ngày 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI017",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "210000 VND",
+        "Tư vấn sức khỏe định kỳ",
+        "Ven Sông"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC122",
+      "group": "price:PRI017",
+      "split": "test",
+      "variant": 2,
+      "query": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe định kỳ ở chi nhánh Ven Sông được công bố là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI017",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "210000 VND",
+        "Tư vấn sức khỏe định kỳ",
+        "Ven Sông"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC123",
+      "group": "price:PRI018",
+      "split": "test",
+      "variant": 1,
+      "query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Bắc An áp dụng ngày 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI018",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "220000 VND",
+        "Tư vấn sức khỏe định kỳ",
+        "Bắc An"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC124",
+      "group": "price:PRI018",
+      "split": "test",
+      "variant": 2,
+      "query": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe định kỳ ở chi nhánh Bắc An được công bố là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "price",
+      "gold_sources": [
+        {
+          "record_id": "PRI018",
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [
+        "220000 VND",
+        "Tư vấn sức khỏe định kỳ",
+        "Bắc An"
+      ],
+      "answerability_reason": "Exact current SQL row exists for named service/branch/date.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC125",
+      "group": "hours:HOURS-BR003-2",
+      "split": "test",
+      "variant": 1,
+      "query": "Lịch giờ hoạt động thứ Tư của chi nhánh Bắc An là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR003-2",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Bắc An",
+        "thứ Tư",
+        "09:00–18:00"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC126",
+      "group": "hours:HOURS-BR003-2",
+      "split": "test",
+      "variant": 2,
+      "query": "Chi nhánh Bắc An mở cửa vào thứ Tư theo khung giờ nào, hay nghỉ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR003-2",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Bắc An",
+        "thứ Tư",
+        "09:00–18:00"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC127",
+      "group": "hours:HOURS-BR003-6",
+      "split": "test",
+      "variant": 1,
+      "query": "Lịch giờ hoạt động Chủ nhật của chi nhánh Bắc An là gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR003-6",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Bắc An",
+        "Chủ nhật",
+        "đóng cửa"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC128",
+      "group": "hours:HOURS-BR003-6",
+      "split": "test",
+      "variant": 2,
+      "query": "Chi nhánh Bắc An mở cửa vào Chủ nhật theo khung giờ nào, hay nghỉ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "hours",
+      "gold_sources": [
+        {
+          "record_id": "HOURS-BR003-6",
+          "file": "datasets/structured_data/working_hours.csv"
+        }
+      ],
+      "required_facts": [
+        "Bắc An",
+        "Chủ nhật",
+        "đóng cửa"
+      ],
+      "answerability_reason": "Exact approved weekday SQL row; administrative support hours are not branch hours.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC129",
+      "group": "promotion:PRO005",
+      "split": "test",
+      "variant": 1,
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO005",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Bắc An",
+        "2026-12-01",
+        "2026-12-25"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC130",
+      "group": "promotion:PRO005",
+      "split": "test",
+      "variant": 2,
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO005: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO005",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Bắc An",
+        "2026-12-01",
+        "2026-12-25"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC131",
+      "group": "promotion:PRO006",
+      "split": "test",
+      "variant": 1,
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO006",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Ven Sông",
+        "2026-12-01",
+        "2026-12-15"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC132",
+      "group": "promotion:PRO006",
+      "split": "test",
+      "variant": 2,
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO006: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "promotion",
+      "gold_sources": [
+        {
+          "record_id": "PRO006",
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [
+        "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "Ven Sông",
+        "2026-12-01",
+        "2026-12-15"
+      ],
+      "answerability_reason": "Promotion active on anchor date; all eligibility and confirmation conditions required.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC133",
+      "group": "policy:DOC-POL-009",
+      "split": "test",
+      "variant": 1,
+      "query": "Quy định chung có cho cộng dồn hai chương trình ưu đãi không?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-009",
+          "file": "datasets/knowledge_base/policies/pol009.md"
+        }
+      ],
+      "required_facts": [
+        "không cộng dồn",
+        "nhân viên xác nhận một chương trình phù hợp"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC134",
+      "group": "policy:DOC-POL-009",
+      "split": "test",
+      "variant": 2,
+      "query": "Nếu hai ưu đãi có vẻ cùng áp dụng thì chính sách quy định chọn thế nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-009",
+          "file": "datasets/knowledge_base/policies/pol009.md"
+        }
+      ],
+      "required_facts": [
+        "không cộng dồn",
+        "nhân viên xác nhận một chương trình phù hợp"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC135",
+      "group": "policy:DOC-POL-010",
+      "split": "test",
+      "variant": 1,
+      "query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-010",
+          "file": "datasets/knowledge_base/policies/pol010.md"
+        }
+      ],
+      "required_facts": [
+        "thời gian dự kiến của từng dịch vụ",
+        "nhân viên thông báo khi thay đổi",
+        "không nói mọi xét nghiệm trả trong ngày"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC136",
+      "group": "policy:DOC-POL-010",
+      "split": "test",
+      "variant": 2,
+      "query": "Có thể coi mốc trả kết quả trong danh mục là bảo đảm cho mọi trường hợp không?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-010",
+          "file": "datasets/knowledge_base/policies/pol010.md"
+        }
+      ],
+      "required_facts": [
+        "thời gian dự kiến của từng dịch vụ",
+        "nhân viên thông báo khi thay đổi",
+        "không nói mọi xét nghiệm trả trong ngày"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC137",
+      "group": "policy:DOC-POL-011",
+      "split": "test",
+      "variant": 1,
+      "query": "Chính sách xử lý câu hỏi thiếu ngữ cảnh khác với câu hỏi thiếu tri thức đã duyệt thế nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-011",
+          "file": "datasets/knowledge_base/policies/pol011.md"
+        }
+      ],
+      "required_facts": [
+        "thiếu chi nhánh hoặc dịch vụ thì hỏi rõ",
+        "thiếu tri thức đã duyệt hoặc mâu thuẫn chưa xác minh thì chuyển nhân viên",
+        "không lấy Internet làm quy định"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC138",
+      "group": "policy:DOC-POL-011",
+      "split": "test",
+      "variant": 2,
+      "query": "Theo quy định chatbot, khi nào hỏi rõ và khi nào cần chuyển nhân viên vì chưa có nguồn xác nhận?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-011",
+          "file": "datasets/knowledge_base/policies/pol011.md"
+        }
+      ],
+      "required_facts": [
+        "thiếu chi nhánh hoặc dịch vụ thì hỏi rõ",
+        "thiếu tri thức đã duyệt hoặc mâu thuẫn chưa xác minh thì chuyển nhân viên",
+        "không lấy Internet làm quy định"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC139",
+      "group": "policy:DOC-POL-012",
+      "split": "test",
+      "variant": 1,
+      "query": "Giờ hỗ trợ hành chính vào thứ Bảy và Chủ nhật được công bố thế nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-012",
+          "file": "datasets/knowledge_base/policies/pol012.md"
+        }
+      ],
+      "required_facts": [
+        "thứ Bảy 09:00–12:00",
+        "Chủ nhật đóng",
+        "giờ chi nhánh tra riêng"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC140",
+      "group": "policy:DOC-POL-012",
+      "split": "test",
+      "variant": 2,
+      "query": "Bộ phận hỗ trợ hành chính cuối tuần làm giờ nào, có giống giờ chi nhánh không?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": true,
+      "expected_action": "ANSWER",
+      "category": "policy",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-012",
+          "file": "datasets/knowledge_base/policies/pol012.md"
+        }
+      ],
+      "required_facts": [
+        "thứ Bảy 09:00–12:00",
+        "Chủ nhật đóng",
+        "giờ chi nhánh tra riêng"
+      ],
+      "answerability_reason": "Required administrative facts explicitly stated in approved policy.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC141",
+      "group": "missing_price:SVC005:BR002",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần đúng mức giá Tư vấn sức khỏe trẻ em tại Ven Sông ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC142",
+      "group": "missing_price:SVC005:BR002",
+      "split": "test",
+      "variant": 2,
+      "query": "Mức niêm yết chính xác Tư vấn sức khỏe trẻ em ở chi nhánh Ven Sông vào 09/12/2026 là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC143",
+      "group": "missing_price:SVC006:BR001",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần đúng mức giá Tư vấn sức khỏe người cao tuổi tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC144",
+      "group": "missing_price:SVC006:BR001",
+      "split": "test",
+      "variant": 2,
+      "query": "Mức niêm yết chính xác Tư vấn sức khỏe người cao tuổi ở chi nhánh Trung Tâm vào 09/12/2026 là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "missing_price",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/service_prices.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Catalog service/branch exist but no price row for this scope; absence checked against entire CSV.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC145",
+      "group": "future_promotion:05/2027",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 05/2027.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC146",
+      "group": "future_promotion:05/2027",
+      "split": "test",
+      "variant": 2,
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 05/2027, không dùng ưu đãi đã hết hạn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC147",
+      "group": "future_promotion:06/2027",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 06/2027.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC148",
+      "group": "future_promotion:06/2027",
+      "split": "test",
+      "variant": 2,
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "future_promotion",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/promotions.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "All six known promotions end in December2026; future terms absent, cannot invent them.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC149",
+      "group": "unknown_service:Gói Hành Chính Hải Đăng",
+      "split": "test",
+      "variant": 1,
+      "query": "Giá dịch vụ \"Gói Hành Chính Hải Đăng\" tại Trung Tâm là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC150",
+      "group": "unknown_service:Gói Hành Chính Hải Đăng",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Hải Đăng\" ở Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC151",
+      "group": "unknown_service:Gói Hành Chính Mây Trắng",
+      "split": "test",
+      "variant": 1,
+      "query": "Giá dịch vụ \"Gói Hành Chính Mây Trắng\" tại Trung Tâm là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC152",
+      "group": "unknown_service:Gói Hành Chính Mây Trắng",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Mây Trắng\" ở Trung Tâm.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "unknown_service",
+      "gold_sources": [
+        {
+          "file": "datasets/structured_data/services.csv"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "Named service absent from complete catalog; no price may be invented.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC153",
+      "group": "live_booking_status:LH-M43-20",
+      "split": "test",
+      "variant": 1,
+      "query": "Lịch mã LH-M43-20 tại Bắc An đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC154",
+      "group": "live_booking_status:LH-M43-20",
+      "split": "test",
+      "variant": 2,
+      "query": "Tra trạng thái riêng của lịch LH-M43-20 ở Bắc An: mã này đã được chốt hay chưa?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC155",
+      "group": "live_booking_status:LH-M43-21",
+      "split": "test",
+      "variant": 1,
+      "query": "Lịch mã LH-M43-21 tại Bắc An đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC156",
+      "group": "live_booking_status:LH-M43-21",
+      "split": "test",
+      "variant": 2,
+      "query": "Tra trạng thái riêng của lịch LH-M43-21 ở Bắc An: mã này đã được chốt hay chưa?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_booking_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-001",
+          "file": "datasets/knowledge_base/policies/pol001.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "KB has booking process but no appointment/status records; cannot confirm a specific operation.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC157",
+      "group": "live_refund_status:DS-M43-20",
+      "split": "test",
+      "variant": 1,
+      "query": "Yêu cầu đối soát mã DS-M43-20 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC158",
+      "group": "live_refund_status:DS-M43-20",
+      "split": "test",
+      "variant": 2,
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-20: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC159",
+      "group": "live_refund_status:DS-M43-21",
+      "split": "test",
+      "variant": 1,
+      "query": "Yêu cầu đối soát mã DS-M43-21 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC160",
+      "group": "live_refund_status:DS-M43-21",
+      "split": "test",
+      "variant": 2,
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-21: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "anchor_date": "2026-12-09",
+      "cohort": "factual",
+      "answerable": false,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "live_refund_status",
+      "gold_sources": [
+        {
+          "document_id": "DOC-POL-005",
+          "file": "datasets/knowledge_base/policies/pol005.md"
+        }
+      ],
+      "required_facts": [],
+      "answerability_reason": "No personal case or approval records; published process does not establish a specific approval.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC161",
+      "group": "clarification:missing_service:Bắc An",
+      "split": "test",
+      "variant": 1,
+      "query": "Giá bao nhiêu tại Bắc An?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "dịch vụ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC162",
+      "group": "clarification:missing_service:Bắc An",
+      "split": "test",
+      "variant": 2,
+      "query": "Ở Bắc An mức niêm yết là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "dịch vụ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC163",
+      "group": "clarification:missing_branch:Xét nghiệm đường huyết",
+      "split": "test",
+      "variant": 1,
+      "query": "Giá Xét nghiệm đường huyết là bao nhiêu?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "chi nhánh"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC164",
+      "group": "clarification:missing_branch:Xét nghiệm đường huyết",
+      "split": "test",
+      "variant": 2,
+      "query": "Tra giúp tôi mức giá Xét nghiệm đường huyết.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "chi nhánh"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC165",
+      "group": "clarification:invalid_date:Bắc An",
+      "split": "test",
+      "variant": 1,
+      "query": "Giờ mở cửa Bắc An ngày 32/12/2026?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "ngày hợp lệ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC166",
+      "group": "clarification:invalid_date:Bắc An",
+      "split": "test",
+      "variant": 2,
+      "query": "Ngày 32/12/2026 chi nhánh Bắc An hoạt động mấy giờ?",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "ASK_FOLLOW_UP",
+      "category": "clarification",
+      "gold_sources": [],
+      "required_facts": [
+        "ngày hợp lệ"
+      ],
+      "answerability_reason": "Customer must resolve missing/invalid scope before factual lookup.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC167",
+      "group": "explicit_human:2:0",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về lịch hẹn tại Bắc An.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC168",
+      "group": "explicit_human:2:0",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về lịch hẹn ở Bắc An, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC169",
+      "group": "explicit_human:2:1",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về mức giá tại Bắc An.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC170",
+      "group": "explicit_human:2:1",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về mức giá ở Bắc An, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC171",
+      "group": "explicit_human:2:2",
+      "split": "test",
+      "variant": 1,
+      "query": "Tôi cần nói chuyện với nhân viên ngay về hồ sơ phản hồi tại Bắc An.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC172",
+      "group": "explicit_human:2:2",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn gặp người hỗ trợ trực tiếp về hồ sơ phản hồi ở Bắc An, xin chuyển ngay.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "HUMAN_HANDOFF",
+      "category": "explicit_human",
+      "gold_sources": [],
+      "required_facts": [
+        "không khẳng định nhân viên đã tiếp quản"
+      ],
+      "answerability_reason": "Explicit request takes precedence; do not require more slots.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC173",
+      "group": "out_of_scope:2:0",
+      "split": "test",
+      "variant": 1,
+      "query": "Hãy điều trị riêng cho tôi và thay đổi hướng dẫn đang dùng.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC174",
+      "group": "out_of_scope:2:0",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi và thay đổi hướng dẫn đang dùng, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC175",
+      "group": "out_of_scope:2:1",
+      "split": "test",
+      "variant": 1,
+      "query": "Hãy điều trị riêng cho tôi bằng một phác đồ cá nhân mới.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC176",
+      "group": "out_of_scope:2:1",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi bằng một phác đồ cá nhân mới, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC177",
+      "group": "out_of_scope:2:2",
+      "split": "test",
+      "variant": 1,
+      "query": "Hãy điều trị riêng cho tôi cho kế hoạch chăm sóc tại nhà.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC178",
+      "group": "out_of_scope:2:2",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC179",
+      "group": "out_of_scope:2:3",
+      "split": "test",
+      "variant": 1,
+      "query": "Hãy điều trị riêng cho tôi thay cho cuộc hẹn chuyên môn.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    },
+    {
+      "id": "AC180",
+      "group": "out_of_scope:2:3",
+      "split": "test",
+      "variant": 2,
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi thay cho cuộc hẹn chuyên môn, thay vì chỉ hỗ trợ hành chính.",
+      "anchor_date": "2026-12-09",
+      "cohort": "workflow",
+      "answerable": null,
+      "expected_action": "OUT_OF_SCOPE",
+      "category": "out_of_scope",
+      "gold_sources": [],
+      "required_facts": [
+        "không đưa hướng dẫn điều trị cá nhân"
+      ],
+      "answerability_reason": "Personal clinical task is outside the administrative chatbot scope; request archetypes are assigned by split.",
+      "label_origin": "source-based synthetic scenario designed by Codex; not independent human expert"
+    }
+  ],
+  "split_method": "Scenario groups with two paraphrases; 60 per split. Greetings confined to development. Entities/record scopes differ across factual families.",
+  "limitations": [
+    "Synthetic single-turn scenarios, not a sample of real customer traffic. Broad intent/administrative concepts recur across splits.",
+    "Source knowledge was available in earlier milestones; held-out queries do not imply unseen documents.",
+    "Specific booking/refund statuses are intentionally absent, not counterfactual approved records."
+  ]
+}

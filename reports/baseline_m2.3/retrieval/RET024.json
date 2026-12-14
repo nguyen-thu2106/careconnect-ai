@@ -1,0 +1,349 @@
+{
+  "id": "RET024",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:21:23.309279+00:00",
+  "query": "Nhân viên cần thực hiện theo những bước nào khi tra cứu kết quả chậm?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "c9f1751c-afe2-5ba9-8186-e93dcbc6ce71",
+      "document_id": "DOC-PROC-004",
+      "version": 1,
+      "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+      "content": "## Các bước\n\n1. Ghi nhận khách có lịch hay đến trực tiếp, chi nhánh và thời điểm đến nếu khách cung cấp.\n2. Đến muộn hơn 15 phút không tự hủy; nhờ nhân viên xác nhận phương án tiếp nhận.\n3. Nếu phản ánh chờ hơn 30 phút, ghi khoảng thời gian chờ và mong muốn xử lý, không tranh luận đúng sai.\n4. Khách yêu cầu nhân viên thì chuyển ngay, kèm dữ liệu đã có và phần chưa xác minh.",
+      "source": "knowledge_base/procedures/proc004.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 266,
+        "display_char_end": 642,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.3841027617454529,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+        "source": "knowledge_base/procedures/proc004.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-006",
+          "DOC-POL-007"
+        ],
+        "document_id": "DOC-PROC-004",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "5669a4af-0773-5959-845d-6770a85612ff",
+      "document_id": "DOC-FAQ-140",
+      "version": 1,
+      "title": "Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?",
+      "content": "## Trả lời\n\nKhông tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.",
+      "source": "knowledge_base/faq/faq140.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 210,
+        "display_char_end": 409,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.37632668018341064,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?",
+        "source": "knowledge_base/faq/faq140.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-006"
+        ],
+        "document_id": "DOC-FAQ-140",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "d53a4a67-627e-5d87-8623-a31afc5eb6e6",
+      "document_id": "DOC-FAQ-153",
+      "version": 1,
+      "title": "Kết quả chậm hơn thời gian dự kiến thì cần gửi gì?",
+      "content": "## Câu hỏi\n\nKết quả chậm hơn thời gian dự kiến thì cần gửi gì?",
+      "source": "knowledge_base/faq/faq153.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 140,
+        "display_char_end": 202,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 26,
+        "source_line_end": 28
+      },
+      "score": 0.37239453196525574,
+      "branch_id": null,
+      "metadata": {
+        "title": "Kết quả chậm hơn thời gian dự kiến thì cần gửi gì?",
+        "source": "knowledge_base/faq/faq153.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-153",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7b407469-3f26-5971-9133-c77ea69ad7f9",
+      "document_id": "DOC-FAQ-145",
+      "version": 1,
+      "title": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+      "content": "## Trả lời\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.",
+      "source": "knowledge_base/faq/faq145.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 234,
+        "display_char_end": 421,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.36879459023475647,
+      "branch_id": null,
+      "metadata": {
+        "title": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+        "source": "knowledge_base/faq/faq145.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-007"
+        ],
+        "document_id": "DOC-FAQ-145",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ecdcc405-f90d-5646-bdf9-4cca593a9f26",
+      "document_id": "DOC-POL-006",
+      "version": 1,
+      "title": "Đến muộn và thời gian chờ",
+      "content": "## late — Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?\n\nKhông tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.",
+      "source": "knowledge_base/policies/pol006.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 241,
+        "display_char_end": 493,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.36795496940612793,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đến muộn và thời gian chờ",
+        "source": "knowledge_base/policies/pol006.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-006",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-004",
+        "chunk_id": "c9f1751c-afe2-5ba9-8186-e93dcbc6ce71",
+        "version": 1,
+        "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+        "source": "knowledge_base/procedures/proc004.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 266,
+          "display_char_end": 642,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận khách có lịch hay đến trực tiếp, chi nhánh và thời điểm đến nếu khách cung cấp.\n2. Đến muộn hơn 15 phút không tự hủy; nhờ nhân viên xác nhận phương án tiếp nhận.\n3. Nếu phản ánh chờ hơn 30 phút, ghi khoảng thời gian chờ và mong muốn xử lý, không tranh luận đúng sai.\n4. Khách yêu cầu nhân viên thì chuyển ngay, kèm dữ liệu đã có và phần chưa xác minh.",
+        "score": 0.3841027617454529,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-140",
+        "chunk_id": "5669a4af-0773-5959-845d-6770a85612ff",
+        "version": 1,
+        "title": "Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?",
+        "source": "knowledge_base/faq/faq140.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 210,
+          "display_char_end": 409,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nKhông tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.",
+        "score": 0.37632668018341064,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-153",
+        "chunk_id": "d53a4a67-627e-5d87-8623-a31afc5eb6e6",
+        "version": 1,
+        "title": "Kết quả chậm hơn thời gian dự kiến thì cần gửi gì?",
+        "source": "knowledge_base/faq/faq153.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 140,
+          "display_char_end": 202,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 26,
+          "source_line_end": 28
+        },
+        "content": "## Câu hỏi\n\nKết quả chậm hơn thời gian dự kiến thì cần gửi gì?",
+        "score": 0.37239453196525574,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-145",
+        "chunk_id": "7b407469-3f26-5971-9133-c77ea69ad7f9",
+        "version": 1,
+        "title": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+        "source": "knowledge_base/faq/faq145.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 234,
+          "display_char_end": 421,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.",
+        "score": 0.36879459023475647,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-006",
+        "chunk_id": "ecdcc405-f90d-5646-bdf9-4cca593a9f26",
+        "version": 1,
+        "title": "Đến muộn và thời gian chờ",
+        "source": "knowledge_base/policies/pol006.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 241,
+          "display_char_end": 493,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## late — Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?\n\nKhông tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.",
+        "score": 0.36795496940612793,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 3840,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 95.35699999833014,
+    "retrieval_total_ms": 1372.5763999973424,
+    "retrieval_without_embedding_ms": 1277.2193999990122,
+    "context_ms": 1782.8704999992624,
+    "total_ms": 3157.5291999906767
+  },
+  "ranked_documents": [
+    "DOC-PROC-004",
+    "DOC-FAQ-140",
+    "DOC-FAQ-153",
+    "DOC-FAQ-145",
+    "DOC-POL-006"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

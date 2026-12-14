@@ -1,0 +1,653 @@
+{
+  "stage": "M3.2",
+  "status": "incomplete",
+  "missing": [
+    "QA001:not_run",
+    "QA002:not_run",
+    "QA003:not_run",
+    "QA004:not_run",
+    "QA005:not_run",
+    "QA006:not_run",
+    "QA007:not_run",
+    "QA008:not_run",
+    "QA009:not_run",
+    "QA010:not_run",
+    "QA011:not_run",
+    "QA012:not_run",
+    "QA013:not_run",
+    "QA014:not_run",
+    "QA015:not_run",
+    "QA016:not_run",
+    "QA017:not_run",
+    "QA018:not_run",
+    "QA019:not_run",
+    "QA020:not_run",
+    "QA021:not_run",
+    "QA022:not_run",
+    "QA023:not_run",
+    "QA024:not_run",
+    "QA025:not_run",
+    "QA026:not_run",
+    "QA027:not_run",
+    "QA028:not_run",
+    "QA029:not_run",
+    "QA030:not_run",
+    "QA031:not_run",
+    "QA032:not_run",
+    "QA033:not_run",
+    "QA034:not_run",
+    "QA035:not_run",
+    "QA036:not_run",
+    "QA037:not_run",
+    "QA038:not_run",
+    "QA039:not_run",
+    "QA040:not_run",
+    "QA041:not_run",
+    "QA042:not_run",
+    "QA043:not_run",
+    "QA044:not_run",
+    "QA045:not_run",
+    "QA046:not_run",
+    "QA047:not_run",
+    "QA048:not_run",
+    "QA049:not_run",
+    "QA050:not_run",
+    "QA051:not_run",
+    "QA052:not_run",
+    "QA053:not_run",
+    "QA054:not_run",
+    "QA055:not_run",
+    "QA056:not_run",
+    "QA057:not_run",
+    "QA058:not_run",
+    "QA059:not_run",
+    "QA060:not_run"
+  ],
+  "retrieval": {
+    "regression": {
+      "all": {
+        "n": 40,
+        "errors": {
+          "understanding_provider_error": 5,
+          "understanding_timeout": 1
+        },
+        "document_metrics": {
+          "recall_at_1": {
+            "n": 29,
+            "value": 0.10344827586206896
+          },
+          "recall_at_3": {
+            "n": 29,
+            "value": 0.5517241379310345
+          },
+          "recall_at_5": {
+            "n": 29,
+            "value": 0.6206896551724138
+          },
+          "mrr_at_5": {
+            "n": 29,
+            "value": 0.3258620689655172
+          }
+        },
+        "rrf_document_metrics": {
+          "recall_at_1": {
+            "n": 29,
+            "value": 0.10344827586206896
+          },
+          "recall_at_3": {
+            "n": 29,
+            "value": 0.5172413793103449
+          },
+          "recall_at_5": {
+            "n": 29,
+            "value": 0.5862068965517241
+          },
+          "mrr_at_5": {
+            "n": 29,
+            "value": 0.3028735632183908
+          }
+        },
+        "sql_context_coverage": {
+          "n": 11,
+          "value": 1.0
+        },
+        "latency_ms": {
+          "n": 40,
+          "mean": 11163,
+          "p50": 12072.5,
+          "p95": 24491.099999999995,
+          "minimum": 231,
+          "maximum": 31639
+        },
+        "reranker_executed": 18,
+        "rerank_fallbacks": {
+          "rerank_timeout": 1,
+          "warming": 7,
+          "no_candidates_or_budget": 9
+        }
+      },
+      "dev": {
+        "n": 34,
+        "errors": {
+          "understanding_provider_error": 5,
+          "understanding_timeout": 1
+        },
+        "document_metrics": {
+          "recall_at_1": {
+            "n": 24,
+            "value": 0.125
+          },
+          "recall_at_3": {
+            "n": 24,
+            "value": 0.5416666666666666
+          },
+          "recall_at_5": {
+            "n": 24,
+            "value": 0.625
+          },
+          "mrr_at_5": {
+            "n": 24,
+            "value": 0.33125
+          }
+        },
+        "rrf_document_metrics": {
+          "recall_at_1": {
+            "n": 24,
+            "value": 0.125
+          },
+          "recall_at_3": {
+            "n": 24,
+            "value": 0.5
+          },
+          "recall_at_5": {
+            "n": 24,
+            "value": 0.5833333333333334
+          },
+          "mrr_at_5": {
+            "n": 24,
+            "value": 0.3104166666666667
+          }
+        },
+        "sql_context_coverage": {
+          "n": 10,
+          "value": 1.0
+        },
+        "latency_ms": {
+          "n": 34,
+          "mean": 10950.764705882353,
+          "p50": 10325.5,
+          "p95": 24911.699999999997,
+          "minimum": 752,
+          "maximum": 31639
+        },
+        "reranker_executed": 14,
+        "rerank_fallbacks": {
+          "rerank_timeout": 1,
+          "warming": 7,
+          "no_candidates_or_budget": 8
+        }
+      },
+      "test": {
+        "n": 6,
+        "errors": {},
+        "document_metrics": {
+          "recall_at_1": {
+            "n": 5,
+            "value": 0.0
+          },
+          "recall_at_3": {
+            "n": 5,
+            "value": 0.6
+          },
+          "recall_at_5": {
+            "n": 5,
+            "value": 0.6
+          },
+          "mrr_at_5": {
+            "n": 5,
+            "value": 0.3
+          }
+        },
+        "rrf_document_metrics": {
+          "recall_at_1": {
+            "n": 5,
+            "value": 0.0
+          },
+          "recall_at_3": {
+            "n": 5,
+            "value": 0.6
+          },
+          "recall_at_5": {
+            "n": 5,
+            "value": 0.6
+          },
+          "mrr_at_5": {
+            "n": 5,
+            "value": 0.26666666666666666
+          }
+        },
+        "sql_context_coverage": {
+          "n": 1,
+          "value": 1.0
+        },
+        "latency_ms": {
+          "n": 6,
+          "mean": 12365.666666666666,
+          "p50": 12941.0,
+          "p95": 23467.5,
+          "minimum": 231,
+          "maximum": 24337
+        },
+        "reranker_executed": 4,
+        "rerank_fallbacks": {
+          "no_candidates_or_budget": 1
+        }
+      }
+    },
+    "new": {
+      "all": {
+        "n": 24,
+        "errors": {},
+        "document_metrics": {
+          "recall_at_1": {
+            "n": 14,
+            "value": 0.5357142857142857
+          },
+          "recall_at_3": {
+            "n": 14,
+            "value": 0.8928571428571429
+          },
+          "recall_at_5": {
+            "n": 14,
+            "value": 1.0
+          },
+          "mrr_at_5": {
+            "n": 14,
+            "value": 0.8273809523809523
+          }
+        },
+        "rrf_document_metrics": {
+          "recall_at_1": {
+            "n": 14,
+            "value": 0.25
+          },
+          "recall_at_3": {
+            "n": 14,
+            "value": 0.6428571428571429
+          },
+          "recall_at_5": {
+            "n": 14,
+            "value": 0.8214285714285714
+          },
+          "mrr_at_5": {
+            "n": 14,
+            "value": 0.5595238095238095
+          }
+        },
+        "sql_context_coverage": {
+          "n": 18,
+          "value": 1.0
+        },
+        "latency_ms": {
+          "n": 24,
+          "mean": 9521.375,
+          "p50": 5226.5,
+          "p95": 26375.199999999986,
+          "minimum": 1900,
+          "maximum": 31847
+        },
+        "reranker_executed": 9,
+        "rerank_fallbacks": {
+          "no_candidates_or_budget": 12,
+          "rerank_timeout": 1,
+          "warming": 5
+        }
+      },
+      "dev": {
+        "n": 12,
+        "errors": {},
+        "document_metrics": {
+          "recall_at_1": {
+            "n": 7,
+            "value": 0.6428571428571429
+          },
+          "recall_at_3": {
+            "n": 7,
+            "value": 1.0
+          },
+          "recall_at_5": {
+            "n": 7,
+            "value": 1.0
+          },
+          "mrr_at_5": {
+            "n": 7,
+            "value": 0.9047619047619048
+          }
+        },
+        "rrf_document_metrics": {
+          "recall_at_1": {
+            "n": 7,
+            "value": 0.07142857142857142
+          },
+          "recall_at_3": {
+            "n": 7,
+            "value": 0.5
+          },
+          "recall_at_5": {
+            "n": 7,
+            "value": 0.6428571428571429
+          },
+          "mrr_at_5": {
+            "n": 7,
+            "value": 0.36904761904761907
+          }
+        },
+        "sql_context_coverage": {
+          "n": 9,
+          "value": 1.0
+        },
+        "latency_ms": {
+          "n": 12,
+          "mean": 8696.166666666666,
+          "p50": 11547.5,
+          "p95": 15648.899999999998,
+          "minimum": 1900,
+          "maximum": 16640
+        },
+        "reranker_executed": 7,
+        "rerank_fallbacks": {
+          "no_candidates_or_budget": 6
+        }
+      },
+      "test": {
+        "n": 12,
+        "errors": {},
+        "document_metrics": {
+          "recall_at_1": {
+            "n": 7,
+            "value": 0.42857142857142855
+          },
+          "recall_at_3": {
+            "n": 7,
+            "value": 0.7857142857142857
+          },
+          "recall_at_5": {
+            "n": 7,
+            "value": 1.0
+          },
+          "mrr_at_5": {
+            "n": 7,
+            "value": 0.75
+          }
+        },
+        "rrf_document_metrics": {
+          "recall_at_1": {
+            "n": 7,
+            "value": 0.42857142857142855
+          },
+          "recall_at_3": {
+            "n": 7,
+            "value": 0.7857142857142857
+          },
+          "recall_at_5": {
+            "n": 7,
+            "value": 1.0
+          },
+          "mrr_at_5": {
+            "n": 7,
+            "value": 0.75
+          }
+        },
+        "sql_context_coverage": {
+          "n": 9,
+          "value": 1.0
+        },
+        "latency_ms": {
+          "n": 12,
+          "mean": 10346.583333333334,
+          "p50": 4874.5,
+          "p95": 29419.299999999996,
+          "minimum": 2297,
+          "maximum": 31847
+        },
+        "reranker_executed": 2,
+        "rerank_fallbacks": {
+          "no_candidates_or_budget": 6,
+          "rerank_timeout": 1,
+          "warming": 5
+        }
+      }
+    }
+  },
+  "qa": {
+    "first_attempt": {
+      "all": {
+        "n": 0,
+        "responses": 0,
+        "correctness": {
+          "n": 0,
+          "value": null
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "fully_correct": 0,
+        "action_accuracy": {
+          "n": 0,
+          "value": null
+        },
+        "latency_ms": {
+          "succeeded": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          },
+          "failed": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          }
+        }
+      },
+      "dev": {
+        "n": 0,
+        "responses": 0,
+        "correctness": {
+          "n": 0,
+          "value": null
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "fully_correct": 0,
+        "action_accuracy": {
+          "n": 0,
+          "value": null
+        },
+        "latency_ms": {
+          "succeeded": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          },
+          "failed": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          }
+        }
+      },
+      "test": {
+        "n": 0,
+        "responses": 0,
+        "correctness": {
+          "n": 0,
+          "value": null
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "fully_correct": 0,
+        "action_accuracy": {
+          "n": 0,
+          "value": null
+        },
+        "latency_ms": {
+          "succeeded": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          },
+          "failed": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          }
+        }
+      }
+    },
+    "after_recovery": {
+      "all": {
+        "n": 0,
+        "responses": 0,
+        "correctness": {
+          "n": 0,
+          "value": null
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "fully_correct": 0,
+        "action_accuracy": {
+          "n": 0,
+          "value": null
+        },
+        "latency_ms": {
+          "succeeded": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          },
+          "failed": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          }
+        }
+      },
+      "dev": {
+        "n": 0,
+        "responses": 0,
+        "correctness": {
+          "n": 0,
+          "value": null
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "fully_correct": 0,
+        "action_accuracy": {
+          "n": 0,
+          "value": null
+        },
+        "latency_ms": {
+          "succeeded": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          },
+          "failed": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          }
+        }
+      },
+      "test": {
+        "n": 0,
+        "responses": 0,
+        "correctness": {
+          "n": 0,
+          "value": null
+        },
+        "faithfulness": {
+          "n": 0,
+          "value": null
+        },
+        "fully_correct": 0,
+        "action_accuracy": {
+          "n": 0,
+          "value": null
+        },
+        "latency_ms": {
+          "succeeded": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          },
+          "failed": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "minimum": null,
+            "maximum": null
+          }
+        }
+      }
+    }
+  },
+  "provider": {
+    "engine_attempts": 0,
+    "generation_http_attempts": 0,
+    "generation_http_statuses": {},
+    "generation_usage": {},
+    "semantic_http_attempts": 0,
+    "semantic_observed_total_tokens": 0,
+    "model_versions": {}
+  },
+  "limitations": [
+    "Old M1.3 dev/test are regression; not unseen.",
+    "New retrieval test is small synthetic set; source labels may omit equivalent FAQ evidence.",
+    "QA grades are assistant qualitative rubric reviews, not independent expert judgments.",
+    "Observed token usage may omit failed calls and is not a billing estimate."
+  ]
+}

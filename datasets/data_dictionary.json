@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "dataset_version": "1.0.0",
+  "is_synthetic": true,
+  "snapshot_date": "2026-12-08",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "encoding": "UTF-8 without BOM; Unicode NFC",
+  "interval_semantics": "Date bounds are inclusive; null effective_to means no end date.",
+  "tables": {
+    "branches": {
+      "primary_key": [
+        "branch_id"
+      ],
+      "fields": {
+        "branch_id": "string",
+        "name": "string",
+        "address": "string",
+        "phone": "nullable_string"
+      }
+    },
+    "services": {
+      "primary_key": [
+        "service_id"
+      ],
+      "fields": {
+        "service_id": "string",
+        "name": "string",
+        "description": "string",
+        "category": "string",
+        "active": "boolean"
+      }
+    },
+    "service_prices": {
+      "primary_key": [
+        "price_id"
+      ],
+      "fields": {
+        "price_id": "string",
+        "service_id": "FK:services",
+        "branch_id": "FK:branches",
+        "price": "integer_VND",
+        "currency": "VND",
+        "effective_from": "date",
+        "effective_to": "nullable_date"
+      }
+    },
+    "working_hours": {
+      "primary_key": [
+        "branch_id",
+        "day_of_week"
+      ],
+      "fields": {
+        "branch_id": "FK:branches",
+        "day_of_week": "integer_0_Monday_to_6_Sunday",
+        "closed": "boolean",
+        "open_time": "nullable_HH:MM",
+        "close_time": "nullable_HH:MM"
+      }
+    },
+    "promotions": {
+      "primary_key": [
+        "promotion_id"
+      ],
+      "fields": {
+        "promotion_id": "string",
+        "title": "string",
+        "conditions": "string_with_service_ID_and_discount",
+        "branch_id": "FK:branches",
+        "start_date": "date",
+        "end_date": "date"
+      }
+    }
+  },
+  "taxonomy": [
+    "clinic",
+    "branch",
+    "service",
+    "policy",
+    "procedure",
+    "promotion",
+    "faq"
+  ],
+  "approval_semantics": "approved means reviewed as a fictional fixture for software evaluation, not clinical approval.",
+  "source_of_truth": {
+    "prices": "structured_data/service_prices.csv",
+    "hours": "structured_data/working_hours.csv",
+    "promotions": "structured_data/promotions.csv"
+  },
+  "promotion_conditions_contract": "Dịch vụ SVCxxx; giảm N.NNN đồng ...; references must match active branch/service prices.",
+  "metadata_required": [
+    "document_id",
+    "version",
+    "title",
+    "category",
+    "source",
+    "branch_id",
+    "approval_status",
+    "is_synthetic",
+    "effective_from",
+    "effective_to",
+    "last_verified_at",
+    "references"
+  ],
+  "evaluation": {
+    "retrieval_relevance": "Each expected source has relevance 1; future chunk IDs are not fabricated.",
+    "golden_answer": "Reference wording, not the only accepted paraphrase; numeric facts and expected action must remain correct.",
+    "split": "SHA-256 of careconnect-m13-v1:case_group, first eight hex digits mod 5; 0=test, otherwise dev. Do not tune on held-out test labels.",
+    "no_training": "No fine-tuning or training split is provided. KB FAQs are retrievable corpus, evaluation questions are separately written."
+  }
+}

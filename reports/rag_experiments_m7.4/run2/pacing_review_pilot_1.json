@@ -1,0 +1,46 @@
+{
+  "position": "after completed case/review; outside pipeline case latency",
+  "window_seconds": 65,
+  "pause_after_requests": 12,
+  "pause_after_prompt_tokens": 30000,
+  "source_sha256": "b6d35ac642206438edfae42db1c78498b119999b699abf7ee29cabb6f14aa6db",
+  "waits": [
+    {
+      "after": "reviews/QA003.json",
+      "seconds": 58.997
+    },
+    {
+      "after": "reviews/QA003.json",
+      "seconds": 3.995
+    },
+    {
+      "after": "reviews/QA004.json",
+      "seconds": 0.61
+    },
+    {
+      "after": "reviews/QA111.json",
+      "seconds": 58.28
+    },
+    {
+      "after": "reviews/QA111.json",
+      "seconds": 3.279
+    },
+    {
+      "after": "reviews/QA111.json",
+      "seconds": 2.303
+    },
+    {
+      "after": "reviews/QA261.json",
+      "seconds": 55.568
+    },
+    {
+      "after": "reviews/QA261.json",
+      "seconds": 0.567
+    },
+    {
+      "after": "reviews/QA281.json",
+      "seconds": 0.1
+    }
+  ],
+  "exit_code": 0
+}

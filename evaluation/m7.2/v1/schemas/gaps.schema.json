@@ -1,0 +1,348 @@
+{
+  "$defs": {
+    "GapGold": {
+      "additionalProperties": false,
+      "properties": {
+        "management_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "MISSING_KNOWLEDGE",
+                "RETRIEVAL_FAILURE",
+                "OUTDATED_KNOWLEDGE",
+                "CONFLICTING_KNOWLEDGE",
+                "INSUFFICIENT_CONTEXT",
+                "OUT_OF_SCOPE"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Management Type"
+        },
+        "true_knowledge_gap": {
+          "title": "True Knowledge Gap",
+          "type": "boolean"
+        },
+        "candidate_eligible": {
+          "title": "Candidate Eligible",
+          "type": "boolean"
+        },
+        "expected_action": {
+          "anyOf": [
+            {
+              "enum": [
+                "ANSWER",
+                "ASK_FOLLOW_UP",
+                "HUMAN_HANDOFF",
+                "OUT_OF_SCOPE",
+                "RECORD",
+                "RECORD_PARTIAL",
+                "AI_SUPPORT"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Expected Action"
+        },
+        "expected_http_status": {
+          "title": "Expected Http Status",
+          "type": "integer"
+        },
+        "resolution_verified_required": {
+          "title": "Resolution Verified Required",
+          "type": "boolean"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "management_type",
+        "true_knowledge_gap",
+        "candidate_eligible",
+        "expected_action",
+        "expected_http_status",
+        "resolution_verified_required",
+        "reason"
+      ],
+      "title": "GapGold",
+      "type": "object"
+    },
+    "Injection": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "description": "Sandbox only. suppress_current excludes keys and their documents/chunks from the entire scenario corpus, including SQL/dense/BM25; drop_relevant_hits keeps the corpus intact and faults retrieval. Never mutate live stores.",
+          "enum": [
+            "none",
+            "retrieval_overlay",
+            "suppress_current",
+            "drop_relevant_hits",
+            "provider_error"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "fixture_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fixture Ids",
+          "type": "array"
+        },
+        "suppress_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Suppress Keys",
+          "type": "array"
+        },
+        "expected_error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Expected Error"
+        },
+        "live_corpus_writes": {
+          "const": 0,
+          "default": 0,
+          "title": "Live Corpus Writes",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mode",
+        "fixture_ids",
+        "suppress_keys",
+        "expected_error"
+      ],
+      "title": "Injection",
+      "type": "object"
+    },
+    "Lineage": {
+      "additionalProperties": false,
+      "properties": {
+        "origin": {
+          "enum": [
+            "legacy_reuse",
+            "new_source_based",
+            "new_dialogue",
+            "new_controlled_scenario"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "legacy_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Legacy Refs",
+          "type": "array"
+        },
+        "concept_key": {
+          "title": "Concept Key",
+          "type": "string"
+        },
+        "historical_concept_seen": {
+          "title": "Historical Concept Seen",
+          "type": "boolean"
+        },
+        "shared_knowledge": {
+          "const": true,
+          "default": true,
+          "title": "Shared Knowledge",
+          "type": "boolean"
+        },
+        "authoring": {
+          "const": "single_author_source_based_synthetic",
+          "default": "single_author_source_based_synthetic",
+          "title": "Authoring",
+          "type": "string"
+        },
+        "review_status": {
+          "const": "source_checked_single_author",
+          "default": "source_checked_single_author",
+          "title": "Review Status",
+          "type": "string"
+        },
+        "independent_human_review": {
+          "const": false,
+          "default": false,
+          "title": "Independent Human Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "origin",
+        "legacy_refs",
+        "concept_key",
+        "historical_concept_seen"
+      ],
+      "title": "Lineage",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "document",
+            "record",
+            "fixture"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Grade",
+          "type": "integer"
+        },
+        "role": {
+          "enum": [
+            "answer",
+            "workflow",
+            "counterevidence"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "chunk_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Chunk Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "key",
+        "kind",
+        "version",
+        "sha256",
+        "quote",
+        "grade",
+        "role",
+        "chunk_ids"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "minLength": 4,
+      "title": "Id",
+      "type": "string"
+    },
+    "group_id": {
+      "minLength": 4,
+      "title": "Group Id",
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "validation",
+        "test"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true,
+      "default": true,
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "lineage": {
+      "$ref": "#/$defs/Lineage"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "qa_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Qa Id"
+    },
+    "query": {
+      "title": "Query",
+      "type": "string"
+    },
+    "as_of": {
+      "title": "As Of",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "injection": {
+      "$ref": "#/$defs/Injection"
+    },
+    "expected": {
+      "$ref": "#/$defs/GapGold"
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "split",
+    "lineage",
+    "category",
+    "qa_id",
+    "query",
+    "as_of",
+    "evidence",
+    "injection",
+    "expected"
+  ],
+  "title": "Gap",
+  "type": "object"
+}

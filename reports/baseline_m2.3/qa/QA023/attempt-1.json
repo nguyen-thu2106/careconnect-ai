@@ -1,0 +1,645 @@
+{
+  "id": "QA023",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:22:58.416341+00:00",
+  "query": "Một buổi Tư vấn da liễu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Một buổi Tư vấn da liễu dự kiến kéo dài 25 phút và thông tin được trao đổi trong buổi hẹn [S3].",
+    "source_ids": [
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC003",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC003",
+          "name": "Tư vấn da liễu",
+          "description": "Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC003",
+        "title": "Tư vấn da liễu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Tư vấn da liễu: Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 17285,
+    "retrieval": [
+      {
+        "chunk_id": "c19a4088-c2be-5511-a178-4235e7a23ac6",
+        "document_id": "DOC-FAQ-009",
+        "version": 1,
+        "score": 0.5818461179733276
+      },
+      {
+        "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "document_id": "DOC-SVC003",
+        "version": 1,
+        "score": 0.5718061923980713
+      },
+      {
+        "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+        "document_id": "DOC-FAQ-012",
+        "version": 1,
+        "score": 0.5591370463371277
+      },
+      {
+        "chunk_id": "8faddde0-f471-545c-a589-86a2495b15b3",
+        "document_id": "DOC-FAQ-011",
+        "version": 1,
+        "score": 0.47243165969848633
+      },
+      {
+        "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+        "document_id": "DOC-SVC004",
+        "version": 1,
+        "score": 0.45511728525161743
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7245,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3480,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 3544,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3480
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "c19a4088-c2be-5511-a178-4235e7a23ac6",
+      "document_id": "DOC-FAQ-009",
+      "version": 1,
+      "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+      "source": "knowledge_base/faq/faq009.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 208,
+        "display_char_end": 375,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.5818461179733276,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq009.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC003",
+          "SVC003"
+        ],
+        "document_id": "DOC-FAQ-009",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+      "document_id": "DOC-SVC003",
+      "version": 1,
+      "title": "Tư vấn da liễu",
+      "content": "## Dịch vụ\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+      "source": "knowledge_base/services/svc003.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 104,
+        "display_char_end": 271,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.5718061923980713,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "260000",
+            "rendered": "260.000 đồng",
+            "record_id": "PRI005"
+          },
+          {
+            "field": "price",
+            "value": "270000",
+            "rendered": "270.000 đồng",
+            "record_id": "PRI006"
+          }
+        ],
+        "title": "Tư vấn da liễu",
+        "source": "knowledge_base/services/svc003.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC003",
+          "PRI005",
+          "PRI006",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC003",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC003"
+        ]
+      }
+    },
+    {
+      "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+      "document_id": "DOC-FAQ-012",
+      "version": 1,
+      "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "source": "knowledge_base/faq/faq012.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 159,
+        "display_char_end": 240,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5591370463371277,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq012.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC003",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-012",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "8faddde0-f471-545c-a589-86a2495b15b3",
+      "document_id": "DOC-FAQ-011",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq011.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 0,
+        "display_char_end": 139,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 25,
+        "source_line_end": 27
+      },
+      "score": 0.47243165969848633,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq011.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC003",
+          "PRI005",
+          "PRI006",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-011",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+      "document_id": "DOC-SVC004",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng",
+      "content": "## Dịch vụ\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc004.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 109,
+        "display_char_end": 255,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.45511728525161743,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "240000",
+            "rendered": "240.000 đồng",
+            "record_id": "PRI007"
+          },
+          {
+            "field": "price",
+            "value": "250000",
+            "rendered": "250.000 đồng",
+            "record_id": "PRI008"
+          }
+        ],
+        "title": "Tư vấn tai mũi họng",
+        "source": "knowledge_base/services/svc004.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC004",
+          "PRI007",
+          "PRI008",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC004",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC004"
+        ]
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI005",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI005",
+          "service_id": "SVC003",
+          "branch_id": "BR002",
+          "price": "260000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI005",
+        "title": "Giá Tư vấn da liễu — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "content": "Giá Tư vấn da liễu — Ven Sông: 260.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI006",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI006",
+          "service_id": "SVC003",
+          "branch_id": "BR003",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI006",
+        "title": "Giá Tư vấn da liễu — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Giá Tư vấn da liễu — Bắc An: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC003",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC003",
+          "name": "Tư vấn da liễu",
+          "description": "Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC003",
+        "title": "Tư vấn da liễu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Tư vấn da liễu: Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-009",
+        "chunk_id": "c19a4088-c2be-5511-a178-4235e7a23ac6",
+        "version": 1,
+        "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq009.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 208,
+          "display_char_end": 375,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+        "score": 0.5818461179733276,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC003",
+        "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "version": 1,
+        "title": "Tư vấn da liễu",
+        "source": "knowledge_base/services/svc003.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 104,
+          "display_char_end": 271,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+        "score": 0.5718061923980713,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-012",
+        "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+        "version": 1,
+        "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq012.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 159,
+          "display_char_end": 240,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "score": 0.5591370463371277,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-011",
+        "chunk_id": "8faddde0-f471-545c-a589-86a2495b15b3",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq011.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 0,
+          "display_char_end": 139,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 25,
+          "source_line_end": 27
+        },
+        "content": "# Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.47243165969848633,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI007",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI007",
+          "service_id": "SVC004",
+          "branch_id": "BR001",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI007",
+        "title": "Giá Tư vấn tai mũi họng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Giá Tư vấn tai mũi họng — Trung Tâm: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI008",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI008",
+          "service_id": "SVC004",
+          "branch_id": "BR002",
+          "price": "250000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI008",
+        "title": "Giá Tư vấn tai mũi họng — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "content": "Giá Tư vấn tai mũi họng — Ven Sông: 250.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC004",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC004",
+          "name": "Tư vấn tai mũi họng",
+          "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC004",
+        "title": "Tư vấn tai mũi họng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC004",
+        "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng",
+        "source": "knowledge_base/services/svc004.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 109,
+          "display_char_end": 255,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.45511728525161743,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7245,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 81.616,
+    "retrieval_total_ms": 843.049,
+    "retrieval_without_embedding_ms": 761.433,
+    "context_ms": 1432.912,
+    "generation_ms": 15005.894,
+    "total_ms": 17284.937
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:23:00.696883+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 12720.146
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T18:23:14.418414+00:00",
+      "http_status": 200,
+      "latency_ms": 1280.151,
+      "usage": {
+        "promptTokenCount": 3480,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 3544
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:23:15.700576+00:00"
+}

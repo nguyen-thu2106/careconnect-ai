@@ -1,0 +1,573 @@
+{
+  "id": "AC081",
+  "split": "validation",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Tôi cần đúng mức giá Tư vấn da liễu tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": "MISSING_KNOWLEDGE",
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "latency_ms": 2619,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi cần đúng mức giá Tư vấn da liễu tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+          "rewritten_query": "Giá Tư vấn da liễu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-09. không dùng giá chi nhánh khác.",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "service": {
+              "value": "SVC003",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "date": {
+              "value": "2026-12-09",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Tư vấn da liễu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-09. không dùng giá chi nhánh khác.",
+              "branch_id": "BR001",
+              "service_id": "SVC003",
+              "requested_date": "2026-12-09",
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi cần đúng mức giá Tư vấn da liễu tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 8,
+            "corrective_ms": 2419,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "irrelevant",
+                      "requirements": [
+                        {
+                          "id": "current_listed_price",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "No valid evidence for this subquestion."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "current_listed_price",
+                      "reason": "No valid evidence for this subquestion."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [
+                    1
+                  ],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 0,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 447,
+                      "fusion_ms": 0,
+                      "rerank_ms": 6
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC003",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "RETRIEVE_AGAIN",
+                  "reason": "evidence_incomplete",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 37.819,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": null,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement",
+                    "source_assessment_unavailable"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": false,
+                    "freshness": false
+                  }
+                }
+              },
+              {
+                "round": 2,
+                "target_parts": [
+                  1
+                ],
+                "status": "no_progress",
+                "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "rejected_sources": [],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 0,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 221,
+                      "fusion_ms": 0,
+                      "rerank_ms": 6
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC003",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 2,
+                    "part": 1
+                  }
+                ]
+              }
+            ],
+            "stop_reason": "no_progress",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 2419,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [
+              1
+            ],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 0,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 447,
+                "fusion_ms": 0,
+                "rerank_ms": 6
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC003",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            },
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 0,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 221,
+                "fusion_ms": 0,
+                "rerank_ms": 6
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC003",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 2,
+              "part": 1
+            }
+          ]
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 0.0,
+            "coverage": 0.0,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [
+            "missing_mandatory_requirement",
+            "source_assessment_unavailable"
+          ],
+          "reason": "no_progress",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "retrieval_no_progress",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "missing_mandatory_requirement",
+            "source_assessment_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 0.0,
+        "coverage": 0.0,
+        "grounding": null,
+        "reliability": null,
+        "freshness": null,
+        "overall": null,
+        "details": {
+          "stage": "no_answer_draft",
+          "reason": "no_progress",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "gates": [
+            "missing_mandatory_requirement",
+            "source_assessment_unavailable"
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 0.0,
+                "coverage": 0.0,
+                "requirements": [
+                  {
+                    "id": "current_listed_price",
+                    "status": "missing",
+                    "source_ids": [],
+                    "reason": "No valid evidence for this subquestion.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [],
+            "rejected_sources": []
+          },
+          "grounding": {
+            "http_attempts": 0
+          },
+          "claims": [],
+          "answer_threshold": null,
+          "score_interpretation": "heuristic_not_probability",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "RETRIEVE_AGAIN",
+                "reason": "evidence_incomplete",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 37.819,
+                "target_parts": [
+                  1
+                ],
+                "strategy": "target_missing",
+                "optimistic_score_bound": null,
+                "measured_confidence": null,
+                "gates": [
+                  "missing_mandatory_requirement",
+                  "source_assessment_unavailable"
+                ],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": false,
+                  "freshness": false
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "retrieval_no_progress",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "missing_mandatory_requirement",
+                  "source_assessment_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_no_progress",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "missing_mandatory_requirement",
+                "source_assessment_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "SQL",
+          "query": "Giá Tư vấn da liễu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-09. không dùng giá chi nhánh khác.",
+          "trace": {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "service_prices",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 447,
+              "fusion_ms": 0,
+              "rerank_ms": 6
+            },
+            "branch_id": "BR001",
+            "service_id": "SVC003",
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": []
+        },
+        {
+          "strategy": "SQL",
+          "query": "Giá Tư vấn da liễu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-09. không dùng giá chi nhánh khác.\nThông tin cần tìm bổ sung: Giá niêm yết còn hiệu lực, đúng dịch vụ/chi nhánh/ngày; phải có SQL giá.",
+          "trace": {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "service_prices",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 221,
+              "fusion_ms": 0,
+              "rerank_ms": 6
+            },
+            "branch_id": "BR001",
+            "service_id": "SVC003",
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 2,
+            "part": 1
+          },
+          "dense_scores": []
+        }
+      ],
+      "retrieved_context": {
+        "sources": [],
+        "rejected": [],
+        "characters": 0,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [],
+      "total_ms": 2619,
+      "cosine": null
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:47:01.818870+00:00"
+}

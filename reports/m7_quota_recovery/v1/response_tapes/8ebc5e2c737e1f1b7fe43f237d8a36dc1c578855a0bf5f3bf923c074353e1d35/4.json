@@ -1,0 +1,37 @@
+{
+  "identity": "d71d5078d0bff783da59ddbaac45cdeb02d90a667e2bc88c7d78f8549b926309",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"claims\": [\n    {\n      \"id\": \"C1\",\n      \"text\": \"Đối với dịch vụ Tư vấn sức khỏe phụ nữ, thời lượng dự kiến thực hiện là 30 phút và nội dung được trao đổi trong buổi hẹn [S1, S2]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\"\n        }\n      ],\n      \"reason\": \"Nguồn S1 và S2 đều xác nhận dịch vụ Tư vấn sức khỏe phụ nữ có thời lượng dự kiến là 30 phút và nội dung được trao đổi trong buổi hẹn.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sLE1MleEMUSe/anJHjvTcGPtgmwceo5D2Ju0cgr28hMtPTgjQv9NpBkfrvait4tQEk7mZ9of0M4FbnHx2oPjkzf1VXfuw0xXX6mQCzgF6rKTSxbSmZu8Y+3eIZe4vQja2YuAZH8zSgCFHzWPprHNgcpnjH8o7IGfnJ49kVqttXw5S0mTuC0dn6V6e1IcXnCOMPC6NJ4okMx1JOIFM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 797,
+      "candidatesTokenCount": 174,
+      "totalTokenCount": 971,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 797
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "UMoea4GbJdLcqfkP9aCO4A4"
+  },
+  "network_seconds": 0.9014666000002762,
+  "ledger_request_id": 68,
+  "envelope_sha256": "36e6e21fb5e495d963e8e55764581204a803d7aa4fecba11bf04d8500f0e5f64"
+}

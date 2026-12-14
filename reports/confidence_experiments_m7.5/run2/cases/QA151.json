@@ -1,0 +1,339 @@
+{
+  "id": "QA151",
+  "split": "development",
+  "group_id": "G-17c02ac468932284bd",
+  "query": "Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?",
+  "history": [
+    {
+      "id": "H1",
+      "role": "customer",
+      "content": "Tôi đang cân nhắc Khám tổng quát ban đầu tại chi nhánh Trung Tâm."
+    },
+    {
+      "id": "H2",
+      "role": "assistant",
+      "content": "Bạn muốn đối chiếu thông tin nào về lựa chọn vừa nêu?"
+    }
+  ],
+  "as_of": "2026-12-12",
+  "category": "multi_turn",
+  "source_path": "reports/rag_experiments_m7.4/run2/cases/QA151/V5.json",
+  "source_sha256": "1f1ffd603952ece9afe050ee6c5572ae62a2b2ea5480cc0332c3aa7f17d0fa40",
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI001",
+      "record_table": "service_prices",
+      "record": {
+        "price": "180000",
+        "currency": "VND",
+        "price_id": "PRI001",
+        "branch_id": "BR001",
+        "service_id": "SVC001",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI001",
+      "version": 1,
+      "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+      "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 1,
+        "physical_line_end": 2
+      },
+      "branch_id": "BR001",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?",
+    "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+    "intents": [
+      "PRICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC001",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "branch": {
+        "value": "BR001",
+        "source_message_id": 3,
+        "origin": "catalog_reference"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "PRICE",
+        "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+        "branch_id": "BR001",
+        "service_id": "SVC001",
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "SQL"
+      }
+    ],
+    "strategy": "SQL",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [
+      1,
+      2
+    ],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "3d9c4d6ff84e39778fc67362f13c456c499e9f024258b5be2833fe083d1faa36",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "corrective-router-v1"
+    },
+    "anchor_date": "2026-12-12",
+    "topic_query": "Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?",
+    "topic_source_message_id": 3
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1]",
+          "start": 0,
+          "end": 91,
+          "category": "money",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+            }
+          ],
+          "reason": "Nguồn S1 xác nhận giá dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm chính xác là 180.000 VND.",
+          "method": "semantic_entailment"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "current_listed_price",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "f2d4fde96d6bb3edf4edf6710ee2a463d0a7be2d9764a3dcbfbb3164100477ac"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1].",
+      "draft_sha256": "48aea0ff4accbd1b1d09955ef5e879b49c1acff20a584cc0f1f4edda82cdfa59",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 609,
+          "candidatesTokenCount": 131,
+          "totalTokenCount": 740,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 609
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 1633
+      },
+      "latency_ms": 1643,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER",
+      "decision": {
+        "policy": {
+          "version": "decision-engine-m42-v1",
+          "answer_threshold": 0.85,
+          "strategy_switch_threshold": 0.65,
+          "threshold_status": "provisional_not_validation_selected",
+          "max_retrieval_rounds": 2,
+          "retrieval_budget_seconds": 40,
+          "max_generation_calls": 1,
+          "max_grounding_calls": 1,
+          "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+          "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+        },
+        "history": [
+          {
+            "action": "ANSWER",
+            "reason": "evidence_ready_for_verification",
+            "phase": "evidence",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": true,
+            "round": 1,
+            "remaining_retrieval_rounds": 1,
+            "remaining_seconds": 39.822,
+            "target_parts": [],
+            "strategy": "target_missing",
+            "optimistic_score_bound": 1.0,
+            "measured_confidence": null,
+            "gates": [],
+            "component_availability": {
+              "relevance": true,
+              "coverage": true,
+              "grounding": false,
+              "reliability": true,
+              "freshness": true
+            }
+          },
+          {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        ],
+        "final": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      }
+    }
+  },
+  "published_action": "ANSWER",
+  "published_answer": "Giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1].",
+  "draft": {
+    "answer": "Giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1].",
+    "action": "ANSWER",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  "state": "canonical_draft",
+  "features": {
+    "cosine": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part",
+      "extraction_ms": 0.007399998139590025
+    },
+    "reranker": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part"
+    },
+    "llm_self": {
+      "value": null,
+      "reason": "not_computed"
+    },
+    "weighted": {
+      "value": 1.0,
+      "reason": null,
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "interpretation": "heuristic_not_probability",
+      "gates": [],
+      "original_assessment_ms": 1643,
+      "shared_pre_draft_review_cost_excluded": true
+    }
+  },
+  "label": {
+    "fully_correct": true,
+    "critical_error": false,
+    "correctness": 1,
+    "source": "exact_published_draft_review_reuse",
+    "review_sha256": "6d3f3cffc57cd80763e11af2c2554e330f366bb55528cccc1d8441d6b75333b8",
+    "independent_human_review": false
+  },
+  "collection_status": "completed",
+  "binding": "1dd55d0ebd04ca4f22e09b14eab72b6ce68609802a5118ff9f9528f01cfb7cf5",
+  "label_status": "labeled_exact_reuse",
+  "source_kind": "archived_m74_v5",
+  "reranker_feature_origin": {
+    "path": "reports/confidence_experiments_m7.5/run1/cases/QA151.json",
+    "sha256": "06c0577818b779364eaa95e0920cec7acb35f7f65b8c35cda21fcd9c4a20d0b6",
+    "scoring_function_ast_identical": true,
+    "draft_context_binding_identical": true
+  }
+}

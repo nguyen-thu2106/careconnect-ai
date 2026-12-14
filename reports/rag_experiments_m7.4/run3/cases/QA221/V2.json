@@ -1,0 +1,570 @@
+{
+  "id": "QA221",
+  "variant": "V2",
+  "split": "development",
+  "category": "missing",
+  "group_id": "G-d858dc8110b02fd3ec",
+  "identity": "f393274c86d5c394faa12bf4db59b9d4dddda2e45b7aeb53f05e65919bc6671f",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Trong các tài liệu và dữ liệu đã được duyệt, hiện không có thông tin hoặc xác nhận nào về gói đặt xe Minh Ngọc cũng như biểu phí của gói này.",
+    "source_ids": [],
+    "action": "OUT_OF_SCOPE"
+  },
+  "latency_ms": 1728.32,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3888,
+        "candidatesTokenCount": 63,
+        "totalTokenCount": 3951,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3888
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 935.348
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi cần thông tin chính thức về biểu phí đặt xe của gói đặt xe Minh Ngọc; trong dữ liệu đã duyệt có xác nhận nào không?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-126",
+        "version": 1,
+        "chunk_id": "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+        "chunk_ids": [
+          "1851a25a-5550-5dce-b2e6-450e38b3286f",
+          "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+          "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+          "c88c3dc0-423a-54f6-891f-d784870e0d12"
+        ],
+        "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+        "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+        "source": "knowledge_base/faq/faq126.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 174,
+          "source_line_start": 22,
+          "display_char_start": 126,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 8
+        },
+        "channel_scores": {
+          "dense": 0.5947296619415283,
+          "bm25": 11.4191877490494
+        },
+        "rrf_score": 0.031099324975891997,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC023",
+        "version": 1,
+        "chunk_id": "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+        "chunk_ids": [
+          "a74af1e0-60b4-550c-b334-569e2854051e",
+          "1b47ef17-c43d-56c2-9753-0513122d3765",
+          "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+          "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+          "0329ea63-e1df-5cb3-b35a-cc45abc26e29"
+        ],
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "content": "# Gói kiểm tra định kỳ cơ bản\n\n## Dịch vụ\n\nGói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI043 | Trung Tâm | 650.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc023.md",
+        "locator": {
+          "line_end": 57,
+          "line_start": 34,
+          "source_line_end": 57,
+          "display_char_end": 742,
+          "source_line_start": 35,
+          "display_char_start": 527,
+          "raw_block_line_end": 20,
+          "raw_block_line_start": 18
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.5776627063751221,
+          "bm25": 11.589229971727375
+        },
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-121",
+        "version": 1,
+        "chunk_id": "016d3bd6-24ea-59b7-9798-0565df1bc0f9",
+        "chunk_ids": [
+          "016d3bd6-24ea-59b7-9798-0565df1bc0f9",
+          "1f84b4bc-cbe5-5d8b-bf16-c5f7b91f0004",
+          "e517a0f3-c027-5e16-9bfd-4f0cd7e2c0bb",
+          "c371afe5-7ea9-5149-961e-5f2d7c61766f"
+        ],
+        "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?",
+        "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?\n\n## Trả lời\n\nCó thang máy lên khu tiếp nhận tầng hai và 10 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR003",
+        "source": "knowledge_base/faq/faq121.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 140,
+          "source_line_start": 22,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 1
+        },
+        "channel_scores": {
+          "bm25": 17.62035392709827
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-003",
+        "version": 1,
+        "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+        "chunk_ids": [
+          "a110f744-9706-5b48-8e53-b9b87598f513",
+          "cf377235-0f28-542f-b561-d4bc7d438290",
+          "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+          "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+        ],
+        "title": "Tư vấn nội tại Bắc An",
+        "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro003.md",
+        "locator": {
+          "line_end": 50,
+          "line_start": 33,
+          "source_line_end": 50,
+          "display_char_end": 714,
+          "source_line_start": 34,
+          "display_char_start": 321,
+          "raw_block_line_end": 18,
+          "raw_block_line_start": 14
+        },
+        "as_of": "2026-12-12",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.5830643177032471
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-105",
+        "version": 1,
+        "chunk_id": "fe94f936-3a16-5ae8-8554-c309611f413b",
+        "chunk_ids": [
+          "fe94f936-3a16-5ae8-8554-c309611f413b",
+          "878ddf77-13ff-51fb-bbe9-ce7b14379acc",
+          "3d5b5c91-e49b-588c-8a0c-15f0dc5f4959",
+          "ef1ffcb6-ab47-5873-9afe-413a18021906"
+        ],
+        "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?",
+        "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?\n\n## Trả lời\n\nKhu tiếp nhận ở tầng một, có lối dốc và 12 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR001",
+        "source": "knowledge_base/faq/faq105.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 143,
+          "source_line_start": 22,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 17.62035392709827
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Trong các tài liệu và dữ liệu đã được duyệt, hiện không có thông tin hoặc xác nhận nào về gói đặt xe Minh Ngọc cũng như biểu phí của gói này.",
+      "source_ids": [],
+      "action": "OUT_OF_SCOPE"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3888,
+        "candidatesTokenCount": 63,
+        "totalTokenCount": 3951,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3888
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-126",
+      "version": 1,
+      "chunk_id": "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+      "chunk_ids": [
+        "1851a25a-5550-5dce-b2e6-450e38b3286f",
+        "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+        "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+        "c88c3dc0-423a-54f6-891f-d784870e0d12"
+      ],
+      "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+      "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+      "source": "knowledge_base/faq/faq126.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 174,
+        "source_line_start": 22,
+        "display_char_start": 126,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 8
+      },
+      "channel_scores": {
+        "dense": 0.5947296619415283,
+        "bm25": 11.4191877490494
+      },
+      "rrf_score": 0.031099324975891997,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC023",
+      "version": 1,
+      "chunk_id": "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+      "chunk_ids": [
+        "a74af1e0-60b4-550c-b334-569e2854051e",
+        "1b47ef17-c43d-56c2-9753-0513122d3765",
+        "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+        "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+        "0329ea63-e1df-5cb3-b35a-cc45abc26e29"
+      ],
+      "title": "Gói kiểm tra định kỳ cơ bản",
+      "content": "# Gói kiểm tra định kỳ cơ bản\n\n## Dịch vụ\n\nGói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI043 | Trung Tâm | 650.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc023.md",
+      "locator": {
+        "line_end": 57,
+        "line_start": 34,
+        "source_line_end": 57,
+        "display_char_end": 742,
+        "source_line_start": 35,
+        "display_char_start": 527,
+        "raw_block_line_end": 20,
+        "raw_block_line_start": 18
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.5776627063751221,
+        "bm25": 11.589229971727375
+      },
+      "rrf_score": 0.030536130536130537,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-121",
+      "version": 1,
+      "chunk_id": "016d3bd6-24ea-59b7-9798-0565df1bc0f9",
+      "chunk_ids": [
+        "016d3bd6-24ea-59b7-9798-0565df1bc0f9",
+        "1f84b4bc-cbe5-5d8b-bf16-c5f7b91f0004",
+        "e517a0f3-c027-5e16-9bfd-4f0cd7e2c0bb",
+        "c371afe5-7ea9-5149-961e-5f2d7c61766f"
+      ],
+      "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?",
+      "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?\n\n## Trả lời\n\nCó thang máy lên khu tiếp nhận tầng hai và 10 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR003",
+      "source": "knowledge_base/faq/faq121.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 140,
+        "source_line_start": 22,
+        "display_char_start": 0,
+        "raw_block_line_end": 4,
+        "raw_block_line_start": 2
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 1
+      },
+      "channel_scores": {
+        "bm25": 17.62035392709827
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-003",
+      "version": 1,
+      "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+      "chunk_ids": [
+        "a110f744-9706-5b48-8e53-b9b87598f513",
+        "cf377235-0f28-542f-b561-d4bc7d438290",
+        "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+        "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+      ],
+      "title": "Tư vấn nội tại Bắc An",
+      "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro003.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 714,
+        "source_line_start": 34,
+        "display_char_start": 321,
+        "raw_block_line_end": 18,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR003",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.5830643177032471
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-105",
+      "version": 1,
+      "chunk_id": "fe94f936-3a16-5ae8-8554-c309611f413b",
+      "chunk_ids": [
+        "fe94f936-3a16-5ae8-8554-c309611f413b",
+        "878ddf77-13ff-51fb-bbe9-ce7b14379acc",
+        "3d5b5c91-e49b-588c-8a0c-15f0dc5f4959",
+        "ef1ffcb6-ab47-5873-9afe-413a18021906"
+      ],
+      "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?",
+      "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?\n\n## Trả lời\n\nKhu tiếp nhận ở tầng một, có lối dốc và 12 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR001",
+      "source": "knowledge_base/faq/faq105.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 143,
+        "source_line_start": 22,
+        "display_char_start": 0,
+        "raw_block_line_end": 4,
+        "raw_block_line_start": 2
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 17.62035392709827
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-126",
+    "DOC-SVC023",
+    "DOC-FAQ-121",
+    "DOC-PRO-003",
+    "DOC-FAQ-105"
+  ],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

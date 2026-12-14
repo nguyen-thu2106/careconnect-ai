@@ -1,0 +1,471 @@
+{
+  "id": "MS017",
+  "split": "test",
+  "dataset": "new",
+  "query": "Điều kiện áp dụng mã PRO005 tại Bắc An?",
+  "as_of": "2026-12-09",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Điều kiện áp dụng mã PRO005 tại Bắc An?",
+    "rewritten_query": "Điều kiện áp dụng mã PRO005 tại Bắc An?",
+    "intents": [
+      "PROMOTION"
+    ],
+    "slots": {
+      "branch": {
+        "value": "BR003",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "service": {
+        "value": "SVC024",
+        "source_message_id": 1,
+        "origin": "catalog_reference"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "PROMOTION",
+        "query": "Điều kiện áp dụng mã PRO005 tại Bắc An?",
+        "branch_id": "BR003",
+        "service_id": "SVC024",
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-09",
+    "topic_query": "Điều kiện áp dụng mã PRO005 tại Bắc An?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRO005",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO005",
+          "title": "Gói nâng cao Bắc An",
+          "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR003",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-25"
+        },
+        "document_id": "REC-PRO005",
+        "version": 1,
+        "title": "Gói nâng cao Bắc An",
+        "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "branch_id": "BR003",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-005",
+        "version": 1,
+        "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+        "chunk_ids": [
+          "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+          "49e93a83-663d-5dec-9c50-641553f406b7",
+          "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+          "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+        ],
+        "title": "Gói nâng cao Bắc An",
+        "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro005.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 109,
+          "display_char_end": 223,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 34,
+          "source_line_end": 50
+        },
+        "as_of": "2026-12-09",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.6182482242584229,
+          "bm25": 14.102764
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 4.1156134605407715,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-003",
+        "version": 1,
+        "chunk_id": "cf377235-0f28-542f-b561-d4bc7d438290",
+        "chunk_ids": [
+          "a110f744-9706-5b48-8e53-b9b87598f513",
+          "cf377235-0f28-542f-b561-d4bc7d438290",
+          "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+          "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+        ],
+        "title": "Tư vấn nội tại Bắc An",
+        "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro003.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 111,
+          "display_char_end": 214,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 34,
+          "source_line_end": 50
+        },
+        "as_of": "2026-12-09",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.44849205017089844,
+          "bm25": 11.886692
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 1.3378552198410034,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-169",
+        "version": 1,
+        "chunk_id": "26fcac60-733e-59a6-b512-b07362a7f2c4",
+        "chunk_ids": [
+          "ef703be9-7906-5abb-91d7-c0c4817feead",
+          "aad90223-3062-5df3-8a88-956ddbd6352d",
+          "26fcac60-733e-59a6-b512-b07362a7f2c4",
+          "504f5ade-12f8-5be8-b283-cc7485c59b77"
+        ],
+        "title": "Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC024 tại Bắc An từ 2026-12-01 đến hết 2026-12-25. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+        "source": "knowledge_base/faq/faq169.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 218,
+          "display_char_end": 368,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 24,
+          "source_line_end": 38
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.36684712767601013,
+          "bm25": 8.56225
+        },
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": 1.2491552829742432,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-170",
+        "version": 1,
+        "chunk_id": "d5649217-2408-5198-b645-313285c78072",
+        "chunk_ids": [
+          "c1ea182f-d002-5ba0-bf20-af3e5a85459c",
+          "d5649217-2408-5198-b645-313285c78072",
+          "9fbd55af-c3ff-5329-b747-b27a43b40f05",
+          "adaeef25-9366-5579-ba00-67f915e41d9d"
+        ],
+        "title": "Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?",
+        "content": "# Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO005 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 70.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+        "source": "knowledge_base/faq/faq170.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 148,
+          "display_char_end": 218,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 24,
+          "source_line_end": 38
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.3577502965927124,
+          "bm25": 11.069873
+        },
+        "rrf_score": 0.031024531024531024,
+        "rerank_score": -0.07955013960599899,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-165",
+        "version": 1,
+        "chunk_id": "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+        "chunk_ids": [
+          "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+          "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+          "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+          "2a8aa5ae-013d-551b-bdf5-a90013b94a57"
+        ],
+        "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-003, PRO003, DOC-POL-009",
+        "source": "knowledge_base/faq/faq165.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 381,
+          "source_line_start": 24,
+          "display_char_start": 222,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 10.902966
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": -0.29067111015319824,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 8117,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "promotions",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 15,
+      "timings": {
+        "sql_ms": 373,
+        "dense_ms": 1432,
+        "bm25_ms": 1121,
+        "fusion_ms": 0,
+        "rerank_ms": 7444
+      },
+      "branch_id": "BR003",
+      "service_id": "SVC024",
+      "rrf_documents": [
+        "DOC-PRO-005",
+        "DOC-PRO-003",
+        "DOC-FAQ-170",
+        "DOC-FAQ-169",
+        "DOC-FAQ-094",
+        "DOC-FAQ-139",
+        "DOC-FAQ-165",
+        "DOC-POL-009",
+        "DOC-FAQ-149",
+        "DOC-FAQ-095",
+        "DOC-FAQ-122",
+        "DOC-SVC024",
+        "DOC-SVC017",
+        "DOC-SVC020",
+        "DOC-SVC012"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 8,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          4.1156134605407715,
+          1.3378552198410034,
+          -0.07955013960599899,
+          1.2491552829742432,
+          -2.9116146564483643,
+          -9.29104232788086,
+          -0.29067111015319824,
+          -5.328469753265381
+        ],
+        "inference_ms": 7439,
+        "rss_mib": 2518.7,
+        "worker_load_ms": 4924
+      },
+      "ranked_documents": [
+        "DOC-PRO-005",
+        "DOC-PRO-003",
+        "DOC-FAQ-169",
+        "DOC-FAQ-170",
+        "DOC-FAQ-165",
+        "DOC-FAQ-094",
+        "DOC-POL-009",
+        "DOC-FAQ-139",
+        "DOC-FAQ-149",
+        "DOC-FAQ-095",
+        "DOC-FAQ-122",
+        "DOC-SVC024",
+        "DOC-SVC017",
+        "DOC-SVC020",
+        "DOC-SVC012"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "missing_required_lookup": [],
+    "parts": [
+      {
+        "part": 1,
+        "intent": "PROMOTION",
+        "sql_records_found": 1,
+        "sql_records_in_context": 1,
+        "text_candidates": 15
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1785,
+    "aggregation_ms": 10
+  },
+  "status": "succeeded",
+  "total_ms": 12368,
+  "ranked_documents": [
+    "DOC-PRO-005",
+    "DOC-PRO-003",
+    "DOC-FAQ-169",
+    "DOC-FAQ-170",
+    "DOC-FAQ-165"
+  ],
+  "rrf_documents": [
+    "DOC-PRO-005",
+    "DOC-PRO-003",
+    "DOC-FAQ-170",
+    "DOC-FAQ-169",
+    "DOC-FAQ-094"
+  ],
+  "document_metrics": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0
+  },
+  "sql_context_coverage": 1.0
+}

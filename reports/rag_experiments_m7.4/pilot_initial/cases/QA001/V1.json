@@ -1,0 +1,563 @@
+{
+  "id": "QA001",
+  "variant": "V1",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-17c02ac468932284bd",
+  "identity": "0e077ca45c7446a6998d7a5a1269220a05a5d450546e913aea577c29ae58fa1e",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Ngày 08/12/2026, mức giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 đồng, áp dụng từ ngày 2026-12-01 [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 8718.201,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3641,
+        "candidatesTokenCount": 98,
+        "totalTokenCount": 3739,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3641
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 8159.413
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Ngày 08/12/2026, nếu chọn Khám tổng quát ban đầu tại Trung Tâm thì mức niêm yết nào được dùng?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-002",
+        "version": 1,
+        "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "chunk_ids": [
+          "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+          "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+          "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+          "f84f30b3-82d0-596c-8ca5-4b5e80dd0227"
+        ],
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI001, DOC-SVC001, DOC-POL-004",
+        "source": "knowledge_base/faq/faq002.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 224,
+          "source_line_start": 24,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.7823433876037598
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-006",
+        "version": 1,
+        "chunk_id": "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+        "chunk_ids": [
+          "1e44dba0-3f6e-522f-bbb3-17024b67adfc",
+          "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+          "6199fe08-b5f6-5dbb-b9a0-f51695128092",
+          "96d3b0c3-f4fd-51d9-980d-cb4ac4fccd3b"
+        ],
+        "title": "Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI003, DOC-SVC002, DOC-POL-004",
+        "source": "knowledge_base/faq/faq006.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 220,
+          "source_line_start": 24,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.7210943698883057
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-090",
+        "version": 1,
+        "chunk_id": "a255e1f1-9e72-5fe1-a0a1-4ad0468187a8",
+        "chunk_ids": [
+          "2d3b7dcc-9168-5ff0-ac55-232101b8df47",
+          "a255e1f1-9e72-5fe1-a0a1-4ad0468187a8",
+          "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+          "f5038f87-c60f-51ca-b1fc-6f4cbbc8f0cc"
+        ],
+        "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nGói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI043, DOC-SVC023, DOC-POL-004",
+        "source": "knowledge_base/faq/faq090.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 234,
+          "source_line_start": 24,
+          "display_char_start": 156,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.6877308487892151
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-082",
+        "version": 1,
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "chunk_ids": [
+          "e3baf82b-5ed6-57a0-932d-38a617acebcb",
+          "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+          "65d3570c-83fb-54f9-acf1-d798b96f325d",
+          "3643940c-6904-5329-b74a-e88f954d8d29"
+        ],
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI041, DOC-SVC021, DOC-POL-004",
+        "source": "knowledge_base/faq/faq082.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 200,
+          "source_line_start": 24,
+          "display_char_start": 139,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.6654311418533325
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-042",
+        "version": 1,
+        "chunk_id": "09b77870-98df-5c76-ab06-a268ccf27269",
+        "chunk_ids": [
+          "6ab70969-5ad0-507b-8b1b-6049fe4b4ca9",
+          "09b77870-98df-5c76-ab06-a268ccf27269",
+          "7e961f51-ba98-5155-ac4b-5985fbe05a6b",
+          "8c7809f1-e268-5c3f-ac70-8e1cf59f2a1f"
+        ],
+        "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI021, DOC-SVC011, DOC-POL-004",
+        "source": "knowledge_base/faq/faq042.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 228,
+          "source_line_start": 24,
+          "display_char_start": 153,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.6602036952972412
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Ngày 08/12/2026, mức giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 đồng, áp dụng từ ngày 2026-12-01 [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3641,
+        "candidatesTokenCount": 98,
+        "totalTokenCount": 3739,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3641
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-002",
+      "version": 1,
+      "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+      "chunk_ids": [
+        "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+        "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+        "f84f30b3-82d0-596c-8ca5-4b5e80dd0227"
+      ],
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI001, DOC-SVC001, DOC-POL-004",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.7823433876037598
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-006",
+      "version": 1,
+      "chunk_id": "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+      "chunk_ids": [
+        "1e44dba0-3f6e-522f-bbb3-17024b67adfc",
+        "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+        "6199fe08-b5f6-5dbb-b9a0-f51695128092",
+        "96d3b0c3-f4fd-51d9-980d-cb4ac4fccd3b"
+      ],
+      "title": "Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI003, DOC-SVC002, DOC-POL-004",
+      "source": "knowledge_base/faq/faq006.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 220,
+        "source_line_start": 24,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.7210943698883057
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-090",
+      "version": 1,
+      "chunk_id": "a255e1f1-9e72-5fe1-a0a1-4ad0468187a8",
+      "chunk_ids": [
+        "2d3b7dcc-9168-5ff0-ac55-232101b8df47",
+        "a255e1f1-9e72-5fe1-a0a1-4ad0468187a8",
+        "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+        "f5038f87-c60f-51ca-b1fc-6f4cbbc8f0cc"
+      ],
+      "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nGói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI043, DOC-SVC023, DOC-POL-004",
+      "source": "knowledge_base/faq/faq090.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 234,
+        "source_line_start": 24,
+        "display_char_start": 156,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.6877308487892151
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-082",
+      "version": 1,
+      "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+      "chunk_ids": [
+        "e3baf82b-5ed6-57a0-932d-38a617acebcb",
+        "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "65d3570c-83fb-54f9-acf1-d798b96f325d",
+        "3643940c-6904-5329-b74a-e88f954d8d29"
+      ],
+      "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI041, DOC-SVC021, DOC-POL-004",
+      "source": "knowledge_base/faq/faq082.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 200,
+        "source_line_start": 24,
+        "display_char_start": 139,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.6654311418533325
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-042",
+      "version": 1,
+      "chunk_id": "09b77870-98df-5c76-ab06-a268ccf27269",
+      "chunk_ids": [
+        "6ab70969-5ad0-507b-8b1b-6049fe4b4ca9",
+        "09b77870-98df-5c76-ab06-a268ccf27269",
+        "7e961f51-ba98-5155-ac4b-5985fbe05a6b",
+        "8c7809f1-e268-5c3f-ac70-8e1cf59f2a1f"
+      ],
+      "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI021, DOC-SVC011, DOC-POL-004",
+      "source": "knowledge_base/faq/faq042.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 228,
+        "source_line_start": 24,
+        "display_char_start": 153,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.6602036952972412
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-002",
+    "DOC-FAQ-006",
+    "DOC-FAQ-090",
+    "DOC-FAQ-082",
+    "DOC-FAQ-042"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

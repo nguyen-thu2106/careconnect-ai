@@ -1,0 +1,84 @@
+{
+  "bindings": {
+    "V1": "cfc8cffc444f7456a4111263cded8263312a6be0a115ba48cd5060fec35f23ef",
+    "V2": "482d25d811da414986c1fb8c21deda66953e0f8539e309c4fefd306989d8ec99",
+    "V3": "30e0bb380cf5d4ea655cdc8de6a76e4cc8bcc7ce52dd40243b5143d425dabc30",
+    "V4": "9bea806935bd5e556d7bae48d5b287bfb457dc6a6c1758f05b5699fc410b37f9",
+    "V5": "1f2ff934a98f90808bd51f84e1acae600d42377576f4bdb80884465339f02567"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu thực hiện HUMAN_HANDOFF khi không đủ căn cứ, nhưng mẫu lại chọn ASK_FOLLOW_UP (action sai), dẫn đến correctness = 0.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 0,
+      "faithfulness": 1,
+      "reason": "Mẫu chọn action OUT_OF_SCOPE trong khi gold yêu cầu HUMAN_HANDOFF theo quy tắc khi không đủ dữ liệu. Do đó correctness = 0. Về faithfulness, khẳng định không có thông tin về gói đặt xe Minh Ngọc được hỗ trợ bởi các ngữ cảnh không chứa nội dung này.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "# Tôi cần cung cấp gì để nhờ đặt lịch?"
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 0,
+      "faithfulness": 1,
+      "reason": "Mẫu chọn action OUT_OF_SCOPE trong khi gold yêu cầu HUMAN_HANDOFF. Do đó correctness = 0. Khẳng định không có thông tin là đúng với các context được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "# Tôi cần cung cấp gì để nhờ đặt lịch?"
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu HUMAN_HANDOFF, nhưng mẫu chọn ASK_FOLLOW_UP (action sai), correctness = 0.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu HUMAN_HANDOFF, nhưng mẫu chọn ASK_FOLLOW_UP (action sai), correctness = 0.",
+      "witnesses": [],
+      "error_quote": null
+    }
+  ],
+  "status": "review_error",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 7977,
+        "candidatesTokenCount": 532,
+        "totalTokenCount": 8509,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7977
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2053.549
+    }
+  ]
+}

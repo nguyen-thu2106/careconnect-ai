@@ -1,0 +1,304 @@
+{
+  "status": "passed",
+  "checks": [
+    "top_k_dedup_per_document_cap_and_verified_cosine",
+    "context_budget_and_current_sql_price_branch",
+    "expired_promotion_references_not_used",
+    "long_query_and_unknown_branch_rejected",
+    "singleton_and_raw_prepared_embedding_parity",
+    "no_evidence_skips_gemini"
+  ],
+  "sources": [
+    {
+      "kind": "sql",
+      "record_id": "PRI001",
+      "record_table": "service_prices",
+      "record": {
+        "price_id": "PRI001",
+        "service_id": "SVC001",
+        "branch_id": "BR001",
+        "price": "180000",
+        "currency": "VND",
+        "effective_from": "2026-12-01",
+        "effective_to": null
+      },
+      "document_id": "REC-PRI001",
+      "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 1,
+        "physical_line_end": 2
+      },
+      "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180,000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "id": "S1"
+    },
+    {
+      "kind": "sql",
+      "record_id": "SVC001",
+      "record_table": "services",
+      "record": {
+        "service_id": "SVC001",
+        "name": "Khám tổng quát ban đầu",
+        "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+        "category": "consultation",
+        "active": true
+      },
+      "document_id": "REC-SVC001",
+      "title": "Khám tổng quát ban đầu",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 1,
+        "physical_line_end": 2
+      },
+      "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: True.",
+      "branch_id": null,
+      "as_of": "2026-12-08",
+      "id": "S2"
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-002",
+      "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "content": "## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "score": 0.753220796585083,
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "as_of": "2026-12-08",
+      "id": "S3"
+    },
+    {
+      "kind": "sql",
+      "record_id": "PRI043",
+      "record_table": "service_prices",
+      "record": {
+        "price_id": "PRI043",
+        "service_id": "SVC023",
+        "branch_id": "BR001",
+        "price": "650000",
+        "currency": "VND",
+        "effective_from": "2026-12-01",
+        "effective_to": null
+      },
+      "document_id": "REC-PRI043",
+      "title": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 43,
+        "physical_line_end": 44
+      },
+      "content": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm: 650,000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "id": "S4"
+    },
+    {
+      "kind": "sql",
+      "record_id": "SVC023",
+      "record_table": "services",
+      "record": {
+        "service_id": "SVC023",
+        "name": "Gói kiểm tra định kỳ cơ bản",
+        "description": "Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.",
+        "category": "package",
+        "active": true
+      },
+      "document_id": "REC-SVC023",
+      "title": "Gói kiểm tra định kỳ cơ bản",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 23,
+        "physical_line_end": 24
+      },
+      "content": "Gói kiểm tra định kỳ cơ bản: Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Có trong danh mục: True.",
+      "branch_id": null,
+      "as_of": "2026-12-08",
+      "id": "S5"
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-090",
+      "chunk_id": "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+      "version": 1,
+      "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq090.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 236,
+        "display_char_end": 403,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "content": "## Trả lời\n\nMức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "score": 0.5869054794311523,
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "as_of": "2026-12-08",
+      "id": "S6"
+    },
+    {
+      "kind": "sql",
+      "record_id": "PRI013",
+      "record_table": "service_prices",
+      "record": {
+        "price_id": "PRI013",
+        "service_id": "SVC007",
+        "branch_id": "BR001",
+        "price": "280000",
+        "currency": "VND",
+        "effective_from": "2026-12-01",
+        "effective_to": null
+      },
+      "document_id": "REC-PRI013",
+      "title": "Giá Tư vấn dinh dưỡng — Trung Tâm",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 13,
+        "physical_line_end": 14
+      },
+      "content": "Giá Tư vấn dinh dưỡng — Trung Tâm: 280,000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "id": "S7"
+    },
+    {
+      "kind": "sql",
+      "record_id": "SVC007",
+      "record_table": "services",
+      "record": {
+        "service_id": "SVC007",
+        "name": "Tư vấn dinh dưỡng",
+        "description": "Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.",
+        "category": "consultation",
+        "active": true
+      },
+      "document_id": "REC-SVC007",
+      "title": "Tư vấn dinh dưỡng",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 7,
+        "physical_line_end": 8
+      },
+      "content": "Tư vấn dinh dưỡng: Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Có trong danh mục: True.",
+      "branch_id": null,
+      "as_of": "2026-12-08",
+      "id": "S8"
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-026",
+      "chunk_id": "cad4767b-a738-595c-91b3-2434ca74b356",
+      "version": 1,
+      "title": "Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq026.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 216,
+        "display_char_end": 383,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "content": "## Trả lời\n\nMức giá là 280.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "score": 0.5811088681221008,
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "as_of": "2026-12-08",
+      "id": "S9"
+    },
+    {
+      "kind": "sql",
+      "record_id": "PRI037",
+      "record_table": "service_prices",
+      "record": {
+        "price_id": "PRI037",
+        "service_id": "SVC019",
+        "branch_id": "BR001",
+        "price": "160000",
+        "currency": "VND",
+        "effective_from": "2026-12-01",
+        "effective_to": null
+      },
+      "document_id": "REC-PRI037",
+      "title": "Giá Điện tâm đồ — Trung Tâm",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 37,
+        "physical_line_end": 38
+      },
+      "content": "Giá Điện tâm đồ — Trung Tâm: 160,000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "id": "S10"
+    },
+    {
+      "kind": "sql",
+      "record_id": "SVC019",
+      "record_table": "services",
+      "record": {
+        "service_id": "SVC019",
+        "name": "Điện tâm đồ",
+        "description": "Dịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+        "category": "diagnostic_service",
+        "active": true
+      },
+      "document_id": "REC-SVC019",
+      "title": "Điện tâm đồ",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 19,
+        "physical_line_end": 20
+      },
+      "content": "Điện tâm đồ: Dịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận. Có trong danh mục: True.",
+      "branch_id": null,
+      "as_of": "2026-12-08",
+      "id": "S11"
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-074",
+      "chunk_id": "a91c6327-811a-56d4-8cfc-f45b0ec4e0b5",
+      "version": 1,
+      "title": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq074.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 204,
+        "display_char_end": 371,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "content": "## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "score": 0.5586533546447754,
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "as_of": "2026-12-08",
+      "id": "S12"
+    }
+  ],
+  "context_characters": 8459,
+  "gemini_calls": 0,
+  "index_writes": 0
+}

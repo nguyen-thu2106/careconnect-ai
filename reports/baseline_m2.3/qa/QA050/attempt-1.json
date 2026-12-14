@@ -1,0 +1,643 @@
+{
+  "id": "QA050",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:24:57.138948+00:00",
+  "query": "Nếu tới cơ sở Ven Sông vào Chủ nhật, giờ hoạt động được công bố là gì?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR002",
+  "result": {
+    "answer": "Chi nhánh Ven Sông đóng cửa (nghỉ) vào Chủ nhật [S8, S9].\n\nNguồn: [S8], [S9]",
+    "source_ids": [
+      "S8",
+      "S9"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 6,
+          "closed": true,
+          "open_time": null,
+          "close_time": null
+        },
+        "document_id": "REC-HOURS-BR002-6",
+        "title": "Giờ hoạt động Ven Sông, Chủ nhật",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "content": "Giờ hoạt động Ven Sông, Chủ nhật: nghỉ.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-112",
+        "chunk_id": "6b6dc82c-5d6a-5794-b3a4-91139fa9f95e",
+        "version": 1,
+        "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq112.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 192,
+          "display_char_end": 324,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nChi nhánh Ven Sông đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+        "score": 0.6955446004867554,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR002",
+    "latency_ms": 13977,
+    "retrieval": [
+      {
+        "chunk_id": "6b6dc82c-5d6a-5794-b3a4-91139fa9f95e",
+        "document_id": "DOC-FAQ-112",
+        "version": 1,
+        "score": 0.6955446004867554
+      },
+      {
+        "chunk_id": "d94ea0ed-07bd-5f6e-9bfc-93a68f4feb31",
+        "document_id": "DOC-FAQ-112",
+        "version": 1,
+        "score": 0.6653897166252136
+      },
+      {
+        "chunk_id": "3efe5f41-ed5e-5597-bd2f-51f76566df40",
+        "document_id": "DOC-FAQ-110",
+        "version": 1,
+        "score": 0.6270885467529297
+      },
+      {
+        "chunk_id": "42b54313-c9c6-5e42-b374-e07fd5113920",
+        "document_id": "DOC-FAQ-110",
+        "version": 1,
+        "score": 0.6244156956672668
+      },
+      {
+        "chunk_id": "1a4740c9-9319-5a62-84d6-50e16c80e365",
+        "document_id": "DOC-FAQ-111",
+        "version": 1,
+        "score": 0.6031940579414368
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 6602,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3366,
+        "candidatesTokenCount": 63,
+        "totalTokenCount": 3429,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "6b6dc82c-5d6a-5794-b3a4-91139fa9f95e",
+      "document_id": "DOC-FAQ-112",
+      "version": 1,
+      "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+      "content": "## Trả lời\n\nChi nhánh Ven Sông đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "source": "knowledge_base/faq/faq112.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 192,
+        "display_char_end": 324,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.6955446004867554,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq112.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR002",
+          "HOURS-BR002-6"
+        ],
+        "document_id": "DOC-FAQ-112",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "d94ea0ed-07bd-5f6e-9bfc-93a68f4feb31",
+      "document_id": "DOC-FAQ-112",
+      "version": 1,
+      "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+      "content": "## Câu hỏi\n\nVen Sông hoạt động như thế nào vào Chủ nhật?",
+      "source": "knowledge_base/faq/faq112.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 134,
+        "display_char_end": 190,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.6653897166252136,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq112.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR002",
+          "HOURS-BR002-6"
+        ],
+        "document_id": "DOC-FAQ-112",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "3efe5f41-ed5e-5597-bd2f-51f76566df40",
+      "document_id": "DOC-FAQ-110",
+      "version": 1,
+      "title": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "content": "## Câu hỏi\n\nVen Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "source": "knowledge_base/faq/faq110.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 150,
+        "display_char_end": 222,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.6270885467529297,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq110.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR002",
+          "HOURS-BR002-0"
+        ],
+        "document_id": "DOC-FAQ-110",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "42b54313-c9c6-5e42-b374-e07fd5113920",
+      "document_id": "DOC-FAQ-110",
+      "version": 1,
+      "title": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "content": "## Trả lời\n\nChi nhánh Ven Sông 08:30–17:30 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "source": "knowledge_base/faq/faq110.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 224,
+        "display_char_end": 375,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.6244156956672668,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq110.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR002",
+          "HOURS-BR002-0"
+        ],
+        "document_id": "DOC-FAQ-110",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "1a4740c9-9319-5a62-84d6-50e16c80e365",
+      "document_id": "DOC-FAQ-111",
+      "version": 1,
+      "title": "Ven Sông hoạt động như thế nào vào thứ Bảy?",
+      "content": "## Trả lời\n\nChi nhánh Ven Sông 08:30–17:30 vào thứ Bảy, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "source": "knowledge_base/faq/faq111.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 190,
+        "display_char_end": 324,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.6031940579414368,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ven Sông hoạt động như thế nào vào thứ Bảy?",
+        "source": "knowledge_base/faq/faq111.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR002",
+          "HOURS-BR002-5"
+        ],
+        "document_id": "DOC-FAQ-111",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR002",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "BR002",
+        "record_table": "branches",
+        "record": {
+          "branch_id": "BR002",
+          "name": "Ven Sông",
+          "address": "Lô mô phỏng B2, khu Ven Sông, thành phố giả lập An Minh",
+          "phone": null
+        },
+        "document_id": "REC-BR002",
+        "title": "Ven Sông",
+        "source": "structured_data/branches.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Ven Sông: Lô mô phỏng B2, khu Ven Sông, thành phố giả lập An Minh.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-0",
+        "title": "Giờ hoạt động Ven Sông, thứ Hai",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "content": "Giờ hoạt động Ven Sông, thứ Hai: 08:30–17:30.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-1",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 1,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-1",
+        "title": "Giờ hoạt động Ven Sông, thứ Ba",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "content": "Giờ hoạt động Ven Sông, thứ Ba: 08:30–17:30.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-2",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 2,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-2",
+        "title": "Giờ hoạt động Ven Sông, thứ Tư",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "content": "Giờ hoạt động Ven Sông, thứ Tư: 08:30–17:30.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-3",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 3,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-3",
+        "title": "Giờ hoạt động Ven Sông, thứ Năm",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giờ hoạt động Ven Sông, thứ Năm: 08:30–17:30.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-4",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 4,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-4",
+        "title": "Giờ hoạt động Ven Sông, thứ Sáu",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 12,
+          "physical_line_end": 13
+        },
+        "content": "Giờ hoạt động Ven Sông, thứ Sáu: 08:30–17:30.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-5",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 5,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-5",
+        "title": "Giờ hoạt động Ven Sông, thứ Bảy",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 13,
+          "physical_line_end": 14
+        },
+        "content": "Giờ hoạt động Ven Sông, thứ Bảy: 08:30–17:30.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 6,
+          "closed": true,
+          "open_time": null,
+          "close_time": null
+        },
+        "document_id": "REC-HOURS-BR002-6",
+        "title": "Giờ hoạt động Ven Sông, Chủ nhật",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "content": "Giờ hoạt động Ven Sông, Chủ nhật: nghỉ.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-112",
+        "chunk_id": "6b6dc82c-5d6a-5794-b3a4-91139fa9f95e",
+        "version": 1,
+        "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq112.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 192,
+          "display_char_end": 324,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nChi nhánh Ven Sông đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+        "score": 0.6955446004867554,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-112",
+        "chunk_id": "d94ea0ed-07bd-5f6e-9bfc-93a68f4feb31",
+        "version": 1,
+        "title": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq112.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 134,
+          "display_char_end": 190,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nVen Sông hoạt động như thế nào vào Chủ nhật?",
+        "score": 0.6653897166252136,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-110",
+        "chunk_id": "3efe5f41-ed5e-5597-bd2f-51f76566df40",
+        "version": 1,
+        "title": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq110.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nVen Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "score": 0.6270885467529297,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-110",
+        "chunk_id": "42b54313-c9c6-5e42-b374-e07fd5113920",
+        "version": 1,
+        "title": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq110.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 224,
+          "display_char_end": 375,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nChi nhánh Ven Sông 08:30–17:30 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+        "score": 0.6244156956672668,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 6602,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR002"
+  },
+  "timings_ms": {
+    "embedding_ms": 69.559,
+    "retrieval_total_ms": 815.951,
+    "retrieval_without_embedding_ms": 746.392,
+    "context_ms": 1290.298,
+    "generation_ms": 11868.059,
+    "total_ms": 13976.841
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:24:59.249694+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 1233.548
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T18:25:01.484961+00:00",
+      "http_status": 200,
+      "latency_ms": 9631.167,
+      "usage": {
+        "promptTokenCount": 3366,
+        "candidatesTokenCount": 63,
+        "totalTokenCount": 3429
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:25:11.119616+00:00"
+}

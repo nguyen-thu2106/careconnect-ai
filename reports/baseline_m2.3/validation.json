@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "documentation_links_checked": 55,
+  "secret_scan": "passed",
+  "new_file_whitespace": "passed",
+  "retrieval_files": 40,
+  "initial_qa_files": 60,
+  "recovery_files": 2,
+  "evaluation_tests": {
+    "passed": 12,
+    "groups": {
+      "metric": 7,
+      "runner_privacy_resume_and_inputs": 5
+    }
+  },
+  "rag_regression_tests": {
+    "passed": 20,
+    "groups": {
+      "generation_unit": 11,
+      "native_chat_integration": 9
+    }
+  },
+  "gemini_calls_for_this_check": 0
+}

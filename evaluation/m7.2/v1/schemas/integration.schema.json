@@ -1,0 +1,119 @@
+{
+  "$defs": {
+    "Step": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "enum": [
+            "customer",
+            "employee",
+            "employee_2",
+            "admin",
+            "admin_2",
+            "system"
+          ],
+          "title": "Actor",
+          "type": "string"
+        },
+        "operation": {
+          "title": "Operation",
+          "type": "string"
+        },
+        "input_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Input Ref"
+        },
+        "expectations": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Expectations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "actor",
+        "operation",
+        "input_ref",
+        "expectations"
+      ],
+      "title": "Step",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "split": {
+      "const": "development",
+      "default": "development",
+      "title": "Split",
+      "type": "string"
+    },
+    "statistical_sample": {
+      "const": false,
+      "default": false,
+      "title": "Statistical Sample",
+      "type": "boolean"
+    },
+    "model_calls": {
+      "const": 0,
+      "default": 0,
+      "title": "Model Calls",
+      "type": "integer"
+    },
+    "isolation": {
+      "const": "owned_test_namespace",
+      "default": "owned_test_namespace",
+      "title": "Isolation",
+      "type": "string"
+    },
+    "requirements": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Requirements",
+      "type": "array"
+    },
+    "steps": {
+      "items": {
+        "$ref": "#/$defs/Step"
+      },
+      "minItems": 2,
+      "title": "Steps",
+      "type": "array"
+    },
+    "invariants": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Invariants",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "requirements",
+    "steps",
+    "invariants"
+  ],
+  "title": "Integration",
+  "type": "object"
+}

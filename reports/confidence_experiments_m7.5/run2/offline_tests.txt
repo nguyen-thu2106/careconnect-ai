@@ -1,0 +1,31 @@
+test_ap_ties_not_order_dependent (test_confidence_experiments_m75.ConfidenceMetricsTests.test_ap_ties_not_order_dependent) ... ok
+test_assessed_draft_used_instead_of_raw_generation (test_confidence_experiments_m75.ConfidenceMetricsTests.test_assessed_draft_used_instead_of_raw_generation) ... ok
+test_auroc_perfect_and_reversed (test_confidence_experiments_m75.ConfidenceMetricsTests.test_auroc_perfect_and_reversed) ... ok
+test_auroc_ties (test_confidence_experiments_m75.ConfidenceMetricsTests.test_auroc_ties) ... ok
+test_cosine_aggregation_across_parts (test_confidence_experiments_m75.ConfidenceMetricsTests.test_cosine_aggregation_across_parts) ... ok
+test_descriptive_calibration (test_confidence_experiments_m75.ConfidenceMetricsTests.test_descriptive_calibration) ... ok
+test_empty_acceptance_has_null_risk (test_confidence_experiments_m75.ConfidenceMetricsTests.test_empty_acceptance_has_null_risk) ... ok
+test_known_daily_quota_causes_zero_network_calls (test_confidence_experiments_m75.ConfidenceMetricsTests.test_known_daily_quota_causes_zero_network_calls) ... ok
+test_logistic_does_not_use_validation_or_test (test_confidence_experiments_m75.ConfidenceMetricsTests.test_logistic_does_not_use_validation_or_test) ... ok
+test_logistic_insufficient_classes_not_fitted (test_confidence_experiments_m75.ConfidenceMetricsTests.test_logistic_insufficient_classes_not_fitted) ... ok
+test_no_positives_ap_unknown (test_confidence_experiments_m75.ConfidenceMetricsTests.test_no_positives_ap_unknown) ... ok
+test_no_test_before_selection (test_confidence_experiments_m75.ConfidenceMetricsTests.test_no_test_before_selection) ... ok
+test_nonfinite_scores_rejected (test_confidence_experiments_m75.ConfidenceMetricsTests.test_nonfinite_scores_rejected) ... ok
+test_rerank_and_rrf_not_used_as_cosine (test_confidence_experiments_m75.ConfidenceMetricsTests.test_rerank_and_rrf_not_used_as_cosine) ... ok
+test_selection_binds_validation_data (test_confidence_experiments_m75.ConfidenceMetricsTests.test_selection_binds_validation_data) ... ok
+test_self_prompt_has_no_gold_or_other_scores (test_confidence_experiments_m75.ConfidenceMetricsTests.test_self_prompt_has_no_gold_or_other_scores) ... ok
+test_single_class_auc_not_fabricated (test_confidence_experiments_m75.ConfidenceMetricsTests.test_single_class_auc_not_fabricated) ... ok
+test_sql_only_cosine_is_na (test_confidence_experiments_m75.ConfidenceMetricsTests.test_sql_only_cosine_is_na) ... ok
+test_ties_stay_together (test_confidence_experiments_m75.ConfidenceMetricsTests.test_ties_stay_together) ... ok
+test_unit_mappings_are_stable (test_confidence_experiments_m75.ConfidenceMetricsTests.test_unit_mappings_are_stable) ... ok
+test_unknown_critical_remains_unknown (test_confidence_experiments_m75.ConfidenceMetricsTests.test_unknown_critical_remains_unknown) ... ok
+test_unknown_is_not_zero (test_confidence_experiments_m75.ConfidenceMetricsTests.test_unknown_is_not_zero) ... ok
+test_frozen_validation_cannot_be_reset (test_confidence_resume_m75.ResumeTests.test_frozen_validation_cannot_be_reset) ... ok
+test_other_split_not_modified (test_confidence_resume_m75.ResumeTests.test_other_split_not_modified) ... ok
+test_recovery_preserves_attempt_and_resets_only_failed_feature (test_confidence_resume_m75.ResumeTests.test_recovery_preserves_attempt_and_resets_only_failed_feature) ... ok
+test_schema_failure_not_automatically_retried (test_confidence_resume_m75.ResumeTests.test_schema_failure_not_automatically_retried) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.264s
+
+OK

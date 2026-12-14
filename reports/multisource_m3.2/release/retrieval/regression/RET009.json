@@ -1,0 +1,472 @@
+{
+  "id": "RET009",
+  "split": "dev",
+  "dataset": "regression",
+  "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe định kỳ?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe định kỳ?",
+    "rewritten_query": "Tư vấn sức khỏe định kỳ trong danh mục là dịch vụ gì?",
+    "intents": [
+      "SERVICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC009",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "SERVICE",
+        "query": "Tư vấn sức khỏe định kỳ trong danh mục là dịch vụ gì?",
+        "branch_id": null,
+        "service_id": "SVC009",
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "gemini_intents",
+    "analyzer_metadata": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 229,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 247,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 229
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 8348,
+      "http_attempts": 1,
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe định kỳ?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC009",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC009",
+          "name": "Tư vấn sức khỏe định kỳ",
+          "description": "Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC009",
+        "version": 1,
+        "title": "Tư vấn sức khỏe định kỳ",
+        "content": "Tư vấn sức khỏe định kỳ: Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-033",
+        "version": 1,
+        "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "chunk_ids": [
+          "eb4e8efd-5859-50c5-92e5-0d3719023649",
+          "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+          "63b749b7-9fe3-5072-9574-d56217669d2b",
+          "3fdb118a-d2e0-5898-b929-11272433bcbb"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, SVC009",
+        "source": "knowledge_base/faq/faq033.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7398768067359924,
+          "bm25": 20.7467
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 3.8238537311553955,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-035",
+        "version": 1,
+        "chunk_id": "36dbf330-fea9-52d6-88a4-42cc84bd99f8",
+        "chunk_ids": [
+          "03ffeafb-97fc-5c6e-9456-73a0ec034e12",
+          "36dbf330-fea9-52d6-88a4-42cc84bd99f8",
+          "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+          "955ef0a0-3013-54d7-a370-56590d22ad8d"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe định kỳ tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, PRI017, PRI018, DOC-POL-001",
+        "source": "knowledge_base/faq/faq035.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 25,
+          "source_line_end": 39
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.5360743403434753,
+          "bm25": 12.690345
+        },
+        "rrf_score": 0.030303030303030304,
+        "rerank_score": 2.3064889907836914,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "8f9f2222-1140-5030-a716-e17e25a493de",
+        "chunk_ids": [
+          "e4db15eb-ea54-5146-9f7f-37d5485ac946",
+          "8f9f2222-1140-5030-a716-e17e25a493de",
+          "2488a090-eda8-5aff-be21-f1f8578ac206",
+          "6ccff6f7-0e64-59f3-9bbc-2c6df9d5eac4"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, SVC006",
+        "source": "knowledge_base/faq/faq021.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 158,
+          "display_char_end": 238,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.6189026236534119,
+          "bm25": 15.448535
+        },
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": 1.6579145193099976,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "chunk_ids": [
+          "85993cac-8117-50f0-8e07-d9a352a360a4",
+          "a5eee8e7-f78e-59b1-8036-3880916b310a",
+          "1bc3f21a-e484-5898-907f-8bc942225b98",
+          "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+        "source": "knowledge_base/faq/faq017.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.5599886178970337,
+          "bm25": 15.847244
+        },
+        "rrf_score": 0.03149801587301587,
+        "rerank_score": 1.059160590171814,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-029",
+        "version": 1,
+        "chunk_id": "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+        "chunk_ids": [
+          "d7599b08-ac90-5a77-970a-db152fb98b06",
+          "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+          "811df0bb-522c-5762-bb1b-cf7da14823be",
+          "fe4b334c-5c55-5fee-8f3b-f7f2300ebd72"
+        ],
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, SVC008",
+        "source": "knowledge_base/faq/faq029.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.5361828207969666,
+          "bm25": 15.847244
+        },
+        "rrf_score": 0.0315136476426799,
+        "rerank_score": 0.8740872740745544,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 7584,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "services",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 12,
+      "timings": {
+        "sql_ms": 160,
+        "dense_ms": 968,
+        "bm25_ms": 945,
+        "fusion_ms": 0,
+        "rerank_ms": 5994
+      },
+      "branch_id": null,
+      "service_id": "SVC009",
+      "rrf_documents": [
+        "DOC-FAQ-033",
+        "DOC-FAQ-021",
+        "DOC-FAQ-029",
+        "DOC-FAQ-017",
+        "DOC-FAQ-035",
+        "DOC-FAQ-025",
+        "DOC-SVC006",
+        "DOC-FAQ-089",
+        "DOC-FAQ-009",
+        "DOC-SVC008",
+        "DOC-FAQ-005",
+        "DOC-SVC005"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 8,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          3.8238537311553955,
+          1.6579145193099976,
+          0.8740872740745544,
+          1.059160590171814,
+          2.3064889907836914,
+          -1.377173900604248,
+          -0.6894260048866272,
+          -0.971956193447113
+        ],
+        "inference_ms": 5988,
+        "rss_mib": 2510.4,
+        "worker_load_ms": 4969
+      },
+      "ranked_documents": [
+        "DOC-FAQ-033",
+        "DOC-FAQ-035",
+        "DOC-FAQ-021",
+        "DOC-FAQ-017",
+        "DOC-FAQ-029",
+        "DOC-SVC006",
+        "DOC-FAQ-089",
+        "DOC-FAQ-025",
+        "DOC-FAQ-009",
+        "DOC-SVC008",
+        "DOC-FAQ-005",
+        "DOC-SVC005"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "parts": [
+      {
+        "part": 1,
+        "intent": "SERVICE",
+        "sql_records_found": 1,
+        "sql_records_in_context": 1,
+        "text_candidates": 12
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1030,
+    "aggregation_ms": 6
+  },
+  "status": "succeeded",
+  "total_ms": 17644,
+  "ranked_documents": [
+    "DOC-FAQ-033",
+    "DOC-FAQ-035",
+    "DOC-FAQ-021",
+    "DOC-FAQ-017",
+    "DOC-FAQ-029"
+  ],
+  "rrf_documents": [
+    "DOC-FAQ-033",
+    "DOC-FAQ-021",
+    "DOC-FAQ-029",
+    "DOC-FAQ-017",
+    "DOC-FAQ-035"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

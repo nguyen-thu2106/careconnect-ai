@@ -1,0 +1,60 @@
+{
+  "version": "m7.2-v1",
+  "as_of": "2026-12-12",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "synthetic": true,
+  "not_for_ingestion": true,
+  "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+  "snapshot_sha256": "b4499eb20502c06dc552d917582b0c9b60c221a373734deb0aa6bf3c439f5cc7",
+  "model_calls": 0,
+  "live_corpus_writes": 0,
+  "counts": {
+    "qa": 300,
+    "feedback": 120,
+    "gaps": 60,
+    "integration": 20
+  },
+  "units": {
+    "qa": "target_question_with_history",
+    "feedback": "full_scripted_conversation",
+    "gaps": "scenario_may_reference_qa",
+    "integration": "specification_only_not_executed"
+  },
+  "limitations": [
+    "Single author synthetic dataset; no independent human or blind review.",
+    "Shared corpus and historical facts; exact prior evaluation queries restricted to development.",
+    "Grouped splits reduce scenario leakage; they do not establish unseen knowledge or semantic independence.",
+    "Integration specifications are not executed tests.",
+    "Overlapping QA/gap cases must not be added as independent statistical samples."
+  ],
+  "build": {
+    "deterministic": true,
+    "random_sampling": false,
+    "code_sha256": {
+      "scripts/build_evaluation_dataset.py": "c45daa4060859733e26c600a87343854f394eb41bbe4d8f967fc0d3e183373ba",
+      "scripts/m72/__init__.py": "0b73409d58ec9afadda8111d4b2a333c4c092a96bc658f73a4d4476f494eec2c",
+      "scripts/m72/feedback.py": "10f66854ce37a9b8b7f7353ca1ca112ae71671c5b15a298eca57eff07b54b154",
+      "scripts/m72/policy_queries.py": "5862ef4e70b5dbb4fc5fd1eee19872def19aa39234e5fb5b71f837026b275242",
+      "scripts/m72/qa.py": "c41251644f542acef946c429991eca0531df60c549518e9c85e80cd71bd11690",
+      "scripts/m72/scenarios.py": "11446ab11c18ecb1fd59cd9d003059ca5e23c8fe88e5ea1961dd97d2093a400c",
+      "scripts/m72/schema.py": "4508c7642b1dd05ddfcd1eaa0964d9c096537984c63b7b49c02d5242bb09bf73",
+      "scripts/m72/source.py": "b1e0140393444ce21a0db270ac90430389c8b83ff9f3fcffb1aca6c7740e8ec0",
+      "scripts/m72/test_validation.py": "f32ae0279fd89e9593571c2ddecbf4deaff0dbfab7f343d72d26790035682a93",
+      "scripts/m72/validate.py": "afa3b5f76d9fb3f10f2ea496670a167392369752b5612eac0bf9e33245e3a6b7"
+    }
+  },
+  "files": {
+    "corpus_snapshot.json": "5a71e65e7eaab320b99e8ff007e9f8b69ad4f3680828bc1b284f25527f0ad3f0",
+    "feedback.json": "82b0e9f3bc44fa5a60739e5319276449487019dc174bf44c244ff7eeb1c1d110",
+    "fixtures.json": "400ea2ff5bedcc2698068e13b2a604c4cccedce077d6a15608ddbcd49a0d5600",
+    "gaps.json": "a7d9409ccfea0c197285780403f8f4e8de7e8a3d463245ef0071089ea7ee6509",
+    "historical_inventory.json": "e842e8a11bfdf118c0f4b4aff32b3a13f305c8d8d0987155d0403f244d8723db",
+    "integration.json": "1552b2894d0cc7452d30f9ae773c7cd56fd52c5ac7b3301c4afebac193661793",
+    "policy_snapshot.json": "f00beb076f17fbd22531d2f84a7ffafbdb6fed8431851b62ca42e60b19496cab",
+    "qa.json": "cf8e9bbab28f8cdd8aab9977f27d78a4e6354f811234a3f7b6f11c0b0d5b8800",
+    "schemas/feedback.schema.json": "a6475f693b0d90ee9e5ced11bdc2cf90b627cc41099b1869510796884ca5a06e",
+    "schemas/gaps.schema.json": "109227a1188f6fe4cdc59321471d9b72cac999458265313ad78b05c9aff459de",
+    "schemas/integration.schema.json": "4a22843bd1dcc9c1133602ba6fbd54eece8a7cf1077f05e6fee70a3478adfc6f",
+    "schemas/qa.schema.json": "a79d53b424f451d8484ba6cae8c81768ac1b2433165c10351701862732261a30"
+  }
+}

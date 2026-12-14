@@ -1,0 +1,1283 @@
+{
+  "id": "FB071",
+  "group_id": "G-35beab84282569d116",
+  "split": "development",
+  "category": "refund_issue",
+  "behavior": "human_stop",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "refund_request",
+          "refund_status"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "service"
+        ],
+        "missing_or_incorrect_slots": [
+          "refund_request",
+          "refund_status"
+        ],
+        "slot_correct": 1,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.3333333333333333,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "refund_request"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.3333333333333333,
+        "gold_weighted_coverage": 0.3333333333333333,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 2,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [
+          "refund_request"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về hoàn tiền trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+          "categories": [
+            "refund_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Đo thị lực",
+                "catalog_id": "SVC021",
+                "name": "Đo thị lực"
+              },
+              "quote": "Đo thị lực",
+              "start": 71,
+              "end": 81,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "refund_request": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+              },
+              "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+              "start": 83,
+              "end": 140,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "refund_status"
+          ],
+          "case_id": "bb5d2359-bb66-58a2-97c4-e23e1519e23e",
+          "case_revision": 1,
+          "case_report_sha256": "4064efc2bc285a2f42f2a42362eaec3111512504b79e64a987008917e6b22cec"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Đo thị lực\nĐề nghị hoàn tiền theo khách: Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán\nThông tin còn thiếu/chưa rõ: Tình trạng hoàn tiền.",
+          "slot_refs": [
+            "service",
+            "refund_request"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "refund_request": 1.0,
+            "refund_status": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "refund_request"
+          ],
+          "missing_required": [
+            "refund_status"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "refund_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "refund_issue"
+            ],
+            "missing_slots": [
+              "refund_status"
+            ],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+                "categories": [
+                  "refund_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Đo thị lực",
+                      "catalog_id": "SVC021",
+                      "name": "Đo thị lực"
+                    },
+                    "quote": "Đo thị lực",
+                    "start": 71,
+                    "end": 81,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "refund_request": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                    },
+                    "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                    "start": 83,
+                    "end": 140,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "refund_status"
+                ],
+                "case_id": "bb5d2359-bb66-58a2-97c4-e23e1519e23e",
+                "case_revision": 1,
+                "case_report_sha256": "4064efc2bc285a2f42f2a42362eaec3111512504b79e64a987008917e6b22cec"
+              }
+            ],
+            "active_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 2.7633999998215586,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "service",
+            "refund_request",
+            "refund_status"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service"
+          ],
+          "missing_or_incorrect_slots": [
+            "refund_request",
+            "refund_status"
+          ],
+          "slot_correct": 1,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.3333333333333333,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "refund_request"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.3333333333333333,
+          "gold_weighted_coverage": 0.3333333333333333,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 2,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [
+            "refund_request"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về hoàn tiền trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "categories": [
+              "refund_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Đo thị lực",
+                  "catalog_id": "SVC021",
+                  "name": "Đo thị lực"
+                },
+                "quote": "Đo thị lực",
+                "start": 71,
+                "end": 81,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "refund_request": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                },
+                "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                "start": 83,
+                "end": 140,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "refund_status"
+            ],
+            "case_id": "bb5d2359-bb66-58a2-97c4-e23e1519e23e",
+            "case_revision": 1,
+            "case_report_sha256": "4064efc2bc285a2f42f2a42362eaec3111512504b79e64a987008917e6b22cec"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Đo thị lực\nĐề nghị hoàn tiền theo khách: Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán\nThông tin còn thiếu/chưa rõ: Tình trạng hoàn tiền.",
+            "slot_refs": [
+              "service",
+              "refund_request"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "refund_request": 1.0,
+              "refund_status": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "refund_request"
+            ],
+            "missing_required": [
+              "refund_status"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "refund_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "refund_issue"
+              ],
+              "missing_slots": [
+                "refund_status"
+              ],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+                  "categories": [
+                    "refund_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Đo thị lực",
+                        "catalog_id": "SVC021",
+                        "name": "Đo thị lực"
+                      },
+                      "quote": "Đo thị lực",
+                      "start": 71,
+                      "end": 81,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "refund_request": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                      },
+                      "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                      "start": 83,
+                      "end": 140,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "refund_status"
+                  ],
+                  "case_id": "bb5d2359-bb66-58a2-97c4-e23e1519e23e",
+                  "case_revision": 1,
+                  "case_report_sha256": "4064efc2bc285a2f42f2a42362eaec3111512504b79e64a987008917e6b22cec"
+                }
+              ],
+              "active_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 2.7633999998215586,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "service",
+              "refund_request",
+              "refund_status"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service"
+            ],
+            "missing_or_incorrect_slots": [
+              "refund_request",
+              "refund_status"
+            ],
+            "slot_correct": 1,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.3333333333333333,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "refund_request"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.3333333333333333,
+            "gold_weighted_coverage": 0.3333333333333333,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 2,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [
+              "refund_request"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "refund_request",
+          "refund_status"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "service"
+        ],
+        "missing_or_incorrect_slots": [
+          "refund_request",
+          "refund_status"
+        ],
+        "slot_correct": 1,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.3333333333333333,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "refund_request"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.3333333333333333,
+        "gold_weighted_coverage": 0.3333333333333333,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 2,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [
+          "refund_request"
+        ],
+        "observed_ai_collection_questions": 1,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M3",
+        "query": "Tôi muốn gặp nhân viên ngay và không muốn tiếp tục vòng hỏi thông tin.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Tôi đã nhận nội dung bạn gửi trong cuộc trò chuyện; bạn không cần trả lời thêm để yêu cầu gặp nhân viên. Tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+          "categories": [
+            "refund_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Đo thị lực",
+                "catalog_id": "SVC021",
+                "name": "Đo thị lực"
+              },
+              "quote": "Đo thị lực",
+              "start": 71,
+              "end": 81,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "refund_request": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+              },
+              "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+              "start": 83,
+              "end": 140,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [
+            "refund_status"
+          ],
+          "pending_slot": null,
+          "collection_turns": 1,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "refund_status"
+          ],
+          "case_id": "a984b05d-ef07-51af-9c21-e5607d8bc645",
+          "case_revision": 1,
+          "case_report_sha256": "22d41f8f18b6969605c78a19e03f9ad81bb6e7a8d3c80403edb5b01aab66c847"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Đo thị lực\nĐề nghị hoàn tiền theo khách: Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán\nThông tin còn thiếu/chưa rõ: Tình trạng hoàn tiền.",
+          "slot_refs": [
+            "service",
+            "refund_request"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "refund_request": 1.0,
+            "refund_status": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "refund_request"
+          ],
+          "missing_required": [
+            "refund_status"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "bypassed",
+          "categories": [],
+          "route": "HUMAN",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "refund_issue"
+            ],
+            "missing_slots": [
+              "refund_status"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "max_followup_turns": 4,
+            "extraction_status": "not_applicable",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+                "categories": [
+                  "refund_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Đo thị lực",
+                      "catalog_id": "SVC021",
+                      "name": "Đo thị lực"
+                    },
+                    "quote": "Đo thị lực",
+                    "start": 71,
+                    "end": 81,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "refund_request": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                    },
+                    "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                    "start": 83,
+                    "end": 140,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [
+                  "refund_status"
+                ],
+                "pending_slot": null,
+                "collection_turns": 1,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "refund_status"
+                ],
+                "case_id": "a984b05d-ef07-51af-9c21-e5607d8bc645",
+                "case_revision": 1,
+                "case_report_sha256": "22d41f8f18b6969605c78a19e03f9ad81bb6e7a8d3c80403edb5b01aab66c847"
+              }
+            ],
+            "active_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "status": "not_applicable",
+              "http_attempts": 0
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 2.1701999939978123,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán."
+          },
+          {
+            "sequence": 3,
+            "content": "Tôi muốn gặp nhân viên ngay và không muốn tiếp tục vòng hỏi thông tin."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "service",
+            "refund_request",
+            "refund_status"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service"
+          ],
+          "missing_or_incorrect_slots": [
+            "refund_request",
+            "refund_status"
+          ],
+          "slot_correct": 1,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.3333333333333333,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "refund_request"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.3333333333333333,
+          "gold_weighted_coverage": 0.3333333333333333,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 2,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [
+            "refund_request"
+          ],
+          "observed_ai_collection_questions": 1,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Hiện yêu cầu hoàn tiền của bạn đang ở tình trạng nào?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về hoàn tiền trong cuộc trò chuyện này.\n\nHiện yêu cầu hoàn tiền của bạn đang ở tình trạng nào?",
+          "draft": {
+            "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "categories": [
+              "refund_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Đo thị lực",
+                  "catalog_id": "SVC021",
+                  "name": "Đo thị lực"
+                },
+                "quote": "Đo thị lực",
+                "start": 71,
+                "end": 81,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "refund_request": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                },
+                "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                "start": 83,
+                "end": 140,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "refund_status"
+            ],
+            "pending_slot": "refund_status",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "refund_status"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "refund_request": 1.0,
+              "refund_status": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "refund_request"
+            ],
+            "missing_required": [
+              "refund_status"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "refund_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "refund_issue"
+              ],
+              "missing_slots": [
+                "refund_status"
+              ],
+              "pending_slot": "refund_status",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+                  "categories": [
+                    "refund_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Đo thị lực",
+                        "catalog_id": "SVC021",
+                        "name": "Đo thị lực"
+                      },
+                      "quote": "Đo thị lực",
+                      "start": 71,
+                      "end": 81,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "refund_request": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                      },
+                      "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                      "start": 83,
+                      "end": 140,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "refund_status"
+                  ],
+                  "pending_slot": "refund_status",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "refund_status"
+                  ]
+                }
+              ],
+              "active_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Hiện yêu cầu hoàn tiền của bạn đang ở tình trạng nào?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 2.3135000010370277,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi muốn gặp nhân viên ngay và không muốn tiếp tục vòng hỏi thông tin.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Tôi đã nhận nội dung bạn gửi trong cuộc trò chuyện; bạn không cần trả lời thêm để yêu cầu gặp nhân viên. Tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+            "categories": [
+              "refund_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Đo thị lực",
+                  "catalog_id": "SVC021",
+                  "name": "Đo thị lực"
+                },
+                "quote": "Đo thị lực",
+                "start": 71,
+                "end": 81,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "refund_request": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                },
+                "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                "start": 83,
+                "end": 140,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "refund_status"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "refund_status"
+            ],
+            "case_id": "a984b05d-ef07-51af-9c21-e5607d8bc645",
+            "case_revision": 1,
+            "case_report_sha256": "22d41f8f18b6969605c78a19e03f9ad81bb6e7a8d3c80403edb5b01aab66c847"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Đo thị lực\nĐề nghị hoàn tiền theo khách: Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán\nThông tin còn thiếu/chưa rõ: Tình trạng hoàn tiền.",
+            "slot_refs": [
+              "service",
+              "refund_request"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "refund_request": 1.0,
+              "refund_status": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "refund_request"
+            ],
+            "missing_required": [
+              "refund_status"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "bypassed",
+            "categories": [],
+            "route": "HUMAN",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "refund_issue"
+              ],
+              "missing_slots": [
+                "refund_status"
+              ],
+              "pending_slot": null,
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "not_applicable",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+                  "categories": [
+                    "refund_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Đo thị lực",
+                        "catalog_id": "SVC021",
+                        "name": "Đo thị lực"
+                      },
+                      "quote": "Đo thị lực",
+                      "start": 71,
+                      "end": 81,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "refund_request": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán"
+                      },
+                      "quote": "Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán",
+                      "start": 83,
+                      "end": 140,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "refund_status"
+                  ],
+                  "pending_slot": null,
+                  "collection_turns": 1,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "refund_status"
+                  ],
+                  "case_id": "a984b05d-ef07-51af-9c21-e5607d8bc645",
+                  "case_revision": 1,
+                  "case_report_sha256": "22d41f8f18b6969605c78a19e03f9ad81bb6e7a8d3c80403edb5b01aab66c847"
+                }
+              ],
+              "active_id": "4fae72a8-2067-521f-85cc-64ed8751659b",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "status": "not_applicable",
+                "http_attempts": 0
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 2.1701999939978123,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi muốn phản ánh yêu cầu hoàn khoản đã thanh toán chưa được xử lý rõ. Đo thị lực; Tôi đề nghị đối chiếu và xem xét hoàn khoản đã thanh toán."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi muốn gặp nhân viên ngay và không muốn tiếp tục vòng hỏi thông tin."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "service",
+              "refund_request",
+              "refund_status"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service"
+            ],
+            "missing_or_incorrect_slots": [
+              "refund_request",
+              "refund_status"
+            ],
+            "slot_correct": 1,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.3333333333333333,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "refund_request"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.3333333333333333,
+            "gold_weighted_coverage": 0.3333333333333333,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 2,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [
+              "refund_request"
+            ],
+            "observed_ai_collection_questions": 1,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "1724c63a46cb7f1f67148926b798fde37827ff85ddce154774f013437f00dade",
+  "protocol_sha256": "db19ec93130dbab4760748e1b554dc254a421df14007323d8ec553c05135f29c"
+}

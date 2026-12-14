@@ -1,0 +1,37 @@
+{
+  "identity": "3f4a97f22c7a776a36506734cf56c9181e89b467982a7c2b093aa751e0d27b0d",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"parts\": [\n    {\n      \"part\": 1,\n      \"relevance\": \"relevant\",\n      \"requirements\": [\n        {\n          \"id\": \"answer_to_question\",\n          \"status\": \"conflict\",\n          \"source_ids\": [\n            \"S1\",\n            \"S2\"\n          ],\n          \"reason\": \"Hai nguồn thử nghiệm S1 và S2 cùng phạm vi (development-4) đưa ra hai thời hạn mâu thuẫn nhau cho cùng một yêu cầu nhận bản sao hướng dẫn (S1 nêu 2 ngày làm việc, S2 nêu 5 ngày làm việc).\"\n        }\n      ]\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3t+2P2WHeMs47vyB5xVNVizp/sQQ4yjcZA/XkfLo+iklwObDPXLxpFrFwjsPwSdavVWri/4DBluC6GgXFQ6sjg9SHXghxlF3j85bJH+J6z4HL1L30tEthIN7y/4RTwLJIOdoZwz7+EHy2EbjFk89y5ZlsbHZ2smeab1kERTGmvCMDXhwUoe0/kDLqqPExhi14TbmQq/4z4gJP8svCI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3213,
+      "candidatesTokenCount": 155,
+      "totalTokenCount": 3368,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3213
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "6NEea6fQI56z694PgsSOoQE"
+  },
+  "network_seconds": 1.2669432000038796,
+  "ledger_request_id": 178,
+  "envelope_sha256": "9b48c8b20e384f3bba2690a180070d9f6ba703e3c9a97eafd5995b2669c27cb7"
+}

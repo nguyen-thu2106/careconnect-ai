@@ -1,0 +1,37 @@
+{
+  "identity": "5e818f8dbc4f9847d1abda449281e90a77bc310076fa82ffa4da43a87dcffcbc",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"claims\": [\n    {\n      \"id\": \"C1\",\n      \"text\": \"Để yêu cầu cấp lại chứng từ thanh toán, bạn cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu [S1], [S2], [S3]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu.\"\n        },\n        {\n          \"source_id\": \"S2\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu.\"\n        },\n        {\n          \"source_id\": \"S3\",\n          \"quote\": \"Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\"\n        }\n      ],\n      \"reason\": \"Các nguồn S1, S2, S3 đều xác nhận việc cấp lại chứng từ thanh toán đòi hỏi mã hẹn hoặc mã chứng từ giả lập, thời điểm/ngày thanh toán và số tiền để nhân viên đối chiếu.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"text\": \"Lưu ý không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat [S1], [S2], [S3]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        },\n        {\n          \"source_id\": \"S2\",\n          \"quote\": \"Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        },\n        {\n          \"source_id\": \"S3\",\n          \"quote\": \"Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\"\n        }\n      ],\n      \"reason\": \"Các nguồn S1, S2, S3 đều nêu rõ quy định không gửi số thẻ, mã OTP hoặc các thông tin bảo mật tương tự qua chat.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sjQBLOzMvrhVtuHeU/Q5bvOpV1DP4VqVfKtwimp1GCTEI/aaRg66XALKK51I7Ed3PJNw+tnbdV1LNb1X6ne7Np9YTHyqNOwd6zDJUtcD6u05/z8o28dDDTi/TtmAxRyNUy8m/OngKd+jg+deXXSZ+KUHZ0m3LCBb2mEp4vjw3v75S6UyJCbLiuEVeV4ADWLV1vhhwB4nlXHxbD6es="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1303,
+      "candidatesTokenCount": 515,
+      "totalTokenCount": 1818,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1303
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Assea8mlO_7g694P0uWtuAU"
+  },
+  "network_seconds": 1.6927390999990166,
+  "ledger_request_id": 82,
+  "envelope_sha256": "aa21e0c867fce44554f9755f1689741600e2bb4eadeeb743729b3c58ed40fb85"
+}

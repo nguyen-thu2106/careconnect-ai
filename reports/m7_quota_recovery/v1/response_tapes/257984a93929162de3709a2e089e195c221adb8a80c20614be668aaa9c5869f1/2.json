@@ -1,0 +1,37 @@
+{
+  "identity": "daaeefc44954a857efa55c0df8e1ace0a75617e42b7c7e6ba35f1646248e4a6c",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"claims\": [\n    {\n      \"id\": \"C1\",\n      \"text\": \"Vào ngày 08/12/2026, dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông có mức niêm yết là 260.000 VND [S1]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn da liễu — Ven Sông: 260.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.\"\n        }\n      ],\n      \"reason\": \"Nguồn S1 xác nhận dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông có mức giá 260.000 VND áp dụng từ ngày 2026-12-01 và chưa có ngày kết thúc, bao gồm cả ngày 08/12/2026.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3veW2Usgq9lbfWmxLF27hV5tPuURo8DPlyhhYL5waIlJiDIoMgqRPkqw9lor6olIe85UF8KnrgJMMli5PkLI4hvs3KsTRQjnioTAIu9BFLI75P8gM/9XQmwL3tB+3xUcjsljXpvfFP6NuT5X7QJ7cNQnazkICWMBoxqrT2DIHbyUqnOcMz29bXyU+MkiIa7UECoEiD7WQpaVtnG7Q=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 626,
+      "candidatesTokenCount": 241,
+      "totalTokenCount": 867,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 626
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "Tscea_FGurXi3g-ipdr4Ag"
+  },
+  "network_seconds": 1.0046839999995427,
+  "ledger_request_id": 19,
+  "envelope_sha256": "8e3958e170193693b4e42d99f6eadec7aeafff1475cf20817d411104b0a3ddbd"
+}

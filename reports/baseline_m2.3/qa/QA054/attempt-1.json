@@ -1,0 +1,597 @@
+{
+  "id": "QA054",
+  "split": "dev",
+  "route": "decision",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:25:25.369683+00:00",
+  "query": "Có dịch vụ công nghệ XYZ-DEMO chưa được công bố và giá của nó không?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Theo dữ liệu hiện có, không có thông tin về dịch vụ công nghệ XYZ-DEMO hay mức giá của dịch vụ này.",
+    "source_ids": [],
+    "action": "OUT_OF_SCOPE",
+    "sources": [],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 7342,
+    "retrieval": [
+      {
+        "chunk_id": "fd1e5e14-a375-5a9b-8059-6b72c618a8d9",
+        "document_id": "DOC-FAQ-097",
+        "version": 1,
+        "score": 0.3132767677307129
+      },
+      {
+        "chunk_id": "ffb55b32-3eb0-5eac-aae6-3df3ca2eadfa",
+        "document_id": "DOC-FAQ-095",
+        "version": 1,
+        "score": 0.28522470593452454
+      },
+      {
+        "chunk_id": "c5cb54ae-3211-5ce2-af8b-f0b9c84debf1",
+        "document_id": "DOC-FAQ-081",
+        "version": 1,
+        "score": 0.27174338698387146
+      },
+      {
+        "chunk_id": "4ccfa53d-4b19-5913-92dc-2e0ca97ac50c",
+        "document_id": "DOC-FAQ-097",
+        "version": 1,
+        "score": 0.2686935067176819
+      },
+      {
+        "chunk_id": "2a8b4c7e-41be-5e3f-aad0-1f77cbe31e25",
+        "document_id": "DOC-FAQ-037",
+        "version": 1,
+        "score": 0.2667141854763031
+      }
+    ],
+    "diagnostics": {
+      "scanned": 7,
+      "context_characters": 8114,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3698,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 3754,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3698
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "fd1e5e14-a375-5a9b-8059-6b72c618a8d9",
+      "document_id": "DOC-FAQ-097",
+      "version": 1,
+      "title": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq097.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 146,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.3132767677307129,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq097.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC025",
+          "SVC025"
+        ],
+        "document_id": "DOC-FAQ-097",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ffb55b32-3eb0-5eac-aae6-3df3ca2eadfa",
+      "document_id": "DOC-FAQ-095",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Gói kiểm tra tổng quát nâng cao ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có Gói kiểm tra tổng quát nâng cao tại Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq095.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 240,
+        "display_char_end": 411,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.28522470593452454,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Gói kiểm tra tổng quát nâng cao ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq095.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC024",
+          "PRI044",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-095",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "c5cb54ae-3211-5ce2-af8b-f0b9c84debf1",
+      "document_id": "DOC-FAQ-081",
+      "version": 1,
+      "title": "Đo thị lực trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Đo thị lực trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq081.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 136,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.27174338698387146,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đo thị lực trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq081.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC021",
+          "SVC021"
+        ],
+        "document_id": "DOC-FAQ-081",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "4ccfa53d-4b19-5913-92dc-2e0ca97ac50c",
+      "document_id": "DOC-FAQ-097",
+      "version": 1,
+      "title": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nTư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq097.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 148,
+        "display_char_end": 218,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.2686935067176819,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq097.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC025",
+          "SVC025"
+        ],
+        "document_id": "DOC-FAQ-097",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "2a8b4c7e-41be-5e3f-aad0-1f77cbe31e25",
+      "document_id": "DOC-FAQ-037",
+      "version": 1,
+      "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq037.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 146,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.2667141854763031,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq037.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC010",
+          "SVC010"
+        ],
+        "document_id": "DOC-FAQ-037",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI045",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI045",
+          "service_id": "SVC025",
+          "branch_id": "BR002",
+          "price": "160000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI045",
+        "title": "Giá Tư vấn kết quả từ xa — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 45,
+          "physical_line_end": 46
+        },
+        "content": "Giá Tư vấn kết quả từ xa — Ven Sông: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC025",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC025",
+          "name": "Tư vấn kết quả từ xa",
+          "description": "Buổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận.",
+          "category": "remote_consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC025",
+        "title": "Tư vấn kết quả từ xa",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 25,
+          "physical_line_end": 26
+        },
+        "content": "Tư vấn kết quả từ xa: Buổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-097",
+        "chunk_id": "fd1e5e14-a375-5a9b-8059-6b72c618a8d9",
+        "version": 1,
+        "title": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq097.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 146,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.3132767677307129,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI044",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI044",
+          "service_id": "SVC024",
+          "branch_id": "BR003",
+          "price": "1170000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI044",
+        "title": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 44,
+          "physical_line_end": 45
+        },
+        "content": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An: 1.170.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC024",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC024",
+          "name": "Gói kiểm tra tổng quát nâng cao",
+          "description": "Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc.",
+          "category": "package",
+          "active": true
+        },
+        "document_id": "REC-SVC024",
+        "title": "Gói kiểm tra tổng quát nâng cao",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 24,
+          "physical_line_end": 25
+        },
+        "content": "Gói kiểm tra tổng quát nâng cao: Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-095",
+        "chunk_id": "ffb55b32-3eb0-5eac-aae6-3df3ca2eadfa",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Gói kiểm tra tổng quát nâng cao ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq095.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 240,
+          "display_char_end": 411,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có Gói kiểm tra tổng quát nâng cao tại Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.28522470593452454,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI041",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI041",
+          "service_id": "SVC021",
+          "branch_id": "BR001",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI041",
+        "title": "Giá Đo thị lực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 41,
+          "physical_line_end": 42
+        },
+        "content": "Giá Đo thị lực — Trung Tâm: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC021",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC021",
+          "name": "Đo thị lực",
+          "description": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC021",
+        "title": "Đo thị lực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Đo thị lực: Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-081",
+        "chunk_id": "c5cb54ae-3211-5ce2-af8b-f0b9c84debf1",
+        "version": 1,
+        "title": "Đo thị lực trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq081.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 136,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Đo thị lực trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.27174338698387146,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-097",
+        "chunk_id": "4ccfa53d-4b19-5913-92dc-2e0ca97ac50c",
+        "version": 1,
+        "title": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq097.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 148,
+          "display_char_end": 218,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.2686935067176819,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI019",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI019",
+          "service_id": "SVC010",
+          "branch_id": "BR001",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI019",
+        "title": "Giá Tư vấn cơ xương khớp — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 19,
+          "physical_line_end": 20
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Trung Tâm: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI020",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI020",
+          "service_id": "SVC010",
+          "branch_id": "BR002",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI020",
+        "title": "Giá Tư vấn cơ xương khớp — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 20,
+          "physical_line_end": 21
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Ven Sông: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 8114,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 79.753,
+    "retrieval_total_ms": 898.216,
+    "retrieval_without_embedding_ms": 818.463,
+    "context_ms": 1908.495,
+    "generation_ms": 4525.637,
+    "total_ms": 7342.488
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:25:28.180714+00:00",
+      "http_status": 200,
+      "latency_ms": 4520.143,
+      "usage": {
+        "promptTokenCount": 3698,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 3754
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:25:32.713449+00:00"
+}

@@ -1,0 +1,338 @@
+{
+  "id": "QA016",
+  "variant": "V3",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-38c44c2be0c7037d28",
+  "identity": "9288236abcebf7eb1813dd55d9e86071ec7d496f3b5d864ecb7b4c49d1fe3714",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Vào ngày 08/12/2026 tại chi nhánh Trung Tâm, mức giá niêm yết cho dịch vụ Xét nghiệm công thức máu là 120.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI021",
+        "record_table": "service_prices",
+        "record": {
+          "price": "120000",
+          "currency": "VND",
+          "price_id": "PRI021",
+          "branch_id": "BR001",
+          "service_id": "SVC011",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI021",
+        "version": 1,
+        "title": "Giá Xét nghiệm công thức máu — Trung Tâm",
+        "content": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 988,
+    "retrieval": [
+      {
+        "document_id": "REC-PRI021",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Ngày 08/12/2026, nếu chọn Xét nghiệm công thức máu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "rewritten_query": "Giá Xét nghiệm công thức máu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC011",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "date": {
+          "value": "2026-12-08",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Xét nghiệm công thức máu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+          "branch_id": "BR001",
+          "service_id": "SVC011",
+          "requested_date": "2026-12-08",
+          "weekday": null,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Ngày 08/12/2026, nếu chọn Xét nghiệm công thức máu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 2,
+        "generation_ms": 645
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 152,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR001",
+          "service_id": "SVC011",
+          "rrf_documents": [],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": []
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 833,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 916,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 833
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 988.715,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 833,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 916,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 833
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 642.24
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "service_prices",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 152,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR001",
+      "service_id": "SVC011"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Ngày 08/12/2026, nếu chọn Xét nghiệm công thức máu tại Trung Tâm thì mức niêm yết nào được dùng?\", \"interpreted_questions\": [{\"intent\": \"PRICE\", \"query\": \"Giá Xét nghiệm công thức máu ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.\", \"branch_id\": \"BR001\", \"service_id\": \"SVC011\", \"requested_date\": \"2026-12-08\", \"weekday\": null, \"strategy\": \"SQL\"}]}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "PRI021",
+        "record_table": "service_prices",
+        "record": {
+          "price": "120000",
+          "currency": "VND",
+          "price_id": "PRI021",
+          "branch_id": "BR001",
+          "service_id": "SVC011",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI021",
+        "version": 1,
+        "title": "Giá Xét nghiệm công thức máu — Trung Tâm",
+        "content": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Vào ngày 08/12/2026 tại chi nhánh Trung Tâm, mức giá niêm yết cho dịch vụ Xét nghiệm công thức máu là 120.000 VND [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 833,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 916,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 833
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI021",
+      "record_table": "service_prices",
+      "record": {
+        "price": "120000",
+        "currency": "VND",
+        "price_id": "PRI021",
+        "branch_id": "BR001",
+        "service_id": "SVC011",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI021",
+      "version": 1,
+      "title": "Giá Xét nghiệm công thức máu — Trung Tâm",
+      "content": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 21,
+        "physical_line_end": 22
+      },
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRI021"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

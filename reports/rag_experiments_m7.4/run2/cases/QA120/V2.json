@@ -1,0 +1,568 @@
+{
+  "id": "QA120",
+  "variant": "V2",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-57e895506b9dbf7576",
+  "identity": "eb7ea3fc47a87e9dc657bc41a376d71bddbf1e1ca220d1fc11eaace3cbcbdb0c",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Khi đổi sang chi nhánh khác, hệ thống không tự giữ giá cũ. Giá dịch vụ phải được tra cứu theo dịch vụ, chi nhánh mới và ngày áp dụng; nhân viên sẽ thông báo lại giá và xác nhận trước khi chốt, đồng thời ưu đãi ở chi nhánh cũ cũng không tự chuyển theo [S5].",
+    "source_ids": [
+      "S5"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1455.49,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3720,
+        "candidatesTokenCount": 102,
+        "totalTokenCount": 3822,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3720
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 885.346
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Khi chi nhanh trong lich duoc thay doi, quy dinh noi gi ve viec su dung muc gia da biet truoc do?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-134",
+        "version": 1,
+        "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "chunk_ids": [
+          "29a6fdc5-0f30-5b2b-a003-2e32c9a0d61c",
+          "7dda50b7-5347-59d4-bbfb-157da552316e",
+          "27f319c3-3f7b-5d69-adbe-d0f57eb7aae1",
+          "a717ef83-a62a-55c9-82a3-9fdb83cdf642"
+        ],
+        "title": "Khi nào cần thanh toán và có phải đặt cọc không?",
+        "content": "# Khi nào cần thanh toán và có phải đặt cọc không?\n\n## Câu hỏi\n\nKhi nào cần thanh toán và có phải đặt cọc không?\n\n## Trả lời\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq134.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 17
+        },
+        "channel_scores": {
+          "dense": 0.49542781710624695,
+          "bm25": 3.179431461330161
+        },
+        "rrf_score": 0.028371628371628373,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-177",
+        "version": 1,
+        "chunk_id": "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+        "chunk_ids": [
+          "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+          "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+          "002a1911-187c-5733-b4e0-3e375178b9bb",
+          "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+        ],
+        "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+        "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+        "source": "knowledge_base/faq/faq177.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 234,
+          "source_line_start": 25,
+          "display_char_start": 156,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 1
+        },
+        "channel_scores": {
+          "bm25": 8.083070116635113
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-133",
+        "version": 1,
+        "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "chunk_ids": [
+          "87ce546c-7c81-57b1-b4d0-13acd1b2d538",
+          "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+          "fc5d6cba-c458-5ac2-9ce4-35ba3cd6aa2e",
+          "18e7c8dc-66c8-5d4f-b350-f8ed66255990"
+        ],
+        "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+        "content": "# Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Trả lời\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+        "source": "knowledge_base/faq/faq133.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 186,
+          "source_line_start": 22,
+          "display_char_start": 132,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.5375372171401978
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-CLINIC",
+        "version": 1,
+        "chunk_id": "45953746-415d-5441-99a7-db18dc54080f",
+        "chunk_ids": [
+          "f8ebc38b-d482-5392-a190-fe03c18c9247",
+          "f8e17752-6b93-5986-9c12-11e2d7da4ef4",
+          "35bcefc0-8d90-52b6-b180-c9ce04a0aaed",
+          "45953746-415d-5441-99a7-db18dc54080f",
+          "7c110106-7758-5bd7-b367-097b994e32e3"
+        ],
+        "title": "Giới thiệu CareConnect Clinic",
+        "content": "# Giới thiệu CareConnect Clinic\n\n## Phòng khám giả lập\n\nCareConnect Clinic là tổ chức hư cấu ở thành phố giả lập An Minh. Ba chi nhánh Trung Tâm, Ven Sông và Bắc An dùng dữ liệu phục vụ phát triển chatbot CSKH tiếng Việt; không phải cơ sở tiếp nhận khám thực tế.\n\n## Kênh hỗ trợ\n\nDùng chat trên website hoặc các email chi nhánh ở tên miền careconnect.example. Tên miền .example chỉ để minh họa, không dùng gửi thông tin thật. Không công bố số điện thoại hoặc tài khoản thanh toán.\n\n## Nguồn thông tin chính thức trong bộ giả lập\n\nBảng CSV là nguồn chuẩn cho giá, giờ hoạt động, chi nhánh và ưu đãi. Markdown mô tả dịch vụ, chính sách và quy trình. Khi nội dung mâu thuẫn, không dùng mô tả cũ thay bảng giá có hiệu lực; cần xác minh trước khi trả lời.\n\n## Giới hạn\n\nChỉ hỗ trợ hành chính; không xử lý bệnh án, chẩn đoán hay kê thuốc. Các dữ liệu, giá và chương trình ở đây hoàn toàn giả lập, snapshot ngày 08/12/2026.",
+        "source": "knowledge_base/clinic_information/overview.md",
+        "locator": {
+          "line_end": 45,
+          "line_start": 26,
+          "source_line_end": 45,
+          "display_char_end": 836,
+          "source_line_start": 27,
+          "display_char_start": 568,
+          "raw_block_line_end": 16,
+          "raw_block_line_start": 14
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 7.011380973867601
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-132",
+        "version": 1,
+        "chunk_id": "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+        "chunk_ids": [
+          "fad0faab-a097-514f-9f0c-0e6477411674",
+          "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+          "ac1daa80-c794-50b9-b348-e82bbae9f28a",
+          "a361439e-78ce-562b-bafd-2e658c491dfc"
+        ],
+        "title": "Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?",
+        "content": "# Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Câu hỏi\n\nĐổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Trả lời\n\nKhông tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+        "source": "knowledge_base/faq/faq132.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 214,
+          "source_line_start": 22,
+          "display_char_start": 146,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.5141972303390503
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Khi đổi sang chi nhánh khác, hệ thống không tự giữ giá cũ. Giá dịch vụ phải được tra cứu theo dịch vụ, chi nhánh mới và ngày áp dụng; nhân viên sẽ thông báo lại giá và xác nhận trước khi chốt, đồng thời ưu đãi ở chi nhánh cũ cũng không tự chuyển theo [S5].",
+      "source_ids": [
+        "S5"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3720,
+        "candidatesTokenCount": 102,
+        "totalTokenCount": 3822,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3720
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-134",
+      "version": 1,
+      "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+      "chunk_ids": [
+        "29a6fdc5-0f30-5b2b-a003-2e32c9a0d61c",
+        "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "27f319c3-3f7b-5d69-adbe-d0f57eb7aae1",
+        "a717ef83-a62a-55c9-82a3-9fdb83cdf642"
+      ],
+      "title": "Khi nào cần thanh toán và có phải đặt cọc không?",
+      "content": "# Khi nào cần thanh toán và có phải đặt cọc không?\n\n## Câu hỏi\n\nKhi nào cần thanh toán và có phải đặt cọc không?\n\n## Trả lời\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq134.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 17
+      },
+      "channel_scores": {
+        "dense": 0.49542781710624695,
+        "bm25": 3.179431461330161
+      },
+      "rrf_score": 0.028371628371628373,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-177",
+      "version": 1,
+      "chunk_id": "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+      "chunk_ids": [
+        "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+        "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+        "002a1911-187c-5733-b4e0-3e375178b9bb",
+        "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+      ],
+      "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+      "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+      "source": "knowledge_base/faq/faq177.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 234,
+        "source_line_start": 25,
+        "display_char_start": 156,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 1
+      },
+      "channel_scores": {
+        "bm25": 8.083070116635113
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-133",
+      "version": 1,
+      "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+      "chunk_ids": [
+        "87ce546c-7c81-57b1-b4d0-13acd1b2d538",
+        "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "fc5d6cba-c458-5ac2-9ce4-35ba3cd6aa2e",
+        "18e7c8dc-66c8-5d4f-b350-f8ed66255990"
+      ],
+      "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+      "content": "# Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Trả lời\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+      "source": "knowledge_base/faq/faq133.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 186,
+        "source_line_start": 22,
+        "display_char_start": 132,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.5375372171401978
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-CLINIC",
+      "version": 1,
+      "chunk_id": "45953746-415d-5441-99a7-db18dc54080f",
+      "chunk_ids": [
+        "f8ebc38b-d482-5392-a190-fe03c18c9247",
+        "f8e17752-6b93-5986-9c12-11e2d7da4ef4",
+        "35bcefc0-8d90-52b6-b180-c9ce04a0aaed",
+        "45953746-415d-5441-99a7-db18dc54080f",
+        "7c110106-7758-5bd7-b367-097b994e32e3"
+      ],
+      "title": "Giới thiệu CareConnect Clinic",
+      "content": "# Giới thiệu CareConnect Clinic\n\n## Phòng khám giả lập\n\nCareConnect Clinic là tổ chức hư cấu ở thành phố giả lập An Minh. Ba chi nhánh Trung Tâm, Ven Sông và Bắc An dùng dữ liệu phục vụ phát triển chatbot CSKH tiếng Việt; không phải cơ sở tiếp nhận khám thực tế.\n\n## Kênh hỗ trợ\n\nDùng chat trên website hoặc các email chi nhánh ở tên miền careconnect.example. Tên miền .example chỉ để minh họa, không dùng gửi thông tin thật. Không công bố số điện thoại hoặc tài khoản thanh toán.\n\n## Nguồn thông tin chính thức trong bộ giả lập\n\nBảng CSV là nguồn chuẩn cho giá, giờ hoạt động, chi nhánh và ưu đãi. Markdown mô tả dịch vụ, chính sách và quy trình. Khi nội dung mâu thuẫn, không dùng mô tả cũ thay bảng giá có hiệu lực; cần xác minh trước khi trả lời.\n\n## Giới hạn\n\nChỉ hỗ trợ hành chính; không xử lý bệnh án, chẩn đoán hay kê thuốc. Các dữ liệu, giá và chương trình ở đây hoàn toàn giả lập, snapshot ngày 08/12/2026.",
+      "source": "knowledge_base/clinic_information/overview.md",
+      "locator": {
+        "line_end": 45,
+        "line_start": 26,
+        "source_line_end": 45,
+        "display_char_end": 836,
+        "source_line_start": 27,
+        "display_char_start": 568,
+        "raw_block_line_end": 16,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 7.011380973867601
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-132",
+      "version": 1,
+      "chunk_id": "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+      "chunk_ids": [
+        "fad0faab-a097-514f-9f0c-0e6477411674",
+        "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+        "ac1daa80-c794-50b9-b348-e82bbae9f28a",
+        "a361439e-78ce-562b-bafd-2e658c491dfc"
+      ],
+      "title": "Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?",
+      "content": "# Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Câu hỏi\n\nĐổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Trả lời\n\nKhông tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+      "source": "knowledge_base/faq/faq132.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 214,
+        "source_line_start": 22,
+        "display_char_start": 146,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.5141972303390503
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-134",
+    "DOC-FAQ-177",
+    "DOC-FAQ-133",
+    "DOC-CLINIC",
+    "DOC-FAQ-132"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

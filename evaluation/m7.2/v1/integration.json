@@ -1,0 +1,747 @@
+[
+  {
+    "id": "INT01",
+    "title": "Tạo phiên và trả lời có nguồn",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.2",
+      "QA"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "create_conversation",
+        "input_ref": null,
+        "expectations": [
+          "Nhận token một lần; DB chỉ giữ hash."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "send_message",
+        "input_ref": "QA001",
+        "expectations": [
+          "Trả lời theo fixture QA có nguồn và cùng conversation."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT02",
+    "title": "Gửi trùng cùng mã tin",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.2",
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "send_message",
+        "input_ref": "QA001",
+        "expectations": [
+          "Lưu một tin khách và một lượt xử lý."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "retry_same_id",
+        "input_ref": null,
+        "expectations": [
+          "Phát lại duplicate=true; không thêm reply/run/gap."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT03",
+    "title": "Mã tin trùng nhưng đổi nội dung",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.2"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "send_message",
+        "input_ref": "QA001",
+        "expectations": [
+          "Lưu tin ban đầu."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "reuse_id_different_content",
+        "input_ref": null,
+        "expectations": [
+          "HTTP409; không ghi thêm tin."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT04",
+    "title": "Token phiên khác",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.2"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "create_two_sessions",
+        "input_ref": null,
+        "expectations": [
+          "Hai token khác nhau."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "read_other_conversation",
+        "input_ref": null,
+        "expectations": [
+          "HTTP403; không trả nội dung."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT05",
+    "title": "Hết hạn phiên khách",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.1",
+      "M6.2"
+    ],
+    "steps": [
+      {
+        "actor": "system",
+        "operation": "expire_customer_session",
+        "input_ref": null,
+        "expectations": [
+          "Hết hạn trong schema thử riêng."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "poll_messages",
+        "input_ref": null,
+        "expectations": [
+          "HTTP410; UI xóa lịch sử và token cũ."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT06",
+    "title": "Phân trang và phục hồi cursor",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.1",
+      "M6.2"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "send_multiple_messages",
+        "input_ref": null,
+        "expectations": [
+          "Sequence tăng duy nhất."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "poll_after_cursor",
+        "input_ref": null,
+        "expectations": [
+          "Không lặp tin; trang tiếp theo không bỏ sót."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT07",
+    "title": "Chuyển sang chờ nhân viên",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.4"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "request_handoff",
+        "input_ref": null,
+        "expectations": [
+          "Handoff và WAITING được lưu cùng transaction."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "send_waiting_message",
+        "input_ref": null,
+        "expectations": [
+          "Chỉ lưu tin và ACK; không gọi model."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT08",
+    "title": "Hai nhân viên nhận ca đồng thời",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.4"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "request_handoff",
+        "input_ref": null,
+        "expectations": [
+          "Một hồ sơ active."
+        ]
+      },
+      {
+        "actor": "employee",
+        "operation": "accept_race",
+        "input_ref": null,
+        "expectations": [
+          "Tiếp nhận nguyên tử."
+        ]
+      },
+      {
+        "actor": "employee_2",
+        "operation": "accept_race",
+        "input_ref": null,
+        "expectations": [
+          "Chỉ một người thành công; không đổi chủ ca của người thắng."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT09",
+    "title": "AI sinh muộn sau chuyển giao",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.4"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "start_slow_AI",
+        "input_ref": null,
+        "expectations": [
+          "Giữ một lượt đang sinh ở fixture."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "request_handoff",
+        "input_ref": null,
+        "expectations": [
+          "Vô hiệu lease và đổi trạng thái."
+        ]
+      },
+      {
+        "actor": "system",
+        "operation": "finish_old_AI",
+        "input_ref": null,
+        "expectations": [
+          "Không công bố câu trả lời cũ."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT10",
+    "title": "Nhân viên không phụ trách ca",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.3",
+      "M6.4"
+    ],
+    "steps": [
+      {
+        "actor": "employee",
+        "operation": "accept_conversation",
+        "input_ref": null,
+        "expectations": [
+          "Gán chủ sở hữu đúng."
+        ]
+      },
+      {
+        "actor": "employee_2",
+        "operation": "send_unassigned_message",
+        "input_ref": null,
+        "expectations": [
+          "HTTP403; không ghi tin."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT11",
+    "title": "Kết thúc và retry đã hoàn tất",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M6.4"
+    ],
+    "steps": [
+      {
+        "actor": "employee",
+        "operation": "resolve_conversation",
+        "input_ref": null,
+        "expectations": [
+          "RESOLVED; giữ lịch sử."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "send_new_after_resolution",
+        "input_ref": null,
+        "expectations": [
+          "HTTP409."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "retry_completed_message",
+        "input_ref": null,
+        "expectations": [
+          "Phát lại kết quả cũ, không mở lại ca."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT12",
+    "title": "Dừng thu thập khi khách yêu cầu người thật",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M5.2",
+      "M5.3",
+      "M6.4"
+    ],
+    "steps": [
+      {
+        "actor": "customer",
+        "operation": "send_partial_feedback",
+        "input_ref": null,
+        "expectations": [
+          "Giữ slot và quote đã có."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "request_human_during_collection",
+        "input_ref": null,
+        "expectations": [
+          "Dừng hỏi; hồ sơ chứa trường thiếu, không giả đã tiếp quản."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT13",
+    "title": "Hồ sơ tri thức chỉ dành cho nhân viên",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "employee",
+        "operation": "read_own_gap",
+        "input_ref": null,
+        "expectations": [
+          "Đọc ca của mình."
+        ]
+      },
+      {
+        "actor": "customer",
+        "operation": "read_knowledge_gap",
+        "input_ref": null,
+        "expectations": [
+          "Từ chối; không lộ resolution/audit."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT14",
+    "title": "Đóng ca không tự xác minh",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "employee",
+        "operation": "resolve_conversation",
+        "input_ref": null,
+        "expectations": [
+          "Ca kết thúc nhưng chưa verified."
+        ]
+      },
+      {
+        "actor": "employee",
+        "operation": "extract_candidate_without_verification",
+        "input_ref": null,
+        "expectations": [
+          "HTTP409; không tạo candidate."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT15",
+    "title": "Chỉ quản trị viên được duyệt",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "employee",
+        "operation": "prepare_verified_candidate",
+        "input_ref": null,
+        "expectations": [
+          "Bản nháp có nguồn gốc."
+        ]
+      },
+      {
+        "actor": "employee",
+        "operation": "approve_candidate",
+        "input_ref": null,
+        "expectations": [
+          "HTTP403."
+        ]
+      },
+      {
+        "actor": "admin",
+        "operation": "approve_candidate",
+        "input_ref": null,
+        "expectations": [
+          "Chỉ thành công với revision và căn cứ hợp lệ."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT16",
+    "title": "Sửa bản nháp hủy phê duyệt",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "admin",
+        "operation": "approve_candidate",
+        "input_ref": null,
+        "expectations": [
+          "Lưu snapshot revision đã duyệt."
+        ]
+      },
+      {
+        "actor": "employee",
+        "operation": "edit_candidate",
+        "input_ref": null,
+        "expectations": [
+          "Revision tăng, trở về draft."
+        ]
+      },
+      {
+        "actor": "admin",
+        "operation": "publish_unapproved_revision",
+        "input_ref": null,
+        "expectations": [
+          "HTTP409."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT17",
+    "title": "Chặn thông tin riêng trong KB",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "employee",
+        "operation": "draft_with_private_fields",
+        "input_ref": null,
+        "expectations": [
+          "Dữ liệu thử .example và định danh giả."
+        ]
+      },
+      {
+        "actor": "admin",
+        "operation": "approve_private_candidate",
+        "input_ref": null,
+        "expectations": [
+          "Bị chặn; nội dung không xuất hiện trong chỉ mục."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT18",
+    "title": "Xuất bản idempotent và duyệt đồng thời",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "admin",
+        "operation": "review_race",
+        "input_ref": null,
+        "expectations": [
+          "Chỉ một quyết định có hiệu lực cho revision."
+        ]
+      },
+      {
+        "actor": "admin_2",
+        "operation": "review_race",
+        "input_ref": null,
+        "expectations": [
+          "Nhận conflict nếu phiên bản đã có quyết định khác."
+        ]
+      },
+      {
+        "actor": "admin",
+        "operation": "publish_twice",
+        "input_ref": null,
+        "expectations": [
+          "Một job cho candidate/revision."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT19",
+    "title": "Job xuất bản phục hồi sau lỗi",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1"
+    ],
+    "steps": [
+      {
+        "actor": "admin",
+        "operation": "publish_candidate",
+        "input_ref": null,
+        "expectations": [
+          "Job bền vững được xếp."
+        ]
+      },
+      {
+        "actor": "system",
+        "operation": "interrupt_after_activation",
+        "input_ref": null,
+        "expectations": [
+          "Giữ gate, không phục vụ corpus dở dang."
+        ]
+      },
+      {
+        "actor": "system",
+        "operation": "resume_same_job",
+        "input_ref": null,
+        "expectations": [
+          "Hoàn tất cùng snapshot, không thêm phiên bản trùng."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  },
+  {
+    "id": "INT20",
+    "title": "Đồng bộ ba kho và giữ dữ liệu cũ",
+    "split": "development",
+    "statistical_sample": false,
+    "model_calls": 0,
+    "isolation": "owned_test_namespace",
+    "requirements": [
+      "M7.1",
+      "M7.3",
+      "M7.4"
+    ],
+    "steps": [
+      {
+        "actor": "admin",
+        "operation": "publish_fixture_in_owned_namespace",
+        "input_ref": null,
+        "expectations": [
+          "Nguồn mới vào SQL/dense/BM25."
+        ]
+      },
+      {
+        "actor": "system",
+        "operation": "verify_new_and_old_queries",
+        "input_ref": "QA001",
+        "expectations": [
+          "Nguồn mới truy xuất được; giá/giờ/FAQ cũ đúng; live corpus không thay đổi."
+        ]
+      }
+    ],
+    "invariants": [
+      "Không ghi fixture vào corpus live.",
+      "Giữ quyền truy cập theo phiên/nhân viên.",
+      "Dọn đúng namespace UUID thuộc lượt kiểm thử."
+    ]
+  }
+]

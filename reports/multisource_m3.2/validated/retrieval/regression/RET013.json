@@ -1,0 +1,430 @@
+{
+  "id": "RET013",
+  "split": "test",
+  "dataset": "regression",
+  "query": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+    "rewritten_query": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+    "intents": [
+      "POLICY"
+    ],
+    "slots": {},
+    "subqueries": [
+      {
+        "intent": "POLICY",
+        "query": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+        "branch_id": null,
+        "service_id": null,
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-006",
+        "version": 1,
+        "chunk_id": "2aaeaf8a-7537-55b5-8d73-24ffad6d640c",
+        "chunk_ids": [
+          "52a9955a-ca19-5e0a-9e3b-1b432316ff62",
+          "b9994bd1-0eea-5d9e-8ed1-7744ddfa022a",
+          "ecdcc405-f90d-5646-bdf9-4cca593a9f26",
+          "2a57d83f-2fd0-56cf-bf4b-3ff8612c3cb9",
+          "2aaeaf8a-7537-55b5-8d73-24ffad6d640c",
+          "29903e31-2a96-5299-a28c-df4d18536786"
+        ],
+        "title": "Đến muộn và thời gian chờ",
+        "content": "# Đến muộn và thời gian chờ\n\n## Phạm vi\n\nTiếp nhận khách có lịch hoặc đến trực tiếp. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## late — Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?\n\nKhông tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.\n\n## waiting — Tôi đã chờ hơn 30 phút dù có lịch thì phản ánh ở đâu?\n\nCó thể phản ánh ngay trong chat để chuyển nhân viên. Ghi nhận chi nhánh, mã hẹn nếu có, thời điểm đến, khoảng thời gian chờ và mong muốn xử lý; không bắt buộc hỏi đủ mọi trường trước khi chuyển.\n\n## walk_in — Không đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\nKhông. Khách có thể gửi nhu cầu hoặc đến trong giờ hoạt động, nhưng nhân viên phải xác nhận khả năng tiếp nhận. Giờ mở cửa không đồng nghĩa mọi dịch vụ đều còn suất trong ngày.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol006.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 759,
+          "display_char_end": 1009,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.38860803842544556,
+          "bm25": 15.086651
+        },
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": -1.5432506799697876,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-125",
+        "version": 1,
+        "chunk_id": "cfeadd23-4bac-5661-99f6-a26bc5628f4f",
+        "chunk_ids": [
+          "3c187565-a994-540c-8100-d91a9c1b1471",
+          "cfeadd23-4bac-5661-99f6-a26bc5628f4f",
+          "061490c3-1b8a-5e23-aced-78f88e9576d4",
+          "a057eb7c-3369-5f1e-b83c-6b3d653a7067"
+        ],
+        "title": "Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?",
+        "content": "# Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Câu hỏi\n\nGửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Trả lời\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+        "source": "knowledge_base/faq/faq125.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.37136515974998474
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": -2.018040180206299,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-142",
+        "version": 1,
+        "chunk_id": "d81e6b11-bcb5-5490-954d-11a3577d4a18",
+        "chunk_ids": [
+          "8effa77b-051d-5fb9-9207-a6b31cd716b3",
+          "1b729d61-4d84-5220-a892-37ba4a1cb77c",
+          "d81e6b11-bcb5-5490-954d-11a3577d4a18",
+          "f820f720-075b-55ed-9ed1-3d13032f03ac"
+        ],
+        "title": "Không đặt lịch trước thì có chắc được tiếp nhận ngay không?",
+        "content": "# Không đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\n## Câu hỏi\n\nKhông đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\n## Trả lời\n\nKhông. Khách có thể gửi nhu cầu hoặc đến trong giờ hoạt động, nhưng nhân viên phải xác nhận khả năng tiếp nhận. Giờ mở cửa không đồng nghĩa mọi dịch vụ đều còn suất trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-006",
+        "source": "knowledge_base/faq/faq142.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 222,
+          "display_char_end": 410,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.40808409452438354,
+          "bm25": 14.842914
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": -2.7265191078186035,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-012",
+        "version": 1,
+        "chunk_id": "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+        "chunk_ids": [
+          "60a154a6-c376-590e-95f5-6b7caf418389",
+          "1b83266a-169d-529e-8386-212136cfb542",
+          "e50b790a-66d8-54a7-81c3-8779d05612bb",
+          "d401a4e2-3736-5e07-8a14-e6c8aeac6902",
+          "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+          "a683dfac-d8c4-5fee-9c20-e085a990ef1b"
+        ],
+        "title": "Giờ hỗ trợ và ngày làm việc",
+        "content": "# Giờ hỗ trợ và ngày làm việc\n\n## Phạm vi\n\nGiờ hỗ trợ hành chính, khác với giờ hoạt động từng chi nhánh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## hours — Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## business_days — Ngày làm việc để tính thời gian xác minh được hiểu thế nào?\n\nTrong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.\n\n## outside_hours — Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol012.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 738,
+          "display_char_end": 980,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.4185580611228943,
+          "bm25": 14.557005
+        },
+        "rrf_score": 0.032018442622950824,
+        "rerank_score": -3.149470806121826,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-160",
+        "version": 1,
+        "chunk_id": "7f8a1f78-681a-539d-8d7e-da15c8cd69f4",
+        "chunk_ids": [
+          "4966ce09-4b4d-591c-b0c8-564d8051485b",
+          "8fdab8db-4090-58ca-9153-a7f2abcfbd24",
+          "7f8a1f78-681a-539d-8d7e-da15c8cd69f4",
+          "ea3de3be-3de2-57fa-ac96-8bde9273dce1"
+        ],
+        "title": "Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?",
+        "content": "# Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\n## Câu hỏi\n\nTôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\n## Trả lời\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Nguồn đối chiếu\n\nDOC-POL-012",
+        "source": "knowledge_base/faq/faq160.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 220,
+          "display_char_end": 395,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.3675782084465027,
+          "bm25": 15.97998
+        },
+        "rrf_score": 0.031544957774465976,
+        "rerank_score": -3.2171387672424316,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 8352,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 19,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 1099,
+        "bm25_ms": 1114,
+        "fusion_ms": 0,
+        "rerank_ms": 9801
+      },
+      "branch_id": null,
+      "service_id": null,
+      "rrf_documents": [
+        "DOC-POL-012",
+        "DOC-FAQ-142",
+        "DOC-POL-006",
+        "DOC-FAQ-160",
+        "DOC-FAQ-140",
+        "DOC-FAQ-095",
+        "DOC-FAQ-125",
+        "DOC-BR001",
+        "DOC-POL-002",
+        "DOC-BR002",
+        "DOC-POL-001",
+        "DOC-BR003",
+        "DOC-FAQ-147",
+        "DOC-PROC-002",
+        "DOC-PROC-006",
+        "DOC-POL-008",
+        "DOC-FAQ-123",
+        "DOC-FAQ-107",
+        "DOC-FAQ-141"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 8,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          -3.149470806121826,
+          -2.7265191078186035,
+          -1.5432506799697876,
+          -3.2171387672424316,
+          -5.38621711730957,
+          -5.3587493896484375,
+          -2.018040180206299,
+          -9.12496280670166
+        ],
+        "inference_ms": 9795,
+        "rss_mib": 2517.4,
+        "worker_load_ms": 4924
+      },
+      "ranked_documents": [
+        "DOC-POL-006",
+        "DOC-FAQ-125",
+        "DOC-FAQ-142",
+        "DOC-POL-012",
+        "DOC-FAQ-160",
+        "DOC-FAQ-095",
+        "DOC-FAQ-140",
+        "DOC-BR001",
+        "DOC-POL-002",
+        "DOC-BR002",
+        "DOC-POL-001",
+        "DOC-BR003",
+        "DOC-FAQ-147",
+        "DOC-PROC-002",
+        "DOC-PROC-006",
+        "DOC-POL-008",
+        "DOC-FAQ-123",
+        "DOC-FAQ-107",
+        "DOC-FAQ-141"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "missing_required_lookup": [],
+    "parts": [
+      {
+        "part": 1,
+        "intent": "POLICY",
+        "sql_records_found": 0,
+        "sql_records_in_context": 0,
+        "text_candidates": 19
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1644,
+    "aggregation_ms": 13
+  },
+  "status": "succeeded",
+  "total_ms": 14027,
+  "ranked_documents": [
+    "DOC-POL-006",
+    "DOC-FAQ-125",
+    "DOC-FAQ-142",
+    "DOC-POL-012",
+    "DOC-FAQ-160"
+  ],
+  "rrf_documents": [
+    "DOC-POL-012",
+    "DOC-FAQ-142",
+    "DOC-POL-006",
+    "DOC-FAQ-160",
+    "DOC-FAQ-140"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

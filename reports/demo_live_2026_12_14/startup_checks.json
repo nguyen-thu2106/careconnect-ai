@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/",
+    "status": 200
+  },
+  {
+    "path": "/health",
+    "status": 200
+  },
+  {
+    "path": "/health/ready",
+    "status": 200
+  },
+  {
+    "path": "/api/v1/public/catalog",
+    "status": 200
+  },
+  {
+    "path": "/api/v1/admin/overview",
+    "status": 401
+  },
+  {
+    "path": "/api/v1/employees/me",
+    "status": 401
+  },
+  {
+    "path": "/.env",
+    "status": 404
+  }
+]

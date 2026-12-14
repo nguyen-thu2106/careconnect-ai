@@ -1,0 +1,129 @@
+{
+  "id": "AC095",
+  "split": "validation",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Lịch mã LH-M43-11 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "understanding_provider_error",
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:49:00.683772+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 493.842,
+          "kind": "classification"
+        }
+      ],
+      "total_ms": 812,
+      "cosine": null
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_timeout",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Lịch mã LH-M43-11 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1317,
+              "bm25_ms": 1211,
+              "fusion_ms": 0,
+              "rerank_ms": 9065
+            },
+            "branch_id": "BR002",
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                0.4283934235572815,
+                0.03406579792499542,
+                -1.4478003978729248,
+                -3.253824472427368,
+                -2.0437798500061035,
+                -2.404015064239502,
+                -5.690187931060791,
+                -0.3399699032306671
+              ],
+              "inference_ms": 9056,
+              "rss_mib": 2494.0,
+              "worker_load_ms": 5723
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5043445229530334,
+            0.44797229766845703,
+            0.48872339725494385,
+            0.42468130588531494,
+            0.4536774754524231,
+            0.4691295027732849,
+            0.46374186873435974,
+            0.4600759744644165,
+            0.4267195761203766
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:49:01.364200+00:00",
+          "http_status": 200,
+          "kind": "classification",
+          "latency_ms": 840.127,
+          "usage": {
+            "promptTokenCount": 243,
+            "candidatesTokenCount": 7,
+            "totalTokenCount": 250
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T14:49:15.447701+00:00",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "latency_ms": 8105.22,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 22389,
+      "cosine": 0.5043445229530334
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:49:23.566838+00:00"
+}

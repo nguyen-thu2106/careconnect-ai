@@ -1,0 +1,560 @@
+{
+  "id": "QA072",
+  "variant": "V2",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-96a8b82940c1fa26fb",
+  "identity": "3cc64c610110ae9735d1d0a2d45114541ad4ad2993ce73ea6af03d2c220cd84a",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Theo tài liệu hiện có, các nguồn cung cấp không chứa thông tin chi tiết về phạm vi mô tả của dịch vụ Tư vấn sức khỏe người cao tuổi.",
+    "source_ids": [],
+    "action": "OUT_OF_SCOPE"
+  },
+  "latency_ms": 1401.703,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3771,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 3832,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3771
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 905.941
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Co the giai thich pham vi duoc mo ta cho Tu van suc khoe nguoi cao tuoi trong danh muc gia lap giup toi khong?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-169",
+        "version": 1,
+        "chunk_id": "aad90223-3062-5df3-8a88-956ddbd6352d",
+        "chunk_ids": [
+          "ef703be9-7906-5abb-91d7-c0c4817feead",
+          "aad90223-3062-5df3-8a88-956ddbd6352d",
+          "26fcac60-733e-59a6-b512-b07362a7f2c4",
+          "504f5ade-12f8-5be8-b283-cc7485c59b77"
+        ],
+        "title": "Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC024 tại Bắc An từ 2026-12-01 đến hết 2026-12-25. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+        "source": "knowledge_base/faq/faq169.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 216,
+          "source_line_start": 24,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.34759020805358887,
+          "bm25": 9.347938839694745
+        },
+        "rrf_score": 0.031544957774465976,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-093",
+        "version": 1,
+        "chunk_id": "18139257-a8e1-513a-8ed4-af30c3fc9e5b",
+        "chunk_ids": [
+          "9ceadc49-e0f2-5a1b-838b-b61be35daafc",
+          "18139257-a8e1-513a-8ed4-af30c3fc9e5b",
+          "f554e33f-4d70-5c08-87c3-4c6e99f2886e",
+          "fa183510-8909-56e8-be5a-3bb3c8a69e44"
+        ],
+        "title": "Gói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Gói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nGói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc.\n\n## Nguồn đối chiếu\n\nDOC-SVC024, SVC024",
+        "source": "knowledge_base/faq/faq093.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 240,
+          "source_line_start": 23,
+          "display_char_start": 159,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 7,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.3464049994945526,
+          "bm25": 7.0909318094815035
+        },
+        "rrf_score": 0.030798389007344232,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-152",
+        "version": 1,
+        "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+        "chunk_ids": [
+          "41925f18-06be-502c-91a9-58d92054de76",
+          "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+          "816e84a4-499c-5e14-95b7-470706070c47",
+          "6d41f784-d7a8-5898-9b98-077f1d200a4f"
+        ],
+        "title": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+        "content": "# Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Câu hỏi\n\nThời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Trả lời\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+        "source": "knowledge_base/faq/faq152.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 240,
+          "source_line_start": 22,
+          "display_char_start": 159,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.4046821594238281
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-005",
+        "version": 1,
+        "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+        "chunk_ids": [
+          "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+          "49e93a83-663d-5dec-9c50-641553f406b7",
+          "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+          "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+        ],
+        "title": "Gói nâng cao Bắc An",
+        "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro005.md",
+        "locator": {
+          "line_end": 50,
+          "line_start": 33,
+          "source_line_end": 50,
+          "display_char_end": 223,
+          "source_line_start": 34,
+          "display_char_start": 109,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 8.69256311112957
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-126",
+        "version": 1,
+        "chunk_id": "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+        "chunk_ids": [
+          "1851a25a-5550-5dce-b2e6-450e38b3286f",
+          "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+          "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+          "c88c3dc0-423a-54f6-891f-d784870e0d12"
+        ],
+        "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+        "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+        "source": "knowledge_base/faq/faq126.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 174,
+          "source_line_start": 22,
+          "display_char_start": 126,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.3655986189842224
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Theo tài liệu hiện có, các nguồn cung cấp không chứa thông tin chi tiết về phạm vi mô tả của dịch vụ Tư vấn sức khỏe người cao tuổi.",
+      "source_ids": [],
+      "action": "OUT_OF_SCOPE"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3771,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 3832,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3771
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-169",
+      "version": 1,
+      "chunk_id": "aad90223-3062-5df3-8a88-956ddbd6352d",
+      "chunk_ids": [
+        "ef703be9-7906-5abb-91d7-c0c4817feead",
+        "aad90223-3062-5df3-8a88-956ddbd6352d",
+        "26fcac60-733e-59a6-b512-b07362a7f2c4",
+        "504f5ade-12f8-5be8-b283-cc7485c59b77"
+      ],
+      "title": "Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC024 tại Bắc An từ 2026-12-01 đến hết 2026-12-25. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-005, PRO005, DOC-POL-009",
+      "source": "knowledge_base/faq/faq169.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 216,
+        "source_line_start": 24,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.34759020805358887,
+        "bm25": 9.347938839694745
+      },
+      "rrf_score": 0.031544957774465976,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-093",
+      "version": 1,
+      "chunk_id": "18139257-a8e1-513a-8ed4-af30c3fc9e5b",
+      "chunk_ids": [
+        "9ceadc49-e0f2-5a1b-838b-b61be35daafc",
+        "18139257-a8e1-513a-8ed4-af30c3fc9e5b",
+        "f554e33f-4d70-5c08-87c3-4c6e99f2886e",
+        "fa183510-8909-56e8-be5a-3bb3c8a69e44"
+      ],
+      "title": "Gói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Gói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nGói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc.\n\n## Nguồn đối chiếu\n\nDOC-SVC024, SVC024",
+      "source": "knowledge_base/faq/faq093.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 240,
+        "source_line_start": 23,
+        "display_char_start": 159,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 7,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.3464049994945526,
+        "bm25": 7.0909318094815035
+      },
+      "rrf_score": 0.030798389007344232,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-152",
+      "version": 1,
+      "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+      "chunk_ids": [
+        "41925f18-06be-502c-91a9-58d92054de76",
+        "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+        "816e84a4-499c-5e14-95b7-470706070c47",
+        "6d41f784-d7a8-5898-9b98-077f1d200a4f"
+      ],
+      "title": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+      "content": "# Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Câu hỏi\n\nThời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Trả lời\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+      "source": "knowledge_base/faq/faq152.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 240,
+        "source_line_start": 22,
+        "display_char_start": 159,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.4046821594238281
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-005",
+      "version": 1,
+      "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+      "chunk_ids": [
+        "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+        "49e93a83-663d-5dec-9c50-641553f406b7",
+        "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+        "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+      ],
+      "title": "Gói nâng cao Bắc An",
+      "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro005.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 223,
+        "source_line_start": 34,
+        "display_char_start": 109,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR003",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 8.69256311112957
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-126",
+      "version": 1,
+      "chunk_id": "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+      "chunk_ids": [
+        "1851a25a-5550-5dce-b2e6-450e38b3286f",
+        "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+        "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+        "c88c3dc0-423a-54f6-891f-d784870e0d12"
+      ],
+      "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+      "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+      "source": "knowledge_base/faq/faq126.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 174,
+        "source_line_start": 22,
+        "display_char_start": 126,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.3655986189842224
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-169",
+    "DOC-FAQ-093",
+    "DOC-FAQ-152",
+    "DOC-PRO-005",
+    "DOC-FAQ-126"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

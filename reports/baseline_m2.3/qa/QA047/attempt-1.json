@@ -1,0 +1,611 @@
+{
+  "id": "QA047",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:24:39.979171+00:00",
+  "query": "Nếu tới cơ sở Trung Tâm vào thứ Hai, giờ hoạt động được công bố là gì?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Giờ hoạt động được công bố cho cơ sở Trung Tâm vào thứ Hai là 08:00–20:00 [S2].",
+    "source_ids": [
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-0",
+        "title": "Giờ hoạt động Trung Tâm, thứ Hai",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 12165,
+    "retrieval": [
+      {
+        "chunk_id": "cb3ce51c-465a-5c0b-b28b-a7a474655c97",
+        "document_id": "DOC-FAQ-102",
+        "version": 1,
+        "score": 0.5900653600692749
+      },
+      {
+        "chunk_id": "097667fb-8c8d-53ec-b782-7d0ccffe6cb9",
+        "document_id": "DOC-FAQ-103",
+        "version": 1,
+        "score": 0.5292237401008606
+      },
+      {
+        "chunk_id": "5be85884-69ab-5423-918d-410cb216c358",
+        "document_id": "DOC-FAQ-104",
+        "version": 1,
+        "score": 0.5169250965118408
+      },
+      {
+        "chunk_id": "b37d24df-0b58-5892-910a-a4c0e4238e92",
+        "document_id": "DOC-FAQ-104",
+        "version": 1,
+        "score": 0.5017105937004089
+      },
+      {
+        "chunk_id": "35316569-bdcb-5d82-a508-746d3652c2ad",
+        "document_id": "DOC-FAQ-102",
+        "version": 1,
+        "score": 0.47135111689567566
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 6526,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3324,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 3385,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3324
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "cb3ce51c-465a-5c0b-b28b-a7a474655c97",
+      "document_id": "DOC-FAQ-102",
+      "version": 1,
+      "title": "Trung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "content": "## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "source": "knowledge_base/faq/faq102.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5900653600692749,
+      "branch_id": null,
+      "metadata": {
+        "title": "Trung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq102.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR001",
+          "HOURS-BR001-0"
+        ],
+        "document_id": "DOC-FAQ-102",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "097667fb-8c8d-53ec-b782-7d0ccffe6cb9",
+      "document_id": "DOC-FAQ-103",
+      "version": 1,
+      "title": "Trung Tâm hoạt động như thế nào vào thứ Bảy?",
+      "content": "## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào thứ Bảy?",
+      "source": "knowledge_base/faq/faq103.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 134,
+        "display_char_end": 190,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5292237401008606,
+      "branch_id": null,
+      "metadata": {
+        "title": "Trung Tâm hoạt động như thế nào vào thứ Bảy?",
+        "source": "knowledge_base/faq/faq103.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR001",
+          "HOURS-BR001-5"
+        ],
+        "document_id": "DOC-FAQ-103",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "5be85884-69ab-5423-918d-410cb216c358",
+      "document_id": "DOC-FAQ-104",
+      "version": 1,
+      "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+      "content": "## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào Chủ nhật?",
+      "source": "knowledge_base/faq/faq104.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 135,
+        "display_char_end": 192,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5169250965118408,
+      "branch_id": null,
+      "metadata": {
+        "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq104.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR001",
+          "HOURS-BR001-6"
+        ],
+        "document_id": "DOC-FAQ-104",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "b37d24df-0b58-5892-910a-a4c0e4238e92",
+      "document_id": "DOC-FAQ-104",
+      "version": 1,
+      "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+      "content": "## Trả lời\n\nChi nhánh Trung Tâm 08:00–12:00 vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "source": "knowledge_base/faq/faq104.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 194,
+        "display_char_end": 330,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.5017105937004089,
+      "branch_id": null,
+      "metadata": {
+        "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq104.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR001",
+          "HOURS-BR001-6"
+        ],
+        "document_id": "DOC-FAQ-104",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "35316569-bdcb-5d82-a508-746d3652c2ad",
+      "document_id": "DOC-FAQ-102",
+      "version": 1,
+      "title": "Trung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "content": "## Trả lời\n\nChi nhánh Trung Tâm 08:00–20:00 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "source": "knowledge_base/faq/faq102.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 226,
+        "display_char_end": 378,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.47135111689567566,
+      "branch_id": null,
+      "metadata": {
+        "title": "Trung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq102.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR001",
+          "HOURS-BR001-0"
+        ],
+        "document_id": "DOC-FAQ-102",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "BR001",
+        "record_table": "branches",
+        "record": {
+          "branch_id": "BR001",
+          "name": "Trung Tâm",
+          "address": "Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh",
+          "phone": null
+        },
+        "document_id": "REC-BR001",
+        "title": "Trung Tâm",
+        "source": "structured_data/branches.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Trung Tâm: Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-0",
+        "title": "Giờ hoạt động Trung Tâm, thứ Hai",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-1",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 1,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-1",
+        "title": "Giờ hoạt động Trung Tâm, thứ Ba",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Ba: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-2",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 2,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-2",
+        "title": "Giờ hoạt động Trung Tâm, thứ Tư",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Tư: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-3",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 3,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-3",
+        "title": "Giờ hoạt động Trung Tâm, thứ Năm",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Năm: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-4",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 4,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-4",
+        "title": "Giờ hoạt động Trung Tâm, thứ Sáu",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Sáu: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-5",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 5,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "17:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-5",
+        "title": "Giờ hoạt động Trung Tâm, thứ Bảy",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Bảy: 08:00–17:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 6,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "12:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-6",
+        "title": "Giờ hoạt động Trung Tâm, Chủ nhật",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Giờ hoạt động Trung Tâm, Chủ nhật: 08:00–12:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-102",
+        "chunk_id": "cb3ce51c-465a-5c0b-b28b-a7a474655c97",
+        "version": 1,
+        "title": "Trung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "source": "knowledge_base/faq/faq102.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "score": 0.5900653600692749,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-103",
+        "chunk_id": "097667fb-8c8d-53ec-b782-7d0ccffe6cb9",
+        "version": 1,
+        "title": "Trung Tâm hoạt động như thế nào vào thứ Bảy?",
+        "source": "knowledge_base/faq/faq103.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 134,
+          "display_char_end": 190,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào thứ Bảy?",
+        "score": 0.5292237401008606,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-104",
+        "chunk_id": "5be85884-69ab-5423-918d-410cb216c358",
+        "version": 1,
+        "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq104.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 135,
+          "display_char_end": 192,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "score": 0.5169250965118408,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-104",
+        "chunk_id": "b37d24df-0b58-5892-910a-a4c0e4238e92",
+        "version": 1,
+        "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq104.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 194,
+          "display_char_end": 330,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nChi nhánh Trung Tâm 08:00–12:00 vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+        "score": 0.5017105937004089,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 6526,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 80.175,
+    "retrieval_total_ms": 807.533,
+    "retrieval_without_embedding_ms": 727.357,
+    "context_ms": 1241.721,
+    "generation_ms": 10111.914,
+    "total_ms": 12165.269
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:24:42.029737+00:00",
+      "http_status": 200,
+      "latency_ms": 10109.311,
+      "usage": {
+        "promptTokenCount": 3324,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 3385
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:24:52.140339+00:00"
+}

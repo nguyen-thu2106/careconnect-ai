@@ -1,0 +1,614 @@
+{
+  "id": "AC123",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Bắc An áp dụng ngày 09/12/2026.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "source_ids": [],
+        "action": "HUMAN_HANDOFF",
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "REC-PRI018",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR003",
+        "as_of": "2026-12-09",
+        "latency_ms": 7476,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Bắc An áp dụng ngày 09/12/2026.",
+          "rewritten_query": "Giá Tư vấn sức khỏe định kỳ ở chi nhánh Bắc An là bao nhiêu? Ngày cần hỏi: 2026-12-09.",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "service": {
+              "value": "SVC009",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR003",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "date": {
+              "value": "2026-12-09",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Tư vấn sức khỏe định kỳ ở chi nhánh Bắc An là bao nhiêu? Ngày cần hỏi: 2026-12-09.",
+              "branch_id": "BR003",
+              "service_id": "SVC009",
+              "requested_date": "2026-12-09",
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Bắc An áp dụng ngày 09/12/2026.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 9,
+            "corrective_ms": 1931,
+            "generation_ms": 1277,
+            "confidence_ms": 882
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "fda107f780542bd5ecfa4d0e53e063586e05a5ba347d3a39eb45f232607ebecd",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "current_listed_price",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRI018",
+                    "version": 1,
+                    "record_id": "PRI018",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 301,
+                      "fusion_ms": 0,
+                      "rerank_ms": 7
+                    },
+                    "branch_id": "BR003",
+                    "service_id": "SVC009",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 38.071,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 1931,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 301,
+                "fusion_ms": 0,
+                "rerank_ms": 7
+              },
+              "branch_id": "BR003",
+              "service_id": "SVC009",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 938,
+            "candidatesTokenCount": 75,
+            "totalTokenCount": 1013,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 938
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "reason": "grounding_provider_error",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "confidence_unknown",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "unavailable_reason": "grounding_provider_error",
+          "claims": [
+            {
+              "id": "C1",
+              "text": "Giá niêm yết dịch vụ Tư vấn sức khỏe định kỳ tại chi nhánh Bắc An áp dụng ngày 09/12/2026 là 220.000 VND [S1]",
+              "start": 0,
+              "end": 109,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "current_listed_price",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "REC-PRI018",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "b93b3b76f90dc0092613015e57976d7c1d918a86720d77a9492af465332e15d7"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "Giá niêm yết dịch vụ Tư vấn sức khỏe định kỳ tại chi nhánh Bắc An áp dụng ngày 09/12/2026 là 220.000 VND [S1].",
+          "draft_sha256": "c90ddb75da097e3d69603a36cafe51863dd7b0a74a28511458be19b3b5621e02",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": 503,
+            "availability": "unknown",
+            "error_code": "grounding_provider_error"
+          },
+          "latency_ms": 882,
+          "publication": "blocked_by_decision",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 38.071,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "confidence_unknown",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "grounding_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "confidence_unknown",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "grounding_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "SQL",
+          "query": "Giá Tư vấn sức khỏe định kỳ ở chi nhánh Bắc An là bao nhiêu? Ngày cần hỏi: 2026-12-09.",
+          "trace": {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "service_prices",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 301,
+              "fusion_ms": 0,
+              "rerank_ms": 7
+            },
+            "branch_id": "BR003",
+            "service_id": "SVC009",
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": []
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI018",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI018",
+              "service_id": "SVC009",
+              "branch_id": "BR003",
+              "price": "220000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI018",
+            "version": 1,
+            "title": "Giá Tư vấn sức khỏe định kỳ — Bắc An",
+            "content": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 18,
+              "physical_line_end": 19
+            },
+            "branch_id": "BR003",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 91,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "Giá niêm yết dịch vụ Tư vấn sức khỏe định kỳ tại chi nhánh Bắc An áp dụng ngày 09/12/2026 là 220.000 VND [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI018",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI018",
+              "service_id": "SVC009",
+              "branch_id": "BR003",
+              "price": "220000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI018",
+            "version": 1,
+            "title": "Giá Tư vấn sức khỏe định kỳ — Bắc An",
+            "content": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 18,
+              "physical_line_end": 19
+            },
+            "branch_id": "BR003",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 91,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:10:04.521888+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 1273.603,
+          "usage": {
+            "promptTokenCount": 938,
+            "candidatesTokenCount": 75,
+            "totalTokenCount": 1013
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:10:05.817163+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 868.937,
+          "kind": "grounding"
+        }
+      ],
+      "total_ms": 7476,
+      "cosine": null
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:10:08.494939+00:00"
+}

@@ -1,0 +1,565 @@
+{
+  "id": "QA004",
+  "variant": "V1",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-db6d812232f58c7ee1",
+  "identity": "deb86a6e0a5633bafc50278bd3a902c4c37db85b104a9cd379b3a597bf4ff950",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Mức giá niêm yết hiện hành cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Bắc An là 240.000 đồng [S5].",
+    "source_ids": [
+      "S5"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1598.467,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3857,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 3928,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3857
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1138.257
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi dự trù riêng tiền Tư vấn nội tổng quát ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-094",
+        "version": 1,
+        "chunk_id": "4a552fed-615e-52d1-8d37-0689104e16b6",
+        "chunk_ids": [
+          "84125176-6aca-5961-bcbb-c6fd478fecab",
+          "4a552fed-615e-52d1-8d37-0689104e16b6",
+          "b88a1b82-a5a4-5f84-bfc7-2e4503a4754c",
+          "4d0d3953-dbac-54cc-b546-62e28054301c"
+        ],
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "content": "# Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 1.170.000 đồng tại chi nhánh Bắc An, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI044, DOC-SVC024, DOC-POL-004",
+        "source": "knowledge_base/faq/faq094.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 236,
+          "source_line_start": 24,
+          "display_char_start": 157,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.7157425284385681
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-007",
+        "version": 1,
+        "chunk_id": "ac85480d-b287-584f-bb4e-eee59b723586",
+        "chunk_ids": [
+          "4cbf6030-31ba-52be-b8f2-2472a49a689d",
+          "89b506a6-b43f-5a99-b526-ff8db397b4ba",
+          "ac85480d-b287-584f-bb4e-eee59b723586",
+          "a095379d-c120-5176-8b72-0f2d346afa0e"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn nội tổng quát tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, PRI003, PRI004, DOC-POL-001",
+        "source": "knowledge_base/faq/faq007.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 389,
+          "source_line_start": 25,
+          "display_char_start": 218,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.6692855954170227
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-165",
+        "version": 1,
+        "chunk_id": "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+        "chunk_ids": [
+          "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+          "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+          "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+          "2a8aa5ae-013d-551b-bdf5-a90013b94a57"
+        ],
+        "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-003, PRO003, DOC-POL-009",
+        "source": "knowledge_base/faq/faq165.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 220,
+          "source_line_start": 24,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.659635603427887
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-005",
+        "version": 1,
+        "chunk_id": "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf",
+        "chunk_ids": [
+          "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+          "49e93a83-663d-5dec-9c50-641553f406b7",
+          "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+          "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+        ],
+        "title": "Gói nâng cao Bắc An",
+        "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro005.md",
+        "locator": {
+          "line_end": 50,
+          "line_start": 33,
+          "source_line_end": 50,
+          "display_char_end": 718,
+          "source_line_start": 34,
+          "display_char_start": 330,
+          "raw_block_line_end": 18,
+          "raw_block_line_start": 14
+        },
+        "as_of": "2026-12-12",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.6263550519943237
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-003",
+        "version": 1,
+        "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+        "chunk_ids": [
+          "a110f744-9706-5b48-8e53-b9b87598f513",
+          "cf377235-0f28-542f-b561-d4bc7d438290",
+          "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+          "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+        ],
+        "title": "Tư vấn nội tại Bắc An",
+        "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro003.md",
+        "locator": {
+          "line_end": 50,
+          "line_start": 33,
+          "source_line_end": 50,
+          "display_char_end": 714,
+          "source_line_start": 34,
+          "display_char_start": 321,
+          "raw_block_line_end": 18,
+          "raw_block_line_start": 14
+        },
+        "as_of": "2026-12-12",
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.6179598569869995
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Mức giá niêm yết hiện hành cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Bắc An là 240.000 đồng [S5].",
+      "source_ids": [
+        "S5"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3857,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 3928,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3857
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-094",
+      "version": 1,
+      "chunk_id": "4a552fed-615e-52d1-8d37-0689104e16b6",
+      "chunk_ids": [
+        "84125176-6aca-5961-bcbb-c6fd478fecab",
+        "4a552fed-615e-52d1-8d37-0689104e16b6",
+        "b88a1b82-a5a4-5f84-bfc7-2e4503a4754c",
+        "4d0d3953-dbac-54cc-b546-62e28054301c"
+      ],
+      "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+      "content": "# Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 1.170.000 đồng tại chi nhánh Bắc An, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI044, DOC-SVC024, DOC-POL-004",
+      "source": "knowledge_base/faq/faq094.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 236,
+        "source_line_start": 24,
+        "display_char_start": 157,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.7157425284385681
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-007",
+      "version": 1,
+      "chunk_id": "ac85480d-b287-584f-bb4e-eee59b723586",
+      "chunk_ids": [
+        "4cbf6030-31ba-52be-b8f2-2472a49a689d",
+        "89b506a6-b43f-5a99-b526-ff8db397b4ba",
+        "ac85480d-b287-584f-bb4e-eee59b723586",
+        "a095379d-c120-5176-8b72-0f2d346afa0e"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn nội tổng quát tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, PRI003, PRI004, DOC-POL-001",
+      "source": "knowledge_base/faq/faq007.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 389,
+        "source_line_start": 25,
+        "display_char_start": 218,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.6692855954170227
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-165",
+      "version": 1,
+      "chunk_id": "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+      "chunk_ids": [
+        "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+        "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+        "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+        "2a8aa5ae-013d-551b-bdf5-a90013b94a57"
+      ],
+      "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-003, PRO003, DOC-POL-009",
+      "source": "knowledge_base/faq/faq165.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 220,
+        "source_line_start": 24,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.659635603427887
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-005",
+      "version": 1,
+      "chunk_id": "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf",
+      "chunk_ids": [
+        "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+        "49e93a83-663d-5dec-9c50-641553f406b7",
+        "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+        "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+      ],
+      "title": "Gói nâng cao Bắc An",
+      "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro005.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 718,
+        "source_line_start": 34,
+        "display_char_start": 330,
+        "raw_block_line_end": 18,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR003",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.6263550519943237
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-003",
+      "version": 1,
+      "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+      "chunk_ids": [
+        "a110f744-9706-5b48-8e53-b9b87598f513",
+        "cf377235-0f28-542f-b561-d4bc7d438290",
+        "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+        "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+      ],
+      "title": "Tư vấn nội tại Bắc An",
+      "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro003.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 714,
+        "source_line_start": 34,
+        "display_char_start": 321,
+        "raw_block_line_end": 18,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR003",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.6179598569869995
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-094",
+    "DOC-FAQ-007",
+    "DOC-FAQ-165",
+    "DOC-PRO-005",
+    "DOC-PRO-003"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

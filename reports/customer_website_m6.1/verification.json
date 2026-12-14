@@ -1,0 +1,58 @@
+{
+  "stage": "M6.1",
+  "status": "passed",
+  "backend_acceptance": {
+    "stage": "M6.1",
+    "status": "passed_after_transient_retry",
+    "unique_tests": 510,
+    "initial_passed": 509,
+    "initial_errors": 1,
+    "targeted_retry_passed": 1,
+    "skipped": 0,
+    "source_unchanged": true
+  },
+  "browser_native_checks": 17,
+  "browser_controlled_transport_checks": 7,
+  "http_checks": 6,
+  "public_counts": {
+    "services": 25,
+    "branches": 3,
+    "prices": 45,
+    "faq": 6
+  },
+  "as_of": "2026-12-10",
+  "schema": "0004_m53",
+  "business_tables": 25,
+  "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+  "corpus": {
+    "records": 100,
+    "documents": 337,
+    "chunks": 1114,
+    "dense": 1014,
+    "bm25": 1014
+  },
+  "core_ai_unchanged": true,
+  "prior_archive_verified": true,
+  "shared_files_changed": [
+    "backend/app/main.py",
+    "backend/app/feedback/case_api.py",
+    "backend/app/rag/api.py",
+    "backend/app/scm/api.py",
+    "backend/tests/test_feedback_case_native.py",
+    "frontend/src/App.css",
+    "frontend/src/App.tsx",
+    "frontend/src/conversationApi.ts",
+    "frontend/src/FeedbackReport.tsx",
+    "frontend/src/index.css",
+    "frontend/package.json",
+    "README.md",
+    "frontend/README.md"
+  ],
+  "release_source_sha256": "678275541e753ceb58c7d54c5ffcce34701f39cc189804140ed443b8709664c6",
+  "limitations": [
+    "One native Qdrant timeout in full run; same test passed targeted retry. Original failure retained.",
+    "One real QA probe returned 503 gemini_quota; this is not a new AI accuracy evaluation.",
+    "Human button records intent; real queue, employee auth/dashboard and atomic takeover belong to M6.2-M6.4.",
+    "HTTP customer projection intentionally replaces the earlier full report/debug response; full audit remains in the database."
+  ]
+}

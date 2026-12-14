@@ -1,0 +1,38 @@
+test_conflict_fixtures_are_both_current_and_isolated (test_rag_experiments_m74.ExperimentTests.test_conflict_fixtures_are_both_current_and_isolated) ... ok
+test_expired_fixture_is_filtered_and_base_unchanged (test_rag_experiments_m74.ExperimentTests.test_expired_fixture_is_filtered_and_base_unchanged) ... ok
+test_fatal_auth_stops_next_request (test_rag_experiments_m74.ExperimentTests.test_fatal_auth_stops_next_request) ... ok
+test_http_journal_survives_error (test_rag_experiments_m74.ExperimentTests.test_http_journal_survives_error) ... ok
+test_incomplete_validation_cannot_select (test_rag_experiments_m74.ExperimentTests.test_incomplete_validation_cannot_select) ... ok
+test_model_drift_is_fatal (test_rag_experiments_m74.ExperimentTests.test_model_drift_is_fatal) ... ok
+test_pilot_development_only_and_all_categories (test_rag_experiments_m74.ExperimentTests.test_pilot_development_only_and_all_categories) ... ok
+test_quota_stops_run (test_rag_experiments_m74.ExperimentTests.test_quota_stops_run) ... ok
+test_request_budget_counts_actual_http (test_rag_experiments_m74.ExperimentTests.test_request_budget_counts_actual_http) ... ok
+test_reranker_really_off (test_rag_experiments_m74.ExperimentTests.test_reranker_really_off) ... ok
+test_result_identity_covers_history (test_rag_experiments_m74.ExperimentTests.test_result_identity_covers_history) ... ok
+test_result_identity_covers_variant (test_rag_experiments_m74.ExperimentTests.test_result_identity_covers_variant) ... ok
+test_snapshot_and_vectors_are_pinned (test_rag_experiments_m74.ExperimentTests.test_snapshot_and_vectors_are_pinned) ... ok
+test_test_phase_cannot_start_before_selection (test_rag_experiments_m74.ExperimentTests.test_test_phase_cannot_start_before_selection) ... ok
+test_usage_logged_without_credentials (test_rag_experiments_m74.ExperimentTests.test_usage_logged_without_credentials) ... ok
+test_v3_full_retrieval_contract_without_network (test_rag_experiments_m74.ExperimentTests.test_v3_full_retrieval_contract_without_network) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.730s
+
+OK
+
+test_concurrent_reader_never_observes_partial_json (test_m74_atomic_io.AtomicJournalTest.test_concurrent_reader_never_observes_partial_json) ... ok
+test_facts_unchanged_and_labels_removed_from_wire (test_m74_masking.MaskingTests.test_facts_unchanged_and_labels_removed_from_wire) ... ok
+test_gold_fixture_ids_not_in_question_or_fact_text (test_m74_masking.MaskingTests.test_gold_fixture_ids_not_in_question_or_fact_text) ... ok
+test_ids_are_opaque_and_unique (test_m74_masking.MaskingTests.test_ids_are_opaque_and_unique) ... ok
+test_ordinary_requests_are_byte_identical (test_m74_masking.MaskingTests.test_ordinary_requests_are_byte_identical) ... ok
+test_blank_is_not_evidence (test_m74_review_format.ReviewFormatTests.test_blank_is_not_evidence) ... ok
+test_exact (test_m74_review_format.ReviewFormatTests.test_exact) ... ok
+test_number_cannot_change (test_m74_review_format.ReviewFormatTests.test_number_cannot_change) ... ok
+test_paraphrase_is_not_a_quote (test_m74_review_format.ReviewFormatTests.test_paraphrase_is_not_a_quote) ... ok
+test_whitespace_recovered_as_actual_source_span (test_m74_review_format.ReviewFormatTests.test_whitespace_recovered_as_actual_source_span) ... ok
+test_words_cannot_change (test_m74_review_format.ReviewFormatTests.test_words_cannot_change) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.462s
+
+OK

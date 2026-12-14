@@ -1,0 +1,422 @@
+{
+  "id": "MS024",
+  "split": "test",
+  "dataset": "new",
+  "query": "Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?",
+  "as_of": "2026-12-09",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?",
+    "rewritten_query": "Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?",
+    "intents": [
+      "POLICY"
+    ],
+    "slots": {
+      "branch": {
+        "value": "BR002",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "POLICY",
+        "query": "Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?",
+        "branch_id": "BR002",
+        "service_id": null,
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-09",
+    "topic_query": "Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-114",
+        "version": 1,
+        "chunk_id": "a2d8527f-137e-5295-9c91-65fd0cdeba43",
+        "chunk_ids": [
+          "53e251d1-f253-5ec7-8fb9-17e6439fb430",
+          "a2d8527f-137e-5295-9c91-65fd0cdeba43",
+          "826cdb6f-56cb-595a-ae9e-64b0657df805",
+          "5d60b4fa-ae9f-55fc-8b6f-3c82050c2477"
+        ],
+        "title": "Tôi liên hệ chi nhánh Ven Sông bằng email nào?",
+        "content": "# Tôi liên hệ chi nhánh Ven Sông bằng email nào?\n\n## Câu hỏi\n\nTôi liên hệ chi nhánh Ven Sông bằng email nào?\n\n## Trả lời\n\nEmail mô phỏng là vensong@careconnect.example; có thể dùng chat để thử luồng hỗ trợ. Không có số điện thoại thật trong bộ dữ liệu.\n\n## Nguồn đối chiếu\n\nDOC-BR002, DOC-POL-001",
+        "source": "knowledge_base/faq/faq114.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 136,
+          "display_char_end": 194,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.5396550893783569,
+          "bm25": 7.6864314
+        },
+        "rrf_score": 0.031054405392392875,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-113",
+        "version": 1,
+        "chunk_id": "52db5aea-8568-595c-82f8-b05e7719ae2a",
+        "chunk_ids": [
+          "db01d040-b737-521f-b185-d6f5681bd04d",
+          "05d4b2b4-2863-531a-aacf-7bf97d1924f7",
+          "52db5aea-8568-595c-82f8-b05e7719ae2a",
+          "329ecf0f-8a04-57ba-b319-13311fe84a29"
+        ],
+        "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?",
+        "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?\n\n## Trả lời\n\nKhu tiếp nhận ở tầng một, có 8 chỗ để xe máy giả lập; cần báo trước nếu cần hỗ trợ tiếp cận. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR002",
+        "source": "knowledge_base/faq/faq113.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 374,
+          "source_line_start": 22,
+          "display_char_start": 212,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 1
+        },
+        "channel_scores": {
+          "bm25": 13.1119995
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-023",
+        "version": 1,
+        "chunk_id": "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+        "chunk_ids": [
+          "3554fcf0-4ee1-5d42-8a09-41ff0d420660",
+          "d3ef266c-c811-5573-90bf-042c1834a226",
+          "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+          "36c7df4c-7b0a-5b60-8db6-16182e1cde3e"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, PRI011, PRI012, DOC-POL-001",
+        "source": "knowledge_base/faq/faq023.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 238,
+          "display_char_end": 418,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 25,
+          "source_line_end": 39
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.5492957830429077
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-BR002",
+        "version": 1,
+        "chunk_id": "a62d93f9-18e3-546e-b933-987c08587b9f",
+        "chunk_ids": [
+          "7ee0cac0-3707-5d95-af2c-e6adf7c9a288",
+          "a62d93f9-18e3-546e-b933-987c08587b9f",
+          "a53704e7-4c49-5dcf-a838-a2012dd422f3",
+          "cd672899-0a8a-5105-8484-9aa85384514d",
+          "d29aa51f-5b58-5d0f-8f55-ce18e52f26c7",
+          "cd79fda8-bef1-5779-879a-b8805130f629"
+        ],
+        "title": "Chi nhánh Ven Sông",
+        "content": "# Chi nhánh Ven Sông\n\n## Địa điểm\n\nChi nhánh Ven Sông: Lô mô phỏng B2, khu Ven Sông, thành phố giả lập An Minh. Đây không phải địa chỉ cơ sở y tế thật.\n\n## Giờ hoạt động\n\nMúi giờ Asia/Ho_Chi_Minh; day_of_week 0 là thứ Hai, 6 là Chủ nhật.\n\n| Ngày | Mở | Đóng | Nghỉ |\n| --- | --- | --- | --- |\n| 0 | 08:30 | 17:30 | false |\n| 1 | 08:30 | 17:30 | false |\n| 2 | 08:30 | 17:30 | false |\n| 3 | 08:30 | 17:30 | false |\n| 4 | 08:30 | 17:30 | false |\n| 5 | 08:30 | 17:30 | false |\n| 6 | — | — | true |\n\n## Liên hệ và tiếp cận\n\nEmail mô phỏng: vensong@careconnect.example. Không có số điện thoại công khai trong dữ liệu. Khu tiếp nhận ở tầng một, có 8 chỗ để xe máy giả lập; cần báo trước nếu cần hỗ trợ tiếp cận.\n\n## Tiếp nhận cuối ngày\n\nNgừng tiếp nhận yêu cầu đến trực tiếp trước giờ đóng cửa 20 phút. Nhân viên xác nhận giờ hẹn phù hợp với thời lượng dịch vụ; không cam kết còn suất từ giờ mở cửa.\n\n## Dịch vụ có trong danh mục tại chi nhánh\n\nKhám tổng quát ban đầu; Tư vấn da liễu; Tư vấn tai mũi họng; Tư vấn sức khỏe người cao tuổi; Tư vấn dinh dưỡng; Tư vấn sức khỏe định kỳ; Tư vấn cơ xương khớp; Xét nghiệm đường huyết; Xét nghiệm chức năng gan; Xét nghiệm lipid máu; Xét nghiệm nước tiểu; Siêu âm tuyến giáp; Điện tâm đồ; Đo chức năng hô hấp; Tư vấn kết quả từ xa.\n\nĐổi chi nhánh phải đối chiếu giá mới theo DOC-POL-003.",
+        "source": "knowledge_base/clinic_information/br002.md",
+        "locator": {
+          "line_end": 64,
+          "line_start": 29,
+          "source_line_end": 64,
+          "display_char_end": 237,
+          "source_line_start": 30,
+          "display_char_start": 108,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-09",
+        "branch_id": "BR002",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 12.624365
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-039",
+        "version": 1,
+        "chunk_id": "4e555a87-f122-5b45-a758-bbad23da63b4",
+        "chunk_ids": [
+          "ab64229e-75ff-5e06-ae68-5e56b2de9930",
+          "e0f0eaae-27a4-5b0e-8877-db931890fdf8",
+          "4e555a87-f122-5b45-a758-bbad23da63b4",
+          "49b4424b-8401-550c-b5a8-58911358fe44"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn cơ xương khớp ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn cơ xương khớp ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn cơ xương khớp ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn cơ xương khớp tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC010, PRI019, PRI020, DOC-POL-001",
+        "source": "knowledge_base/faq/faq039.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 218,
+          "display_char_end": 391,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 25,
+          "source_line_end": 39
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.5304101705551147
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 7625,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 20,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 1254,
+        "bm25_ms": 1151,
+        "fusion_ms": 0,
+        "rerank_ms": 4
+      },
+      "branch_id": "BR002",
+      "service_id": null,
+      "rrf_documents": [
+        "DOC-FAQ-114",
+        "DOC-FAQ-113",
+        "DOC-FAQ-023",
+        "DOC-BR002",
+        "DOC-FAQ-039",
+        "DOC-CLINIC",
+        "DOC-FAQ-116",
+        "DOC-FAQ-109",
+        "DOC-FAQ-035",
+        "DOC-FAQ-112",
+        "DOC-FAQ-010",
+        "DOC-FAQ-099",
+        "DOC-PRO-006",
+        "DOC-FAQ-111",
+        "DOC-FAQ-003",
+        "DOC-FAQ-070",
+        "DOC-FAQ-110",
+        "DOC-FAQ-046",
+        "DOC-FAQ-087",
+        "DOC-FAQ-034"
+      ],
+      "rerank": {
+        "executed": false,
+        "reason": "warming",
+        "fallback": "rrf"
+      },
+      "ranked_documents": [
+        "DOC-FAQ-114",
+        "DOC-FAQ-113",
+        "DOC-FAQ-023",
+        "DOC-BR002",
+        "DOC-FAQ-039",
+        "DOC-CLINIC",
+        "DOC-FAQ-116",
+        "DOC-FAQ-109",
+        "DOC-FAQ-035",
+        "DOC-FAQ-112",
+        "DOC-FAQ-010",
+        "DOC-FAQ-099",
+        "DOC-PRO-006",
+        "DOC-FAQ-111",
+        "DOC-FAQ-003",
+        "DOC-FAQ-070",
+        "DOC-FAQ-110",
+        "DOC-FAQ-046",
+        "DOC-FAQ-087",
+        "DOC-FAQ-034"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "parts": [
+      {
+        "part": 1,
+        "intent": "POLICY",
+        "sql_records_found": 0,
+        "sql_records_in_context": 0,
+        "text_candidates": 20
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1445,
+    "aggregation_ms": 7
+  },
+  "status": "succeeded",
+  "total_ms": 4072,
+  "ranked_documents": [
+    "DOC-FAQ-114",
+    "DOC-FAQ-113",
+    "DOC-FAQ-023",
+    "DOC-BR002",
+    "DOC-FAQ-039"
+  ],
+  "rrf_documents": [
+    "DOC-FAQ-114",
+    "DOC-FAQ-113",
+    "DOC-FAQ-023",
+    "DOC-BR002",
+    "DOC-FAQ-039"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.5,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.5,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5
+  },
+  "sql_context_coverage": null
+}

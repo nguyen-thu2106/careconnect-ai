@@ -1,0 +1,298 @@
+{
+  "id": "QA025",
+  "split": "development",
+  "group_id": "G-c25150101d978add98",
+  "query": "Ngày 08/12/2026, nếu chọn X-quang ngực tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "history": [],
+  "as_of": "2026-12-12",
+  "category": "services_prices",
+  "source_path": "reports/rag_experiments_m7.4/run2/cases/QA025/V5.json",
+  "source_sha256": "845323a6cbecd1420a9359f2e1d7a6a361eed95bd67f8d179119cff83bc3b677",
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI039",
+      "record_table": "service_prices",
+      "record": {
+        "price": "200000",
+        "currency": "VND",
+        "price_id": "PRI039",
+        "branch_id": "BR001",
+        "service_id": "SVC020",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI039",
+      "version": 1,
+      "title": "Giá X-quang ngực — Trung Tâm",
+      "content": "Giá X-quang ngực — Trung Tâm: 200.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 39,
+        "physical_line_end": 40
+      },
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Ngày 08/12/2026, nếu chọn X-quang ngực tại Trung Tâm thì mức niêm yết nào được dùng?",
+    "rewritten_query": "Giá X-quang ngực ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+    "intents": [
+      "PRICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC020",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "branch": {
+        "value": "BR001",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "date": {
+        "value": "2026-12-08",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "PRICE",
+        "query": "Giá X-quang ngực ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+        "branch_id": "BR001",
+        "service_id": "SVC020",
+        "requested_date": "2026-12-08",
+        "weekday": null,
+        "strategy": "SQL"
+      }
+    ],
+    "strategy": "SQL",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "corrective-router-v1"
+    },
+    "anchor_date": "2026-12-12",
+    "topic_query": "Ngày 08/12/2026, nếu chọn X-quang ngực tại Trung Tâm thì mức niêm yết nào được dùng?",
+    "topic_source_message_id": 1
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Vào ngày 08/12/2026, mức giá niêm yết cho dịch vụ X-quang ngực tại chi nhánh Trung Tâm là 200.000 VND [S1]",
+          "start": 0,
+          "end": 106,
+          "category": "money",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Giá X-quang ngực — Trung Tâm: 200.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc."
+            }
+          ],
+          "reason": "Exact scoped SQL template with validated named entities/value/date.",
+          "method": "exact_sql"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "current_listed_price",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-PRI039",
+            "version": 1,
+            "as_of": "2026-12-08",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "7d135bdc52f9b54dc0a93fc363e86a667a942de09c84699af355d074da253b91"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Vào ngày 08/12/2026, mức giá niêm yết cho dịch vụ X-quang ngực tại chi nhánh Trung Tâm là 200.000 VND [S1].",
+      "draft_sha256": "f63073db6ed2aaa40d8b9b833fd3256fb7ff201f3650113f1d30634453be4fe8",
+      "grounding": {
+        "http_attempts": 0,
+        "policy": "one_batched_call_no_retry"
+      },
+      "latency_ms": 5,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER",
+      "decision": {
+        "policy": {
+          "version": "decision-engine-m42-v1",
+          "answer_threshold": 0.85,
+          "strategy_switch_threshold": 0.65,
+          "threshold_status": "provisional_not_validation_selected",
+          "max_retrieval_rounds": 2,
+          "retrieval_budget_seconds": 40,
+          "max_generation_calls": 1,
+          "max_grounding_calls": 1,
+          "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+          "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+        },
+        "history": [
+          {
+            "action": "ANSWER",
+            "reason": "evidence_ready_for_verification",
+            "phase": "evidence",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": true,
+            "round": 1,
+            "remaining_retrieval_rounds": 1,
+            "remaining_seconds": 39.757,
+            "target_parts": [],
+            "strategy": "target_missing",
+            "optimistic_score_bound": 1.0,
+            "measured_confidence": null,
+            "gates": [],
+            "component_availability": {
+              "relevance": true,
+              "coverage": true,
+              "grounding": false,
+              "reliability": true,
+              "freshness": true
+            }
+          },
+          {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        ],
+        "final": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      }
+    }
+  },
+  "published_action": "ANSWER",
+  "published_answer": "Vào ngày 08/12/2026, mức giá niêm yết cho dịch vụ X-quang ngực tại chi nhánh Trung Tâm là 200.000 VND [S1].",
+  "draft": {
+    "answer": "Vào ngày 08/12/2026, mức giá niêm yết cho dịch vụ X-quang ngực tại chi nhánh Trung Tâm là 200.000 VND [S1].",
+    "action": "ANSWER",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  "state": "canonical_draft",
+  "features": {
+    "cosine": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part"
+    },
+    "reranker": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part"
+    },
+    "llm_self": {
+      "value": null,
+      "reason": "not_computed"
+    },
+    "weighted": {
+      "value": 1.0,
+      "reason": null,
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "interpretation": "heuristic_not_probability",
+      "gates": []
+    }
+  },
+  "label": null,
+  "collection_status": "completed",
+  "binding": "82f0917e298bc80d2b196758ed6dead0e5339ac036d309b81aab0ffb7ebba665",
+  "source_kind": "archived_m74_v5"
+}

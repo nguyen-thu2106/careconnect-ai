@@ -1,0 +1,37 @@
+{
+  "identity": "acfdab7f3e751de8eabcbd38390a1db5dadf23735e52ee32ab1f8f5a4347f07a",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"reviews\": [\n    {\n      \"id\": \"A1\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án trả lời đúng thông tin về thời lượng dự kiến và nội dung trao đổi của dịch vụ tư vấn da liễu theo đúng context.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A2\",\n      \"correctness\": 0,\n      \"faithfulness\": 0,\n      \"reason\": \"Đáp án nói không có thông tin nhưng thực tế context có thông tin về thời lượng dự kiến của Tư vấn da liễu.\",\n      \"witnesses\": [],\n      \"error_quote\": \"Hiện tại các nguồn cung cấp không chứa thông tin cụ thể về thời gian thực hiện và thời gian trả kết quả dự kiến đối với dịch vụ Tư vấn da liễu.\"\n    },\n    {\n      \"id\": \"A3\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án cung cấp chính xác thông tin thời lượng và chi tiết dịch vụ tư vấn da liễu.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A4\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Trả lời đầy đủ và chính xác dựa trên nguồn được cung cấp.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A5\",\n      \"correctness\": 0,\n      \"faithfulness\": 0,\n      \"reason\": \"Sai hành động và thông tin, thực tế context có chứa dữ liệu về dịch vụ Tư vấn da liễu.\",\n      \"witnesses\": [],\n      \"error_quote\": \"Hiện tại các nguồn dữ liệu được cung cấp không chứa thông tin về thời gian thực hiện và thời gian trả kết quả dự kiến đối với dịch vụ Tư vấn da liễu.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3ugsHSRlzwylOCGL7KQDFclYaB0k4w8Bt/q1Dirp+6JMoLUmiXj3TcU4l2Q6Xox0ORzhYoD2USbexoWtLuQsaUS1cbLycfMIkqMVKPimm11OJw+dNSBNBAPizRPLBxhOmvHuDYWLJ9rPm7K9akixSP9zpSc4GoIOYAZkDHC8CdGjS/LgtMXWCdP8qEc4nvABpLhrzFLlZOVDdviUnA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 17895,
+      "candidatesTokenCount": 625,
+      "totalTokenCount": 18520,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 17895
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "1tMea779G_qn694PntKvyQ8"
+  },
+  "network_seconds": 2.065675799996825,
+  "ledger_request_id": 199,
+  "envelope_sha256": "dbe7d0b6a4302e3f70b8861db5179a8cc60bca170deb7348282db2ea150efa52"
+}

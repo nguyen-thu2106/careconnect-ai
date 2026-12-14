@@ -1,0 +1,477 @@
+{
+  "id": "RET007",
+  "split": "dev",
+  "dataset": "regression",
+  "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn dinh dưỡng?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn dinh dưỡng?",
+    "rewritten_query": "Tư vấn dinh dưỡng trong danh mục là dịch vụ gì?",
+    "intents": [
+      "SERVICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC007",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "SERVICE",
+        "query": "Tư vấn dinh dưỡng trong danh mục là dịch vụ gì?",
+        "branch_id": null,
+        "service_id": "SVC007",
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "gemini_intents",
+    "analyzer_metadata": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 227,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 245,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 227
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 8647,
+      "http_attempts": 1,
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn dinh dưỡng?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC007",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC007",
+          "name": "Tư vấn dinh dưỡng",
+          "description": "Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC007",
+        "version": 1,
+        "title": "Tư vấn dinh dưỡng",
+        "content": "Tư vấn dinh dưỡng: Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-025",
+        "version": 1,
+        "chunk_id": "03a3c4e6-11ff-5625-a19d-4c02a8711031",
+        "chunk_ids": [
+          "7bb0b9cf-aec7-54f2-8bb8-447f43ae369c",
+          "03a3c4e6-11ff-5625-a19d-4c02a8711031",
+          "a2eb3fb6-ff8f-5fff-99b8-aa5e547d1e1b",
+          "b9ff0234-ded3-5457-bed4-7927c64e72ec"
+        ],
+        "title": "Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, SVC007",
+        "source": "knowledge_base/faq/faq025.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 145,
+          "display_char_end": 212,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.6775098443031311,
+          "bm25": 17.98857
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 3.57839298248291,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC007",
+        "version": 1,
+        "chunk_id": "20e45d9a-cbea-5bd8-ade5-8dba9dbee66e",
+        "chunk_ids": [
+          "14847b43-b1ef-59f2-9b8e-bd6b0e42f89b",
+          "20e45d9a-cbea-5bd8-ade5-8dba9dbee66e",
+          "a292806b-99d3-5d0f-bcee-57e5a7bc12be",
+          "814d3ade-824d-5004-963c-a1f82c9693aa",
+          "338e5583-142d-59d1-95ae-13e25e32c6eb"
+        ],
+        "title": "Tư vấn dinh dưỡng",
+        "content": "# Tư vấn dinh dưỡng\n\n## Dịch vụ\n\nBuổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI013 | Trung Tâm | 280.000 đồng |\n| PRI014 | Ven Sông | 290.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc007.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 107,
+          "display_char_end": 290,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 42,
+          "source_line_end": 65
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 7
+        },
+        "channel_scores": {
+          "dense": 0.4640713632106781
+        },
+        "rrf_score": 0.014925373134328358,
+        "rerank_score": 0.9913461804389954,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "chunk_ids": [
+          "85993cac-8117-50f0-8e07-d9a352a360a4",
+          "a5eee8e7-f78e-59b1-8036-3880916b310a",
+          "1bc3f21a-e484-5898-907f-8bc942225b98",
+          "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+        "source": "knowledge_base/faq/faq017.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.4814721345901489,
+          "bm25": 12.005957
+        },
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": -0.28771260380744934,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-009",
+        "version": 1,
+        "chunk_id": "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+        "chunk_ids": [
+          "639f45b3-ed67-5b5c-ae62-e99e993e2458",
+          "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+          "c19a4088-c2be-5511-a178-4235e7a23ac6",
+          "f17fcf8e-d47f-5ff4-8d69-a63f8c156f2f"
+        ],
+        "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, SVC003",
+        "source": "knowledge_base/faq/faq009.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 206,
+          "source_line_start": 23,
+          "display_char_start": 142,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 12.324026
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": -0.4790029525756836,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-033",
+        "version": 1,
+        "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "chunk_ids": [
+          "eb4e8efd-5859-50c5-92e5-0d3719023649",
+          "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+          "63b749b7-9fe3-5072-9574-d56217669d2b",
+          "3fdb118a-d2e0-5898-b929-11272433bcbb"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, SVC009",
+        "source": "knowledge_base/faq/faq033.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.5045620799064636,
+          "bm25": 12.005957
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": -0.546122133731842,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 8051,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "services",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 15,
+      "timings": {
+        "sql_ms": 204,
+        "dense_ms": 980,
+        "bm25_ms": 970,
+        "fusion_ms": 0,
+        "rerank_ms": 10571
+      },
+      "branch_id": null,
+      "service_id": "SVC007",
+      "rrf_documents": [
+        "DOC-FAQ-025",
+        "DOC-FAQ-033",
+        "DOC-FAQ-029",
+        "DOC-FAQ-017",
+        "DOC-FAQ-005",
+        "DOC-FAQ-021",
+        "DOC-FAQ-009",
+        "DOC-SVC008",
+        "DOC-SVC007",
+        "DOC-FAQ-013",
+        "DOC-FAQ-097",
+        "DOC-SVC006",
+        "DOC-FAQ-037",
+        "DOC-FAQ-026",
+        "DOC-FAQ-027"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 12,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          3.57839298248291,
+          -0.546122133731842,
+          -1.2043086290359497,
+          -0.28771260380744934,
+          -1.3785114288330078,
+          -0.6478778123855591,
+          -0.4790029525756836,
+          -2.0722804069519043,
+          0.9913461804389954,
+          -2.005063772201538,
+          -2.6779403686523438,
+          -2.5829663276672363
+        ],
+        "inference_ms": 10567,
+        "rss_mib": 2514.6,
+        "worker_load_ms": 4931
+      },
+      "ranked_documents": [
+        "DOC-FAQ-025",
+        "DOC-SVC007",
+        "DOC-FAQ-017",
+        "DOC-FAQ-009",
+        "DOC-FAQ-033",
+        "DOC-FAQ-021",
+        "DOC-FAQ-029",
+        "DOC-FAQ-005",
+        "DOC-FAQ-013",
+        "DOC-SVC008",
+        "DOC-SVC006",
+        "DOC-FAQ-097",
+        "DOC-FAQ-037",
+        "DOC-FAQ-026",
+        "DOC-FAQ-027"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "parts": [
+      {
+        "part": 1,
+        "intent": "SERVICE",
+        "sql_records_found": 1,
+        "sql_records_in_context": 1,
+        "text_candidates": 15
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1144,
+    "aggregation_ms": 9
+  },
+  "status": "succeeded",
+  "total_ms": 22800,
+  "ranked_documents": [
+    "DOC-FAQ-025",
+    "DOC-SVC007",
+    "DOC-FAQ-017",
+    "DOC-FAQ-009",
+    "DOC-FAQ-033"
+  ],
+  "rrf_documents": [
+    "DOC-FAQ-025",
+    "DOC-FAQ-033",
+    "DOC-FAQ-029",
+    "DOC-FAQ-017",
+    "DOC-FAQ-005"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

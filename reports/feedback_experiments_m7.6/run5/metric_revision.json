@@ -1,0 +1,23 @@
+{
+  "created_at_utc": "2026-12-12T16:47:21.343870+00:00",
+  "active_run": "run5",
+  "preserved_authoring_runs": [
+    "run1",
+    "run2",
+    "run3",
+    "run4"
+  ],
+  "history": {
+    "run1": "Initial authoring scorer conflated canonical gold and source support",
+    "run2": "Separate strict slot matching from literal summary support",
+    "run3": "Native feedback/RAG error-type bridge after provider stop",
+    "run4": "Expected pipeline errors are unscored; unexpected/corpus errors stop",
+    "run5": "Immediate baseline still hands off raw intake when classifier routes to QA"
+  },
+  "backend_prompts_policies_or_labels_changed": false,
+  "primary_live_requests_all_versions": 0,
+  "scoring_same_as_run2": true,
+  "equivalent_controlled_arms_verified": 240,
+  "no_outcome_based_model_or_threshold_tuning": true,
+  "old_run_files_preserved": 1024
+}

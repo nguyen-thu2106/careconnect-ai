@@ -1,0 +1,995 @@
+{
+  "id": "QA030",
+  "split": "dev",
+  "query": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "group": "regression",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:11:38.730479+00:00",
+  "result": {
+    "answer": "Một buổi Tư vấn cơ xương khớp dự kiến kéo dài 30 phút [S1]. Thông tin được trao đổi trong buổi hẹn [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp",
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-SVC010",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-FAQ-040",
+        "version": 1,
+        "chunk_id": "5d7f82c6-5427-55c6-9eea-2bfaf25b809c",
+        "score": 6.908883571624756,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-037",
+        "version": 1,
+        "chunk_id": "a929b10e-d43d-54a8-bc69-cd95980fe233",
+        "score": 5.963222026824951,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-SVC010",
+        "version": 1,
+        "chunk_id": "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+        "score": 5.745944976806641,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+        "score": 0.18819300830364227,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "score": 0.0026644980534911156,
+        "retriever": "cross_encoder"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-08",
+    "latency_ms": 15698,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "rewritten_query": "Thời lượng dự kiến của Tư vấn cơ xương khớp là bao nhiêu phút?",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC010",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "SERVICE",
+          "query": "Thời lượng dự kiến của Tư vấn cơ xương khớp là bao nhiêu phút?",
+          "branch_id": null,
+          "service_id": "SVC010",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1",
+        "administrative_disambiguation": true
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corrective_ms": 13583,
+        "generation_ms": 944
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "664989af501a91a820c5b8c774641ca867347672478bcbfdec42f868b7063874",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "estimated_duration",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2",
+                        "S3",
+                        "S4"
+                      ],
+                      "reason": "Các nguồn nêu rõ thời lượng dự kiến của Tư vấn cơ xương khớp là 30 phút."
+                    },
+                    {
+                      "id": "information_timing",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2",
+                        "S3",
+                        "S4"
+                      ],
+                      "reason": "Các nguồn xác nhận thông tin được trao đổi trong buổi hẹn và chatbot không diễn giải kết quả cá nhân."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-flash-lite-latest",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4136,
+                  "candidatesTokenCount": 216,
+                  "totalTokenCount": 4352,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4136
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1578
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-SVC010",
+                "version": 1,
+                "record_id": "SVC010",
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-FAQ-040",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-037",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-SVC010",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-032",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S6",
+                "kind": "document",
+                "document_id": "DOC-FAQ-021",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "SQL",
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "services",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 11,
+                "timings": {
+                  "sql_ms": 221,
+                  "dense_ms": 1180,
+                  "bm25_ms": 1443,
+                  "fusion_ms": 0,
+                  "rerank_ms": 8016
+                },
+                "branch_id": null,
+                "service_id": "SVC010",
+                "rerank": {
+                  "executed": true,
+                  "model": "BAAI/bge-reranker-v2-m3",
+                  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                  "candidates": 8,
+                  "max_length": 256,
+                  "quantization": "dynamic_int8_linear",
+                  "scores": [
+                    5.745944976806641,
+                    5.963222026824951,
+                    -3.70377779006958,
+                    -4.307248115539551,
+                    -0.6262916326522827,
+                    6.908883571624756,
+                    0.18819300830364227,
+                    0.0026644980534911156
+                  ],
+                  "inference_ms": 8004,
+                  "rss_mib": 2503.0,
+                  "worker_load_ms": 4765
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 13583,
+        "remaining_rerank_pairs": 0,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "SERVICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 11
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "services",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 11,
+          "timings": {
+            "sql_ms": 221,
+            "dense_ms": 1180,
+            "bm25_ms": 1443,
+            "fusion_ms": 0,
+            "rerank_ms": 8016
+          },
+          "branch_id": null,
+          "service_id": "SVC010",
+          "rerank": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 8,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              5.745944976806641,
+              5.963222026824951,
+              -3.70377779006958,
+              -4.307248115539551,
+              -0.6262916326522827,
+              6.908883571624756,
+              0.18819300830364227,
+              0.0026644980534911156
+            ],
+            "inference_ms": 8004,
+            "rss_mib": 2503.0,
+            "worker_load_ms": 4765
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4355,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 4415,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4355
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp",
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-040",
+        "version": 1,
+        "chunk_id": "5d7f82c6-5427-55c6-9eea-2bfaf25b809c",
+        "chunk_ids": [
+          "cc7680bb-4499-5001-a49d-350236f2d61a",
+          "2002d6c0-c62f-52fd-946c-f135413b9cce",
+          "5d7f82c6-5427-55c6-9eea-2bfaf25b809c",
+          "58ec1ade-11fa-58fa-b054-a245ca73328c"
+        ],
+        "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC010, DOC-POL-010",
+        "source": "knowledge_base/faq/faq040.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 421,
+          "source_line_start": 23,
+          "display_char_start": 254,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 21.478088
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": 6.908883571624756,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-037",
+        "version": 1,
+        "chunk_id": "a929b10e-d43d-54a8-bc69-cd95980fe233",
+        "chunk_ids": [
+          "2a8b4c7e-41be-5e3f-aad0-1f77cbe31e25",
+          "e4ef6d0b-b385-532a-a201-dfe0b70328f8",
+          "a929b10e-d43d-54a8-bc69-cd95980fe233",
+          "4fbe544d-1fdb-53c1-be67-2fe9c09fa801"
+        ],
+        "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC010, SVC010",
+        "source": "knowledge_base/faq/faq037.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 220,
+          "display_char_end": 361,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.7222155928611755,
+          "bm25": 23.997131
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 5.963222026824951,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC010",
+        "version": 1,
+        "chunk_id": "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+        "chunk_ids": [
+          "c07e0733-467e-56e3-9028-49b7cd91a286",
+          "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+          "ee207903-14e7-5fde-9a32-0cee58ff8142",
+          "744b46e2-99ed-5b2a-a716-bce1fbd99b27",
+          "15c2e08a-0c9a-52ba-bf6f-d0aee9a06cbd"
+        ],
+        "title": "Tư vấn cơ xương khớp",
+        "content": "# Tư vấn cơ xương khớp\n\n## Dịch vụ\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI019 | Trung Tâm | 270.000 đồng |\n| PRI020 | Ven Sông | 280.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc010.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 110,
+          "display_char_end": 251,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 42,
+          "source_line_end": 65
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.6684877872467041,
+          "bm25": 25.914438
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 5.745944976806641,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+        "chunk_ids": [
+          "27133bdf-4f1e-53fa-b670-26152ddd6355",
+          "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+          "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+          "2d01d422-deb1-569d-ac48-048db97834bf"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+        "source": "knowledge_base/faq/faq032.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 425,
+          "source_line_start": 23,
+          "display_char_start": 258,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 6
+        },
+        "channel_scores": {
+          "bm25": 11.66065
+        },
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.18819300830364227,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "chunk_ids": [
+          "e4db15eb-ea54-5146-9f7f-37d5485ac946",
+          "8f9f2222-1140-5030-a716-e17e25a493de",
+          "2488a090-eda8-5aff-be21-f1f8578ac206",
+          "6ccff6f7-0e64-59f3-9bbc-2c6df9d5eac4"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, SVC006",
+        "source": "knowledge_base/faq/faq021.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 240,
+          "display_char_end": 373,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 6
+        },
+        "channel_scores": {
+          "dense": 0.49657565355300903
+        },
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 0.0026644980534911156,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 2387,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "review": {
+    "status": "sufficient",
+    "parts": [
+      {
+        "part": 1,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "estimated_duration",
+            "status": "supported",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "reason": "Các nguồn nêu rõ thời lượng dự kiến của Tư vấn cơ xương khớp là 30 phút."
+          },
+          {
+            "id": "information_timing",
+            "status": "supported",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "reason": "Các nguồn xác nhận thông tin được trao đổi trong buổi hẹn và chatbot không diễn giải kết quả cá nhân."
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "conflicts": [],
+    "irrelevant_parts": [],
+    "rejected_sources": [],
+    "context_budget_ok": true,
+    "semantic": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4136,
+        "candidatesTokenCount": 216,
+        "totalTokenCount": 4352,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4136
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "http_attempts": 1,
+      "latency_ms": 1578
+    }
+  },
+  "trace": {
+    "policy": "corrective-loop-v1",
+    "max_rounds": 2,
+    "rounds": [
+      {
+        "round": 1,
+        "target_parts": [
+          1
+        ],
+        "fingerprint": "664989af501a91a820c5b8c774641ca867347672478bcbfdec42f868b7063874",
+        "review": {
+          "status": "sufficient",
+          "parts": [
+            {
+              "part": 1,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "estimated_duration",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S2",
+                    "S3",
+                    "S4"
+                  ],
+                  "reason": "Các nguồn nêu rõ thời lượng dự kiến của Tư vấn cơ xương khớp là 30 phút."
+                },
+                {
+                  "id": "information_timing",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S2",
+                    "S3",
+                    "S4"
+                  ],
+                  "reason": "Các nguồn xác nhận thông tin được trao đổi trong buổi hẹn và chatbot không diễn giải kết quả cá nhân."
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "conflicts": [],
+          "irrelevant_parts": [],
+          "rejected_sources": [],
+          "context_budget_ok": true,
+          "semantic": {
+            "model": "gemini-flash-lite-latest",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 4136,
+              "candidatesTokenCount": 216,
+              "totalTokenCount": 4352,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 4136
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "http_attempts": 1,
+            "latency_ms": 1578
+          }
+        },
+        "evidence": [
+          {
+            "id": "S1",
+            "kind": "sql",
+            "document_id": "REC-SVC010",
+            "version": 1,
+            "record_id": "SVC010",
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S2",
+            "kind": "document",
+            "document_id": "DOC-FAQ-040",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S3",
+            "kind": "document",
+            "document_id": "DOC-FAQ-037",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S4",
+            "kind": "document",
+            "document_id": "DOC-SVC010",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S5",
+            "kind": "document",
+            "document_id": "DOC-FAQ-032",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S6",
+            "kind": "document",
+            "document_id": "DOC-FAQ-021",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "executions": [
+          {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "services",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 11,
+            "timings": {
+              "sql_ms": 221,
+              "dense_ms": 1180,
+              "bm25_ms": 1443,
+              "fusion_ms": 0,
+              "rerank_ms": 8016
+            },
+            "branch_id": null,
+            "service_id": "SVC010",
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                5.745944976806641,
+                5.963222026824951,
+                -3.70377779006958,
+                -4.307248115539551,
+                -0.6262916326522827,
+                6.908883571624756,
+                0.18819300830364227,
+                0.0026644980534911156
+              ],
+              "inference_ms": 8004,
+              "rss_mib": 2503.0,
+              "worker_load_ms": 4765
+            },
+            "round": 1,
+            "part": 1
+          }
+        ]
+      }
+    ],
+    "stop_reason": "sufficient",
+    "retrieval_budget_seconds": 40,
+    "elapsed_ms": 13583,
+    "remaining_rerank_pairs": 0,
+    "semantic_http_calls": 1,
+    "technical_degradation": false,
+    "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T02:11:50.903887+00:00",
+      "http_status": 200,
+      "kind": "evaluation",
+      "latency_ms": 1578.083,
+      "usage": {
+        "promptTokenCount": 4136,
+        "candidatesTokenCount": 216,
+        "totalTokenCount": 4352
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-09T02:11:53.483498+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 940.191,
+      "usage": {
+        "promptTokenCount": 4355,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 4415
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 15713,
+  "finished_at": "2026-12-09T02:11:54.444208+00:00"
+}

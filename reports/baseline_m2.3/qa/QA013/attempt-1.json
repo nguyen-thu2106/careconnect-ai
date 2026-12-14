@@ -1,0 +1,639 @@
+{
+  "id": "QA013",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:22:17.266093+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm chức năng gan tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Xét nghiệm chức năng gan tại Trung Tâm (BR001) là 180.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI025",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI025",
+          "service_id": "SVC013",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI025",
+        "title": "Giá Xét nghiệm chức năng gan — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 25,
+          "physical_line_end": 26
+        },
+        "content": "Giá Xét nghiệm chức năng gan — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 13455,
+    "retrieval": [
+      {
+        "chunk_id": "9223cdbe-1446-5275-b17c-c61041523510",
+        "document_id": "DOC-FAQ-050",
+        "version": 1,
+        "score": 0.5681573152542114
+      },
+      {
+        "chunk_id": "13bddb7e-96b3-5b9c-9d7e-d0a1a6e0c187",
+        "document_id": "DOC-FAQ-054",
+        "version": 1,
+        "score": 0.4958949685096741
+      },
+      {
+        "chunk_id": "0bed7c57-2e76-5547-8fdd-4be88d9ad446",
+        "document_id": "DOC-FAQ-051",
+        "version": 1,
+        "score": 0.4764913022518158
+      },
+      {
+        "chunk_id": "09b77870-98df-5c76-ab06-a268ccf27269",
+        "document_id": "DOC-FAQ-042",
+        "version": 1,
+        "score": 0.4743500053882599
+      },
+      {
+        "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+        "document_id": "DOC-SVC021",
+        "version": 1,
+        "score": 0.45183759927749634
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 8130,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3616,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 3700,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3616
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "9223cdbe-1446-5275-b17c-c61041523510",
+      "document_id": "DOC-FAQ-050",
+      "version": 1,
+      "title": "Xét nghiệm chức năng gan tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nXét nghiệm chức năng gan tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq050.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 153,
+        "display_char_end": 228,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.5681573152542114,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm chức năng gan tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq050.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI025",
+          "DOC-SVC013",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-050",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "13bddb7e-96b3-5b9c-9d7e-d0a1a6e0c187",
+      "document_id": "DOC-FAQ-054",
+      "version": 1,
+      "title": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nXét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq054.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 154,
+        "display_char_end": 230,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.4958949685096741,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq054.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI027",
+          "DOC-SVC014",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-054",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "0bed7c57-2e76-5547-8fdd-4be88d9ad446",
+      "document_id": "DOC-FAQ-051",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Xét nghiệm chức năng gan ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Xét nghiệm chức năng gan ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq051.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.4764913022518158,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Xét nghiệm chức năng gan ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq051.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC013",
+          "PRI025",
+          "PRI026",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-051",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "09b77870-98df-5c76-ab06-a268ccf27269",
+      "document_id": "DOC-FAQ-042",
+      "version": 1,
+      "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nXét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq042.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 153,
+        "display_char_end": 228,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.4743500053882599,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq042.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI021",
+          "DOC-SVC011",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-042",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+      "document_id": "DOC-SVC021",
+      "version": 1,
+      "title": "Đo thị lực",
+      "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI041 | Trung Tâm | 100.000 đồng |",
+      "source": "knowledge_base/services/svc021.md",
+      "locator": {
+        "line_start": 34,
+        "line_end": 57,
+        "display_char_start": 237,
+        "display_char_end": 437,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 16,
+        "source_line_start": 43,
+        "source_line_end": 49
+      },
+      "score": 0.45183759927749634,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "100000",
+            "rendered": "100.000 đồng",
+            "record_id": "PRI041"
+          }
+        ],
+        "title": "Đo thị lực",
+        "source": "knowledge_base/services/svc021.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC021",
+          "PRI041",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC021",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC021"
+        ]
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI025",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI025",
+          "service_id": "SVC013",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI025",
+        "title": "Giá Xét nghiệm chức năng gan — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 25,
+          "physical_line_end": 26
+        },
+        "content": "Giá Xét nghiệm chức năng gan — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC013",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC013",
+          "name": "Xét nghiệm chức năng gan",
+          "description": "Dịch vụ xét nghiệm chức năng gan theo danh mục giả lập; thành phần được xác nhận khi tiếp nhận. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC013",
+        "title": "Xét nghiệm chức năng gan",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 13,
+          "physical_line_end": 14
+        },
+        "content": "Xét nghiệm chức năng gan: Dịch vụ xét nghiệm chức năng gan theo danh mục giả lập; thành phần được xác nhận khi tiếp nhận. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-050",
+        "chunk_id": "9223cdbe-1446-5275-b17c-c61041523510",
+        "version": 1,
+        "title": "Xét nghiệm chức năng gan tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq050.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 153,
+          "display_char_end": 228,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nXét nghiệm chức năng gan tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.5681573152542114,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI027",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI027",
+          "service_id": "SVC014",
+          "branch_id": "BR001",
+          "price": "170000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI027",
+        "title": "Giá Xét nghiệm chức năng thận — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 27,
+          "physical_line_end": 28
+        },
+        "content": "Giá Xét nghiệm chức năng thận — Trung Tâm: 170.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC014",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC014",
+          "name": "Xét nghiệm chức năng thận",
+          "description": "Dịch vụ xét nghiệm chức năng thận theo danh mục giả lập; không bao gồm chẩn đoán qua chat. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC014",
+        "title": "Xét nghiệm chức năng thận",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "content": "Xét nghiệm chức năng thận: Dịch vụ xét nghiệm chức năng thận theo danh mục giả lập; không bao gồm chẩn đoán qua chat. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-054",
+        "chunk_id": "13bddb7e-96b3-5b9c-9d7e-d0a1a6e0c187",
+        "version": 1,
+        "title": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq054.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 154,
+          "display_char_end": 230,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nXét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.4958949685096741,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-051",
+        "chunk_id": "0bed7c57-2e76-5547-8fdd-4be88d9ad446",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Xét nghiệm chức năng gan ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq051.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Xét nghiệm chức năng gan ở chi nhánh nào?",
+        "score": 0.4764913022518158,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI021",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI021",
+          "service_id": "SVC011",
+          "branch_id": "BR001",
+          "price": "120000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI021",
+        "title": "Giá Xét nghiệm công thức máu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC011",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC011",
+          "name": "Xét nghiệm công thức máu",
+          "description": "Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC011",
+        "title": "Xét nghiệm công thức máu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Xét nghiệm công thức máu: Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-042",
+        "chunk_id": "09b77870-98df-5c76-ab06-a268ccf27269",
+        "version": 1,
+        "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq042.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 153,
+          "display_char_end": 228,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nXét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.4743500053882599,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI041",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI041",
+          "service_id": "SVC021",
+          "branch_id": "BR001",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI041",
+        "title": "Giá Đo thị lực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 41,
+          "physical_line_end": 42
+        },
+        "content": "Giá Đo thị lực — Trung Tâm: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC021",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC021",
+          "name": "Đo thị lực",
+          "description": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC021",
+        "title": "Đo thị lực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Đo thị lực: Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 8130,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 156.316,
+    "retrieval_total_ms": 1817.567,
+    "retrieval_without_embedding_ms": 1661.25,
+    "context_ms": 2070.747,
+    "generation_ms": 9562.812,
+    "total_ms": 13455.074
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:22:21.159385+00:00",
+      "http_status": 200,
+      "latency_ms": 9556.206,
+      "usage": {
+        "promptTokenCount": 3616,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 3700
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:22:30.722221+00:00"
+}

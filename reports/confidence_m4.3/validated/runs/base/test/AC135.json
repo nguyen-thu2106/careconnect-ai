@@ -1,0 +1,1290 @@
+{
+  "id": "AC135",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 3534,
+              "bm25_ms": 1298,
+              "fusion_ms": 0,
+              "rerank_ms": 20917
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "rerank_timeout",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.6970829367637634,
+            0.6125479936599731,
+            0.46124428510665894,
+            0.41723716259002686,
+            0.3484203815460205,
+            0.3284265697002411,
+            0.32535597681999207,
+            0.31640443205833435,
+            0.3115790784358978
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:16:59.693863+00:00",
+          "http_status": 200,
+          "kind": "classification",
+          "latency_ms": 671.536,
+          "usage": {
+            "promptTokenCount": 229,
+            "candidatesTokenCount": 7,
+            "totalTokenCount": 236
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:17:28.691250+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 3021.558,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 32252,
+      "cosine": 0.6970829367637634
+    },
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "source_ids": [],
+        "action": "HUMAN_HANDOFF",
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "DOC-FAQ-152",
+            "version": 1,
+            "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+            "score": 0.03278688524590164,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-POL-010",
+            "version": 1,
+            "chunk_id": "485de430-8e71-5fd7-8408-fdbd7f1fa73c",
+            "score": 0.03225806451612903,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-012",
+            "version": 1,
+            "chunk_id": "486de564-2749-53d6-b8aa-aa5914035ad9",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-073",
+            "version": 1,
+            "chunk_id": "7eb9b662-c8e3-5908-8dfc-7b7d6274918d",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-SVC019",
+            "version": 1,
+            "chunk_id": "8c025959-8017-543d-a127-f4f62cfeb30c",
+            "score": 0.015625,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 24846,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+          "rewritten_query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+          "intents": [
+            "POLICY"
+          ],
+          "slots": {},
+          "subqueries": [
+            {
+              "intent": "POLICY",
+              "query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "gemini_intents",
+          "analyzer_metadata": {
+            "model": "gemini-flash-lite-latest",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 229,
+              "candidatesTokenCount": 7,
+              "totalTokenCount": 236,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 229
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "latency_ms": 672,
+            "http_attempts": 1,
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": true,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 0,
+            "corrective_ms": 7267,
+            "generation_ms": 2432,
+            "confidence_ms": 12084
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "a3567d158f7388e7fb7ad82379200c867a20da5a6a8175a2f8ea7bff74273d52",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "answer_to_question",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S2"
+                          ],
+                          "reason": "Thời gian trả kết quả ghi trong danh mục là thời gian dự kiến của từng dịch vụ, không phải là cam kết tuyệt đối."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4061,
+                      "candidatesTokenCount": 126,
+                      "totalTokenCount": 4187,
+                      "cachedContentTokenCount": 1847,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4061
+                        }
+                      ],
+                      "cacheTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 1847
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 2319
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-152",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-POL-010",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-012",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-073",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-SVC019",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": false,
+                      "reason": "intent_has_no_structured_lookup"
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 20,
+                    "timings": {
+                      "sql_ms": 0,
+                      "dense_ms": 1373,
+                      "bm25_ms": 1401,
+                      "fusion_ms": 0,
+                      "rerank_ms": 11
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "cooldown",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 32.736,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 7267,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 1,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "POLICY",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 20
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 20,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 1373,
+                "bm25_ms": 1401,
+                "fusion_ms": 0,
+                "rerank_ms": 11
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "cooldown",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4223,
+            "candidatesTokenCount": 89,
+            "totalTokenCount": 4312,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4223
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "reason": "grounding_timeout",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "confidence_unknown",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "unavailable_reason": "grounding_timeout",
+          "claims": [
+            {
+              "id": "C1",
+              "text": "Thời gian trả kết quả ghi trong danh mục là thời gian dự kiến của từng dịch vụ, không phải là cam kết tuyệt đối [S1][S2]",
+              "start": 0,
+              "end": 120,
+              "category": "administrative",
+              "critical": false,
+              "weight": 1
+            },
+            {
+              "id": "C2",
+              "text": "Nếu có thay đổi, nhân viên sẽ thông báo khi đối chiếu lịch tiếp nhận [S1][S2]",
+              "start": 122,
+              "end": 199,
+              "category": "administrative",
+              "critical": false,
+              "weight": 1
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "answer_to_question",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1",
+                      "S2"
+                    ],
+                    "reason": "Thời gian trả kết quả ghi trong danh mục là thời gian dự kiến của từng dịch vụ, không phải là cam kết tuyệt đối.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "DOC-FAQ-152",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "581e27d0a51d0706e3a03078fdb16bbd205e422625aa177b64f60797e7e573c2"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-POL-010",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "41efadfe4010a587772f45713da76942b1d5ba24a164d24042b00463ed042348"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-FAQ-012",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "61eaddf5f0d73497bfa211cb4aca0dda7743d66d337af458aef5c3c994ce00d8"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-FAQ-073",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "cf4c8a6c3c46960bc19bcc2245dde6653fe64217d07d42977c58a569e35116b3"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-SVC019",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "6a499c1d6f9a3a6e5ce5aa34e4f032272030d82a3ec77b807bcb146a3a978358"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "Thời gian trả kết quả ghi trong danh mục là thời gian dự kiến của từng dịch vụ, không phải là cam kết tuyệt đối [S1][S2]. Nếu có thay đổi, nhân viên sẽ thông báo khi đối chiếu lịch tiếp nhận [S1][S2].",
+          "draft_sha256": "744c5691c9ec3333c8310fb98d8ddd676343f3b6775e36ed39d9088f9c023be9",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": null,
+            "availability": "unknown",
+            "error_code": "grounding_timeout"
+          },
+          "latency_ms": 12084,
+          "publication": "blocked_by_decision",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 32.736,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "confidence_unknown",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "grounding_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "confidence_unknown",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "grounding_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1373,
+              "bm25_ms": 1401,
+              "fusion_ms": 0,
+              "rerank_ms": 11
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "cooldown",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.6970829367637634,
+            0.6125479936599731,
+            0.46124428510665894,
+            0.41723716259002686,
+            0.3484203815460205,
+            0.3284265697002411,
+            0.32535597681999207,
+            0.31640443205833435,
+            0.3115790784358978
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-152",
+            "version": 1,
+            "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+            "chunk_ids": [
+              "41925f18-06be-502c-91a9-58d92054de76",
+              "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+              "816e84a4-499c-5e14-95b7-470706070c47",
+              "6d41f784-d7a8-5898-9b98-077f1d200a4f"
+            ],
+            "title": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+            "content": "# Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Câu hỏi\n\nThời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Trả lời\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+            "source": "knowledge_base/faq/faq152.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 159,
+              "display_char_end": 240,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.6970829367637634,
+              "bm25": 32.13708
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": null,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-010",
+            "version": 1,
+            "chunk_id": "485de430-8e71-5fd7-8408-fdbd7f1fa73c",
+            "chunk_ids": [
+              "113d7e46-0fd0-5f5d-b998-625d1e0c7bc3",
+              "a1744927-1282-5504-9859-d9cc5261d065",
+              "485de430-8e71-5fd7-8408-fdbd7f1fa73c",
+              "bc956f4b-dd6c-5c07-bb1e-51cbf8adaadf",
+              "4f42de3c-9b26-5958-af7b-0212f0ddc6af",
+              "9e9879f8-2713-5524-b4b4-76d5769e7c3e"
+            ],
+            "title": "Thông báo và trao đổi kết quả",
+            "content": "# Thông báo và trao đổi kết quả\n\n## Phạm vi\n\nThông tin hành chính liên quan thời gian có kết quả dịch vụ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## estimate — Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## delay — Kết quả chậm hơn thời gian dự kiến thì cần gửi gì?\n\nGửi mã hẹn hoặc mã tiếp nhận giả lập, dịch vụ, chi nhánh và thời gian tiếp nhận nếu có. Chuyển nhân viên kiểm tra tiến độ; không yêu cầu đăng kết quả hay thông tin y tế riêng tư vào chat công khai.\n\n## interpretation — Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?\n\nChatbot chỉ hỗ trợ thông tin dịch vụ và đặt lịch trao đổi với nhân viên chuyên môn. Không nhận hoặc diễn giải kết quả cá nhân, không chẩn đoán và không thay đổi hướng dẫn điều trị qua bộ dữ liệu này.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol010.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 262,
+              "display_char_end": 544,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.6125479936599731,
+              "bm25": 23.757868
+            },
+            "rrf_score": 0.03225806451612903,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-012",
+            "version": 1,
+            "chunk_id": "486de564-2749-53d6-b8aa-aa5914035ad9",
+            "chunk_ids": [
+              "9d7dc2bb-302a-5de8-938e-23329e553b95",
+              "8de85557-1830-5d57-9d87-a063b1636605",
+              "486de564-2749-53d6-b8aa-aa5914035ad9",
+              "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+            ],
+            "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+            "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+            "source": "knowledge_base/faq/faq012.md",
+            "locator": {
+              "line_end": 37,
+              "line_start": 22,
+              "source_line_end": 37,
+              "display_char_end": 441,
+              "source_line_start": 23,
+              "display_char_start": 242,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 3
+            },
+            "channel_scores": {
+              "bm25": 14.710912
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-073",
+            "version": 1,
+            "chunk_id": "7eb9b662-c8e3-5908-8dfc-7b7d6274918d",
+            "chunk_ids": [
+              "31fe38b6-d5dc-5b07-8dd9-e3d0aa59b4d2",
+              "b66a0f32-1018-56fe-b0d1-672abe750ec5",
+              "7eb9b662-c8e3-5908-8dfc-7b7d6274918d",
+              "d88789f5-6205-597c-9cea-c7441879550c"
+            ],
+            "title": "Điện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+            "content": "# Điện tâm đồ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nĐiện tâm đồ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nDịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC019, SVC019",
+            "source": "knowledge_base/faq/faq073.md",
+            "locator": {
+              "line_start": 22,
+              "line_end": 37,
+              "display_char_start": 202,
+              "display_char_end": 366,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 23,
+              "source_line_end": 37
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 3
+            },
+            "channel_scores": {
+              "dense": 0.46124428510665894
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-SVC019",
+            "version": 1,
+            "chunk_id": "8c025959-8017-543d-a127-f4f62cfeb30c",
+            "chunk_ids": [
+              "9346c782-0685-5570-8936-fec54c48991a",
+              "8c025959-8017-543d-a127-f4f62cfeb30c",
+              "a2c8d8bf-b586-55d8-b1f9-5221e2dfa90e",
+              "d5a13524-8ae7-548e-be21-455ab455e059",
+              "ad0f27c7-b764-53ce-b27a-411db81d4fd9"
+            ],
+            "title": "Điện tâm đồ",
+            "content": "# Điện tâm đồ\n\n## Dịch vụ\n\nDịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI037 | Trung Tâm | 160.000 đồng |\n| PRI038 | Ven Sông | 170.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+            "source": "knowledge_base/services/svc019.md",
+            "locator": {
+              "line_start": 41,
+              "line_end": 65,
+              "display_char_start": 101,
+              "display_char_end": 265,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 42,
+              "source_line_end": 65
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001",
+              "BR002"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 4
+            },
+            "channel_scores": {
+              "dense": 0.41723716259002686
+            },
+            "rrf_score": 0.015625,
+            "rerank_score": null,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3116,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "Thời gian trả kết quả ghi trong danh mục là thời gian dự kiến của từng dịch vụ, không phải là cam kết tuyệt đối [S1][S2]. Nếu có thay đổi, nhân viên sẽ thông báo khi đối chiếu lịch tiếp nhận [S1][S2].",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-152",
+            "version": 1,
+            "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+            "chunk_ids": [
+              "41925f18-06be-502c-91a9-58d92054de76",
+              "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+              "816e84a4-499c-5e14-95b7-470706070c47",
+              "6d41f784-d7a8-5898-9b98-077f1d200a4f"
+            ],
+            "title": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+            "content": "# Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Câu hỏi\n\nThời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Trả lời\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+            "source": "knowledge_base/faq/faq152.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 159,
+              "display_char_end": 240,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.6970829367637634,
+              "bm25": 32.13708
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": null,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-010",
+            "version": 1,
+            "chunk_id": "485de430-8e71-5fd7-8408-fdbd7f1fa73c",
+            "chunk_ids": [
+              "113d7e46-0fd0-5f5d-b998-625d1e0c7bc3",
+              "a1744927-1282-5504-9859-d9cc5261d065",
+              "485de430-8e71-5fd7-8408-fdbd7f1fa73c",
+              "bc956f4b-dd6c-5c07-bb1e-51cbf8adaadf",
+              "4f42de3c-9b26-5958-af7b-0212f0ddc6af",
+              "9e9879f8-2713-5524-b4b4-76d5769e7c3e"
+            ],
+            "title": "Thông báo và trao đổi kết quả",
+            "content": "# Thông báo và trao đổi kết quả\n\n## Phạm vi\n\nThông tin hành chính liên quan thời gian có kết quả dịch vụ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## estimate — Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## delay — Kết quả chậm hơn thời gian dự kiến thì cần gửi gì?\n\nGửi mã hẹn hoặc mã tiếp nhận giả lập, dịch vụ, chi nhánh và thời gian tiếp nhận nếu có. Chuyển nhân viên kiểm tra tiến độ; không yêu cầu đăng kết quả hay thông tin y tế riêng tư vào chat công khai.\n\n## interpretation — Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?\n\nChatbot chỉ hỗ trợ thông tin dịch vụ và đặt lịch trao đổi với nhân viên chuyên môn. Không nhận hoặc diễn giải kết quả cá nhân, không chẩn đoán và không thay đổi hướng dẫn điều trị qua bộ dữ liệu này.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol010.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 262,
+              "display_char_end": 544,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.6125479936599731,
+              "bm25": 23.757868
+            },
+            "rrf_score": 0.03225806451612903,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-012",
+            "version": 1,
+            "chunk_id": "486de564-2749-53d6-b8aa-aa5914035ad9",
+            "chunk_ids": [
+              "9d7dc2bb-302a-5de8-938e-23329e553b95",
+              "8de85557-1830-5d57-9d87-a063b1636605",
+              "486de564-2749-53d6-b8aa-aa5914035ad9",
+              "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+            ],
+            "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+            "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+            "source": "knowledge_base/faq/faq012.md",
+            "locator": {
+              "line_end": 37,
+              "line_start": 22,
+              "source_line_end": 37,
+              "display_char_end": 441,
+              "source_line_start": 23,
+              "display_char_start": 242,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 3
+            },
+            "channel_scores": {
+              "bm25": 14.710912
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-073",
+            "version": 1,
+            "chunk_id": "7eb9b662-c8e3-5908-8dfc-7b7d6274918d",
+            "chunk_ids": [
+              "31fe38b6-d5dc-5b07-8dd9-e3d0aa59b4d2",
+              "b66a0f32-1018-56fe-b0d1-672abe750ec5",
+              "7eb9b662-c8e3-5908-8dfc-7b7d6274918d",
+              "d88789f5-6205-597c-9cea-c7441879550c"
+            ],
+            "title": "Điện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+            "content": "# Điện tâm đồ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nĐiện tâm đồ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nDịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC019, SVC019",
+            "source": "knowledge_base/faq/faq073.md",
+            "locator": {
+              "line_start": 22,
+              "line_end": 37,
+              "display_char_start": 202,
+              "display_char_end": 366,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 23,
+              "source_line_end": 37
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 3
+            },
+            "channel_scores": {
+              "dense": 0.46124428510665894
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-SVC019",
+            "version": 1,
+            "chunk_id": "8c025959-8017-543d-a127-f4f62cfeb30c",
+            "chunk_ids": [
+              "9346c782-0685-5570-8936-fec54c48991a",
+              "8c025959-8017-543d-a127-f4f62cfeb30c",
+              "a2c8d8bf-b586-55d8-b1f9-5221e2dfa90e",
+              "d5a13524-8ae7-548e-be21-455ab455e059",
+              "ad0f27c7-b764-53ce-b27a-411db81d4fd9"
+            ],
+            "title": "Điện tâm đồ",
+            "content": "# Điện tâm đồ\n\n## Dịch vụ\n\nDịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI037 | Trung Tâm | 160.000 đồng |\n| PRI038 | Ven Sông | 170.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+            "source": "knowledge_base/services/svc019.md",
+            "locator": {
+              "line_start": 41,
+              "line_end": 65,
+              "display_char_start": 101,
+              "display_char_end": 265,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 42,
+              "source_line_end": 65
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001",
+              "BR002"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 4
+            },
+            "channel_scores": {
+              "dense": 0.41723716259002686
+            },
+            "rrf_score": 0.015625,
+            "rerank_score": null,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3116,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:17:37.070621+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 2319.195,
+          "usage": {
+            "promptTokenCount": 4061,
+            "candidatesTokenCount": 126,
+            "totalTokenCount": 4187,
+            "cachedContentTokenCount": 1847
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:17:40.688113+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 2425.808,
+          "usage": {
+            "promptTokenCount": 4223,
+            "candidatesTokenCount": 89,
+            "totalTokenCount": 4312
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 3,
+          "started_at": "2026-12-09T15:17:43.148298+00:00",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "latency_ms": 12071.962,
+          "kind": "grounding"
+        }
+      ],
+      "total_ms": 24846,
+      "cosine": 0.6970829367637634
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:17:56.578509+00:00"
+}

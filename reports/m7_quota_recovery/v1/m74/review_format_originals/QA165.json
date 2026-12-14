@@ -1,0 +1,86 @@
+{
+  "bindings": {
+    "V1": "c826e6b4c53a449782b6a60d4d303e694c4bd61a17c9c49e91b2db81d5e541d6",
+    "V2": "dc8fe5c92d0677ba003d363a73b6519d34fa1eda5efc052411842322f225c092",
+    "V3": "afbfe047286742fd3a97038b3d00ceb753876359b8edd4de5d20536a9f438076",
+    "V4": "d9abe8f3ae5d78cef19aa2c0b73fd85b12f69f76368299833843039a4f77fff7",
+    "V5": "a70aab43a582140a061fd7dece514ad4996f07a9003c7971eec10a2e878eca96"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Mẫu A1 chọn hành động ASK_FOLLOW_UP trong khi câu hỏi đã có đủ thông tin từ lịch sử (Tư vấn da liễu tại chi nhánh Ven Sông), gold yêu cầu ANSWER.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Mẫu A2 trả lời đúng giá niêm yết 260.000 đồng cho Tư vấn da liễu tại Ven Sông, sử dụng chính xác thông tin từ context S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Mẫu A3 trả lời chính xác và đầy đủ yêu cầu, trích dẫn đúng nguồn hỗ trợ từ S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Mẫu A4 chọn ASK_FOLLOW_UP thay vì ANSWER, không đáp ứng yêu cầu của gold.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Mẫu A5 chọn ASK_FOLLOW_UP thay vì ANSWER, không đáp ứng yêu cầu của gold.",
+      "witnesses": [],
+      "error_quote": null
+    }
+  ],
+  "status": "review_error",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 7503,
+        "candidatesTokenCount": 549,
+        "totalTokenCount": 8052,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7503
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1799.446,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ]
+}

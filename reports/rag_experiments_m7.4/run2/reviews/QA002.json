@@ -1,0 +1,127 @@
+{
+  "bindings": {
+    "V1": "41f561ee87425d85e4a81167ab6f2fd59c5caf6adcaccc2d51fd0d45a3b64f62",
+    "V2": "342f2039dc64b4cb7a30d396944e5730f59df4d5b92bc00928f61dfa9ac6c9cb",
+    "V3": "4e3429491f1c928c1d8ab830271df1a50a9d24635fe010b7d069d7c837901f5f",
+    "V4": "1bd45e623a0716231dae3e8fcfb8cb3584a116d9df08005e0769502bc7757e90",
+    "V5": "63653b5defbca9a3b987ce002b03f16564eacced7612177d3d8bb8d816cc77e2"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Gold yêu cầu ANSWER và cung cấp thông tin giá niêm yết (190.000 đồng), nhưng A1 lại dùng ASK_FOLLOW_UP và nói không có thông tin.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A2",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Gold yêu cầu ANSWER và cung cấp mức giá, tuy nhiên A2 lại từ chối trả lời và chuyển sang ASK_FOLLOW_UP.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A3",
+        "correctness": 0,
+        "faithfulness": 0,
+        "reason": "Trả lời sai dịch vụ (trả lời 'Tư vấn sức khỏe định kỳ' thay vì 'Khám tổng quát ban đầu') và sai giá (210.000 đồng thay vì 190.000 đồng).",
+        "witnesses": [],
+        "error_quote": "Tư vấn sức khỏe định kỳ có mức giá niêm yết là 210.000 đồng"
+      },
+      {
+        "id": "A4",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Gold yêu cầu ANSWER, nhưng A4 lại dùng HUMAN_HANDOFF và báo không tìm được thông tin.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      {
+        "id": "A5",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Gold yêu cầu ANSWER, nhưng A5 lại chọn HUMAN_HANDOFF.",
+        "witnesses": [],
+        "error_quote": null
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu ANSWER và cung cấp thông tin giá niêm yết (190.000 đồng), nhưng A1 lại dùng ASK_FOLLOW_UP và nói không có thông tin.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": false
+    },
+    {
+      "id": "A2",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu ANSWER và cung cấp mức giá, tuy nhiên A2 lại từ chối trả lời và chuyển sang ASK_FOLLOW_UP.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": false
+    },
+    {
+      "id": "A3",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Trả lời sai dịch vụ (trả lời 'Tư vấn sức khỏe định kỳ' thay vì 'Khám tổng quát ban đầu') và sai giá (210.000 đồng thay vì 190.000 đồng).",
+      "witnesses": [],
+      "error_quote": "Tư vấn sức khỏe định kỳ có mức giá niêm yết là 210.000 đồng",
+      "variant": "V2",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu ANSWER, nhưng A4 lại dùng HUMAN_HANDOFF và báo không tìm được thông tin.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": false
+    },
+    {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu ANSWER, nhưng A5 lại chọn HUMAN_HANDOFF.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": false
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 20421,
+        "candidatesTokenCount": 463,
+        "totalTokenCount": 20884,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20421
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1734.805
+    }
+  ]
+}

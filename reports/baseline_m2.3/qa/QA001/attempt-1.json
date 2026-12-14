@@ -1,0 +1,554 @@
+{
+  "id": "QA001",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:21:27.111005+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Khám tổng quát ban đầu tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Vào ngày 08/12/2026, mức niêm yết cho dịch vụ Khám tổng quát ban đầu tại Trung Tâm là 180.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 18985,
+    "retrieval": [
+      {
+        "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "document_id": "DOC-FAQ-002",
+        "version": 1,
+        "score": 0.6344471573829651
+      },
+      {
+        "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+        "document_id": "DOC-FAQ-001",
+        "version": 1,
+        "score": 0.46429190039634705
+      },
+      {
+        "chunk_id": "599d52ec-f60a-58de-b656-a2c24aca7821",
+        "document_id": "DOC-FAQ-003",
+        "version": 1,
+        "score": 0.457650363445282
+      },
+      {
+        "chunk_id": "9a86d691-f965-5140-a178-c6d043defada",
+        "document_id": "DOC-FAQ-001",
+        "version": 1,
+        "score": 0.4454019069671631
+      },
+      {
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "document_id": "DOC-FAQ-082",
+        "version": 1,
+        "score": 0.42369455099105835
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 5912,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 2891,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 2972,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2891
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+      "document_id": "DOC-FAQ-002",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.6344471573829651,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI001",
+          "DOC-SVC001",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+      "document_id": "DOC-FAQ-001",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nKhám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq001.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 150,
+        "display_char_end": 222,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.46429190039634705,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq001.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC001",
+          "SVC001"
+        ],
+        "document_id": "DOC-FAQ-001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "599d52ec-f60a-58de-b656-a2c24aca7821",
+      "document_id": "DOC-FAQ-003",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq003.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 149,
+        "display_char_end": 220,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.457650363445282,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq003.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC001",
+          "PRI001",
+          "PRI002",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-003",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "9a86d691-f965-5140-a178-c6d043defada",
+      "document_id": "DOC-FAQ-001",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq001.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 148,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.4454019069671631,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq001.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC001",
+          "SVC001"
+        ],
+        "document_id": "DOC-FAQ-001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+      "document_id": "DOC-FAQ-082",
+      "version": 1,
+      "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq082.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 139,
+        "display_char_end": 200,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.42369455099105835,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI041",
+          "DOC-SVC021",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-082",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "title": "Khám tổng quát ban đầu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-002",
+        "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.6344471573829651,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-001",
+        "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq001.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nKhám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.46429190039634705,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-003",
+        "chunk_id": "599d52ec-f60a-58de-b656-a2c24aca7821",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq003.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+        "score": 0.457650363445282,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-001",
+        "chunk_id": "9a86d691-f965-5140-a178-c6d043defada",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq001.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 148,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.4454019069671631,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI041",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI041",
+          "service_id": "SVC021",
+          "branch_id": "BR001",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI041",
+        "title": "Giá Đo thị lực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 41,
+          "physical_line_end": 42
+        },
+        "content": "Giá Đo thị lực — Trung Tâm: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC021",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC021",
+          "name": "Đo thị lực",
+          "description": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC021",
+        "title": "Đo thị lực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Đo thị lực: Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-082",
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "version": 1,
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 139,
+          "display_char_end": 200,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.42369455099105835,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      }
+    ],
+    "rejected": [],
+    "characters": 5912,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 1148.706,
+    "retrieval_total_ms": 3397.379,
+    "retrieval_without_embedding_ms": 2248.673,
+    "context_ms": 2794.802,
+    "generation_ms": 12789.757,
+    "total_ms": 18984.881
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:21:33.308711+00:00",
+      "http_status": 200,
+      "latency_ms": 12782.766,
+      "usage": {
+        "promptTokenCount": 2891,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 2972
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:21:46.096233+00:00"
+}

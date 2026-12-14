@@ -1,0 +1,37 @@
+{
+  "identity": "4c8e222ff88219f9ec52ec06e322c64681f4129da3a871300c94187ac553561c",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"parts\": [\n    {\n      \"part\": 1,\n      \"relevance\": \"relevant\",\n      \"requirements\": [\n        {\n          \"id\": \"answer_to_question\",\n          \"status\": \"supported\",\n          \"source_ids\": [\n            \"S1\",\n            \"S2\"\n          ],\n          \"reason\": \"Nguồn nêu rõ yêu cầu cấp lại chứng từ thanh toán cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu.\"\n        }\n      ]\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uSs26TenamCnNI4RrtGn4KRMk80+uST0lRP+MBE9GyLzGwhQAYK5ueDNHoPvv1h/d3x3slMTkRTpO8AH0h2iItU1G3MVRF1Vy4q1Y+ZN4V16/UyR6sVK5t2PLxcHwtokCDLWBjB3ZhXUqh3gS5FY7Vz7r/sv1p60qdJpKqV2bI83x5jjdfMa9/gTKUOcXHIje6elOZBC1Se9Xfz/4="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 4083,
+      "candidatesTokenCount": 135,
+      "totalTokenCount": 4218,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4083
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "0soea9XANvXB694P5ZOiuQs"
+  },
+  "network_seconds": 1.0828269999983604,
+  "ledger_request_id": 78,
+  "envelope_sha256": "ea78ac96e65f654a154d63c16f0123f664bdd274dc395dbbc752185a0e85cfdf"
+}

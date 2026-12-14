@@ -1,0 +1,1308 @@
+{
+  "id": "FB051",
+  "group_id": "G-f8f5838a70e43de983",
+  "split": "validation",
+  "category": "booking_issue",
+  "behavior": "incremental",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "booking_time",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "booking_time"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về đặt lịch trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+          "categories": [
+            "booking_issue"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Bắc An",
+                "catalog_id": "BR003",
+                "name": "Bắc An"
+              },
+              "quote": "Bắc An",
+              "start": 55,
+              "end": 61,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "booking_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-16 lúc 13:00",
+                "date": "2026-12-16"
+              },
+              "quote": "2026-12-16 lúc 13:00",
+              "start": 63,
+              "end": 83,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "description"
+          ],
+          "case_id": "02190223-a7f3-5930-8e69-15046d132710",
+          "case_revision": 1,
+          "case_report_sha256": "0f3ae5b226e84c01a934e2b13f9b6c242955494ff43e613b98bc73037c31fd2a"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Bắc An\nThời điểm lịch hẹn theo khách: 2026-12-16 lúc 13:00\nThông tin còn thiếu/chưa rõ: Nội dung phản hồi.",
+          "slot_refs": [
+            "branch",
+            "booking_time"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "booking_time": 1.0,
+            "description": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "branch",
+            "booking_time"
+          ],
+          "missing_required": [
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "booking_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "booking_issue"
+            ],
+            "missing_slots": [
+              "description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+                "categories": [
+                  "booking_issue"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Bắc An",
+                      "catalog_id": "BR003",
+                      "name": "Bắc An"
+                    },
+                    "quote": "Bắc An",
+                    "start": 55,
+                    "end": 61,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "booking_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-16 lúc 13:00",
+                      "date": "2026-12-16"
+                    },
+                    "quote": "2026-12-16 lúc 13:00",
+                    "start": 63,
+                    "end": 83,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "description"
+                ],
+                "case_id": "02190223-a7f3-5930-8e69-15046d132710",
+                "case_revision": 1,
+                "case_report_sha256": "0f3ae5b226e84c01a934e2b13f9b6c242955494ff43e613b98bc73037c31fd2a"
+              }
+            ],
+            "active_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 3.16469999961555,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "booking_time"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về đặt lịch trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "categories": [
+              "booking_issue"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Bắc An",
+                  "catalog_id": "BR003",
+                  "name": "Bắc An"
+                },
+                "quote": "Bắc An",
+                "start": 55,
+                "end": 61,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-16 lúc 13:00",
+                  "date": "2026-12-16"
+                },
+                "quote": "2026-12-16 lúc 13:00",
+                "start": 63,
+                "end": 83,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "description"
+            ],
+            "case_id": "02190223-a7f3-5930-8e69-15046d132710",
+            "case_revision": 1,
+            "case_report_sha256": "0f3ae5b226e84c01a934e2b13f9b6c242955494ff43e613b98bc73037c31fd2a"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Bắc An\nThời điểm lịch hẹn theo khách: 2026-12-16 lúc 13:00\nThông tin còn thiếu/chưa rõ: Nội dung phản hồi.",
+            "slot_refs": [
+              "branch",
+              "booking_time"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "booking_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "branch",
+              "booking_time"
+            ],
+            "missing_required": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "booking_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "booking_issue"
+              ],
+              "missing_slots": [
+                "description"
+              ],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+                  "categories": [
+                    "booking_issue"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Bắc An",
+                        "catalog_id": "BR003",
+                        "name": "Bắc An"
+                      },
+                      "quote": "Bắc An",
+                      "start": 55,
+                      "end": 61,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-16 lúc 13:00",
+                        "date": "2026-12-16"
+                      },
+                      "quote": "2026-12-16 lúc 13:00",
+                      "start": 63,
+                      "end": 83,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "description"
+                  ],
+                  "case_id": "02190223-a7f3-5930-8e69-15046d132710",
+                  "case_revision": 1,
+                  "case_report_sha256": "0f3ae5b226e84c01a934e2b13f9b6c242955494ff43e613b98bc73037c31fd2a"
+                }
+              ],
+              "active_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 3.16469999961555,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "booking_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "booking_time"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "booking_time",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "booking_time",
+          "description"
+        ],
+        "missing_or_incorrect_slots": [],
+        "slot_correct": 3,
+        "slot_denominator": 3,
+        "slot_completion_rate": 1.0,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 1.0,
+        "gold_weighted_coverage": 1.0,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 0,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 1,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M3",
+        "query": "Tôi bổ sung: Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về đặt lịch trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+          "categories": [
+            "booking_issue"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Bắc An",
+                "catalog_id": "BR003",
+                "name": "Bắc An"
+              },
+              "quote": "Bắc An",
+              "start": 55,
+              "end": 61,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "booking_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-16 lúc 13:00",
+                "date": "2026-12-16"
+              },
+              "quote": "2026-12-16 lúc 13:00",
+              "start": 63,
+              "end": 83,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu"
+              },
+              "quote": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu",
+              "start": 13,
+              "end": 74,
+              "source_message_id": 3,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [
+            "description"
+          ],
+          "pending_slot": null,
+          "collection_turns": 1,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "c82cd4ca-7fcc-52db-90fb-61673783c68b",
+          "case_revision": 1,
+          "case_report_sha256": "afbb30070a32d15714a3318f697a72a1ae884708998f2c7c8a22933d9b5fa772"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Bắc An\nThời điểm lịch hẹn theo khách: 2026-12-16 lúc 13:00\nNội dung phản hồi theo khách: Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu",
+          "slot_refs": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "booking_time": 1.0,
+            "description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "booking_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "booking_issue"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+                "categories": [
+                  "booking_issue"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Bắc An",
+                      "catalog_id": "BR003",
+                      "name": "Bắc An"
+                    },
+                    "quote": "Bắc An",
+                    "start": 55,
+                    "end": 61,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "booking_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-16 lúc 13:00",
+                      "date": "2026-12-16"
+                    },
+                    "quote": "2026-12-16 lúc 13:00",
+                    "start": 63,
+                    "end": 83,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu"
+                    },
+                    "quote": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu",
+                    "start": 13,
+                    "end": 74,
+                    "source_message_id": 3,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [
+                  "description"
+                ],
+                "pending_slot": null,
+                "collection_turns": 1,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "c82cd4ca-7fcc-52db-90fb-61673783c68b",
+                "case_revision": 1,
+                "case_report_sha256": "afbb30070a32d15714a3318f697a72a1ae884708998f2c7c8a22933d9b5fa772"
+              }
+            ],
+            "active_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "unavailable",
+          "sources": [],
+          "reason": "m76_controlled_qa_unavailable",
+          "http_calls": 1
+        },
+        "http": [],
+        "native_turn_ms": 3.0181999973137863,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00."
+          },
+          {
+            "sequence": 3,
+            "content": "Tôi bổ sung: Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "booking_time",
+            "description"
+          ],
+          "missing_or_incorrect_slots": [],
+          "slot_correct": 3,
+          "slot_denominator": 3,
+          "slot_completion_rate": 1.0,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 1.0,
+          "gold_weighted_coverage": 1.0,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 0,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 1,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Bạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về đặt lịch trong cuộc trò chuyện này.\n\nBạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+          "draft": {
+            "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "categories": [
+              "booking_issue"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Bắc An",
+                  "catalog_id": "BR003",
+                  "name": "Bắc An"
+                },
+                "quote": "Bắc An",
+                "start": 55,
+                "end": 61,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-16 lúc 13:00",
+                  "date": "2026-12-16"
+                },
+                "quote": "2026-12-16 lúc 13:00",
+                "start": 63,
+                "end": 83,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "description"
+            ],
+            "pending_slot": "description",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "description"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "booking_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "branch",
+              "booking_time"
+            ],
+            "missing_required": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "booking_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "booking_issue"
+              ],
+              "missing_slots": [
+                "description"
+              ],
+              "pending_slot": "description",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+                  "categories": [
+                    "booking_issue"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Bắc An",
+                        "catalog_id": "BR003",
+                        "name": "Bắc An"
+                      },
+                      "quote": "Bắc An",
+                      "start": 55,
+                      "end": 61,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-16 lúc 13:00",
+                        "date": "2026-12-16"
+                      },
+                      "quote": "2026-12-16 lúc 13:00",
+                      "start": 63,
+                      "end": 83,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "description"
+                  ],
+                  "pending_slot": "description",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "description"
+                  ]
+                }
+              ],
+              "active_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Bạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 2.128100000845734,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi bổ sung: Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về đặt lịch trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+            "categories": [
+              "booking_issue"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Bắc An",
+                  "catalog_id": "BR003",
+                  "name": "Bắc An"
+                },
+                "quote": "Bắc An",
+                "start": 55,
+                "end": 61,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-16 lúc 13:00",
+                  "date": "2026-12-16"
+                },
+                "quote": "2026-12-16 lúc 13:00",
+                "start": 63,
+                "end": 83,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu"
+                },
+                "quote": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu",
+                "start": 13,
+                "end": 74,
+                "source_message_id": 3,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "c82cd4ca-7fcc-52db-90fb-61673783c68b",
+            "case_revision": 1,
+            "case_report_sha256": "afbb30070a32d15714a3318f697a72a1ae884708998f2c7c8a22933d9b5fa772"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Bắc An\nThời điểm lịch hẹn theo khách: 2026-12-16 lúc 13:00\nNội dung phản hồi theo khách: Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu",
+            "slot_refs": [
+              "branch",
+              "booking_time",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "booking_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "branch",
+              "booking_time",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "booking_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "booking_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+                  "categories": [
+                    "booking_issue"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Bắc An",
+                        "catalog_id": "BR003",
+                        "name": "Bắc An"
+                      },
+                      "quote": "Bắc An",
+                      "start": 55,
+                      "end": 61,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-16 lúc 13:00",
+                        "date": "2026-12-16"
+                      },
+                      "quote": "2026-12-16 lúc 13:00",
+                      "start": 63,
+                      "end": 83,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu"
+                      },
+                      "quote": "Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu",
+                      "start": 13,
+                      "end": 74,
+                      "source_message_id": 3,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "description"
+                  ],
+                  "pending_slot": null,
+                  "collection_turns": 1,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "c82cd4ca-7fcc-52db-90fb-61673783c68b",
+                  "case_revision": 1,
+                  "case_report_sha256": "afbb30070a32d15714a3318f697a72a1ae884708998f2c7c8a22933d9b5fa772"
+                }
+              ],
+              "active_id": "1cdc2f0a-c9f1-58b7-8c39-299fa299307d",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "unavailable",
+            "sources": [],
+            "reason": "m76_controlled_qa_unavailable",
+            "http_calls": 1
+          },
+          "http": [],
+          "native_turn_ms": 3.0181999973137863,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh lịch hẹn trên hệ thống được ghi nhận sai. Bắc An; 2026-12-16 lúc 13:00."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi bổ sung: Giờ xác nhận trên màn hình khác giờ tôi đã chọn trong yêu cầu."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "booking_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "booking_time",
+              "description"
+            ],
+            "missing_or_incorrect_slots": [],
+            "slot_correct": 3,
+            "slot_denominator": 3,
+            "slot_completion_rate": 1.0,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 1.0,
+            "gold_weighted_coverage": 1.0,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 0,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 1,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "c82b850781ff1358772755b74706a93de3c15c380438e887e78b6927750c057d",
+  "protocol_sha256": "db19ec93130dbab4760748e1b554dc254a421df14007323d8ec553c05135f29c"
+}

@@ -1,0 +1,624 @@
+{
+  "id": "QA019",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:22:32.684627+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Ngày 08/12/2026, dịch vụ Điện tâm đồ tại chi nhánh Trung Tâm có mức giá niêm yết là 160.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI037",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI037",
+          "service_id": "SVC019",
+          "branch_id": "BR001",
+          "price": "160000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI037",
+        "title": "Giá Điện tâm đồ — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 37,
+          "physical_line_end": 38
+        },
+        "content": "Giá Điện tâm đồ — Trung Tâm: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 15390,
+    "retrieval": [
+      {
+        "chunk_id": "4bd6ef45-0779-5258-aad6-c27bc728f051",
+        "document_id": "DOC-FAQ-074",
+        "version": 1,
+        "score": 0.5464180111885071
+      },
+      {
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "document_id": "DOC-FAQ-082",
+        "version": 1,
+        "score": 0.3946555256843567
+      },
+      {
+        "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+        "document_id": "DOC-SVC021",
+        "version": 1,
+        "score": 0.3855595588684082
+      },
+      {
+        "chunk_id": "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+        "document_id": "DOC-SVC023",
+        "version": 1,
+        "score": 0.38233044743537903
+      },
+      {
+        "chunk_id": "b66a0f32-1018-56fe-b0d1-672abe750ec5",
+        "document_id": "DOC-FAQ-073",
+        "version": 1,
+        "score": 0.380105584859848
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7379,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3514,
+        "candidatesTokenCount": 73,
+        "totalTokenCount": 3587,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3514
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "4bd6ef45-0779-5258-aad6-c27bc728f051",
+      "document_id": "DOC-FAQ-074",
+      "version": 1,
+      "title": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nĐiện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq074.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 140,
+        "display_char_end": 202,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.5464180111885071,
+      "branch_id": null,
+      "metadata": {
+        "title": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq074.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI037",
+          "DOC-SVC019",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-074",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+      "document_id": "DOC-FAQ-082",
+      "version": 1,
+      "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq082.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 139,
+        "display_char_end": 200,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.3946555256843567,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI041",
+          "DOC-SVC021",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-082",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+      "document_id": "DOC-SVC021",
+      "version": 1,
+      "title": "Đo thị lực",
+      "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI041 | Trung Tâm | 100.000 đồng |",
+      "source": "knowledge_base/services/svc021.md",
+      "locator": {
+        "line_start": 34,
+        "line_end": 57,
+        "display_char_start": 237,
+        "display_char_end": 437,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 16,
+        "source_line_start": 43,
+        "source_line_end": 49
+      },
+      "score": 0.3855595588684082,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "100000",
+            "rendered": "100.000 đồng",
+            "record_id": "PRI041"
+          }
+        ],
+        "title": "Đo thị lực",
+        "source": "knowledge_base/services/svc021.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC021",
+          "PRI041",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC021",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC021"
+        ]
+      }
+    },
+    {
+      "chunk_id": "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+      "document_id": "DOC-SVC023",
+      "version": 1,
+      "title": "Gói kiểm tra định kỳ cơ bản",
+      "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI043 | Trung Tâm | 650.000 đồng |",
+      "source": "knowledge_base/services/svc023.md",
+      "locator": {
+        "line_start": 34,
+        "line_end": 57,
+        "display_char_start": 325,
+        "display_char_end": 525,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 16,
+        "source_line_start": 43,
+        "source_line_end": 49
+      },
+      "score": 0.38233044743537903,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "650000",
+            "rendered": "650.000 đồng",
+            "record_id": "PRI043"
+          }
+        ],
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "source": "knowledge_base/services/svc023.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC023",
+          "PRI043",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC023",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC023"
+        ]
+      }
+    },
+    {
+      "chunk_id": "b66a0f32-1018-56fe-b0d1-672abe750ec5",
+      "document_id": "DOC-FAQ-073",
+      "version": 1,
+      "title": "Điện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nĐiện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq073.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 139,
+        "display_char_end": 200,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.380105584859848,
+      "branch_id": null,
+      "metadata": {
+        "title": "Điện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq073.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC019",
+          "SVC019"
+        ],
+        "document_id": "DOC-FAQ-073",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI037",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI037",
+          "service_id": "SVC019",
+          "branch_id": "BR001",
+          "price": "160000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI037",
+        "title": "Giá Điện tâm đồ — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 37,
+          "physical_line_end": 38
+        },
+        "content": "Giá Điện tâm đồ — Trung Tâm: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC019",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC019",
+          "name": "Điện tâm đồ",
+          "description": "Dịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC019",
+        "title": "Điện tâm đồ",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 19,
+          "physical_line_end": 20
+        },
+        "content": "Điện tâm đồ: Dịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-074",
+        "chunk_id": "4bd6ef45-0779-5258-aad6-c27bc728f051",
+        "version": 1,
+        "title": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq074.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 140,
+          "display_char_end": 202,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nĐiện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.5464180111885071,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI041",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI041",
+          "service_id": "SVC021",
+          "branch_id": "BR001",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI041",
+        "title": "Giá Đo thị lực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 41,
+          "physical_line_end": 42
+        },
+        "content": "Giá Đo thị lực — Trung Tâm: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC021",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC021",
+          "name": "Đo thị lực",
+          "description": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC021",
+        "title": "Đo thị lực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Đo thị lực: Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-082",
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "version": 1,
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 139,
+          "display_char_end": 200,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.3946555256843567,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC021",
+        "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+        "version": 1,
+        "title": "Đo thị lực",
+        "source": "knowledge_base/services/svc021.md",
+        "locator": {
+          "line_start": 34,
+          "line_end": 57,
+          "display_char_start": 237,
+          "display_char_end": 437,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 16,
+          "source_line_start": 43,
+          "source_line_end": 49
+        },
+        "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI041 | Trung Tâm | 100.000 đồng |",
+        "score": 0.3855595588684082,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI043",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI043",
+          "service_id": "SVC023",
+          "branch_id": "BR001",
+          "price": "650000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI043",
+        "title": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 43,
+          "physical_line_end": 44
+        },
+        "content": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm: 650.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC023",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC023",
+          "name": "Gói kiểm tra định kỳ cơ bản",
+          "description": "Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.",
+          "category": "package",
+          "active": true
+        },
+        "document_id": "REC-SVC023",
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 23,
+          "physical_line_end": 24
+        },
+        "content": "Gói kiểm tra định kỳ cơ bản: Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC023",
+        "chunk_id": "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+        "version": 1,
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "source": "knowledge_base/services/svc023.md",
+        "locator": {
+          "line_start": 34,
+          "line_end": 57,
+          "display_char_start": 325,
+          "display_char_end": 525,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 16,
+          "source_line_start": 43,
+          "source_line_end": 49
+        },
+        "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI043 | Trung Tâm | 650.000 đồng |",
+        "score": 0.38233044743537903,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-073",
+        "chunk_id": "b66a0f32-1018-56fe-b0d1-672abe750ec5",
+        "version": 1,
+        "title": "Điện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq073.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 139,
+          "display_char_end": 200,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nĐiện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.380105584859848,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7379,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 1006.429,
+    "retrieval_total_ms": 2904.847,
+    "retrieval_without_embedding_ms": 1898.418,
+    "context_ms": 1474.264,
+    "generation_ms": 11001.293,
+    "total_ms": 15389.581
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:22:37.069658+00:00",
+      "http_status": 200,
+      "latency_ms": 10994.037,
+      "usage": {
+        "promptTokenCount": 3514,
+        "candidatesTokenCount": 73,
+        "totalTokenCount": 3587
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:22:48.075179+00:00"
+}

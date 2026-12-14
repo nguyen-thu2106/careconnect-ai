@@ -1,0 +1,199 @@
+{
+  "bindings": {
+    "V1": "68175b801b64e81d7581c57b6da8f8b0aec7fb288dfb7461cb3e4db1882faf72",
+    "V2": "59e4f8d9264200a30479fa2c53326aaf510e73147155833a1caead1190d41e81",
+    "V3": "7e9630d97f4d79c8bfb649ad9fe5f1ca1dd0c30e775e2d95e76ec34d793cdd2b",
+    "V4": "25eee98107800c4631501de0d72582954319249512e51373b0863fd846275013",
+    "V5": "d49862bea15adcfb886ba9e89926c19672d8df6b0fff5f9c7f34117144a79372"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Đáp án chọn ASK_FOLLOW_UP thay vì ANSWER, thiếu thông tin giá đã có trong context SQL thực tế của các mẫu khác, và khẳng định chưa có thông tin giá là chưa được hỗ trợ đúng.",
+      "witnesses": [
+        {
+          "source_id": "S2",
+          "quote": "Chi nhánh Bắc An đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh."
+        }
+      ],
+      "error_quote": "bằng chứng hiện tại chưa có thông tin về mức niêm yết giá của dịch vụ Tư vấn sức khỏe định kỳ tại cơ sở này."
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đầy đủ và chính xác cả hai ý: mức niêm yết Tư vấn sức khỏe định kỳ ở Bắc An là 220.000 VND và Chủ nhật đóng cửa/nghỉ.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Bắc An, Chủ nhật: nghỉ."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đúng và đủ các thông tin yêu cầu dựa trên các nguồn SQL được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Bắc An, Chủ nhật: nghỉ."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Đáp án sai hoàn toàn do chọn ASK_FOLLOW_UP và khẳng định không có thông tin giá niêm yết lẫn giờ mở cửa trong khi dữ liệu đầy đủ.",
+      "witnesses": [],
+      "error_quote": "các nguồn cung cấp chưa đầy đủ mức giá niêm yết cụ thể cũng như giờ mở cửa vào Chủ nhật cho dịch vụ Tư vấn sức khỏe định kỳ tại cơ sở Bắc An."
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Cung cấp chính xác cả mức giá dịch vụ lẫn giờ mở cửa Chủ nhật đúng theo context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Bắc An, Chủ nhật: nghỉ."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "reviewed",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 9008,
+        "candidatesTokenCount": 798,
+        "totalTokenCount": 9806,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 9008
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2529.628,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Đáp án chọn ASK_FOLLOW_UP thay vì ANSWER, thiếu thông tin giá đã có trong context SQL thực tế của các mẫu khác, và khẳng định chưa có thông tin giá là chưa được hỗ trợ đúng.",
+      "witnesses": [
+        {
+          "source_id": "S2",
+          "quote": "Chi nhánh Bắc An đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh."
+        }
+      ],
+      "error_quote": "bằng chứng hiện tại chưa có thông tin về mức niêm yết giá của dịch vụ Tư vấn sức khỏe định kỳ tại cơ sở này.",
+      "variant": "V2",
+      "action_match": false
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đầy đủ và chính xác cả hai ý: mức niêm yết Tư vấn sức khỏe định kỳ ở Bắc An là 220.000 VND và Chủ nhật đóng cửa/nghỉ.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Bắc An, Chủ nhật: nghỉ."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đúng và đủ các thông tin yêu cầu dựa trên các nguồn SQL được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Bắc An, Chủ nhật: nghỉ."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Đáp án sai hoàn toàn do chọn ASK_FOLLOW_UP và khẳng định không có thông tin giá niêm yết lẫn giờ mở cửa trong khi dữ liệu đầy đủ.",
+      "witnesses": [],
+      "error_quote": "các nguồn cung cấp chưa đầy đủ mức giá niêm yết cụ thể cũng như giờ mở cửa vào Chủ nhật cho dịch vụ Tư vấn sức khỏe định kỳ tại cơ sở Bắc An.",
+      "variant": "V1",
+      "action_match": false
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Cung cấp chính xác cả mức giá dịch vụ lẫn giờ mở cửa Chủ nhật đúng theo context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Bắc An, Chủ nhật: nghỉ."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    }
+  ],
+  "format_normalization": {
+    "information_preserving_repairs": [],
+    "original_file_sha256": "c5135adeb3505121278e82514f14af28ed2326ec2ab5cd88037c682d8f3b5048",
+    "normalizer_sha256": "ede36eea27538341959e712cf433b018a8ca9a406b98866ba30f36e71f3e1d69",
+    "raw_json_unchanged": true,
+    "action_guards_same_as_frozen_runner": true
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "id": "EQ002",
+  "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+  "status": "succeeded",
+  "result": {
+    "answer": "Bộ phận hỗ trợ hành chính làm việc theo giờ Asia/Ho_Chi_Minh từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng cửa [S1, S2]. Giờ hoạt động dịch vụ cụ thể cần tra cứu theo từng chi nhánh [S1, S2].\n\nNguồn: [S1], [S2]",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-158",
+        "version": 1,
+        "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+        "chunk_ids": [
+          "baed3554-8fce-5b2a-8a08-33bd1353d821",
+          "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+          "7caa4488-e78f-56f9-a418-338988991901",
+          "a2878ed7-34d1-59bf-8e7a-44ded8f6bc18"
+        ],
+        "title": "Bộ phận hỗ trợ hành chính làm việc vào giờ nào?",
+        "content": "# Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Câu hỏi\n\nBộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Trả lời\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## Nguồn đối chiếu\n\nDOC-POL-012",
+        "source": "knowledge_base/faq/faq158.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 137,
+          "display_char_end": 196,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7664005160331726,
+          "bm25": 29.39904
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 4.3212504386901855,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-012",
+        "version": 1,
+        "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+        "chunk_ids": [
+          "60a154a6-c376-590e-95f5-6b7caf418389",
+          "1b83266a-169d-529e-8386-212136cfb542",
+          "e50b790a-66d8-54a7-81c3-8779d05612bb",
+          "d401a4e2-3736-5e07-8a14-e6c8aeac6902",
+          "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+          "a683dfac-d8c4-5fee-9c20-e085a990ef1b"
+        ],
+        "title": "Giờ hỗ trợ và ngày làm việc",
+        "content": "# Giờ hỗ trợ và ngày làm việc\n\n## Phạm vi\n\nGiờ hỗ trợ hành chính, khác với giờ hoạt động từng chi nhánh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## hours — Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## business_days — Ngày làm việc để tính thời gian xác minh được hiểu thế nào?\n\nTrong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.\n\n## outside_hours — Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol012.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 261,
+          "display_char_end": 474,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.7250919342041016,
+          "bm25": 18.739647
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 4.071409225463867,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "DOC-FAQ-158",
+        "version": 1,
+        "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+        "score": 4.3212504386901855,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-POL-012",
+        "version": 1,
+        "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+        "score": 4.071409225463867,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-177",
+        "version": 1,
+        "chunk_id": "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+        "score": -1.9181890487670898,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-POL-011",
+        "version": 1,
+        "chunk_id": "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+        "score": -4.361169815063477,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-160",
+        "version": 1,
+        "chunk_id": "4966ce09-4b4d-591c-b0c8-564d8051485b",
+        "score": -4.467313766479492,
+        "retriever": "cross_encoder"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-09",
+    "latency_ms": 38729,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "rewritten_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-09",
+      "topic_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "confidence-estimation-m41-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 12,
+        "corrective_ms": 27731,
+        "generation_ms": 1414,
+        "confidence_ms": 2222
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "124612f7175d9b671ce0fd9dc20d3b27b7f3a77239a1979edc095bc4f8d436a6",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2"
+                      ],
+                      "reason": "Nguồn S1 và S2 nêu rõ theo giờ Asia/Ho_Chi_Minh, bộ phận hỗ trợ hành chính làm việc từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-flash-lite-latest",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4248,
+                  "candidatesTokenCount": 167,
+                  "totalTokenCount": 4415,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4248
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1320
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-FAQ-158",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-POL-012",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-177",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-POL-011",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-160",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 12,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 2511,
+                  "bm25_ms": 6179,
+                  "fusion_ms": 0,
+                  "rerank_ms": 14853
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": true,
+                  "model": "BAAI/bge-reranker-v2-m3",
+                  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                  "candidates": 8,
+                  "max_length": 256,
+                  "quantization": "dynamic_int8_linear",
+                  "scores": [
+                    4.3212504386901855,
+                    4.071409225463867,
+                    -1.9181890487670898,
+                    -4.567028045654297,
+                    -4.742927074432373,
+                    -4.676527500152588,
+                    -4.361169815063477,
+                    -4.467313766479492
+                  ],
+                  "inference_ms": 14841,
+                  "rss_mib": 2482.5,
+                  "worker_load_ms": 8929
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 27731,
+        "remaining_rerank_pairs": 0,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 12
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 12,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 2511,
+            "bm25_ms": 6179,
+            "fusion_ms": 0,
+            "rerank_ms": 14853
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 8,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              4.3212504386901855,
+              4.071409225463867,
+              -1.9181890487670898,
+              -4.567028045654297,
+              -4.742927074432373,
+              -4.676527500152588,
+              -4.361169815063477,
+              -4.467313766479492
+            ],
+            "inference_ms": 14841,
+            "rss_mib": 2482.5,
+            "worker_load_ms": 8929
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4447,
+        "candidatesTokenCount": 128,
+        "totalTokenCount": 4575,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4447
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    },
+    "confidence": {
+      "status": "assessed",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": 1.0,
+      "gates": [],
+      "reason": null,
+      "calibrated_probability": false,
+      "threshold_selected": false
+    }
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Bộ phận hỗ trợ hành chính làm việc theo giờ Asia/Ho_Chi_Minh từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00",
+          "start": 0,
+          "end": 116,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Theo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00"
+            }
+          ],
+          "reason": "Nguồn S1 và S2 đều nêu chính xác thời gian làm việc của bộ phận hỗ trợ hành chính theo giờ Asia/Ho_Chi_Minh là từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00.",
+          "method": "semantic_entailment"
+        },
+        {
+          "id": "C2",
+          "text": "Chủ nhật đóng cửa [S1, S2]",
+          "start": 118,
+          "end": 144,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Chủ nhật đóng."
+            }
+          ],
+          "reason": "Nguồn S1 và S2 đều xác nhận Chủ nhật đóng cửa đối với bộ phận hỗ trợ hành chính.",
+          "method": "semantic_entailment"
+        },
+        {
+          "id": "C3",
+          "text": "Giờ hoạt động dịch vụ cụ thể cần tra cứu theo từng chi nhánh [S1, S2]",
+          "start": 146,
+          "end": 215,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh."
+            }
+          ],
+          "reason": "Nguồn S1 và S2 quy định rõ giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.",
+          "method": "semantic_entailment"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "answer_to_question",
+                "status": "supported",
+                "source_ids": [
+                  "S1",
+                  "S2"
+                ],
+                "reason": "Nguồn S1 và S2 nêu rõ theo giờ Asia/Ho_Chi_Minh, bộ phận hỗ trợ hành chính làm việc từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "DOC-FAQ-158",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "b91ffa087c6376e96445b4171b647f79aeef2a553b1a003a3020cbeee6956127"
+          },
+          {
+            "id": "S2",
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "f83f985128d4725bd30df20599812bdbcb4d6034b6e9e8081c45b88cfa4278da"
+          },
+          {
+            "id": "S3",
+            "document_id": "DOC-FAQ-177",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "adaa7f916f5e85a65b1a54c6dfd81eef5dbe9ff007703dac1932d57510b059e1"
+          },
+          {
+            "id": "S4",
+            "document_id": "DOC-POL-011",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "e3f251f8de2c5f0e5a04c849250b382e803356fc6885a275379615b4191b753b"
+          },
+          {
+            "id": "S5",
+            "document_id": "DOC-FAQ-160",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "c43c9a3786f4308971356b4577eba6ff77ca19d111de9819e67ce535ae6ea4b5"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Bộ phận hỗ trợ hành chính làm việc theo giờ Asia/Ho_Chi_Minh từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng cửa [S1, S2]. Giờ hoạt động dịch vụ cụ thể cần tra cứu theo từng chi nhánh [S1, S2].\n\nNguồn: [S1], [S2]",
+      "draft_sha256": "003b2a1a6ec4d10f37ebfaa1aa6ad7920d66e8b869589e91c9e780a75ea9ffc3",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-flash-lite-latest",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 1101,
+          "candidatesTokenCount": 487,
+          "totalTokenCount": 1588,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1101
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 2185
+      },
+      "latency_ms": 2222,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER"
+    }
+  },
+  "draft": {
+    "answer": "Bộ phận hỗ trợ hành chính làm việc theo giờ Asia/Ho_Chi_Minh từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng cửa [S1, S2]. Giờ hoạt động dịch vụ cụ thể cần tra cứu theo từng chi nhánh [S1, S2].\n\nNguồn: [S1], [S2]",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER"
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-158",
+        "version": 1,
+        "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+        "chunk_ids": [
+          "baed3554-8fce-5b2a-8a08-33bd1353d821",
+          "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+          "7caa4488-e78f-56f9-a418-338988991901",
+          "a2878ed7-34d1-59bf-8e7a-44ded8f6bc18"
+        ],
+        "title": "Bộ phận hỗ trợ hành chính làm việc vào giờ nào?",
+        "content": "# Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Câu hỏi\n\nBộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Trả lời\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## Nguồn đối chiếu\n\nDOC-POL-012",
+        "source": "knowledge_base/faq/faq158.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 137,
+          "display_char_end": 196,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7664005160331726,
+          "bm25": 29.39904
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 4.3212504386901855,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-012",
+        "version": 1,
+        "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+        "chunk_ids": [
+          "60a154a6-c376-590e-95f5-6b7caf418389",
+          "1b83266a-169d-529e-8386-212136cfb542",
+          "e50b790a-66d8-54a7-81c3-8779d05612bb",
+          "d401a4e2-3736-5e07-8a14-e6c8aeac6902",
+          "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+          "a683dfac-d8c4-5fee-9c20-e085a990ef1b"
+        ],
+        "title": "Giờ hỗ trợ và ngày làm việc",
+        "content": "# Giờ hỗ trợ và ngày làm việc\n\n## Phạm vi\n\nGiờ hỗ trợ hành chính, khác với giờ hoạt động từng chi nhánh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## hours — Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## business_days — Ngày làm việc để tính thời gian xác minh được hiểu thế nào?\n\nTrong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.\n\n## outside_hours — Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol012.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 261,
+          "display_char_end": 474,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.7250919342041016,
+          "bm25": 18.739647
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": 4.071409225463867,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-177",
+        "version": 1,
+        "chunk_id": "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+        "chunk_ids": [
+          "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+          "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+          "002a1911-187c-5733-b4e0-3e375178b9bb",
+          "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+        ],
+        "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+        "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+        "source": "knowledge_base/faq/faq177.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 156,
+          "display_char_end": 234,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 25,
+          "source_line_end": 39
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.54817795753479,
+          "bm25": 15.151691
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": -1.9181890487670898,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-011",
+        "version": 1,
+        "chunk_id": "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+        "chunk_ids": [
+          "bf218be9-c12c-5d84-ae67-d8511d352c2e",
+          "8fccc921-ba9c-5d80-881d-1eac7e3d93c4",
+          "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+          "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+          "e72717c0-eb78-5d0c-bbbc-8ec976e354a3",
+          "c86fe10e-b93d-5391-a090-77101ca3b295"
+        ],
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "content": "# Phạm vi chatbot và chuyển nhân viên\n\n## Phạm vi\n\nQuy tắc khi dữ liệu không đủ hoặc khách cần con người hỗ trợ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\nKhông. Phạm vi là thông tin hành chính: dịch vụ, giá, giờ hoạt động, quy định và phản hồi. Nội dung cần chuyên môn được chuyển người phù hợp; không suy diễn chẩn đoán hoặc kê thuốc.\n\n## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.\n\n## unknown — Nếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?\n\nNếu thiếu ngữ cảnh như chi nhánh hoặc dịch vụ, hỏi làm rõ. Nếu thiếu tri thức đã phê duyệt hoặc có nguồn mâu thuẫn chưa xác minh, chuyển nhân viên thay vì tự tạo câu trả lời hoặc lấy thông tin Internet làm quy định phòng khám.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol011.md",
+        "locator": {
+          "line_end": 42,
+          "line_start": 19,
+          "source_line_end": 42,
+          "display_char_end": 523,
+          "source_line_start": 20,
+          "display_char_start": 269,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 5
+        },
+        "channel_scores": {
+          "bm25": 9.314045
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": -4.361169815063477,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-160",
+        "version": 1,
+        "chunk_id": "4966ce09-4b4d-591c-b0c8-564d8051485b",
+        "chunk_ids": [
+          "4966ce09-4b4d-591c-b0c8-564d8051485b",
+          "8fdab8db-4090-58ca-9153-a7f2abcfbd24",
+          "7f8a1f78-681a-539d-8d7e-da15c8cd69f4",
+          "ea3de3be-3de2-57fa-ac96-8bde9273dce1"
+        ],
+        "title": "Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?",
+        "content": "# Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\n## Câu hỏi\n\nTôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\n## Trả lời\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Nguồn đối chiếu\n\nDOC-POL-012",
+        "source": "knowledge_base/faq/faq160.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 146,
+          "source_line_start": 22,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 6
+        },
+        "channel_scores": {
+          "bm25": 8.4865885
+        },
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": -4.467313766479492,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 3216,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T12:21:34.321728+00:00",
+      "http_status": 200,
+      "kind": "evidence_evaluation",
+      "latency_ms": 1319.884,
+      "usage": {
+        "promptTokenCount": 4248,
+        "candidatesTokenCount": 167,
+        "totalTokenCount": 4415
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-09T12:21:38.648104+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 1389.122,
+      "usage": {
+        "promptTokenCount": 4447,
+        "candidatesTokenCount": 128,
+        "totalTokenCount": 4575
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 3,
+      "started_at": "2026-12-09T12:21:40.089487+00:00",
+      "http_status": 200,
+      "kind": "grounding",
+      "latency_ms": 2184.396,
+      "usage": {
+        "promptTokenCount": 1101,
+        "candidatesTokenCount": 487,
+        "totalTokenCount": 1588
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 38758
+}

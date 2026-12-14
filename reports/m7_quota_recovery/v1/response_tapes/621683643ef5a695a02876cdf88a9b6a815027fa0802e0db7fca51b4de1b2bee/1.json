@@ -1,0 +1,37 @@
+{
+  "identity": "1688dd8dbb7c5344b5c1b080758b546d9204f6e214f6cbdb4c22f55aeebba518",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "[\n  {\n    \"id\": \"A1\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời đúng giá niêm yết của dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông là 260.000 VND dựa trên nguồn S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Giá Tư vấn da liễu — Ven Sông: 260.000 VND.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A2\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án cung cấp chính xác mức giá 260.000 đồng và thời gian áp dụng từ 2026-12-01 cho dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông dựa trên ngữ cảnh S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A3\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án cung cấp chính xác mức giá niêm yết và thời gian áp dụng dựa trên ngữ cảnh S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A4\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời chính xác giá niêm yết của dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông dựa trên dữ liệu S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Giá Tư vấn da liễu — Ven Sông: 260.000 VND.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A5\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án cung cấp đúng thông tin giá niêm yết dịch vụ theo dữ liệu S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Giá Tư vấn da liễu — Ven Sông: 260.000 VND.\"\n      }\n    ],\n    \"error_quote\": null\n  }\n]",
+              "thoughtSignature": "EqQBCqEBAVjVB3tirJ5RPz7nrymwyyz9ShxVfFbjlSDeWXNiIPIH4J7Gyp+h62VFvcMEdvLwKCA2Dc9Bu4IH36rvzy8ctJReCjgTkoO0JouKRrpyhl/PaB0gVElZawGwcNP9Cpf49s+NwbfroW4C+elsZXITNczE0/tRWGyBgz84rvyw0KMVUJxI9R1MnlJm+Wq7e3RZm0OimL14e6qlBQvc06HqgSE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 8354,
+      "candidatesTokenCount": 713,
+      "totalTokenCount": 9067,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8354
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "J9Uea6rNI-Km0r4PyuuCwA8"
+  },
+  "network_seconds": 1.821454699995229,
+  "ledger_request_id": 207,
+  "envelope_sha256": "8ebab67e5c781b56b88f63dc6947341ac0a91558dbaf03c25ef914224862a7fd"
+}

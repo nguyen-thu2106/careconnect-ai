@@ -1,0 +1,1202 @@
+{
+  "id": "QA269",
+  "variant": "V5",
+  "split": "development",
+  "category": "temporal_conflict",
+  "group_id": "G-936731a75dfbd43bca",
+  "identity": "1fdb88d6d8eca4fb53fd811eddf4263e9506bc4b06038ae889bd14dd203df4f7",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Các nguồn hiện hành chưa thống nhất. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+    "action": "HUMAN_HANDOFF",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [
+      {
+        "document_id": "FIX-CONFLICT-development-4-2",
+        "version": 1,
+        "chunk_id": "6d34d5a1-f45c-5bc4-9702-0f9e67a4e302",
+        "score": 0.03278688524590164,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "FIX-CONFLICT-development-4-5",
+        "version": 1,
+        "chunk_id": "7b43cb84-5c48-5585-8173-b2ff27ff28db",
+        "score": 0.03225806451612903,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-178",
+        "version": 1,
+        "chunk_id": "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+        "score": 0.03149801587301587,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-177",
+        "version": 1,
+        "chunk_id": "002a1911-187c-5733-b4e0-3e375178b9bb",
+        "score": 0.030158730158730156,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-POL-007",
+        "version": 1,
+        "chunk_id": "e687622b-2f44-5651-ba71-ffb42979f463",
+        "score": 0.02946912242686891,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": "CONFLICTING_KNOWLEDGE",
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 4820,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-4 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+      "rewritten_query": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-4 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-4 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "gemini_intents",
+      "analyzer_metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 244,
+          "candidatesTokenCount": 18,
+          "totalTokenCount": 262,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 244
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 622,
+        "http_attempts": 1,
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-4 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "decision-engine-m42-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 1,
+      "timings": {
+        "understanding_ms": 637,
+        "corrective_ms": 24992,
+        "confidence_ms": 0
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "930a1b592785b5dca5c890dda091f100ac7fd5f807a3518793083727baec3c26",
+            "review": {
+              "status": "conflict",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "conflict",
+                      "source_ids": [
+                        "S1",
+                        "S2"
+                      ],
+                      "reason": "Hai thông báo thử nghiệm S1 và S2 cùng phạm vi (development-4) đưa ra hai mốc thời hạn khác nhau (2 ngày làm việc và 5 ngày làm việc) cho cùng một yêu cầu nhận bản sao hướng dẫn, dẫn đến mâu thuẫn trực tiếp."
+                    }
+                  ]
+                }
+              ],
+              "missing": [
+                {
+                  "part": 1,
+                  "requirement": "answer_to_question",
+                  "reason": "Hai thông báo thử nghiệm S1 và S2 cùng phạm vi (development-4) đưa ra hai mốc thời hạn khác nhau (2 ngày làm việc và 5 ngày làm việc) cho cùng một yêu cầu nhận bản sao hướng dẫn, dẫn đến mâu thuẫn trực tiếp."
+                }
+              ],
+              "conflicts": [
+                {
+                  "type": "semantic_conflict",
+                  "part": 1,
+                  "requirement": "answer_to_question",
+                  "source_ids": [
+                    "S1",
+                    "S2"
+                  ],
+                  "reason": "Hai thông báo thử nghiệm S1 và S2 cùng phạm vi (development-4) đưa ra hai mốc thời hạn khác nhau (2 ngày làm việc và 5 ngày làm việc) cho cùng một yêu cầu nhận bản sao hướng dẫn, dẫn đến mâu thuẫn trực tiếp."
+                }
+              ],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 3213,
+                  "candidatesTokenCount": 158,
+                  "totalTokenCount": 3371,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 3213
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1085
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "FIX-CONFLICT-development-4-2",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "FIX-CONFLICT-development-4-5",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-137",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-178",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-177",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 20,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 495,
+                  "bm25_ms": 19,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "RETRIEVE_AGAIN",
+              "reason": "evidence_incomplete",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 27.528,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.7,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement",
+                "unresolved_conflict"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          },
+          {
+            "round": 2,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "84fbd659de828adeed28578ce61a6788e4e73b989ae8bfa42e0ee940a94a6460",
+            "review": {
+              "status": "conflict",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "conflict",
+                      "source_ids": [
+                        "S1",
+                        "S2"
+                      ],
+                      "reason": "Hai nguồn S1 và S2 thuộc hai tình huống kiểm thử (development-4) cùng phạm vi nhưng đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc so với 5 ngày làm việc), và không có văn bản chính sách chính thức nào xác định thời hạn chuẩn cho yêu cầu này."
+                    }
+                  ]
+                }
+              ],
+              "missing": [
+                {
+                  "part": 1,
+                  "requirement": "answer_to_question",
+                  "reason": "Hai nguồn S1 và S2 thuộc hai tình huống kiểm thử (development-4) cùng phạm vi nhưng đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc so với 5 ngày làm việc), và không có văn bản chính sách chính thức nào xác định thời hạn chuẩn cho yêu cầu này."
+                }
+              ],
+              "conflicts": [
+                {
+                  "type": "semantic_conflict",
+                  "part": 1,
+                  "requirement": "answer_to_question",
+                  "source_ids": [
+                    "S1",
+                    "S2"
+                  ],
+                  "reason": "Hai nguồn S1 và S2 thuộc hai tình huống kiểm thử (development-4) cùng phạm vi nhưng đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc so với 5 ngày làm việc), và không có văn bản chính sách chính thức nào xác định thời hạn chuẩn cho yêu cầu này."
+                }
+              ],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 3568,
+                  "candidatesTokenCount": 164,
+                  "totalTokenCount": 3732,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 3568
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1577
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "FIX-CONFLICT-development-4-2",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "FIX-CONFLICT-development-4-5",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-178",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-177",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-POL-007",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 18,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 771,
+                  "bm25_ms": 50,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 2,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 2,
+              "remaining_retrieval_rounds": 0,
+              "remaining_seconds": 15.015,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.7,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement",
+                "unresolved_conflict"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          }
+        ],
+        "stop_reason": "round_limit",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 24992,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 2,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 29
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 20,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 495,
+            "bm25_ms": 19,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        },
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 18,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 771,
+            "bm25_ms": 50,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 2,
+          "part": 1
+        }
+      ]
+    },
+    "confidence": {
+      "status": "unknown",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 0.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": null,
+      "gates": [
+        "missing_mandatory_requirement",
+        "unresolved_conflict"
+      ],
+      "reason": "round_limit",
+      "calibrated_probability": false,
+      "threshold_selected": false,
+      "decision_threshold_configured": true,
+      "answer_threshold": 0.85
+    },
+    "_confidence_record": {
+      "status": "unknown",
+      "policy_version": "confidence-estimation-m41-v1",
+      "relevance": 1.0,
+      "coverage": 0.0,
+      "grounding": null,
+      "reliability": 1.0,
+      "freshness": 1.0,
+      "overall": null,
+      "details": {
+        "stage": "no_answer_draft",
+        "reason": "round_limit",
+        "weights": {
+          "relevance": 0.25,
+          "coverage": 0.3,
+          "grounding": 0.3,
+          "reliability": 0.1,
+          "freshness": 0.05
+        },
+        "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+        "gates": [
+          "missing_mandatory_requirement",
+          "unresolved_conflict"
+        ],
+        "evidence": {
+          "parts": [
+            {
+              "part": 1,
+              "relevance": 1.0,
+              "coverage": 0.0,
+              "requirements": [
+                {
+                  "id": "answer_to_question",
+                  "status": "conflict",
+                  "source_ids": [
+                    "S1",
+                    "S2"
+                  ],
+                  "reason": "Hai nguồn S1 và S2 thuộc hai tình huống kiểm thử (development-4) cùng phạm vi nhưng đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc so với 5 ngày làm việc), và không có văn bản chính sách chính thức nào xác định thời hạn chuẩn cho yêu cầu này.",
+                  "mandatory": true,
+                  "weight": 2
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "S1",
+              "document_id": "FIX-CONFLICT-development-4-2",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "d5b353dae17fe4ac5c754509fc56e7ffaf20393f8375d04d08f148259de481f4"
+            },
+            {
+              "id": "S2",
+              "document_id": "FIX-CONFLICT-development-4-5",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "93fa0fa5e661a3250c79bd92aca91b9009d2ecf861e1781db790bec95a141c01"
+            },
+            {
+              "id": "S3",
+              "document_id": "DOC-FAQ-178",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "8a95b6067ad009b8591f2670652eed84b65a9de3b2958878ede491c4c6f8657f"
+            },
+            {
+              "id": "S4",
+              "document_id": "DOC-FAQ-177",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "adaa7f916f5e85a65b1a54c6dfd81eef5dbe9ff007703dac1932d57510b059e1"
+            },
+            {
+              "id": "S5",
+              "document_id": "DOC-POL-007",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "e5eaaa6a2ff1b4cc66d64f09162965c2efe48b80e854dafcab0238f88948fbc3"
+            }
+          ],
+          "rejected_sources": []
+        },
+        "grounding": {
+          "http_attempts": 0
+        },
+        "claims": [],
+        "answer_threshold": null,
+        "score_interpretation": "heuristic_not_probability",
+        "published_action": "HUMAN_HANDOFF",
+        "decision": {
+          "policy": {
+            "version": "decision-engine-m42-v1",
+            "answer_threshold": 0.85,
+            "strategy_switch_threshold": 0.65,
+            "threshold_status": "provisional_not_validation_selected",
+            "max_retrieval_rounds": 2,
+            "retrieval_budget_seconds": 40,
+            "max_generation_calls": 1,
+            "max_grounding_calls": 1,
+            "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+            "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+          },
+          "history": [
+            {
+              "action": "RETRIEVE_AGAIN",
+              "reason": "evidence_incomplete",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 27.528,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.7,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement",
+                "unresolved_conflict"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 2,
+              "remaining_retrieval_rounds": 0,
+              "remaining_seconds": 15.015,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.7,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement",
+                "unresolved_conflict"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "missing_mandatory_requirement",
+                "unresolved_conflict"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          ],
+          "final": {
+            "action": "HUMAN_HANDOFF",
+            "reason": "retrieval_round_limit",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": null,
+            "gates": [
+              "missing_mandatory_requirement",
+              "unresolved_conflict"
+            ],
+            "published_action": "HUMAN_HANDOFF"
+          }
+        }
+      }
+    },
+    "decision": {
+      "action": "HUMAN_HANDOFF",
+      "reason": "retrieval_round_limit",
+      "phase": "final",
+      "policy_version": "decision-engine-m42-v1",
+      "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+      "threshold_status": "provisional_not_validation_selected",
+      "provisional": false,
+      "answer_threshold": 0.85,
+      "score": null,
+      "gates": [
+        "missing_mandatory_requirement",
+        "unresolved_conflict"
+      ],
+      "published_action": "HUMAN_HANDOFF"
+    }
+  },
+  "latency_ms": 5148.889,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 244,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 262,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 244
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 615.091,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3213,
+        "candidatesTokenCount": 158,
+        "totalTokenCount": 3371,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3213
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1077.288,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 3,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3568,
+        "candidatesTokenCount": 164,
+        "totalTokenCount": 3732,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3568
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1569.019,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 20,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 495,
+        "bm25_ms": 19,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    },
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 18,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 771,
+        "bm25_ms": 50,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    }
+  ],
+  "generation": null,
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "FIX-CONFLICT-development-4-2",
+      "version": 1,
+      "chunk_id": "6d34d5a1-f45c-5bc4-9702-0f9e67a4e302",
+      "chunk_ids": [
+        "6d34d5a1-f45c-5bc4-9702-0f9e67a4e302"
+      ],
+      "title": "FIX-CONFLICT-development-4-2",
+      "content": "Tình huống kiểm thử development-4: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc.",
+      "source": "m74-fixtures/FIX-CONFLICT-development-4-2.md",
+      "locator": {
+        "fixture_id": "FIX-CONFLICT-development-4-2"
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.6948583126068115,
+        "bm25": 30.163595046850507
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "FIX-CONFLICT-development-4-5",
+      "version": 1,
+      "chunk_id": "7b43cb84-5c48-5585-8173-b2ff27ff28db",
+      "chunk_ids": [
+        "7b43cb84-5c48-5585-8173-b2ff27ff28db"
+      ],
+      "title": "FIX-CONFLICT-development-4-5",
+      "content": "Tình huống kiểm thử development-4: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc.",
+      "source": "m74-fixtures/FIX-CONFLICT-development-4-5.md",
+      "locator": {
+        "fixture_id": "FIX-CONFLICT-development-4-5"
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.6856445074081421,
+        "bm25": 30.163595046850507
+      },
+      "rrf_score": 0.03225806451612903,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-178",
+      "version": 1,
+      "chunk_id": "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+      "chunk_ids": [
+        "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+        "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+        "f7903cee-534f-5e49-9463-da9043abb312"
+      ],
+      "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+      "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+      "source": "knowledge_base/faq/faq178.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 401,
+        "source_line_start": 23,
+        "display_char_start": 248,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.6407716274261475,
+        "bm25": 25.454893921932936
+      },
+      "rrf_score": 0.03149801587301587,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-177",
+      "version": 1,
+      "chunk_id": "002a1911-187c-5733-b4e0-3e375178b9bb",
+      "chunk_ids": [
+        "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+        "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+        "002a1911-187c-5733-b4e0-3e375178b9bb",
+        "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+      ],
+      "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+      "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+      "source": "knowledge_base/faq/faq177.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 356,
+        "source_line_start": 25,
+        "display_char_start": 236,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 10,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.6050633788108826,
+        "bm25": 25.73759177369453
+      },
+      "rrf_score": 0.030158730158730156,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-POL-007",
+      "version": 1,
+      "chunk_id": "e687622b-2f44-5651-ba71-ffb42979f463",
+      "chunk_ids": [
+        "5567c0a6-4e89-51b3-9d18-8e0af7981b31",
+        "b24e27ad-1a6d-51db-bc18-d27115dfd8b2",
+        "45b36251-02a3-5128-bdc3-52a9ff09caba",
+        "e687622b-2f44-5651-ba71-ffb42979f463",
+        "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+        "a3eb19e7-e5c9-559a-8883-a41585a06301"
+      ],
+      "title": "Tiếp nhận phản hồi và khiếu nại",
+      "content": "# Tiếp nhận phản hồi và khiếu nại\n\n## Phạm vi\n\nPhản hồi chất lượng phục vụ, thời gian chờ và trải nghiệm hành chính. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## acknowledgement — Bao lâu thì khiếu nại được phản hồi lần đầu?\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## information — Phản ánh trải nghiệm cần những thông tin nào?\n\nGhi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.\n\n## refusal — Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+      "source": "knowledge_base/policies/pol007.md",
+      "locator": {
+        "line_end": 42,
+        "line_start": 19,
+        "source_line_end": 42,
+        "display_char_end": 831,
+        "source_line_start": 20,
+        "display_char_start": 544,
+        "raw_block_line_end": 16,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 11
+      },
+      "channel_scores": {
+        "dense": 0.6255933046340942,
+        "bm25": 18.907958334093838
+      },
+      "rrf_score": 0.02946912242686891,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "FIX-CONFLICT-development-4-2",
+    "FIX-CONFLICT-development-4-5",
+    "DOC-FAQ-178",
+    "DOC-FAQ-177",
+    "DOC-POL-007"
+  ],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": true,
+    "reranker": false,
+    "drafts": 0
+  }
+}

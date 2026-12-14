@@ -1,0 +1,18 @@
+{
+  "stage": "M6.2",
+  "status": "passed",
+  "scope": "controlled_browser_transport_no_Gemini",
+  "checks": [
+    "slow_poll_no_overlap_and_healthy_2500ms_gap",
+    "known_model_failure_can_request_human_once_without_losing_draft",
+    "expired_session_clears_private_history_and_token",
+    "untrusted_message_rendered_as_text",
+    "subsequent_poll_uses_after_id_cursor",
+    "waiting_badge_only_follows_backend_state",
+    "waiting_stored_only_lost_ack_recovered_without_fake_AI_or_resend",
+    "waiting_history_and_receipt_survive_reload",
+    "resolved_disables_composer",
+    "storage_unavailable_chat_works_in_memory"
+  ],
+  "browser_errors": []
+}

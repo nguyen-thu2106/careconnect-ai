@@ -1,0 +1,20 @@
+{
+  "stage": "M5.2",
+  "source_sha256": {
+    "backend/app/feedback/classifier.py": "48bd3386993745bd1f7a2e6ea7df40e5a066ce2fbcd1098c6e67e5d36e60d53c",
+    "backend/app/feedback/collection.py": "b6d0b49ee3a778eb3b35fb9e94fc136c5731afd79677adfcef816e19dd12e9ee",
+    "backend/app/feedback/collection_client.py": "eaff9dff92dc6a01d15caf66b5ad55ebff9fd116f7dc1230e44d0df72322f634",
+    "backend/app/feedback/collection_engine.py": "ae72f28798e9709a1ffdee2ca7b9d3f056ce855826f1dd8703d914c2c2797d6e",
+    "backend/app/feedback/collection_schema.py": "803f5ceba5ab7501c0c314691086d8bfa31bf2327d741c1b3ce41b665faace99",
+    "backend/app/feedback/engine.py": "8773e6c4f76942e156b6c4c45366ea42eac92a91785fafb79351fa8ae8b3b481",
+    "backend/app/feedback/schema.py": "6a1fe7232d84ed0b57a224f35b257be13d6d1a2cee1d3077ea77008354275dd7",
+    "backend/app/feedback/semantic.py": "bedc957f7382ee17c553607f1f2868a78b6a85f6c25423b3411b6d5019a0ff3b",
+    "backend/app/feedback/__init__.py": "6d29da257f28bccb85a27b21d905b8bae85a4984951f56fde5acf2f39167dafb",
+    "config/collection_policy_m5.2.json": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+    "evaluation/collection_m5.2.json": "3bc3f2371e2f1f117af72b5cfae62a336d25f46f31681e6870dd8120099c10a0",
+    "scripts/evaluate_collection.py": "1f0fe71cf077b4cb63ae34eeafe34c4f84c069f38a67b01ff919f569071c75d2"
+  },
+  "split_unit": "conversation",
+  "routing": "gold_reference",
+  "qa_generation_tested": false
+}

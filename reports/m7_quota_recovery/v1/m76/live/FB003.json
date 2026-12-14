@@ -1,0 +1,1316 @@
+{
+  "id": "FB003",
+  "group_id": "G-39051a84e6eaa4f59f",
+  "split": "development",
+  "category": "waiting_time",
+  "behavior": "incremental",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "booking_type"
+        ],
+        "missing_or_incorrect_slots": [
+          "branch",
+          "incident_time",
+          "waiting_duration"
+        ],
+        "slot_correct": 1,
+        "slot_denominator": 4,
+        "slot_completion_rate": 0.25,
+        "summary_supported_clauses": 1,
+        "summary_clause_count": 1,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.19999999999999998,
+        "gold_weighted_coverage": 0.19999999999999998,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 3,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [
+          "branch",
+          "incident_time"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, đặt lịch trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "94680807-ce93-5dea-afdb-379b36932621",
+          "categories": [
+            "waiting_time",
+            "booking_issue"
+          ],
+          "slots": {
+            "booking_type": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi đã đặt lịch trước.",
+                "kind": "pre_booked"
+              },
+              "quote": "Tôi đã đặt lịch trước.",
+              "start": 75,
+              "end": 97,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "branch",
+            "incident_time",
+            "waiting_duration",
+            "booking_time",
+            "description"
+          ],
+          "case_id": "efeee732-4ac8-5cb6-a7b2-958fd8195c8a",
+          "case_revision": 1,
+          "case_report_sha256": "aed0d47237b84ab02a88f81bc8831b3318cac32a9a6615fa4d6b8519ff1405bc"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nTình trạng đặt lịch theo khách: Tôi đã đặt lịch trước.\nThông tin còn thiếu/chưa rõ: Chi nhánh, Thời điểm sự việc, Thời gian chờ, Thời điểm lịch hẹn, Nội dung phản hồi.",
+          "slot_refs": [
+            "booking_type"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.04166667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "incident_time": 0.2,
+            "booking_type": 0.15,
+            "waiting_duration": 0.25,
+            "booking_time": 1.0,
+            "description": 1.0
+          },
+          "numerator": 0.15,
+          "denominator": 3.6,
+          "filled_slots": [
+            "booking_type"
+          ],
+          "missing_required": [
+            "branch",
+            "incident_time",
+            "waiting_duration",
+            "booking_time",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "waiting_time",
+            "booking_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "94680807-ce93-5dea-afdb-379b36932621",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "waiting_time",
+              "booking_issue"
+            ],
+            "missing_slots": [
+              "branch",
+              "incident_time",
+              "waiting_duration",
+              "booking_time",
+              "description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "94680807-ce93-5dea-afdb-379b36932621",
+                "categories": [
+                  "waiting_time",
+                  "booking_issue"
+                ],
+                "slots": {
+                  "booking_type": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi đã đặt lịch trước.",
+                      "kind": "pre_booked"
+                    },
+                    "quote": "Tôi đã đặt lịch trước.",
+                    "start": 75,
+                    "end": 97,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "branch",
+                  "incident_time",
+                  "waiting_duration",
+                  "booking_time",
+                  "description"
+                ],
+                "case_id": "efeee732-4ac8-5cb6-a7b2-958fd8195c8a",
+                "case_revision": 1,
+                "case_report_sha256": "aed0d47237b84ab02a88f81bc8831b3318cac32a9a6615fa4d6b8519ff1405bc"
+              }
+            ],
+            "active_id": "94680807-ce93-5dea-afdb-379b36932621",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 1,
+              "http_status": 200,
+              "model": "gemini-3.5-flash-lite",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 568,
+                "candidatesTokenCount": 236,
+                "totalTokenCount": 804,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 568
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": [
+              {
+                "slot": "description",
+                "reason": "outside_feedback_evidence"
+              },
+              {
+                "slot": "branch",
+                "reason": "outside_feedback_evidence"
+              },
+              {
+                "slot": "incident_time",
+                "reason": "outside_feedback_evidence"
+              }
+            ]
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [
+          {
+            "request": 1,
+            "status": "ok",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 801,
+              "candidatesTokenCount": 150,
+              "totalTokenCount": 951,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 801
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "latency_ms": 864.493,
+            "actual_http_sent": 1,
+            "response_tape_reused": false
+          },
+          {
+            "request": 2,
+            "status": "ok",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 568,
+              "candidatesTokenCount": 236,
+              "totalTokenCount": 804,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 568
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "latency_ms": 995.588,
+            "actual_http_sent": 1,
+            "response_tape_reused": false
+          }
+        ],
+        "native_turn_ms": 1894.8850999950082,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "booking_type"
+          ],
+          "missing_or_incorrect_slots": [
+            "branch",
+            "incident_time",
+            "waiting_duration"
+          ],
+          "slot_correct": 1,
+          "slot_denominator": 4,
+          "slot_completion_rate": 0.25,
+          "summary_supported_clauses": 1,
+          "summary_clause_count": 1,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.19999999999999998,
+          "gold_weighted_coverage": 0.19999999999999998,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 3,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [
+            "branch",
+            "incident_time"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, đặt lịch trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "94680807-ce93-5dea-afdb-379b36932621",
+            "categories": [
+              "waiting_time",
+              "booking_issue"
+            ],
+            "slots": {
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đã đặt lịch trước.",
+                  "kind": "pre_booked"
+                },
+                "quote": "Tôi đã đặt lịch trước.",
+                "start": 75,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "branch",
+              "incident_time",
+              "waiting_duration",
+              "booking_time",
+              "description"
+            ],
+            "case_id": "efeee732-4ac8-5cb6-a7b2-958fd8195c8a",
+            "case_revision": 1,
+            "case_report_sha256": "aed0d47237b84ab02a88f81bc8831b3318cac32a9a6615fa4d6b8519ff1405bc"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nTình trạng đặt lịch theo khách: Tôi đã đặt lịch trước.\nThông tin còn thiếu/chưa rõ: Chi nhánh, Thời điểm sự việc, Thời gian chờ, Thời điểm lịch hẹn, Nội dung phản hồi.",
+            "slot_refs": [
+              "booking_type"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.04166667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 0.2,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25,
+              "booking_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 0.15,
+            "denominator": 3.6,
+            "filled_slots": [
+              "booking_type"
+            ],
+            "missing_required": [
+              "branch",
+              "incident_time",
+              "waiting_duration",
+              "booking_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time",
+              "booking_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "94680807-ce93-5dea-afdb-379b36932621",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "waiting_time",
+                "booking_issue"
+              ],
+              "missing_slots": [
+                "branch",
+                "incident_time",
+                "waiting_duration",
+                "booking_time",
+                "description"
+              ],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "94680807-ce93-5dea-afdb-379b36932621",
+                  "categories": [
+                    "waiting_time",
+                    "booking_issue"
+                  ],
+                  "slots": {
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đã đặt lịch trước.",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Tôi đã đặt lịch trước.",
+                      "start": 75,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "branch",
+                    "incident_time",
+                    "waiting_duration",
+                    "booking_time",
+                    "description"
+                  ],
+                  "case_id": "efeee732-4ac8-5cb6-a7b2-958fd8195c8a",
+                  "case_revision": 1,
+                  "case_report_sha256": "aed0d47237b84ab02a88f81bc8831b3318cac32a9a6615fa4d6b8519ff1405bc"
+                }
+              ],
+              "active_id": "94680807-ce93-5dea-afdb-379b36932621",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 1,
+                "http_status": 200,
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 568,
+                  "candidatesTokenCount": 236,
+                  "totalTokenCount": 804,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 568
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": [
+                {
+                  "slot": "description",
+                  "reason": "outside_feedback_evidence"
+                },
+                {
+                  "slot": "branch",
+                  "reason": "outside_feedback_evidence"
+                },
+                {
+                  "slot": "incident_time",
+                  "reason": "outside_feedback_evidence"
+                }
+              ]
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [
+            {
+              "request": 1,
+              "status": "ok",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 801,
+                "candidatesTokenCount": 150,
+                "totalTokenCount": 951,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 801
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "latency_ms": 864.493,
+              "actual_http_sent": 1,
+              "response_tape_reused": false
+            },
+            {
+              "request": 2,
+              "status": "ok",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 568,
+                "candidatesTokenCount": 236,
+                "totalTokenCount": 804,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 568
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "latency_ms": 995.588,
+              "actual_http_sent": 1,
+              "response_tape_reused": false
+            }
+          ],
+          "native_turn_ms": 1894.8850999950082,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "booking_type"
+            ],
+            "missing_or_incorrect_slots": [
+              "branch",
+              "incident_time",
+              "waiting_duration"
+            ],
+            "slot_correct": 1,
+            "slot_denominator": 4,
+            "slot_completion_rate": 0.25,
+            "summary_supported_clauses": 1,
+            "summary_clause_count": 1,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.19999999999999998,
+            "gold_weighted_coverage": 0.19999999999999998,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 3,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [
+              "branch",
+              "incident_time"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "script_exhausted_without_terminal",
+      "metrics": null,
+      "first_terminal": null,
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Bạn gặp tình huống này tại chi nhánh nào?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, đặt lịch trong cuộc trò chuyện này.\n\nBạn gặp tình huống này tại chi nhánh nào?",
+          "draft": {
+            "id": "94680807-ce93-5dea-afdb-379b36932621",
+            "categories": [
+              "waiting_time",
+              "booking_issue"
+            ],
+            "slots": {
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đã đặt lịch trước.",
+                  "kind": "pre_booked"
+                },
+                "quote": "Tôi đã đặt lịch trước.",
+                "start": 75,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "branch"
+            ],
+            "pending_slot": "branch",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "branch",
+              "incident_time",
+              "waiting_duration",
+              "booking_time",
+              "description"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.04166667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 0.2,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25,
+              "booking_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 0.15,
+            "denominator": 3.6,
+            "filled_slots": [
+              "booking_type"
+            ],
+            "missing_required": [
+              "branch",
+              "incident_time",
+              "waiting_duration",
+              "booking_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time",
+              "booking_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "94680807-ce93-5dea-afdb-379b36932621",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "waiting_time",
+                "booking_issue"
+              ],
+              "missing_slots": [
+                "branch",
+                "incident_time",
+                "waiting_duration",
+                "booking_time",
+                "description"
+              ],
+              "pending_slot": "branch",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "94680807-ce93-5dea-afdb-379b36932621",
+                  "categories": [
+                    "waiting_time",
+                    "booking_issue"
+                  ],
+                  "slots": {
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đã đặt lịch trước.",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Tôi đã đặt lịch trước.",
+                      "start": 75,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "branch"
+                  ],
+                  "pending_slot": "branch",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "branch",
+                    "incident_time",
+                    "waiting_duration",
+                    "booking_time",
+                    "description"
+                  ]
+                }
+              ],
+              "active_id": "94680807-ce93-5dea-afdb-379b36932621",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 1,
+                "http_status": 200,
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 568,
+                  "candidatesTokenCount": 236,
+                  "totalTokenCount": 804,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 568
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 1,
+                "http_status": 200,
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 104,
+                  "candidatesTokenCount": 27,
+                  "totalTokenCount": 131,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 104
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "method": "gemini"
+              },
+              "rejected_updates": [
+                {
+                  "slot": "description",
+                  "reason": "outside_feedback_evidence"
+                },
+                {
+                  "slot": "branch",
+                  "reason": "outside_feedback_evidence"
+                },
+                {
+                  "slot": "incident_time",
+                  "reason": "outside_feedback_evidence"
+                }
+              ]
+            },
+            "question": "Bạn gặp tình huống này tại chi nhánh nào?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [
+            {
+              "request": 1,
+              "status": "ok",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 104,
+                "candidatesTokenCount": 27,
+                "totalTokenCount": 131,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 104
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "latency_ms": 891.604,
+              "actual_http_sent": 1,
+              "response_tape_reused": false
+            }
+          ],
+          "native_turn_ms": 1210.1875999942422,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi bổ sung: 38 phút.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Tình huống này xảy ra vào ngày hoặc thời điểm nào?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ trong cuộc trò chuyện này.\n\nTình huống này xảy ra vào ngày hoặc thời điểm nào?",
+          "draft": {
+            "id": "94680807-ce93-5dea-afdb-379b36932621",
+            "categories": [
+              "waiting_time",
+              "booking_issue"
+            ],
+            "slots": {
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đã đặt lịch trước.",
+                  "kind": "pre_booked"
+                },
+                "quote": "Tôi đã đặt lịch trước.",
+                "start": 75,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "waiting_duration": {
+                "status": "provided",
+                "value": {
+                  "text": "38 phút.",
+                  "minutes": 38.0,
+                  "approximate": false
+                },
+                "quote": "38 phút.",
+                "start": 13,
+                "end": 21,
+                "source_message_id": 3,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "branch",
+              "incident_time"
+            ],
+            "pending_slot": "incident_time",
+            "collection_turns": 2,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "branch",
+              "incident_time",
+              "booking_time",
+              "description"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.11111111,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 0.2,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25,
+              "booking_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 0.4,
+            "denominator": 3.6,
+            "filled_slots": [
+              "booking_type",
+              "waiting_duration"
+            ],
+            "missing_required": [
+              "branch",
+              "incident_time",
+              "booking_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "94680807-ce93-5dea-afdb-379b36932621",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "waiting_time",
+                "booking_issue"
+              ],
+              "missing_slots": [
+                "branch",
+                "incident_time",
+                "booking_time",
+                "description"
+              ],
+              "pending_slot": "incident_time",
+              "collection_turns": 2,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "94680807-ce93-5dea-afdb-379b36932621",
+                  "categories": [
+                    "waiting_time",
+                    "booking_issue"
+                  ],
+                  "slots": {
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đã đặt lịch trước.",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Tôi đã đặt lịch trước.",
+                      "start": 75,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "waiting_duration": {
+                      "status": "provided",
+                      "value": {
+                        "text": "38 phút.",
+                        "minutes": 38.0,
+                        "approximate": false
+                      },
+                      "quote": "38 phút.",
+                      "start": 13,
+                      "end": 21,
+                      "source_message_id": 3,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "branch",
+                    "incident_time"
+                  ],
+                  "pending_slot": "incident_time",
+                  "collection_turns": 2,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "branch",
+                    "incident_time",
+                    "booking_time",
+                    "description"
+                  ]
+                }
+              ],
+              "active_id": "94680807-ce93-5dea-afdb-379b36932621",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 1,
+                "http_status": 200,
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 563,
+                  "candidatesTokenCount": 45,
+                  "totalTokenCount": 608,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 563
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 1,
+                "http_status": 200,
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 109,
+                  "candidatesTokenCount": 32,
+                  "totalTokenCount": 141,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 109
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Tình huống này xảy ra vào ngày hoặc thời điểm nào?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [
+            {
+              "request": 1,
+              "status": "ok",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 820,
+                "candidatesTokenCount": 97,
+                "totalTokenCount": 917,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 820
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "latency_ms": 1124.711,
+              "actual_http_sent": 1,
+              "response_tape_reused": false
+            },
+            {
+              "request": 2,
+              "status": "ok",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 563,
+                "candidatesTokenCount": 45,
+                "totalTokenCount": 608,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 563
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "latency_ms": 679.27,
+              "actual_http_sent": 1,
+              "response_tape_reused": false
+            },
+            {
+              "request": 3,
+              "status": "ok",
+              "model_version": "gemini-3.5-flash-lite",
+              "usage": {
+                "promptTokenCount": 109,
+                "candidatesTokenCount": 32,
+                "totalTokenCount": 141,
+                "promptTokensDetails": [
+                  {
+                    "modality": "TEXT",
+                    "tokenCount": 109
+                  }
+                ],
+                "serviceTier": "standard"
+              },
+              "latency_ms": 513.638,
+              "actual_http_sent": 1,
+              "response_tape_reused": false
+            }
+          ],
+          "native_turn_ms": 2646.768599995994,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Ven Sông; 2026-12-08; Tôi đã đặt lịch trước."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi bổ sung: 38 phút."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": null
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "live",
+  "case_sha256": "e9bfbd72e9fc3e844e2341c3492191c3584aca9d7d7793195df0707efd577d18",
+  "protocol_sha256": "db19ec93130dbab4760748e1b554dc254a421df14007323d8ec553c05135f29c",
+  "paired_prefix_response_cache": {
+    "cc6f58fd1143be667ae9a8f7ffd06a47cdfdd1e961b9ca6febc0bb4ea8b03fc0": {
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "{\n  \"is_feedback\": true,\n  \"categories\": [\n    \"waiting_time\",\n    \"booking_issue\"\n  ],\n  \"evidence\": [\n    {\n      \"start\": 21,\n      \"end\": 35,\n      \"quote\": \"phải chờ lâu.\",\n      \"category\": \"waiting_time\"\n    },\n    {\n      \"start\": 50,\n      \"end\": 71,\n      \"quote\": \"Tôi đã đặt lịch trước.\",\n      \"category\": \"booking_issue\"\n    }\n  ],\n  \"questions\": [],\n  \"needs_clarification\": false\n}",
+                "thoughtSignature": "EqQBCqEBAVjVB3stLRSdg+Fu1zXriNyWKKErVJsk6nJt0jzfvx2+0CmPUb+fNtj/+k/INvYGR+Coge5FSW3GSfKEdWZPkCjkEtXrjcewJLyyjIlAp1IUdJlfSn40Ru5Sl+aPg3E4awS5enFYzUAenIt6V2POS2CNBRZ/gAxljKySgQtOyisUgFBZyNxcbWCyxBTZwzEP3JJqdg+XNScGKAzCoA7fAIE="
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "index": 0
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 801,
+        "candidatesTokenCount": 150,
+        "totalTokenCount": 951,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 801
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.5-flash-lite",
+      "responseId": "ksYea5eOIZvF4t4Pv4ykgAc"
+    },
+    "b37e344c7cfde9fc5f5c8a11c170640f669d344671ffd459ef3e1cabbc93fb1a": {
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "{\n  \"updates\": [\n    {\n      \"slot\": \"description\",\n      \"operation\": \"set\",\n      \"quote\": \"Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu.\",\n      \"start\": 0,\n      \"end\": 50\n    },\n    {\n      \"slot\": \"branch\",\n      \"operation\": \"set\",\n      \"quote\": \"Ven Sông\",\n      \"start\": 52,\n      \"end\": 60\n    },\n    {\n      \"slot\": \"incident_time\",\n      \"operation\": \"set\",\n      \"quote\": \"2026-12-08\",\n      \"start\": 62,\n      \"end\": 72\n    },\n    {\n      \"slot\": \"booking_type\",\n      \"operation\": \"set\",\n      \"quote\": \"Tôi đã đặt lịch trước.\",\n      \"start\": 74,\n      \"end\": 96\n    }\n  ],\n  \"ambiguous\": false\n}",
+                "thoughtSignature": "EqQBCqEBAVjVB3v8t9RK1mEaVkjVZos1p3AzYpm6m6SB07kusZ6JhcEKLfp+IC81zdV0lEx47RaeaFzjhZVD1I/BMCJkHQHwP7BbEeTk72kkvqmS5B106E757WPgr6XwrrV9kmOCOcLCkvfRSGgM0FiGl5uqfBSjDAdjvajgh2NfZS2meFlir20/Jjjly+r8oxOjjOke+kp18kYhKto+bh/6wKUmy+E="
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "index": 0
+        }
+      ],
+      "usageMetadata": {
+        "promptTokenCount": 568,
+        "candidatesTokenCount": 236,
+        "totalTokenCount": 804,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 568
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "modelVersion": "gemini-3.5-flash-lite",
+      "responseId": "nsYea_jyIdjh4t4PnuyTmAE"
+    }
+  },
+  "shared_prefix_reuses": [
+    {
+      "body_sha256": "cc6f58fd1143be667ae9a8f7ffd06a47cdfdd1e961b9ca6febc0bb4ea8b03fc0",
+      "reason": "byte-identical paired first-turn classification/extraction",
+      "actual_http_requests": 0
+    },
+    {
+      "body_sha256": "b37e344c7cfde9fc5f5c8a11c170640f669d344671ffd459ef3e1cabbc93fb1a",
+      "reason": "byte-identical paired first-turn classification/extraction",
+      "actual_http_requests": 0
+    }
+  ]
+}

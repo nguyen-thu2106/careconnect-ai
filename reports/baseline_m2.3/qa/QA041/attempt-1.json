@@ -1,0 +1,677 @@
+{
+  "id": "QA041",
+  "split": "dev",
+  "route": "hybrid",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:24:17.397648+00:00",
+  "query": "Ở Trung Tâm, mã PRO001 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Tại chi nhánh Trung Tâm, mã ưu đãi PRO001 áp dụng cho dịch vụ Khám tổng quát ban đầu (SVC001) [S2, S3]. Mức giảm là 10.000 đồng trên giá niêm yết và thời gian sử dụng đến hết ngày 2026-12-31 [S2].\n\nNguồn: [S3]",
+    "source_ids": [
+      "S2",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRO001",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO001",
+          "title": "Buổi sáng Trung Tâm",
+          "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR001",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO001",
+        "title": "Buổi sáng Trung Tâm",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-001",
+        "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+        "version": 1,
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 109,
+          "display_char_end": 217,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).",
+        "score": 0.624578595161438,
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 3818,
+    "retrieval": [
+      {
+        "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+        "document_id": "DOC-PRO-001",
+        "version": 1,
+        "score": 0.624578595161438
+      },
+      {
+        "chunk_id": "24844e8b-cefd-5a37-89ac-ef8e93361b97",
+        "document_id": "DOC-PRO-004",
+        "version": 1,
+        "score": 0.4963117241859436
+      },
+      {
+        "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+        "document_id": "DOC-FAQ-161",
+        "version": 1,
+        "score": 0.4811428189277649
+      },
+      {
+        "chunk_id": "3004d38a-eb34-5678-ac82-e952a8ff97c2",
+        "document_id": "DOC-PRO-001",
+        "version": 1,
+        "score": 0.40117090940475464
+      },
+      {
+        "chunk_id": "b37d24df-0b58-5892-910a-a4c0e4238e92",
+        "document_id": "DOC-FAQ-104",
+        "version": 1,
+        "score": 0.3892190456390381
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7818,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3807,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 3926,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3807
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+      "document_id": "DOC-PRO-001",
+      "version": 1,
+      "title": "Buổi sáng Trung Tâm",
+      "content": "## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).",
+      "source": "knowledge_base/promotions/pro001.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 109,
+        "display_char_end": 217,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 38,
+        "source_line_end": 40
+      },
+      "score": 0.624578595161438,
+      "branch_id": "BR001",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "180000",
+            "rendered": "180.000 đồng",
+            "record_id": "PRI001"
+          }
+        ],
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR001",
+        "references": [
+          "PRO001",
+          "PRI001",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-001",
+        "effective_to": "2026-12-31",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC001"
+        ]
+      }
+    },
+    {
+      "chunk_id": "24844e8b-cefd-5a37-89ac-ef8e93361b97",
+      "document_id": "DOC-PRO-004",
+      "version": 1,
+      "title": "Gói cơ bản Trung Tâm",
+      "content": "## Phạm vi áp dụng\n\nChương trình PRO004 cho Gói kiểm tra định kỳ cơ bản (SVC023) tại chi nhánh Trung Tâm (BR001).",
+      "source": "knowledge_base/promotions/pro004.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 110,
+        "display_char_end": 223,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 38,
+        "source_line_end": 40
+      },
+      "score": 0.4963117241859436,
+      "branch_id": "BR001",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "650000",
+            "rendered": "650.000 đồng",
+            "record_id": "PRI043"
+          }
+        ],
+        "title": "Gói cơ bản Trung Tâm",
+        "source": "knowledge_base/promotions/pro004.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR001",
+        "references": [
+          "PRO004",
+          "PRI043",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-004",
+        "effective_to": "2026-12-31",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC023"
+        ]
+      }
+    },
+    {
+      "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+      "document_id": "DOC-FAQ-161",
+      "version": 1,
+      "title": "Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?",
+      "content": "## Trả lời\n\nÁp dụng cho SVC001 tại Trung Tâm từ 2026-12-01 đến hết 2026-12-31. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq161.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 218,
+        "display_char_end": 377,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4811428189277649,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq161.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-PRO-001",
+          "PRO001",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-FAQ-161",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "3004d38a-eb34-5678-ac82-e952a8ff97c2",
+      "document_id": "DOC-PRO-001",
+      "version": 1,
+      "title": "Buổi sáng Trung Tâm",
+      "content": "## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro001.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 324,
+        "display_char_end": 714,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 18,
+        "source_line_start": 46,
+        "source_line_end": 50
+      },
+      "score": 0.40117090940475464,
+      "branch_id": "BR001",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "180000",
+            "rendered": "180.000 đồng",
+            "record_id": "PRI001"
+          }
+        ],
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR001",
+        "references": [
+          "PRO001",
+          "PRI001",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-001",
+        "effective_to": "2026-12-31",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC001"
+        ]
+      }
+    },
+    {
+      "chunk_id": "b37d24df-0b58-5892-910a-a4c0e4238e92",
+      "document_id": "DOC-FAQ-104",
+      "version": 1,
+      "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+      "content": "## Trả lời\n\nChi nhánh Trung Tâm 08:00–12:00 vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "source": "knowledge_base/faq/faq104.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 194,
+        "display_char_end": 330,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.3892190456390381,
+      "branch_id": null,
+      "metadata": {
+        "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "source": "knowledge_base/faq/faq104.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR001",
+          "HOURS-BR001-6"
+        ],
+        "document_id": "DOC-FAQ-104",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO001",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO001",
+          "title": "Buổi sáng Trung Tâm",
+          "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR001",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO001",
+        "title": "Buổi sáng Trung Tâm",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-001",
+        "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+        "version": 1,
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 109,
+          "display_char_end": 217,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).",
+        "score": 0.624578595161438,
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI043",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI043",
+          "service_id": "SVC023",
+          "branch_id": "BR001",
+          "price": "650000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI043",
+        "title": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 43,
+          "physical_line_end": 44
+        },
+        "content": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm: 650.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO004",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO004",
+          "title": "Gói cơ bản Trung Tâm",
+          "conditions": "Dịch vụ SVC023; giảm 50.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC023, không áp dụng từng hạng mục lẻ. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR001",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO004",
+        "title": "Gói cơ bản Trung Tâm",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Gói cơ bản Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC023; giảm 50.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC023, không áp dụng từng hạng mục lẻ. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-004",
+        "chunk_id": "24844e8b-cefd-5a37-89ac-ef8e93361b97",
+        "version": 1,
+        "title": "Gói cơ bản Trung Tâm",
+        "source": "knowledge_base/promotions/pro004.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 110,
+          "display_char_end": 223,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO004 cho Gói kiểm tra định kỳ cơ bản (SVC023) tại chi nhánh Trung Tâm (BR001).",
+        "score": 0.4963117241859436,
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-161",
+        "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+        "version": 1,
+        "title": "Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq161.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 218,
+          "display_char_end": 377,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nÁp dụng cho SVC001 tại Trung Tâm từ 2026-12-01 đến hết 2026-12-31. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; cần nhân viên xác nhận.",
+        "score": 0.4811428189277649,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-001",
+        "chunk_id": "3004d38a-eb34-5678-ac82-e952a8ff97c2",
+        "version": 1,
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 324,
+          "display_char_end": 714,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 18,
+          "source_line_start": 46,
+          "source_line_end": 50
+        },
+        "content": "## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "score": 0.40117090940475464,
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "BR001",
+        "record_table": "branches",
+        "record": {
+          "branch_id": "BR001",
+          "name": "Trung Tâm",
+          "address": "Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh",
+          "phone": null
+        },
+        "document_id": "REC-BR001",
+        "title": "Trung Tâm",
+        "source": "structured_data/branches.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Trung Tâm: Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-0",
+        "title": "Giờ hoạt động Trung Tâm, thứ Hai",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-1",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 1,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-1",
+        "title": "Giờ hoạt động Trung Tâm, thứ Ba",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Ba: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-2",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 2,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-2",
+        "title": "Giờ hoạt động Trung Tâm, thứ Tư",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Giờ hoạt động Trung Tâm, thứ Tư: 08:00–20:00.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 7818,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 74.059,
+    "retrieval_total_ms": 808.693,
+    "retrieval_without_embedding_ms": 734.634,
+    "context_ms": 1179.16,
+    "generation_ms": 1824.641,
+    "total_ms": 3817.562
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:24:19.386144+00:00",
+      "http_status": 200,
+      "latency_ms": 1820.552,
+      "usage": {
+        "promptTokenCount": 3807,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 3926
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:24:21.215051+00:00"
+}

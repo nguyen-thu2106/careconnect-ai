@@ -1,0 +1,958 @@
+{
+  "id": "QA037",
+  "split": "test",
+  "query": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào?",
+  "group": "regression",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:18:14.547157+00:00",
+  "result": {
+    "answer": "Mục tiêu ghi nhận và phản hồi lần đầu đối với phản ánh là trong 1 ngày làm việc [S1], [S2]. Thời gian xác minh dự kiến là 3 ngày làm việc khi có đủ thông tin [S1], [S2].",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-007",
+        "version": 1,
+        "chunk_id": "45b36251-02a3-5128-bdc3-52a9ff09caba",
+        "chunk_ids": [
+          "5567c0a6-4e89-51b3-9d18-8e0af7981b31",
+          "b24e27ad-1a6d-51db-bc18-d27115dfd8b2",
+          "45b36251-02a3-5128-bdc3-52a9ff09caba",
+          "e687622b-2f44-5651-ba71-ffb42979f463",
+          "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+          "a3eb19e7-e5c9-559a-8883-a41585a06301"
+        ],
+        "title": "Tiếp nhận phản hồi và khiếu nại",
+        "content": "# Tiếp nhận phản hồi và khiếu nại\n\n## Phạm vi\n\nPhản hồi chất lượng phục vụ, thời gian chờ và trải nghiệm hành chính. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## acknowledgement — Bao lâu thì khiếu nại được phản hồi lần đầu?\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## information — Phản ánh trải nghiệm cần những thông tin nào?\n\nGhi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.\n\n## refusal — Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol007.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 273,
+          "display_char_end": 542,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.4466451108455658,
+          "bm25": 15.757017
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 1.9812191724777222,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-143",
+        "version": 1,
+        "chunk_id": "7aacf302-3483-5002-83d2-24e9bde3fddd",
+        "chunk_ids": [
+          "ab9d78d8-b64b-53c9-ac48-8f1ab3e79900",
+          "7aacf302-3483-5002-83d2-24e9bde3fddd",
+          "7ef60ceb-3188-5fff-ad1a-bd3efd9a2f22",
+          "d9b899fe-5bc0-5232-96d9-e24cd3e38a25"
+        ],
+        "title": "Bao lâu thì khiếu nại được phản hồi lần đầu?",
+        "content": "# Bao lâu thì khiếu nại được phản hồi lần đầu?\n\n## Câu hỏi\n\nBao lâu thì khiếu nại được phản hồi lần đầu?\n\n## Trả lời\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## Nguồn đối chiếu\n\nDOC-POL-007",
+        "source": "knowledge_base/faq/faq143.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 134,
+          "display_char_end": 190,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.40458208322525024,
+          "bm25": 14.2705765
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": 0.8574404120445251,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "DOC-POL-007",
+        "version": 1,
+        "chunk_id": "45b36251-02a3-5128-bdc3-52a9ff09caba",
+        "score": 1.9812191724777222,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-143",
+        "version": 1,
+        "chunk_id": "7aacf302-3483-5002-83d2-24e9bde3fddd",
+        "score": 0.8574404120445251,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-179",
+        "version": 1,
+        "chunk_id": "459c3485-90c8-5a27-b429-57ce5cb5c925",
+        "score": -2.0663652420043945,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-144",
+        "version": 1,
+        "chunk_id": "30cbcc0b-9fd3-5a66-bc6c-a1e2f1b1e841",
+        "score": -2.8682401180267334,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "score": -4.253979682922363,
+        "retriever": "cross_encoder"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-08",
+    "latency_ms": 14963,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào?",
+      "rewritten_query": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào? Ngày cần hỏi: 2026-12-08.",
+      "intents": [
+        "FEEDBACK"
+      ],
+      "slots": {
+        "date": {
+          "value": "2026-12-08",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "FEEDBACK",
+          "query": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào? Ngày cần hỏi: 2026-12-08.",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": "2026-12-08",
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corrective_ms": 12486,
+        "generation_ms": 1265
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "accc9c08d1edcab345df50fe1fedbf513bca741ad57991c3228a6af39e11d346",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2"
+                      ],
+                      "reason": "Nguồn quy định mục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc, thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-flash-lite-latest",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 3978,
+                  "candidatesTokenCount": 92,
+                  "totalTokenCount": 4070,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 3978
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1741
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-POL-007",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-FAQ-143",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-179",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-144",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-016",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 17,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 1109,
+                  "bm25_ms": 1139,
+                  "fusion_ms": 0,
+                  "rerank_ms": 7053
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": true,
+                  "model": "BAAI/bge-reranker-v2-m3",
+                  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                  "candidates": 8,
+                  "max_length": 256,
+                  "quantization": "dynamic_int8_linear",
+                  "scores": [
+                    1.9812191724777222,
+                    0.8574404120445251,
+                    -2.8682401180267334,
+                    -2.0663652420043945,
+                    -4.253979682922363,
+                    -9.300538063049316,
+                    -5.705096244812012,
+                    -6.29331636428833
+                  ],
+                  "inference_ms": 7036,
+                  "rss_mib": 2530.7,
+                  "worker_load_ms": 4765
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 12486,
+        "remaining_rerank_pairs": 0,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "FEEDBACK",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 17
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 17,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 1109,
+            "bm25_ms": 1139,
+            "fusion_ms": 0,
+            "rerank_ms": 7053
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 8,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              1.9812191724777222,
+              0.8574404120445251,
+              -2.8682401180267334,
+              -2.0663652420043945,
+              -4.253979682922363,
+              -9.300538063049316,
+              -5.705096244812012,
+              -6.29331636428833
+            ],
+            "inference_ms": 7036,
+            "rss_mib": 2530.7,
+            "worker_load_ms": 4765
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4167,
+        "candidatesTokenCount": 87,
+        "totalTokenCount": 4254,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4167
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-007",
+        "version": 1,
+        "chunk_id": "45b36251-02a3-5128-bdc3-52a9ff09caba",
+        "chunk_ids": [
+          "5567c0a6-4e89-51b3-9d18-8e0af7981b31",
+          "b24e27ad-1a6d-51db-bc18-d27115dfd8b2",
+          "45b36251-02a3-5128-bdc3-52a9ff09caba",
+          "e687622b-2f44-5651-ba71-ffb42979f463",
+          "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+          "a3eb19e7-e5c9-559a-8883-a41585a06301"
+        ],
+        "title": "Tiếp nhận phản hồi và khiếu nại",
+        "content": "# Tiếp nhận phản hồi và khiếu nại\n\n## Phạm vi\n\nPhản hồi chất lượng phục vụ, thời gian chờ và trải nghiệm hành chính. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## acknowledgement — Bao lâu thì khiếu nại được phản hồi lần đầu?\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## information — Phản ánh trải nghiệm cần những thông tin nào?\n\nGhi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.\n\n## refusal — Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol007.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 273,
+          "display_char_end": 542,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.4466451108455658,
+          "bm25": 15.757017
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 1.9812191724777222,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-143",
+        "version": 1,
+        "chunk_id": "7aacf302-3483-5002-83d2-24e9bde3fddd",
+        "chunk_ids": [
+          "ab9d78d8-b64b-53c9-ac48-8f1ab3e79900",
+          "7aacf302-3483-5002-83d2-24e9bde3fddd",
+          "7ef60ceb-3188-5fff-ad1a-bd3efd9a2f22",
+          "d9b899fe-5bc0-5232-96d9-e24cd3e38a25"
+        ],
+        "title": "Bao lâu thì khiếu nại được phản hồi lần đầu?",
+        "content": "# Bao lâu thì khiếu nại được phản hồi lần đầu?\n\n## Câu hỏi\n\nBao lâu thì khiếu nại được phản hồi lần đầu?\n\n## Trả lời\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## Nguồn đối chiếu\n\nDOC-POL-007",
+        "source": "knowledge_base/faq/faq143.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 134,
+          "display_char_end": 190,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.40458208322525024,
+          "bm25": 14.2705765
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": 0.8574404120445251,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-179",
+        "version": 1,
+        "chunk_id": "459c3485-90c8-5a27-b429-57ce5cb5c925",
+        "chunk_ids": [
+          "f10753c8-2174-552a-badf-d84ddfc3b496",
+          "67872784-4c45-52cf-99d8-f4d6972bc412",
+          "459c3485-90c8-5a27-b429-57ce5cb5c925",
+          "4e2e9d70-87ed-56fc-876d-c3cabd8dfdf7"
+        ],
+        "title": "Bộ tri thức này dùng mốc thời gian nào?",
+        "content": "# Bộ tri thức này dùng mốc thời gian nào?\n\n## Câu hỏi\n\nBộ tri thức này dùng mốc thời gian nào?\n\n## Trả lời\n\nSnapshot là ngày 08/12/2026; thời điểm hiệu lực của từng bảng giá, tài liệu và ưu đãi vẫn phải được đối chiếu riêng.\n\n## Nguồn đối chiếu\n\nDOC-CLINIC, DOC-POL-009",
+        "source": "knowledge_base/faq/faq179.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 310,
+          "source_line_start": 23,
+          "display_char_start": 182,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 1
+        },
+        "channel_scores": {
+          "bm25": 17.861622
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": -2.0663652420043945,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-144",
+        "version": 1,
+        "chunk_id": "30cbcc0b-9fd3-5a66-bc6c-a1e2f1b1e841",
+        "chunk_ids": [
+          "3e2b8a75-a543-5f3a-856d-a031b2401ac6",
+          "08dc3d3b-c48f-550c-afe1-6e9e0e4777c5",
+          "30cbcc0b-9fd3-5a66-bc6c-a1e2f1b1e841",
+          "ba9937da-1b46-51f0-902d-ef4f42c256d0"
+        ],
+        "title": "Phản ánh trải nghiệm cần những thông tin nào?",
+        "content": "# Phản ánh trải nghiệm cần những thông tin nào?\n\n## Câu hỏi\n\nPhản ánh trải nghiệm cần những thông tin nào?\n\n## Trả lời\n\nGhi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.\n\n## Nguồn đối chiếu\n\nDOC-POL-007",
+        "source": "knowledge_base/faq/faq144.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 194,
+          "display_char_end": 429,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.42369693517684937,
+          "bm25": 12.87851
+        },
+        "rrf_score": 0.03128054740957967,
+        "rerank_score": -2.8682401180267334,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "chunk_ids": [
+          "6116b62b-f6d5-5604-bb92-bf1662adb756",
+          "119b5c74-a091-57bf-9e91-37c96c238f69",
+          "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+          "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+        ],
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+        "source": "knowledge_base/faq/faq016.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 164,
+          "display_char_end": 250,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.3634869158267975
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": -4.253979682922363,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 2552,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "review": {
+    "status": "sufficient",
+    "parts": [
+      {
+        "part": 1,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "answer_to_question",
+            "status": "supported",
+            "source_ids": [
+              "S1",
+              "S2"
+            ],
+            "reason": "Nguồn quy định mục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc, thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin."
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "conflicts": [],
+    "irrelevant_parts": [],
+    "rejected_sources": [],
+    "context_budget_ok": true,
+    "semantic": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3978,
+        "candidatesTokenCount": 92,
+        "totalTokenCount": 4070,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3978
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "http_attempts": 1,
+      "latency_ms": 1741
+    }
+  },
+  "trace": {
+    "policy": "corrective-loop-v1",
+    "max_rounds": 2,
+    "rounds": [
+      {
+        "round": 1,
+        "target_parts": [
+          1
+        ],
+        "fingerprint": "accc9c08d1edcab345df50fe1fedbf513bca741ad57991c3228a6af39e11d346",
+        "review": {
+          "status": "sufficient",
+          "parts": [
+            {
+              "part": 1,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "answer_to_question",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S2"
+                  ],
+                  "reason": "Nguồn quy định mục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc, thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin."
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "conflicts": [],
+          "irrelevant_parts": [],
+          "rejected_sources": [],
+          "context_budget_ok": true,
+          "semantic": {
+            "model": "gemini-flash-lite-latest",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 3978,
+              "candidatesTokenCount": 92,
+              "totalTokenCount": 4070,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 3978
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "http_attempts": 1,
+            "latency_ms": 1741
+          }
+        },
+        "evidence": [
+          {
+            "id": "S1",
+            "kind": "document",
+            "document_id": "DOC-POL-007",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S2",
+            "kind": "document",
+            "document_id": "DOC-FAQ-143",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S3",
+            "kind": "document",
+            "document_id": "DOC-FAQ-179",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S4",
+            "kind": "document",
+            "document_id": "DOC-FAQ-144",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "id": "S5",
+            "kind": "document",
+            "document_id": "DOC-FAQ-016",
+            "version": 1,
+            "record_id": null,
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "executions": [
+          {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 17,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1109,
+              "bm25_ms": 1139,
+              "fusion_ms": 0,
+              "rerank_ms": 7053
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                1.9812191724777222,
+                0.8574404120445251,
+                -2.8682401180267334,
+                -2.0663652420043945,
+                -4.253979682922363,
+                -9.300538063049316,
+                -5.705096244812012,
+                -6.29331636428833
+              ],
+              "inference_ms": 7036,
+              "rss_mib": 2530.7,
+              "worker_load_ms": 4765
+            },
+            "round": 1,
+            "part": 1
+          }
+        ]
+      }
+    ],
+    "stop_reason": "sufficient",
+    "retrieval_budget_seconds": 40,
+    "elapsed_ms": 12486,
+    "remaining_rerank_pairs": 0,
+    "semantic_http_calls": 1,
+    "technical_degradation": false,
+    "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T02:18:25.443251+00:00",
+      "http_status": 200,
+      "kind": "evaluation",
+      "latency_ms": 1740.508,
+      "usage": {
+        "promptTokenCount": 3978,
+        "candidatesTokenCount": 92,
+        "totalTokenCount": 4070
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-09T02:18:28.236315+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 1262.46,
+      "usage": {
+        "promptTokenCount": 4167,
+        "candidatesTokenCount": 87,
+        "totalTokenCount": 4254
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 14995,
+  "finished_at": "2026-12-09T02:18:29.536223+00:00"
+}

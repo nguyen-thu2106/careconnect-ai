@@ -1,0 +1,117 @@
+{
+  "stage": "M4.1",
+  "status": "passed",
+  "tests": 269,
+  "fixtures_passed": 12,
+  "engine_cases": [
+    {
+      "id": "EQ001",
+      "action": "ANSWER",
+      "status": "assessed",
+      "overall": 1.0,
+      "gates": [],
+      "draft_sha256": "7b8801fe53c10697decc36925156874d7453644691c91a59681ad249dc35e933",
+      "answer_sha256": "7b8801fe53c10697decc36925156874d7453644691c91a59681ad249dc35e933",
+      "seconds": 9.788
+    },
+    {
+      "id": "EQ002",
+      "action": "ANSWER",
+      "status": "assessed",
+      "overall": 1.0,
+      "gates": [],
+      "draft_sha256": "003b2a1a6ec4d10f37ebfaa1aa6ad7920d66e8b869589e91c9e780a75ea9ffc3",
+      "answer_sha256": "003b2a1a6ec4d10f37ebfaa1aa6ad7920d66e8b869589e91c9e780a75ea9ffc3",
+      "seconds": 38.758
+    },
+    {
+      "id": "EQ003",
+      "action": "ANSWER",
+      "status": "assessed",
+      "overall": 1.0,
+      "gates": [],
+      "draft_sha256": "a46b111965e2e87ba01a767966fb012f6111e620d5980dce31a7cf656f9a8fa3",
+      "answer_sha256": "a46b111965e2e87ba01a767966fb012f6111e620d5980dce31a7cf656f9a8fa3",
+      "seconds": 42.443
+    },
+    {
+      "id": "EQ004",
+      "action": "ANSWER",
+      "status": "assessed",
+      "overall": 1.0,
+      "gates": [],
+      "draft_sha256": "11001900841794f2d8543e4d08d580485bf2cd18020879c6d5096a2e1047111b",
+      "answer_sha256": "11001900841794f2d8543e4d08d580485bf2cd18020879c6d5096a2e1047111b",
+      "seconds": 19.346
+    },
+    {
+      "id": "EQ005",
+      "action": "ANSWER",
+      "status": "assessed",
+      "overall": 1.0,
+      "gates": [],
+      "draft_sha256": "10b220477d9f8bde132175ed04306f428f967e4af4b24bc3b843e722a8791e47",
+      "answer_sha256": "10b220477d9f8bde132175ed04306f428f967e4af4b24bc3b843e722a8791e47",
+      "seconds": 14.153
+    },
+    {
+      "id": "EQ006",
+      "action": "HUMAN_HANDOFF",
+      "status": "not_applicable",
+      "overall": null,
+      "gates": [],
+      "draft_sha256": null,
+      "answer_sha256": "f8c0a3988e38618b4c7a271be37e9350bf8fe7645fcd37db61f081736af1998d",
+      "seconds": 0.439
+    },
+    {
+      "id": "EQ007",
+      "action": "ASK_FOLLOW_UP",
+      "status": "not_applicable",
+      "overall": null,
+      "gates": [],
+      "draft_sha256": null,
+      "answer_sha256": "1401c06a1247c8e5ad30885dde3f131cfad87a8f9d62c8d660c64237695e2309",
+      "seconds": 0.391
+    },
+    {
+      "id": "EQ008",
+      "action": "OUT_OF_SCOPE",
+      "status": "not_applicable",
+      "overall": null,
+      "gates": [],
+      "draft_sha256": null,
+      "answer_sha256": "3145a4548f22f69efa2fde4d3f387a5f900ea58f318110c2f86a94a9141a196b",
+      "seconds": 0.411
+    },
+    {
+      "id": "EQ009",
+      "action": "HUMAN_HANDOFF",
+      "status": "unknown",
+      "overall": null,
+      "gates": [
+        "missing_mandatory_requirement"
+      ],
+      "draft_sha256": null,
+      "answer_sha256": "7a932dd1bd9c9332cf84f6aa826624bc458dd8244582e0452974bfcaec3af0a6",
+      "seconds": 16.992
+    }
+  ],
+  "http_cases": 8,
+  "browser_checks": 7,
+  "engine_latency_ms": {
+    "median": 14153,
+    "maximum": 42443
+  },
+  "grounding_http_calls": 10,
+  "policy_version": "confidence-estimation-m41-v1",
+  "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+  "source_snapshot_sha256": "daf7f6980603227d7ea340423e2fbd723b062881cfa72431dd7b9428b96b6939",
+  "limitations": [
+    "Heuristic confidence, not calibrated probability; no M4.2 thresholds or M4.3 calibration.",
+    "Curated fixture relevance/coverage are controlled inputs, not retrieval accuracy.",
+    "Grounding uses the same Gemini family as generation; correlated semantic errors remain possible.",
+    "Approved corpus makes reliability/freshness mostly constant; negative paths tested separately.",
+    "Nine pipeline cases and eight HTTP cases are acceptance checks, not a full QA benchmark."
+  ]
+}

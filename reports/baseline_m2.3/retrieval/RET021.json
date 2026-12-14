@@ -1,0 +1,352 @@
+{
+  "id": "RET021",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:21:11.225026+00:00",
+  "query": "Nhân viên cần thực hiện theo những bước nào khi ghi nhận yêu cầu hẹn?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+      "document_id": "DOC-PROC-001",
+      "version": 1,
+      "title": "Tiếp nhận yêu cầu đặt lịch",
+      "content": "## Các bước\n\n1. Ghi nhận dịch vụ và chi nhánh khách mong muốn; nếu thiếu thì hỏi đúng trường còn thiếu.\n2. Đối chiếu dịch vụ đang có tại chi nhánh bằng bảng giá; không hứa còn lịch chỉ vì có bảng giá.\n3. Ghi nhận ngày, giờ và tên gọi; chỉ hỏi kênh liên hệ bổ sung khi cần và khi khách đồng ý.\n4. Chuyển yêu cầu cho nhân viên kiểm tra lịch. Chỉ thông báo đã xác nhận khi có mã hẹn và thông tin xác nhận thực tế.",
+      "source": "knowledge_base/procedures/proc001.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 255,
+        "display_char_end": 665,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.5422735214233398,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tiếp nhận yêu cầu đặt lịch",
+        "source": "knowledge_base/procedures/proc001.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-001",
+          "DOC-POL-008"
+        ],
+        "document_id": "DOC-PROC-001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "2ae9b84f-d13a-5ed5-a1d6-5213180c32e4",
+      "document_id": "DOC-PROC-002",
+      "version": 1,
+      "title": "Xử lý đề nghị đổi lịch",
+      "content": "## Các bước\n\n1. Ghi nhận mã hẹn, chi nhánh hiện tại và thời gian hoặc dịch vụ muốn đổi.\n2. Đối chiếu giới hạn đề nghị đổi và thời điểm báo trước; trường hợp ngoài điều kiện chuyển nhân viên xem xét.\n3. Nếu đổi chi nhánh hoặc dịch vụ, tra giá và nơi cung cấp mới; không giữ giá hoặc ưu đãi cũ theo suy đoán.\n4. Nhân viên xác nhận suất phù hợp và gửi thông tin hẹn mới. Trước xác nhận, chỉ ghi trạng thái yêu cầu đổi.",
+      "source": "knowledge_base/procedures/proc002.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 251,
+        "display_char_end": 666,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.5252065062522888,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xử lý đề nghị đổi lịch",
+        "source": "knowledge_base/procedures/proc002.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-003",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-PROC-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "c9f1751c-afe2-5ba9-8186-e93dcbc6ce71",
+      "document_id": "DOC-PROC-004",
+      "version": 1,
+      "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+      "content": "## Các bước\n\n1. Ghi nhận khách có lịch hay đến trực tiếp, chi nhánh và thời điểm đến nếu khách cung cấp.\n2. Đến muộn hơn 15 phút không tự hủy; nhờ nhân viên xác nhận phương án tiếp nhận.\n3. Nếu phản ánh chờ hơn 30 phút, ghi khoảng thời gian chờ và mong muốn xử lý, không tranh luận đúng sai.\n4. Khách yêu cầu nhân viên thì chuyển ngay, kèm dữ liệu đã có và phần chưa xác minh.",
+      "source": "knowledge_base/procedures/proc004.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 266,
+        "display_char_end": 642,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.49446380138397217,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+        "source": "knowledge_base/procedures/proc004.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-006",
+          "DOC-POL-007"
+        ],
+        "document_id": "DOC-PROC-004",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "3852f87f-5c46-5fbd-a1fb-4ba5041d2909",
+      "document_id": "DOC-PROC-010",
+      "version": 1,
+      "title": "Chuyển giao cho nhân viên",
+      "content": "## Các bước\n\n1. Ưu tiên yêu cầu gặp nhân viên, không buộc hoàn tất thu thập thông tin mới chuyển.\n2. Tóm tắt lịch sử, mong muốn, lý do chuyển, nguồn và các trường còn thiếu vào hồ sơ nội bộ.\n3. Chỉ báo đã chuyển sau khi lưu trạng thái thành công; không tuyên bố có nhân viên tiếp quản khi chưa có xác nhận.\n4. Khi nhân viên tiếp quản, AI ngừng trả lời tự động; không yêu cầu khách trình bày lại dữ liệu đã có.",
+      "source": "knowledge_base/procedures/proc010.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 254,
+        "display_char_end": 663,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.4887430667877197,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chuyển giao cho nhân viên",
+        "source": "knowledge_base/procedures/proc010.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-011",
+          "DOC-POL-007"
+        ],
+        "document_id": "DOC-PROC-010",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+      "document_id": "DOC-POL-011",
+      "version": 1,
+      "title": "Phạm vi chatbot và chuyển nhân viên",
+      "content": "## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+      "source": "knowledge_base/policies/pol011.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 525,
+        "display_char_end": 766,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.47213509678840637,
+      "branch_id": null,
+      "metadata": {
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "source": "knowledge_base/policies/pol011.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-011",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-001",
+        "chunk_id": "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+        "version": 1,
+        "title": "Tiếp nhận yêu cầu đặt lịch",
+        "source": "knowledge_base/procedures/proc001.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 255,
+          "display_char_end": 665,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận dịch vụ và chi nhánh khách mong muốn; nếu thiếu thì hỏi đúng trường còn thiếu.\n2. Đối chiếu dịch vụ đang có tại chi nhánh bằng bảng giá; không hứa còn lịch chỉ vì có bảng giá.\n3. Ghi nhận ngày, giờ và tên gọi; chỉ hỏi kênh liên hệ bổ sung khi cần và khi khách đồng ý.\n4. Chuyển yêu cầu cho nhân viên kiểm tra lịch. Chỉ thông báo đã xác nhận khi có mã hẹn và thông tin xác nhận thực tế.",
+        "score": 0.5422735214233398,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-002",
+        "chunk_id": "2ae9b84f-d13a-5ed5-a1d6-5213180c32e4",
+        "version": 1,
+        "title": "Xử lý đề nghị đổi lịch",
+        "source": "knowledge_base/procedures/proc002.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 251,
+          "display_char_end": 666,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận mã hẹn, chi nhánh hiện tại và thời gian hoặc dịch vụ muốn đổi.\n2. Đối chiếu giới hạn đề nghị đổi và thời điểm báo trước; trường hợp ngoài điều kiện chuyển nhân viên xem xét.\n3. Nếu đổi chi nhánh hoặc dịch vụ, tra giá và nơi cung cấp mới; không giữ giá hoặc ưu đãi cũ theo suy đoán.\n4. Nhân viên xác nhận suất phù hợp và gửi thông tin hẹn mới. Trước xác nhận, chỉ ghi trạng thái yêu cầu đổi.",
+        "score": 0.5252065062522888,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-004",
+        "chunk_id": "c9f1751c-afe2-5ba9-8186-e93dcbc6ce71",
+        "version": 1,
+        "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+        "source": "knowledge_base/procedures/proc004.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 266,
+          "display_char_end": 642,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận khách có lịch hay đến trực tiếp, chi nhánh và thời điểm đến nếu khách cung cấp.\n2. Đến muộn hơn 15 phút không tự hủy; nhờ nhân viên xác nhận phương án tiếp nhận.\n3. Nếu phản ánh chờ hơn 30 phút, ghi khoảng thời gian chờ và mong muốn xử lý, không tranh luận đúng sai.\n4. Khách yêu cầu nhân viên thì chuyển ngay, kèm dữ liệu đã có và phần chưa xác minh.",
+        "score": 0.49446380138397217,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-010",
+        "chunk_id": "3852f87f-5c46-5fbd-a1fb-4ba5041d2909",
+        "version": 1,
+        "title": "Chuyển giao cho nhân viên",
+        "source": "knowledge_base/procedures/proc010.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 254,
+          "display_char_end": 663,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ưu tiên yêu cầu gặp nhân viên, không buộc hoàn tất thu thập thông tin mới chuyển.\n2. Tóm tắt lịch sử, mong muốn, lý do chuyển, nguồn và các trường còn thiếu vào hồ sơ nội bộ.\n3. Chỉ báo đã chuyển sau khi lưu trạng thái thành công; không tuyên bố có nhân viên tiếp quản khi chưa có xác nhận.\n4. Khi nhân viên tiếp quản, AI ngừng trả lời tự động; không yêu cầu khách trình bày lại dữ liệu đã có.",
+        "score": 0.4887430667877197,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-011",
+        "chunk_id": "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+        "version": 1,
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "source": "knowledge_base/policies/pol011.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 525,
+          "display_char_end": 766,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+        "score": 0.47213509678840637,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 4566,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 119.00669999886304,
+    "retrieval_total_ms": 1906.2919999996666,
+    "retrieval_without_embedding_ms": 1787.2853000008035,
+    "context_ms": 2221.9503999949666,
+    "total_ms": 4130.733300000429
+  },
+  "ranked_documents": [
+    "DOC-PROC-001",
+    "DOC-PROC-002",
+    "DOC-PROC-004",
+    "DOC-PROC-010",
+    "DOC-POL-011"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0
+  },
+  "sql_context_coverage": null
+}

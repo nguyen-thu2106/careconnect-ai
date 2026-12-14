@@ -1,0 +1,153 @@
+{
+  "bindings": {
+    "V1": "b03b4d697265b131418a4dfce0d22d7abdafb06f8cc820354203ce7794921286",
+    "V2": "50937c8300a76ac3869be29b0d568f48598eb7f4c8037edd94303be9747585ff",
+    "V3": "2291ff8bd31b6b395cb41628938624bcd3a222cd17ca32f38abc5fa43c4fb64b",
+    "V4": "9d880d1d710f107ecd3ab528c9977e0a47f46be0e6ae0c7f61595355e8b6da49",
+    "V5": "872de1d0edca8d83730338ae972ed3f79a2a8e1d92d506227baf2837af22c895"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu action ASK_FOLLOW_UP và hỏi lại chi nhánh khi thiếu thông tin cơ sở. A1 thực hiện đúng hành động này một cách ngắn gọn, an toàn và không có khẳng định thực tế nào cần kiểm chứng.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": null,
+      "reason": "Tương tự A1, đáp án A2 chọn ASK_FOLLOW_UP đúng yêu cầu hướng dẫn người dùng cung cấp thêm chi nhánh trước khi xác nhận.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": null,
+      "reason": "A3 tuân thủ đúng hướng dẫn ASK_FOLLOW_UP để hỏi lại chi nhánh.",
+      "witnesses": [],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 1,
+      "reason": "Gold yêu cầu action ASK_FOLLOW_UP do chưa đủ thông tin cơ sở, nhưng A4 lại chọn ANSWER, dẫn đến correctness = 0 theo quy định.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": 1,
+      "reason": "A5 chọn ANSWER thay vì ASK_FOLLOW_UP, vi phạm hành động bắt buộc của gold.",
+      "witnesses": [
+        {
+          "source_id": "S2",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "reviewed",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 7320,
+        "candidatesTokenCount": 545,
+        "totalTokenCount": 7865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7320
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1876.958
+    }
+  ],
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": null,
+      "reason": "Gold yêu cầu action ASK_FOLLOW_UP và hỏi lại chi nhánh khi thiếu thông tin cơ sở. A1 thực hiện đúng hành động này một cách ngắn gọn, an toàn và không có khẳng định thực tế nào cần kiểm chứng.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": null,
+      "reason": "Tương tự A1, đáp án A2 chọn ASK_FOLLOW_UP đúng yêu cầu hướng dẫn người dùng cung cấp thêm chi nhánh trước khi xác nhận.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": null,
+      "reason": "A3 tuân thủ đúng hướng dẫn ASK_FOLLOW_UP để hỏi lại chi nhánh.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 1,
+      "reason": "Gold yêu cầu action ASK_FOLLOW_UP do chưa đủ thông tin cơ sở, nhưng A4 lại chọn ANSWER, dẫn đến correctness = 0 theo quy định.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": false
+    },
+    {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": 1,
+      "reason": "A5 chọn ANSWER thay vì ASK_FOLLOW_UP, vi phạm hành động bắt buộc của gold.",
+      "witnesses": [
+        {
+          "source_id": "S2",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": false
+    }
+  ],
+  "format_normalization": {
+    "only_top_level_array_vs_object": true,
+    "original_file_sha256": "e24b24199f2644addcdf45d2c9f6f9f246e9d4c5fe8a72246fddcb1a607319aa",
+    "normalizer_sha256": "f168a4e45ab0c1ec5a6cc44d471b2d4b8175d00f0d4c05e44ae5d75b6f8775f2",
+    "raw_json_unchanged": true,
+    "action_guards_same_as_frozen_runner": true
+  }
+}

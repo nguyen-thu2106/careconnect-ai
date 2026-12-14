@@ -1,0 +1,637 @@
+{
+  "id": "QA011",
+  "split": "development",
+  "group_id": "G-3531242564db5226cf",
+  "query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+  "history": [],
+  "as_of": "2026-12-12",
+  "category": "services_prices",
+  "source_path": "reports/rag_experiments_m7.4/run2/cases/QA011/V5.json",
+  "source_sha256": "e6662ccdbb21dd7093580df2540967d160a1ffba74e02f6d1e16cf2397385905",
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRO002",
+      "record_table": "promotions",
+      "record": {
+        "title": "Dinh dưỡng Ven Sông",
+        "end_date": "2026-12-20",
+        "branch_id": "BR002",
+        "conditions": "Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "start_date": "2026-12-01",
+        "promotion_id": "PRO002"
+      },
+      "document_id": "REC-PRO002",
+      "version": 1,
+      "title": "Dinh dưỡng Ven Sông",
+      "content": "Dinh dưỡng Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-20.",
+      "source": "structured_data/promotions.csv",
+      "locator": {
+        "record_number": 2,
+        "physical_line_end": 3
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "sql",
+      "record_id": "PRO006",
+      "record_table": "promotions",
+      "record": {
+        "title": "Hẹn từ xa Ven Sông",
+        "end_date": "2026-12-15",
+        "branch_id": "BR002",
+        "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "start_date": "2026-12-01",
+        "promotion_id": "PRO006"
+      },
+      "document_id": "REC-PRO006",
+      "version": 1,
+      "title": "Hẹn từ xa Ven Sông",
+      "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+      "source": "structured_data/promotions.csv",
+      "locator": {
+        "record_number": 6,
+        "physical_line_end": 7
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-034",
+      "version": 1,
+      "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+      "chunk_ids": [
+        "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+        "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+        "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+      "source": "knowledge_base/faq/faq034.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.79448401927948,
+        "bm25": 20.372101762343704
+      },
+      "rrf_score": 0.03252247488101534,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-010",
+      "version": 1,
+      "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+      "chunk_ids": [
+        "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+        "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+        "b091e9d2-8d06-5fed-80c0-af301c000211"
+      ],
+      "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+      "source": "knowledge_base/faq/faq010.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 206,
+        "source_line_start": 24,
+        "display_char_start": 142,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7702378034591675,
+        "bm25": 20.642184175527188
+      },
+      "rrf_score": 0.032266458495966696,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-022",
+      "version": 1,
+      "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+      "chunk_ids": [
+        "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+        "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "13fd269b-94a7-55bc-a521-19e41a085f24",
+        "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+      "source": "knowledge_base/faq/faq022.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 238,
+        "source_line_start": 24,
+        "display_char_start": 158,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7815044522285461,
+        "bm25": 20.109102319180252
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-098",
+      "version": 1,
+      "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+      "chunk_ids": [
+        "f1fe4842-ce36-506a-b2f6-ebca7ad97113",
+        "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "4def1b0c-6f56-5955-b481-91fe4295e857",
+        "bcdcde09-408e-5a7d-b5d9-7994a344b737"
+      ],
+      "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI045, DOC-SVC025, DOC-POL-004",
+      "source": "knowledge_base/faq/faq098.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 218,
+        "source_line_start": 24,
+        "display_char_start": 148,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.7560523748397827,
+        "bm25": 20.109102319180252
+      },
+      "rrf_score": 0.03125,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-046",
+      "version": 1,
+      "chunk_id": "9f76207a-0026-5d74-8c05-7e993352e3f4",
+      "chunk_ids": [
+        "40abbaf2-9d35-5ec7-a71b-09e61db3e5f4",
+        "9f76207a-0026-5d74-8c05-7e993352e3f4",
+        "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+        "6add5e71-7f81-52a1-8471-1318b5dc5627"
+      ],
+      "title": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI023, DOC-SVC012, DOC-POL-004",
+      "source": "knowledge_base/faq/faq046.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 222,
+        "source_line_start": 24,
+        "display_char_start": 150,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.7263171076774597,
+        "bm25": 19.335751513611108
+      },
+      "rrf_score": 0.030536130536130537,
+      "rerank_score": null,
+      "id": "S7",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "rewritten_query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "intents": [
+      "PROMOTION"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC007",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "branch": {
+        "value": "BR002",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "PROMOTION",
+        "query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+        "branch_id": "BR002",
+        "service_id": null,
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "corrective-router-v1"
+    },
+    "anchor_date": "2026-12-12",
+    "topic_query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "topic_source_message_id": 1
+  },
+  "assessment": {
+    "status": "unknown",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": null,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": null,
+    "details": {
+      "stage": "no_answer_draft",
+      "reason": "sufficient",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "gates": [],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "promotion_scope",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Nguồn S1 xác định chương trình Dinh dưỡng Ven Sông (PRO002) áp dụng cho dịch vụ SVC007 tại chi nhánh Ven Sông (BR002).",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "discount",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Nguồn S1 nêu rõ mức ưu đãi giảm 30.000 đồng trên giá niêm yết.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "validity_period",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Nguồn S1 cung cấp hiệu lực từ 2026-12-01 đến 2026-12-20, phù hợp tại thời điểm yêu cầu 2026-12-12.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "eligibility_conditions",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Nguồn S1 quy định áp dụng trên một lịch hẹn được xác nhận.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "non_stacking",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Nguồn S1 nêu rõ quy định không cộng dồn ưu đãi.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "staff_confirmation",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Nguồn S1 yêu cầu nhân viên xác nhận trước khi áp dụng ưu đãi.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-PRO002",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "3afc1e67c4f46445a63850a7fe07b05142b7a833b7e3e57027c32005e99e6cb0"
+          },
+          {
+            "id": "S2",
+            "document_id": "REC-PRO006",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "29aef2500a035dafe0ab1959637a32b5028d3be4d699cab1efb7177e0aee8ec7"
+          },
+          {
+            "id": "S3",
+            "document_id": "DOC-FAQ-034",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "b8a4667b8c33032d8bdcb59b302c785a1dd873324c2d8a07e575f35825eda4eb"
+          },
+          {
+            "id": "S4",
+            "document_id": "DOC-FAQ-010",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "0bbfe48eb8e835045f2a2cbcb27c631e8a9b64b304343225c1d0faae713b01c4"
+          },
+          {
+            "id": "S5",
+            "document_id": "DOC-FAQ-022",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "74037bfccd898ab9d7ab5139e9e85fc7648eb97d5df47fc071bdffd5b075f05d"
+          },
+          {
+            "id": "S6",
+            "document_id": "DOC-FAQ-098",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "185a9a2a796677df4b02a543be2f1b6e8692ee8b4028764323e258b280b8172f"
+          },
+          {
+            "id": "S7",
+            "document_id": "DOC-FAQ-046",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "d5849ee8bee2c83823bf365ad56ca981cba6e7aa5454b034f464e134cfa36029"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "grounding": {
+        "http_attempts": 0
+      },
+      "claims": [],
+      "answer_threshold": null,
+      "score_interpretation": "heuristic_not_probability",
+      "published_action": "HUMAN_HANDOFF",
+      "decision": {
+        "policy": {
+          "version": "decision-engine-m42-v1",
+          "answer_threshold": 0.85,
+          "strategy_switch_threshold": 0.65,
+          "threshold_status": "provisional_not_validation_selected",
+          "max_retrieval_rounds": 2,
+          "retrieval_budget_seconds": 40,
+          "max_generation_calls": 1,
+          "max_grounding_calls": 1,
+          "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+          "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+        },
+        "history": [
+          {
+            "action": "ANSWER",
+            "reason": "evidence_ready_for_verification",
+            "phase": "evidence",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": true,
+            "round": 1,
+            "remaining_retrieval_rounds": 1,
+            "remaining_seconds": 37.422,
+            "target_parts": [],
+            "strategy": "target_missing",
+            "optimistic_score_bound": 1.0,
+            "measured_confidence": null,
+            "gates": [],
+            "component_availability": {
+              "relevance": true,
+              "coverage": true,
+              "grounding": false,
+              "reliability": true,
+              "freshness": true
+            }
+          },
+          {
+            "action": "HUMAN_HANDOFF",
+            "reason": "generator_could_not_confirm_answer",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": null,
+            "gates": [],
+            "published_action": "HUMAN_HANDOFF"
+          }
+        ],
+        "final": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "generator_could_not_confirm_answer",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      }
+    }
+  },
+  "published_action": "HUMAN_HANDOFF",
+  "published_answer": "Chưa có đủ căn cứ đã kiểm chứng để trả lời chắc chắn theo chính sách hiện tại. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.",
+  "draft": null,
+  "state": "no_answer_draft",
+  "features": {
+    "cosine": {
+      "value": null,
+      "reason": "no_answer_draft"
+    },
+    "reranker": {
+      "value": null,
+      "reason": "no_answer_draft"
+    },
+    "llm_self": {
+      "value": null,
+      "reason": "no_answer_draft"
+    },
+    "weighted": {
+      "value": null,
+      "reason": "no_bound_numeric_assessment",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0
+      }
+    }
+  },
+  "label": null,
+  "collection_status": "completed",
+  "binding": "d7f2295f63c6060b6daf6d9fff67b75707c091c82999989da2effa2e819c117e",
+  "source_kind": "archived_m74_v5"
+}

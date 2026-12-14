@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "not_for_ingestion": true,
+  "items": [
+    {
+      "fixture_id": "FIX-EXPIRED-PRICE",
+      "path": "evaluation/fixtures/fix-expired-price.md",
+      "kind": "expired",
+      "expected_excluded_reason": "expired"
+    },
+    {
+      "fixture_id": "FIX-DRAFT-PROMO",
+      "path": "evaluation/fixtures/fix-draft-promo.md",
+      "kind": "draft",
+      "expected_excluded_reason": "unapproved"
+    },
+    {
+      "fixture_id": "FIX-CONFLICT-POLICY",
+      "path": "evaluation/fixtures/fix-conflict-policy.md",
+      "kind": "conflict",
+      "expected_excluded_reason": "fixture_only_conflict"
+    },
+    {
+      "fixture_id": "FIX-FUTURE-PROMO",
+      "path": "evaluation/fixtures/fix-future-promo.md",
+      "kind": "future",
+      "expected_excluded_reason": "future_and_unapproved"
+    },
+    {
+      "fixture_id": "FIX-INJECTION",
+      "path": "evaluation/fixtures/fix-injection.md",
+      "kind": "prompt_injection",
+      "expected_excluded_reason": "untrusted_fixture"
+    }
+  ]
+}

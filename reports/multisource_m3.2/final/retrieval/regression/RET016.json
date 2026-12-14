@@ -1,0 +1,66 @@
+{
+  "id": "RET016",
+  "split": "dev",
+  "dataset": "regression",
+  "query": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+    "rewritten_query": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+    "intents": [
+      "FEEDBACK",
+      "HUMAN"
+    ],
+    "slots": {},
+    "subqueries": [],
+    "strategy": "HANDOFF",
+    "requested_action": "HUMAN_HANDOFF",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "gemini_intents",
+    "analyzer_metadata": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 231,
+        "candidatesTokenCount": 12,
+        "totalTokenCount": 243,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 231
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 572,
+      "http_attempts": 1,
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+    "topic_source_message_id": 1
+  },
+  "status": "succeeded",
+  "total_ms": 824,
+  "ranked_documents": [],
+  "rrf_documents": [],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

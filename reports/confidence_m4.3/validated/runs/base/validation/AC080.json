@@ -1,0 +1,1483 @@
+{
+  "id": "AC080",
+  "split": "validation",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Không, khi đặt lịch hoặc thực hiện yêu cầu hành chính, chatbot không yêu cầu người dùng gửi ảnh căn cước hay bệnh án [S1], [S2], [S3], [S4].",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-146",
+            "version": 1,
+            "chunk_id": "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+            "chunk_ids": [
+              "5ffdddb2-8945-55af-a3ba-285ce9bf1029",
+              "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+              "38afc22a-b362-56d4-94d0-90be7200d4c7",
+              "a7b90022-47f9-5145-a9e9-ce77955ad96b"
+            ],
+            "title": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+            "content": "# Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\n## Câu hỏi\n\nChatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\n## Trả lời\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.\n\n## Nguồn đối chiếu\n\nDOC-POL-008",
+            "source": "knowledge_base/faq/faq146.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 153,
+              "display_char_end": 228,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.8171606063842773,
+              "bm25": 38.47322
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": 7.310540676116943,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-008",
+            "version": 1,
+            "chunk_id": "a28a162c-56fc-5d53-8482-f5e32a340269",
+            "chunk_ids": [
+              "6f7d3dbd-d5c4-5b4f-91ed-514747a6cda5",
+              "a73f02ea-be83-5799-a014-4f0320ba4b09",
+              "a28a162c-56fc-5d53-8482-f5e32a340269",
+              "9860ef04-4dc2-5606-a4f5-731f675cb791",
+              "1586e58e-f979-5227-8568-b19bd1df3a05",
+              "635d351c-6007-52db-96b7-d9be0d7d875a"
+            ],
+            "title": "Dữ liệu cá nhân và quyền riêng tư",
+            "content": "# Dữ liệu cá nhân và quyền riêng tư\n\n## Phạm vi\n\nThông tin dùng trong đặt lịch, phản hồi và hỗ trợ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## minimum — Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.\n\n## deletion — Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?\n\nGửi yêu cầu trong chat; nhân viên có quyền sẽ xác minh và xử lý theo quy trình riêng tư. Chatbot không tự tuyên bố đã xóa dữ liệu khi chưa có xác nhận thao tác thành công.\n\n## internal — Khách hàng có xem được ghi chú nội bộ của nhân viên không?\n\nKhông. Hồ sơ tóm tắt nội bộ, nguồn xác minh và ghi chú tiếp nhận chỉ dành cho nhân viên có quyền. API tin nhắn công khai chỉ trả nội dung thuộc cuộc hội thoại mà phiên khách được phép truy cập.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol008.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 256,
+              "display_char_end": 512,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.8299302458763123,
+              "bm25": 33.169136
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": 5.669836044311523,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-126",
+            "version": 1,
+            "chunk_id": "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+            "chunk_ids": [
+              "1851a25a-5550-5dce-b2e6-450e38b3286f",
+              "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+              "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+              "c88c3dc0-423a-54f6-891f-d784870e0d12"
+            ],
+            "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+            "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+            "source": "knowledge_base/faq/faq126.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 176,
+              "display_char_end": 388,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.5290071368217468,
+              "bm25": 17.534286
+            },
+            "rrf_score": 0.031746031746031744,
+            "rerank_score": 1.8236119747161865,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+            "chunk_ids": [
+              "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+              "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+              "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+              "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+              "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+              "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+            ],
+            "title": "Đặt lịch",
+            "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol001.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 503,
+              "display_char_end": 762,
+              "raw_block_line_start": 14,
+              "raw_block_line_end": 16,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.5028029680252075,
+              "bm25": 17.290295
+            },
+            "rrf_score": 0.03125,
+            "rerank_score": 1.125948429107666,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "DOC-FAQ-146",
+            "version": 1,
+            "chunk_id": "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+            "score": 7.310540676116943,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-008",
+            "version": 1,
+            "chunk_id": "a28a162c-56fc-5d53-8482-f5e32a340269",
+            "score": 5.669836044311523,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-126",
+            "version": 1,
+            "chunk_id": "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+            "score": 1.8236119747161865,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+            "score": 1.125948429107666,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-SVC012",
+            "version": 1,
+            "chunk_id": "4bbecdc9-3a5d-50d1-b21b-f1ffa9cfbfa8",
+            "score": -1.9225908517837524,
+            "retriever": "cross_encoder"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 30446,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+          "rewritten_query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+          "intents": [
+            "POLICY"
+          ],
+          "slots": {},
+          "subqueries": [
+            {
+              "intent": "POLICY",
+              "query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 9,
+            "corrective_ms": 19822,
+            "generation_ms": 4510,
+            "confidence_ms": 3318
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "e6151d544595cbc174bf97c47f321df1ec853672265bfdc09c1a4fee5470321e",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "answer_to_question",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S2",
+                            "S3",
+                            "S4"
+                          ],
+                          "reason": "Các nguồn S1, S2, S3 và S4 đều quy định rõ ràng rằng khi đặt lịch hoặc yêu cầu hành chính, chatbot không yêu cầu người dùng gửi ảnh căn cước hay bệnh án."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4453,
+                      "candidatesTokenCount": 154,
+                      "totalTokenCount": 4607,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4453
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 3172
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-146",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-POL-008",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-126",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-POL-001",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-SVC012",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": false,
+                      "reason": "intent_has_no_structured_lookup"
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 20,
+                    "timings": {
+                      "sql_ms": 0,
+                      "dense_ms": 1290,
+                      "bm25_ms": 1504,
+                      "fusion_ms": 0,
+                      "rerank_ms": 12112
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": true,
+                      "model": "BAAI/bge-reranker-v2-m3",
+                      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                      "candidates": 8,
+                      "max_length": 256,
+                      "quantization": "dynamic_int8_linear",
+                      "scores": [
+                        5.669836044311523,
+                        7.310540676116943,
+                        1.8236119747161865,
+                        1.125948429107666,
+                        -1.9225908517837524,
+                        -2.7693941593170166,
+                        -2.9902307987213135,
+                        -6.700238227844238
+                      ],
+                      "inference_ms": 12100,
+                      "rss_mib": 2498.0,
+                      "worker_load_ms": 5723
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 20.181,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 19822,
+            "remaining_rerank_pairs": 0,
+            "semantic_http_calls": 1,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "POLICY",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 20
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 20,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 1290,
+                "bm25_ms": 1504,
+                "fusion_ms": 0,
+                "rerank_ms": 12112
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  5.669836044311523,
+                  7.310540676116943,
+                  1.8236119747161865,
+                  1.125948429107666,
+                  -1.9225908517837524,
+                  -2.7693941593170166,
+                  -2.9902307987213135,
+                  -6.700238227844238
+                ],
+                "inference_ms": 12100,
+                "rss_mib": 2498.0,
+                "worker_load_ms": 5723
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4639,
+            "candidatesTokenCount": 97,
+            "totalTokenCount": 4736,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4639
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "assessment": {
+        "status": "assessed",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": 1.0,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [],
+          "unavailable_reason": null,
+          "claims": [
+            {
+              "id": "C1",
+              "text": "Không, khi đặt lịch hoặc thực hiện yêu cầu hành chính, chatbot không yêu cầu người dùng gửi ảnh căn cước hay bệnh án [S1], [S2], [S3], [S4]",
+              "start": 0,
+              "end": 139,
+              "category": "administrative",
+              "critical": false,
+              "weight": 1,
+              "verdict": "supported",
+              "witnesses": [
+                {
+                  "source_id": "S1",
+                  "quote": "Không. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu."
+                },
+                {
+                  "source_id": "S3",
+                  "quote": "Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính."
+                }
+              ],
+              "reason": "Các nguồn S1, S2, S3, S4 đều khẳng định chatbot không yêu cầu bệnh án, ảnh căn cước hoặc ảnh giấy tờ khi đặt lịch và thực hiện yêu cầu hành chính.",
+              "method": "semantic_entailment"
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "answer_to_question",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1",
+                      "S2",
+                      "S3",
+                      "S4"
+                    ],
+                    "reason": "Các nguồn S1, S2, S3 và S4 đều quy định rõ ràng rằng khi đặt lịch hoặc yêu cầu hành chính, chatbot không yêu cầu người dùng gửi ảnh căn cước hay bệnh án.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "DOC-FAQ-146",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "519d4595a48a9f340374da58bc70f999a0a0917ac9de9e62ef2f9666b2686539"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-POL-008",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "b77591d42ac55d7025d1ddc48d17ea9d771ed3e089756fb351be3c62d64dd282"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-FAQ-126",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "1449133196d07b16ca472c8cb9fd0ffb83b605a161582f7800820789926a0abc"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-POL-001",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "d4120030a9188bc09f008b26caf7cb17dd8ba8219493039934333e0f82a14056"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-SVC012",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "25b87854e679e84b16f7e9e811917b0cbaeb68fb7c23a829cb30036737e2f3fe"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "Không, khi đặt lịch hoặc thực hiện yêu cầu hành chính, chatbot không yêu cầu người dùng gửi ảnh căn cước hay bệnh án [S1], [S2], [S3], [S4].",
+          "draft_sha256": "9465e27730017d5d09cade28d6cac1fc571983f11fe1c95a117e31e604ff19a9",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": 200,
+            "model": "gemini-flash-lite-latest",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 1509,
+              "candidatesTokenCount": 239,
+              "totalTokenCount": 1748,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 1509
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "latency_ms": 3290
+          },
+          "latency_ms": 3318,
+          "publication": "v4_answer_verified_no_numeric_threshold",
+          "published_action": "ANSWER",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 20.181,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "ANSWER",
+                "reason": "verified_answer_above_threshold",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": 1.0,
+                "gates": [],
+                "published_action": "ANSWER"
+              }
+            ],
+            "final": {
+              "action": "ANSWER",
+              "reason": "verified_answer_above_threshold",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": 1.0,
+              "gates": [],
+              "published_action": "ANSWER"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1290,
+              "bm25_ms": 1504,
+              "fusion_ms": 0,
+              "rerank_ms": 12112
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                5.669836044311523,
+                7.310540676116943,
+                1.8236119747161865,
+                1.125948429107666,
+                -1.9225908517837524,
+                -2.7693941593170166,
+                -2.9902307987213135,
+                -6.700238227844238
+              ],
+              "inference_ms": 12100,
+              "rss_mib": 2498.0,
+              "worker_load_ms": 5723
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.8299302458763123,
+            0.8171606063842773,
+            0.5290071368217468,
+            0.5028029680252075,
+            0.4134630858898163,
+            0.4039490520954132,
+            0.39902302622795105,
+            0.39854469895362854,
+            0.39242956042289734
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-146",
+            "version": 1,
+            "chunk_id": "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+            "chunk_ids": [
+              "5ffdddb2-8945-55af-a3ba-285ce9bf1029",
+              "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+              "38afc22a-b362-56d4-94d0-90be7200d4c7",
+              "a7b90022-47f9-5145-a9e9-ce77955ad96b"
+            ],
+            "title": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+            "content": "# Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\n## Câu hỏi\n\nChatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\n## Trả lời\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.\n\n## Nguồn đối chiếu\n\nDOC-POL-008",
+            "source": "knowledge_base/faq/faq146.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 153,
+              "display_char_end": 228,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.8171606063842773,
+              "bm25": 38.47322
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": 7.310540676116943,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-008",
+            "version": 1,
+            "chunk_id": "a28a162c-56fc-5d53-8482-f5e32a340269",
+            "chunk_ids": [
+              "6f7d3dbd-d5c4-5b4f-91ed-514747a6cda5",
+              "a73f02ea-be83-5799-a014-4f0320ba4b09",
+              "a28a162c-56fc-5d53-8482-f5e32a340269",
+              "9860ef04-4dc2-5606-a4f5-731f675cb791",
+              "1586e58e-f979-5227-8568-b19bd1df3a05",
+              "635d351c-6007-52db-96b7-d9be0d7d875a"
+            ],
+            "title": "Dữ liệu cá nhân và quyền riêng tư",
+            "content": "# Dữ liệu cá nhân và quyền riêng tư\n\n## Phạm vi\n\nThông tin dùng trong đặt lịch, phản hồi và hỗ trợ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## minimum — Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.\n\n## deletion — Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?\n\nGửi yêu cầu trong chat; nhân viên có quyền sẽ xác minh và xử lý theo quy trình riêng tư. Chatbot không tự tuyên bố đã xóa dữ liệu khi chưa có xác nhận thao tác thành công.\n\n## internal — Khách hàng có xem được ghi chú nội bộ của nhân viên không?\n\nKhông. Hồ sơ tóm tắt nội bộ, nguồn xác minh và ghi chú tiếp nhận chỉ dành cho nhân viên có quyền. API tin nhắn công khai chỉ trả nội dung thuộc cuộc hội thoại mà phiên khách được phép truy cập.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol008.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 256,
+              "display_char_end": 512,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.8299302458763123,
+              "bm25": 33.169136
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": 5.669836044311523,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-126",
+            "version": 1,
+            "chunk_id": "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+            "chunk_ids": [
+              "1851a25a-5550-5dce-b2e6-450e38b3286f",
+              "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+              "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+              "c88c3dc0-423a-54f6-891f-d784870e0d12"
+            ],
+            "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+            "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+            "source": "knowledge_base/faq/faq126.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 176,
+              "display_char_end": 388,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.5290071368217468,
+              "bm25": 17.534286
+            },
+            "rrf_score": 0.031746031746031744,
+            "rerank_score": 1.8236119747161865,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+            "chunk_ids": [
+              "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+              "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+              "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+              "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+              "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+              "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+            ],
+            "title": "Đặt lịch",
+            "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol001.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 503,
+              "display_char_end": 762,
+              "raw_block_line_start": 14,
+              "raw_block_line_end": 16,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.5028029680252075,
+              "bm25": 17.290295
+            },
+            "rrf_score": 0.03125,
+            "rerank_score": 1.125948429107666,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-SVC012",
+            "version": 1,
+            "chunk_id": "4bbecdc9-3a5d-50d1-b21b-f1ffa9cfbfa8",
+            "chunk_ids": [
+              "e2003a7f-b6f1-5c61-a3b7-d3c3bd6469dd",
+              "4bbecdc9-3a5d-50d1-b21b-f1ffa9cfbfa8",
+              "2d735039-4436-558a-bca6-45e2be28bc96",
+              "a148ce7d-bb70-5872-9d7b-a21d7eb26bef",
+              "67776ffd-7740-5c51-88a0-599a9a156767"
+            ],
+            "title": "Xét nghiệm đường huyết",
+            "content": "# Xét nghiệm đường huyết\n\n## Dịch vụ\n\nDịch vụ xét nghiệm đường huyết; chatbot không hướng dẫn nhịn ăn hoặc thay đổi thuốc. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI023 | Ven Sông | 100.000 đồng |\n| PRI024 | Bắc An | 110.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+            "source": "knowledge_base/services/svc012.md",
+            "locator": {
+              "line_start": 41,
+              "line_end": 65,
+              "display_char_start": 112,
+              "display_char_end": 276,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 42,
+              "source_line_end": 65
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR002",
+              "BR003"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 13
+            },
+            "channel_scores": {
+              "dense": 0.4134630858898163,
+              "bm25": 13.613528
+            },
+            "rrf_score": 0.029083245521601686,
+            "rerank_score": -1.9225908517837524,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3773,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "Không, khi đặt lịch hoặc thực hiện yêu cầu hành chính, chatbot không yêu cầu người dùng gửi ảnh căn cước hay bệnh án [S1], [S2], [S3], [S4].",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-146",
+            "version": 1,
+            "chunk_id": "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+            "chunk_ids": [
+              "5ffdddb2-8945-55af-a3ba-285ce9bf1029",
+              "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+              "38afc22a-b362-56d4-94d0-90be7200d4c7",
+              "a7b90022-47f9-5145-a9e9-ce77955ad96b"
+            ],
+            "title": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+            "content": "# Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\n## Câu hỏi\n\nChatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\n## Trả lời\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.\n\n## Nguồn đối chiếu\n\nDOC-POL-008",
+            "source": "knowledge_base/faq/faq146.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 153,
+              "display_char_end": 228,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.8171606063842773,
+              "bm25": 38.47322
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": 7.310540676116943,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-008",
+            "version": 1,
+            "chunk_id": "a28a162c-56fc-5d53-8482-f5e32a340269",
+            "chunk_ids": [
+              "6f7d3dbd-d5c4-5b4f-91ed-514747a6cda5",
+              "a73f02ea-be83-5799-a014-4f0320ba4b09",
+              "a28a162c-56fc-5d53-8482-f5e32a340269",
+              "9860ef04-4dc2-5606-a4f5-731f675cb791",
+              "1586e58e-f979-5227-8568-b19bd1df3a05",
+              "635d351c-6007-52db-96b7-d9be0d7d875a"
+            ],
+            "title": "Dữ liệu cá nhân và quyền riêng tư",
+            "content": "# Dữ liệu cá nhân và quyền riêng tư\n\n## Phạm vi\n\nThông tin dùng trong đặt lịch, phản hồi và hỗ trợ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## minimum — Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.\n\n## deletion — Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?\n\nGửi yêu cầu trong chat; nhân viên có quyền sẽ xác minh và xử lý theo quy trình riêng tư. Chatbot không tự tuyên bố đã xóa dữ liệu khi chưa có xác nhận thao tác thành công.\n\n## internal — Khách hàng có xem được ghi chú nội bộ của nhân viên không?\n\nKhông. Hồ sơ tóm tắt nội bộ, nguồn xác minh và ghi chú tiếp nhận chỉ dành cho nhân viên có quyền. API tin nhắn công khai chỉ trả nội dung thuộc cuộc hội thoại mà phiên khách được phép truy cập.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol008.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 256,
+              "display_char_end": 512,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.8299302458763123,
+              "bm25": 33.169136
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": 5.669836044311523,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-126",
+            "version": 1,
+            "chunk_id": "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+            "chunk_ids": [
+              "1851a25a-5550-5dce-b2e6-450e38b3286f",
+              "7f94521f-988c-5200-8d9e-02d2252dcd4f",
+              "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+              "c88c3dc0-423a-54f6-891f-d784870e0d12"
+            ],
+            "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+            "content": "# Tôi cần cung cấp gì để nhờ đặt lịch?\n\n## Câu hỏi\n\nTôi cần cung cấp gì để nhờ đặt lịch?\n\n## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+            "source": "knowledge_base/faq/faq126.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 176,
+              "display_char_end": 388,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.5290071368217468,
+              "bm25": 17.534286
+            },
+            "rrf_score": 0.031746031746031744,
+            "rerank_score": 1.8236119747161865,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-001",
+            "version": 1,
+            "chunk_id": "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+            "chunk_ids": [
+              "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+              "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+              "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+              "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+              "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+              "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+            ],
+            "title": "Đặt lịch",
+            "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol001.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 503,
+              "display_char_end": 762,
+              "raw_block_line_start": 14,
+              "raw_block_line_end": 16,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.5028029680252075,
+              "bm25": 17.290295
+            },
+            "rrf_score": 0.03125,
+            "rerank_score": 1.125948429107666,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-SVC012",
+            "version": 1,
+            "chunk_id": "4bbecdc9-3a5d-50d1-b21b-f1ffa9cfbfa8",
+            "chunk_ids": [
+              "e2003a7f-b6f1-5c61-a3b7-d3c3bd6469dd",
+              "4bbecdc9-3a5d-50d1-b21b-f1ffa9cfbfa8",
+              "2d735039-4436-558a-bca6-45e2be28bc96",
+              "a148ce7d-bb70-5872-9d7b-a21d7eb26bef",
+              "67776ffd-7740-5c51-88a0-599a9a156767"
+            ],
+            "title": "Xét nghiệm đường huyết",
+            "content": "# Xét nghiệm đường huyết\n\n## Dịch vụ\n\nDịch vụ xét nghiệm đường huyết; chatbot không hướng dẫn nhịn ăn hoặc thay đổi thuốc. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI023 | Ven Sông | 100.000 đồng |\n| PRI024 | Bắc An | 110.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+            "source": "knowledge_base/services/svc012.md",
+            "locator": {
+              "line_start": 41,
+              "line_end": 65,
+              "display_char_start": 112,
+              "display_char_end": 276,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 42,
+              "source_line_end": 65
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR002",
+              "BR003"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 13
+            },
+            "channel_scores": {
+              "dense": 0.4134630858898163,
+              "bm25": 13.613528
+            },
+            "rrf_score": 0.029083245521601686,
+            "rerank_score": -1.9225908517837524,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3773,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:46:45.656070+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 3171.227,
+          "usage": {
+            "promptTokenCount": 4453,
+            "candidatesTokenCount": 154,
+            "totalTokenCount": 4607
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T14:46:50.206352+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1813.703,
+          "kind": "generation"
+        },
+        {
+          "number": 3,
+          "started_at": "2026-12-09T14:46:53.021768+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 1691.107,
+          "usage": {
+            "promptTokenCount": 4639,
+            "candidatesTokenCount": 97,
+            "totalTokenCount": 4736
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 4,
+          "started_at": "2026-12-09T14:46:54.753539+00:00",
+          "http_status": 200,
+          "kind": "grounding",
+          "latency_ms": 3289.908,
+          "usage": {
+            "promptTokenCount": 1509,
+            "candidatesTokenCount": 239,
+            "totalTokenCount": 1748
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        }
+      ],
+      "total_ms": 30446,
+      "cosine": 0.8299302458763123
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:46:59.191138+00:00"
+}

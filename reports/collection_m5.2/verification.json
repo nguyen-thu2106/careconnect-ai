@@ -1,0 +1,99 @@
+{
+  "stage": "M5.2",
+  "status": "passed",
+  "backend_tests": 436,
+  "http_cases": 12,
+  "browser_checks": 6,
+  "frontend": {
+    "build": "passed",
+    "lint": "passed",
+    "commands": [
+      "npm run build",
+      "npm run lint",
+      "npm run test:e2e"
+    ]
+  },
+  "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+  "shared_files_changed": [
+    "backend/app/main.py",
+    "backend/app/rag/chat.py",
+    "backend/app/scm/postgres_store.py",
+    "backend/app/understanding/history.py",
+    ".env.example",
+    "frontend/package.json",
+    "README.md",
+    "frontend/README.md"
+  ],
+  "prior_archives_verified": true,
+  "core_m4_m51_unchanged": true,
+  "schema": "0003_m41",
+  "business_tables": 25,
+  "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+  "corpus": {
+    "records": 100,
+    "documents": 337,
+    "chunks": 1114,
+    "dense": 1014,
+    "bm25": 1014
+  },
+  "benchmark_first": {
+    "stage": "M5.2",
+    "source_unchanged": true,
+    "splits": {
+      "development": {
+        "conversations": 14,
+        "turns": 24,
+        "slot_presence_exact_match": 0.75,
+        "slot_presence_micro_f1": 0.7878787878787878,
+        "pending_accuracy": 0.7083333333333334,
+        "unavailable": 10,
+        "extraction_http_calls": 21,
+        "question_http_calls": 1,
+        "questions": 1,
+        "repeated_slot_questions": 0,
+        "max_collection_turns": 1,
+        "mean_questions_per_conversation": 0.07142857142857142
+      },
+      "test": {
+        "conversations": 14,
+        "turns": 24,
+        "slot_presence_exact_match": 0.625,
+        "slot_presence_micro_f1": 0.6440677966101694,
+        "pending_accuracy": 0.6666666666666666,
+        "unavailable": 14,
+        "extraction_http_calls": 21,
+        "question_http_calls": 0,
+        "questions": 0,
+        "repeated_slot_questions": 0,
+        "max_collection_turns": 0,
+        "mean_questions_per_conversation": 0.0
+      }
+    }
+  },
+  "benchmark_release": {
+    "stage": "M5.2",
+    "source_unchanged": true,
+    "splits": {
+      "test": {
+        "conversations": 10,
+        "turns": 10,
+        "slot_presence_exact_match": 0.3,
+        "slot_presence_micro_f1": 0.47058823529411764,
+        "pending_accuracy": 1.0,
+        "unavailable": 7,
+        "extraction_http_calls": 10,
+        "question_http_calls": 0,
+        "questions": 0,
+        "repeated_slot_questions": 0,
+        "max_collection_turns": 0,
+        "mean_questions_per_conversation": 0.0
+      }
+    }
+  },
+  "source_archive_sha256": "c119c437c5f9b821817efc39a186e8e7fc8696290ddc6358d2f09a69acbf3e1a",
+  "limitations": [
+    "API429 limited both live evaluation runs; smoke success does not replace failures.",
+    "Slot-presence metrics do not measure all slot values or full router/QA quality.",
+    "No ICS, FeedbackCase, policy resolution, summary or actual employee takeover in M5.2."
+  ]
+}

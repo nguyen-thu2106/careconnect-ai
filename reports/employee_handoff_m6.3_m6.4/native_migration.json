@@ -1,0 +1,211 @@
+{
+  "status": "passed",
+  "before_revision": "0004_m53",
+  "revision": "0005_m634",
+  "original_columns_preserved": true,
+  "business_tables": 27,
+  "before": {
+    "messages": {
+      "rows": 342,
+      "sha256": "dcf0540d4b18be7d1cead0da9e74ba5f040e3f0fd03a2a3b12cd15ce5c343114"
+    },
+    "rag_runs": {
+      "rows": 172,
+      "sha256": "2487478d4f64486bfb124f01211bc0fe6d9b3e4b5fadeee07f03b36205babd34"
+    },
+    "feedback_slots": {
+      "rows": 3,
+      "sha256": "7892e334ef92d5870db391dfde13605c312c627363606d70d5c8ac1b861100f0"
+    },
+    "handoff_logs": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "confidence_scores": {
+      "rows": 107,
+      "sha256": "2b4a00a89a36512db8599dcb08b442e5498f6379061db3b2b3910c08bff2992b"
+    },
+    "knowledge_gaps": {
+      "rows": 3,
+      "sha256": "8b988fe8276b6d299474c4f4ddb68db391004ba1623c1813d9d93f1ed2dce24e"
+    },
+    "evaluation_runs": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "employees": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "conversations": {
+      "rows": 86,
+      "sha256": "577a3f70a6d1a82c8a3fde994ca18383bc23a8d70465d75d0aae3ea13b9c2074"
+    },
+    "branches": {
+      "rows": 3,
+      "sha256": "200192e90a9d23c8f7a1b7f9e305f8def2eb65c017245695d56dc4dd345cc318"
+    },
+    "documents": {
+      "rows": 337,
+      "sha256": "4101edc429f62f77af5d83834b2ae5b7515afc5ce2373a93ac67982997d21505"
+    },
+    "promotions": {
+      "rows": 6,
+      "sha256": "dee5a82f33ad5f51a7b83a29a0ead9e5cc1318559a451cef61af9741199c0c92"
+    },
+    "service_prices": {
+      "rows": 45,
+      "sha256": "8c040ace6cc931886a010a15830ddf93b2f76089e576914918c8c314de85537f"
+    },
+    "services": {
+      "rows": 25,
+      "sha256": "ceaa637a77ead28dd08bb9776c91c7ea90f7998a7a0bc60baa14b96a41b555d9"
+    },
+    "working_hours": {
+      "rows": 21,
+      "sha256": "b45f0193cc8ecc4a365ba4ea3ced3f849f8e5b7404bd255acda8f3077e391913"
+    },
+    "conversation_states": {
+      "rows": 86,
+      "sha256": "3e595270adc350d13ee364fd32b060fbb1a0f3d782a2384bedaff58ec3de593b"
+    },
+    "customer_ratings": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "document_chunks": {
+      "rows": 1114,
+      "sha256": "5936978b028c92ddb60ebf1bd4d29a0729ca3f3a681a06261b8fd246d67b6452"
+    },
+    "handoff_requests": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "processed_messages": {
+      "rows": 172,
+      "sha256": "42b851d2b9a3730306a3521d14767819d2c01b6b69df92f5285548f3fbdf7961"
+    },
+    "retrieval_logs": {
+      "rows": 235,
+      "sha256": "4585fb23c4a133ec760dbcf1926c74262d0f5cac291e2d2d7248f296aa947978"
+    },
+    "knowledge_candidates": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "knowledge_ingestion_state": {
+      "rows": 1,
+      "sha256": "ec8ae81d95bce9180b88ff908fccbae6b5afb9a325dc7b67e6851e6531def107"
+    },
+    "knowledge_ingestion_runs": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "feedback_cases": {
+      "rows": 11,
+      "sha256": "36f4a9299072a589169f26ea6556cbda4a0ea5333a150b40661a12ee19eaa543"
+    }
+  },
+  "after": {
+    "messages": {
+      "rows": 342,
+      "sha256": "dcf0540d4b18be7d1cead0da9e74ba5f040e3f0fd03a2a3b12cd15ce5c343114"
+    },
+    "rag_runs": {
+      "rows": 172,
+      "sha256": "2487478d4f64486bfb124f01211bc0fe6d9b3e4b5fadeee07f03b36205babd34"
+    },
+    "feedback_slots": {
+      "rows": 3,
+      "sha256": "7892e334ef92d5870db391dfde13605c312c627363606d70d5c8ac1b861100f0"
+    },
+    "handoff_logs": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "confidence_scores": {
+      "rows": 107,
+      "sha256": "2b4a00a89a36512db8599dcb08b442e5498f6379061db3b2b3910c08bff2992b"
+    },
+    "knowledge_gaps": {
+      "rows": 3,
+      "sha256": "8b988fe8276b6d299474c4f4ddb68db391004ba1623c1813d9d93f1ed2dce24e"
+    },
+    "evaluation_runs": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "employees": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "conversations": {
+      "rows": 86,
+      "sha256": "577a3f70a6d1a82c8a3fde994ca18383bc23a8d70465d75d0aae3ea13b9c2074"
+    },
+    "branches": {
+      "rows": 3,
+      "sha256": "200192e90a9d23c8f7a1b7f9e305f8def2eb65c017245695d56dc4dd345cc318"
+    },
+    "documents": {
+      "rows": 337,
+      "sha256": "4101edc429f62f77af5d83834b2ae5b7515afc5ce2373a93ac67982997d21505"
+    },
+    "promotions": {
+      "rows": 6,
+      "sha256": "dee5a82f33ad5f51a7b83a29a0ead9e5cc1318559a451cef61af9741199c0c92"
+    },
+    "service_prices": {
+      "rows": 45,
+      "sha256": "8c040ace6cc931886a010a15830ddf93b2f76089e576914918c8c314de85537f"
+    },
+    "services": {
+      "rows": 25,
+      "sha256": "ceaa637a77ead28dd08bb9776c91c7ea90f7998a7a0bc60baa14b96a41b555d9"
+    },
+    "working_hours": {
+      "rows": 21,
+      "sha256": "b45f0193cc8ecc4a365ba4ea3ced3f849f8e5b7404bd255acda8f3077e391913"
+    },
+    "conversation_states": {
+      "rows": 86,
+      "sha256": "3e595270adc350d13ee364fd32b060fbb1a0f3d782a2384bedaff58ec3de593b"
+    },
+    "customer_ratings": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "document_chunks": {
+      "rows": 1114,
+      "sha256": "5936978b028c92ddb60ebf1bd4d29a0729ca3f3a681a06261b8fd246d67b6452"
+    },
+    "handoff_requests": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "processed_messages": {
+      "rows": 172,
+      "sha256": "42b851d2b9a3730306a3521d14767819d2c01b6b69df92f5285548f3fbdf7961"
+    },
+    "retrieval_logs": {
+      "rows": 235,
+      "sha256": "4585fb23c4a133ec760dbcf1926c74262d0f5cac291e2d2d7248f296aa947978"
+    },
+    "knowledge_candidates": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "knowledge_ingestion_state": {
+      "rows": 1,
+      "sha256": "ec8ae81d95bce9180b88ff908fccbae6b5afb9a325dc7b67e6851e6531def107"
+    },
+    "knowledge_ingestion_runs": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "feedback_cases": {
+      "rows": 11,
+      "sha256": "36f4a9299072a589169f26ea6556cbda4a0ea5333a150b40661a12ee19eaa543"
+    }
+  }
+}

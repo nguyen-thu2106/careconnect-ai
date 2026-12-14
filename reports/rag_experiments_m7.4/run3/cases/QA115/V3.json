@@ -1,0 +1,74 @@
+{
+  "id": "QA115",
+  "variant": "V3",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-e01c0ba1e938fb696f",
+  "identity": "45e9c708462641517ce219d6717cd94fad70faf4a9cc7d12026d52a62cd22180",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Bạn muốn hỏi giá dịch vụ nào?",
+    "action": "ASK_FOLLOW_UP",
+    "source_ids": [],
+    "sources": [],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": null,
+    "latency_ms": 179,
+    "retrieval": [],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Trước khi hủy một buổi hẹn, tôi muốn kiểm tra quy định về khoản phí hủy trong dữ liệu giả lập.",
+      "rewritten_query": "Trước khi hủy một buổi hẹn, tôi muốn kiểm tra quy định về khoản phí hủy trong dữ liệu giả lập.",
+      "intents": [
+        "PRICE",
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [],
+      "strategy": "CLARIFY",
+      "requested_action": "ASK_FOLLOW_UP",
+      "missing": [
+        "service"
+      ],
+      "clarification": "Bạn muốn hỏi giá dịch vụ nào?",
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Trước khi hủy một buổi hẹn, tôi muốn kiểm tra quy định về khoản phí hủy trong dữ liệu giả lập.",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 2
+      },
+      "executions": [],
+      "coverage": {}
+    }
+  },
+  "latency_ms": 179.344,
+  "http": [],
+  "executions": [],
+  "generation": null,
+  "context": [],
+  "retrieval_top_5": [],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 0
+  }
+}

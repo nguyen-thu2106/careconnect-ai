@@ -1,0 +1,36 @@
+{
+  "position": "before phase and after completed case/review; outside pipeline case latency",
+  "window_seconds": 65,
+  "pause_after_requests": 12,
+  "pause_after_prompt_tokens": 30000,
+  "reserved_requests_for_next_operation": 1,
+  "cross_phase_journals_counted": true,
+  "source_sha256": "d9cc2411720ef383b142eb8a6841d53b0c2463614575567d0b7fc6e09de39977",
+  "waits": [
+    {
+      "after": "reviews/QA151.json",
+      "seconds": 57.954
+    },
+    {
+      "after": "reviews/QA151.json",
+      "seconds": 2.952
+    },
+    {
+      "after": "reviews/QA151.json",
+      "seconds": 1.316
+    },
+    {
+      "after": "reviews/QA151.json",
+      "seconds": 1.37
+    },
+    {
+      "after": "reviews/QA281.json",
+      "seconds": 56.608
+    },
+    {
+      "after": "reviews/QA281.json",
+      "seconds": 1.606
+    }
+  ],
+  "exit_code": 0
+}

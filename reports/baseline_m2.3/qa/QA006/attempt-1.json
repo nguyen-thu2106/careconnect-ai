@@ -1,0 +1,605 @@
+{
+  "id": "QA006",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:21:50.334281+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe người cao tuổi tại Ven Sông thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR002",
+  "result": {
+    "answer": "Ngày 08/12/2026, dịch vụ Tư vấn sức khỏe người cao tuổi tại chi nhánh Ven Sông có mức giá niêm yết là 270.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI011",
+          "service_id": "SVC006",
+          "branch_id": "BR002",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI011",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR002",
+    "latency_ms": 7228,
+    "retrieval": [
+      {
+        "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "document_id": "DOC-FAQ-022",
+        "version": 1,
+        "score": 0.7607911825180054
+      },
+      {
+        "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "document_id": "DOC-FAQ-034",
+        "version": 1,
+        "score": 0.7452089786529541
+      },
+      {
+        "chunk_id": "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+        "document_id": "DOC-FAQ-023",
+        "version": 1,
+        "score": 0.709332287311554
+      },
+      {
+        "chunk_id": "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+        "document_id": "DOC-FAQ-035",
+        "version": 1,
+        "score": 0.681489109992981
+      },
+      {
+        "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "document_id": "DOC-FAQ-098",
+        "version": 1,
+        "score": 0.6275116205215454
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7528,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3484,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 3562,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3484
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+      "document_id": "DOC-FAQ-022",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq022.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 158,
+        "display_char_end": 238,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.7607911825180054,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq022.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI011",
+          "DOC-SVC006",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-022",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+      "document_id": "DOC-FAQ-034",
+      "version": 1,
+      "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq034.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.7452089786529541,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq034.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI017",
+          "DOC-SVC009",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-034",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+      "document_id": "DOC-FAQ-023",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq023.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 238,
+        "display_char_end": 418,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 33,
+        "source_line_end": 35
+      },
+      "score": 0.709332287311554,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq023.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC006",
+          "PRI011",
+          "PRI012",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-023",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+      "document_id": "DOC-FAQ-035",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe định kỳ tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq035.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 224,
+        "display_char_end": 397,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 33,
+        "source_line_end": 35
+      },
+      "score": 0.681489109992981,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq035.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC009",
+          "PRI017",
+          "PRI018",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-035",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+      "document_id": "DOC-FAQ-098",
+      "version": 1,
+      "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq098.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 148,
+        "display_char_end": 218,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.6275116205215454,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq098.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI045",
+          "DOC-SVC025",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-098",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR002",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI011",
+          "service_id": "SVC006",
+          "branch_id": "BR002",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI011",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-022",
+        "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq022.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 158,
+          "display_char_end": 238,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "score": 0.7607911825180054,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI017",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI017",
+          "service_id": "SVC009",
+          "branch_id": "BR002",
+          "price": "210000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI017",
+        "title": "Giá Tư vấn sức khỏe định kỳ — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 17,
+          "physical_line_end": 18
+        },
+        "content": "Giá Tư vấn sức khỏe định kỳ — Ven Sông: 210.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC009",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC009",
+          "name": "Tư vấn sức khỏe định kỳ",
+          "description": "Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC009",
+        "title": "Tư vấn sức khỏe định kỳ",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "content": "Tư vấn sức khỏe định kỳ: Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-034",
+        "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "version": 1,
+        "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq034.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+        "score": 0.7452089786529541,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-023",
+        "chunk_id": "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq023.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 238,
+          "display_char_end": 418,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 33,
+          "source_line_end": 35
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.709332287311554,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-035",
+        "chunk_id": "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq035.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 224,
+          "display_char_end": 397,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 33,
+          "source_line_end": 35
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe định kỳ tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.681489109992981,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI045",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI045",
+          "service_id": "SVC025",
+          "branch_id": "BR002",
+          "price": "160000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI045",
+        "title": "Giá Tư vấn kết quả từ xa — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 45,
+          "physical_line_end": 46
+        },
+        "content": "Giá Tư vấn kết quả từ xa — Ven Sông: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC025",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC025",
+          "name": "Tư vấn kết quả từ xa",
+          "description": "Buổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận.",
+          "category": "remote_consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC025",
+        "title": "Tư vấn kết quả từ xa",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 25,
+          "physical_line_end": 26
+        },
+        "content": "Tư vấn kết quả từ xa: Buổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-098",
+        "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "version": 1,
+        "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq098.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 148,
+          "display_char_end": 218,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+        "score": 0.6275116205215454,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7528,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR002"
+  },
+  "timings_ms": {
+    "embedding_ms": 427.388,
+    "retrieval_total_ms": 1775.239,
+    "retrieval_without_embedding_ms": 1347.851,
+    "context_ms": 1518.459,
+    "generation_ms": 3930.425,
+    "total_ms": 7228.213
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:21:53.633638+00:00",
+      "http_status": 200,
+      "latency_ms": 3924.436,
+      "usage": {
+        "promptTokenCount": 3484,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 3562
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:21:57.562940+00:00"
+}

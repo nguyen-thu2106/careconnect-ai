@@ -1,0 +1,140 @@
+{
+  "status": "failed",
+  "reason": "Follow-up resolved correct service/BR002 but dense query did not bring target price into evidence. Preserved before service-subject fallback fix.",
+  "result": {
+    "as_of": "2026-12-09",
+    "action": "ASK_FOLLOW_UP",
+    "answer": "Dữ liệu hiện tại không có thông tin về giá cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Ven Sông.",
+    "engine": "query_understanding_v1",
+    "run_id": "19a1a319-504f-4240-9674-cb728ce185fb",
+    "sources": [],
+    "reply_id": 4,
+    "branch_id": "BR002",
+    "duplicate": false,
+    "retrieval": [
+      {
+        "score": 0.6078351736068726,
+        "version": 1,
+        "chunk_id": "4def1b0c-6f56-5955-b481-91fe4295e857",
+        "document_id": "DOC-FAQ-098"
+      },
+      {
+        "score": 0.5975778698921204,
+        "version": 1,
+        "chunk_id": "df318d38-ad3c-5d32-b7c6-1d3eeae7d5d7",
+        "document_id": "DOC-FAQ-058"
+      },
+      {
+        "score": 0.5959864258766174,
+        "version": 1,
+        "chunk_id": "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+        "document_id": "DOC-FAQ-046"
+      },
+      {
+        "score": 0.584077775478363,
+        "version": 1,
+        "chunk_id": "c87b2c09-57f1-558e-b7a7-2d20989fb4d6",
+        "document_id": "DOC-FAQ-086"
+      },
+      {
+        "score": 0.5834231972694397,
+        "version": 1,
+        "chunk_id": "1a582913-1e89-5693-b89c-5b3feff54182",
+        "document_id": "DOC-FAQ-070"
+      }
+    ],
+    "latency_ms": 10959,
+    "message_id": 3,
+    "source_ids": [],
+    "diagnostics": {
+      "model": "gemini-flash-lite-latest",
+      "usage": {
+        "serviceTier": "standard",
+        "totalTokenCount": 3903,
+        "promptTokenCount": 3847,
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1884
+          }
+        ],
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3847
+          }
+        ],
+        "candidatesTokenCount": 56,
+        "cachedContentTokenCount": 1884
+      },
+      "executions": [
+        {
+          "reason": "M3.2 executor chưa triển khai",
+          "fallback": true,
+          "branch_id": "BR002",
+          "service_id": "SVC001",
+          "requested_date": null,
+          "executed_strategy": "DENSE_WITH_SQL_CONTEXT",
+          "requested_strategy": "SQL"
+        }
+      ],
+      "model_version": "gemini-3.5-flash-lite",
+      "prompt_version": "baseline-rag-v1",
+      "analysis_reused": false,
+      "understanding_ms": 7,
+      "context_characters": 8455,
+      "analyzer_http_calls": 0,
+      "context_budget_unit": "characters"
+    },
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "understanding": {
+      "slots": {
+        "branch": {
+          "value": "BR002",
+          "origin": "customer_reported",
+          "source_message_id": 3
+        },
+        "service": {
+          "value": "SVC001",
+          "origin": "customer_reported",
+          "source_message_id": 1
+        }
+      },
+      "intents": [
+        "PRICE"
+      ],
+      "missing": [],
+      "version": "query-understanding-v1",
+      "analyzer": "rules",
+      "strategy": "SQL",
+      "subqueries": [
+        {
+          "query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu?",
+          "intent": "PRICE",
+          "weekday": null,
+          "strategy": "SQL",
+          "branch_id": "BR002",
+          "service_id": "SVC001",
+          "requested_date": null
+        }
+      ],
+      "anchor_date": "2026-12-09",
+      "topic_query": "Giá khám tổng quát tại Trung Tâm?",
+      "clarification": null,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "original_query": "Còn ở Ven Sông?",
+      "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu?",
+      "requested_action": "ANSWER",
+      "analyzer_metadata": {},
+      "history_truncated": false,
+      "history_fingerprint": "af09912e5c7b1f7622ba185bdd3bcb7c5e744e7c6e5eb006b6a65ff0ade65382",
+      "history_message_ids": [
+        1,
+        2
+      ],
+      "topic_source_message_id": 1
+    },
+    "conversation_id": "ae955e76-70fd-4d16-a54c-f4d5185c348e",
+    "client_message_id": "87c47585-7e46-4dfa-b718-72bcf31f24b8"
+  }
+}

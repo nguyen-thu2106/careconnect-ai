@@ -1,0 +1,42 @@
+{
+  "position": "after completed case/review; outside pipeline case latency",
+  "window_seconds": 65,
+  "pause_after_requests": 12,
+  "pause_after_prompt_tokens": 30000,
+  "source_sha256": "b6d35ac642206438edfae42db1c78498b119999b699abf7ee29cabb6f14aa6db",
+  "waits": [
+    {
+      "after": "cases/QA004/V3.json",
+      "seconds": 50.678
+    },
+    {
+      "after": "cases/QA051/V5.json",
+      "seconds": 0.106
+    },
+    {
+      "after": "cases/QA051/V1.json",
+      "seconds": 0.133
+    },
+    {
+      "after": "cases/QA111/V1.json",
+      "seconds": 49.942
+    },
+    {
+      "after": "cases/QA111/V4.json",
+      "seconds": 0.1
+    },
+    {
+      "after": "cases/QA151/V3.json",
+      "seconds": 46.253
+    },
+    {
+      "after": "cases/QA221/V2.json",
+      "seconds": 42.712
+    },
+    {
+      "after": "cases/QA281/V2.json",
+      "seconds": 40.178
+    }
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,1036 @@
+{
+  "id": "FB093",
+  "group_id": "G-2b6563fb3e1b380aed",
+  "split": "validation",
+  "category": "suggestion",
+  "behavior": "mixed",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "description",
+          "desired_change"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "description"
+        ],
+        "missing_or_incorrect_slots": [
+          "desired_change"
+        ],
+        "slot_correct": 1,
+        "slot_denominator": 2,
+        "slot_completion_rate": 0.5,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "desired_change"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.5,
+        "gold_weighted_coverage": 0.5,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "desired_change"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": false,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+              },
+              "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+              "start": 96,
+              "end": 218,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "desired_change": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+              },
+              "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+              "start": 220,
+              "end": 277,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "a377854e-c549-5ccd-bb3e-88423fbebe2a",
+          "case_revision": 1,
+          "case_report_sha256": "58b22b6a12b8d2f38f7900495212ffb7d45888e090d6c542b89f3c8ad38a9be7"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình\nGóp ý cải thiện theo khách: Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+          "slot_refs": [
+            "description",
+            "desired_change"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0,
+            "desired_change": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 2.0,
+          "filled_slots": [
+            "description",
+            "desired_change"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+                "categories": [
+                  "suggestion",
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                    },
+                    "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                    "start": 96,
+                    "end": 218,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "desired_change": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+                    },
+                    "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+                    "start": 220,
+                    "end": 277,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "a377854e-c549-5ccd-bb3e-88423fbebe2a",
+                "case_revision": 1,
+                "case_report_sha256": "58b22b6a12b8d2f38f7900495212ffb7d45888e090d6c542b89f3c8ad38a9be7"
+              }
+            ],
+            "active_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 14.994299999671057,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "description",
+            "desired_change"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "description"
+          ],
+          "missing_or_incorrect_slots": [
+            "desired_change"
+          ],
+          "slot_correct": 1,
+          "slot_denominator": 2,
+          "slot_completion_rate": 0.5,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "desired_change"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.5,
+          "gold_weighted_coverage": 0.5,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "desired_change"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": false,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                },
+                "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                "start": 96,
+                "end": 218,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "desired_change": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+                },
+                "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+                "start": 220,
+                "end": 277,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "a377854e-c549-5ccd-bb3e-88423fbebe2a",
+            "case_revision": 1,
+            "case_report_sha256": "58b22b6a12b8d2f38f7900495212ffb7d45888e090d6c542b89f3c8ad38a9be7"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình\nGóp ý cải thiện theo khách: Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+            "slot_refs": [
+              "description",
+              "desired_change"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0,
+              "desired_change": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 2.0,
+            "filled_slots": [
+              "description",
+              "desired_change"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "suggestion",
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+                  "categories": [
+                    "suggestion",
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                      },
+                      "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                      "start": 96,
+                      "end": 218,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "desired_change": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+                      },
+                      "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+                      "start": 220,
+                      "end": 277,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "a377854e-c549-5ccd-bb3e-88423fbebe2a",
+                  "case_revision": 1,
+                  "case_report_sha256": "58b22b6a12b8d2f38f7900495212ffb7d45888e090d6c542b89f3c8ad38a9be7"
+                }
+              ],
+              "active_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 14.994299999671057,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "description",
+              "desired_change"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "description"
+            ],
+            "missing_or_incorrect_slots": [
+              "desired_change"
+            ],
+            "slot_correct": 1,
+            "slot_denominator": 2,
+            "slot_completion_rate": 0.5,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "desired_change"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.5,
+            "gold_weighted_coverage": 0.5,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "desired_change"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": false,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "description",
+          "desired_change"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "description"
+        ],
+        "missing_or_incorrect_slots": [
+          "desired_change"
+        ],
+        "slot_correct": 1,
+        "slot_denominator": 2,
+        "slot_completion_rate": 0.5,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "desired_change"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": null,
+        "gold_weighted_coverage": 0.5,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "desired_change"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": false,
+        "required_handoff_scenario": false,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "RECORD",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+        "draft": {
+          "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+              },
+              "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+              "start": 96,
+              "end": 218,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "desired_change": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+              },
+              "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+              "start": 220,
+              "end": 277,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "093ff7a6-6348-5dbb-a274-d620e8d4b1d9",
+          "case_revision": 1,
+          "case_report_sha256": "d9cf5e858d3a1bb066a7ea08d70c1194f0c6a46eab5e4c964fa229f02cdda24f"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình\nGóp ý cải thiện theo khách: Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+          "slot_refs": [
+            "description",
+            "desired_change"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0,
+            "desired_change": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 2.0,
+          "filled_slots": [
+            "description",
+            "desired_change"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "suggestion",
+            "positive_feedback"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+                "categories": [
+                  "suggestion",
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                    },
+                    "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                    "start": 96,
+                    "end": 218,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "desired_change": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+                    },
+                    "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+                    "start": 220,
+                    "end": 277,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "093ff7a6-6348-5dbb-a274-d620e8d4b1d9",
+                "case_revision": 1,
+                "case_report_sha256": "d9cf5e858d3a1bb066a7ea08d70c1194f0c6a46eab5e4c964fa229f02cdda24f"
+              }
+            ],
+            "active_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 9.291200003644917,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "description",
+            "desired_change"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "description"
+          ],
+          "missing_or_incorrect_slots": [
+            "desired_change"
+          ],
+          "slot_correct": 1,
+          "slot_denominator": 2,
+          "slot_completion_rate": 0.5,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "desired_change"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": null,
+          "gold_weighted_coverage": 0.5,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "desired_change"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": false,
+          "required_handoff_scenario": false,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "RECORD",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về góp ý cải thiện, trải nghiệm tích cực trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+          "draft": {
+            "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                },
+                "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                "start": 96,
+                "end": 218,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "desired_change": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+                },
+                "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+                "start": 220,
+                "end": 277,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "093ff7a6-6348-5dbb-a274-d620e8d4b1d9",
+            "case_revision": 1,
+            "case_report_sha256": "d9cf5e858d3a1bb066a7ea08d70c1194f0c6a46eab5e4c964fa229f02cdda24f"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình\nGóp ý cải thiện theo khách: Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+            "slot_refs": [
+              "description",
+              "desired_change"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0,
+              "desired_change": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 2.0,
+            "filled_slots": [
+              "description",
+              "desired_change"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "suggestion",
+              "positive_feedback"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "suggestion",
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+                  "categories": [
+                    "suggestion",
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                      },
+                      "quote": "Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                      "start": 96,
+                      "end": 218,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "desired_change": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn"
+                      },
+                      "quote": "Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn",
+                      "start": 220,
+                      "end": 277,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "093ff7a6-6348-5dbb-a274-d620e8d4b1d9",
+                  "case_revision": 1,
+                  "case_report_sha256": "d9cf5e858d3a1bb066a7ea08d70c1194f0c6a46eab5e4c964fa229f02cdda24f"
+                }
+              ],
+              "active_id": "f3348a9c-df23-5be9-9d0f-6b3fc0a2b079",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 9.291200003644917,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi có góp ý cải thiện trải nghiệm tiếp nhận. Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Tôi góp ý các bảng hướng dẫn trong sảnh còn khó theo dõi; Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình; Tôi mong các chỉ dẫn được trình bày rõ ràng và dễ tìm hơn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "description",
+              "desired_change"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "description"
+            ],
+            "missing_or_incorrect_slots": [
+              "desired_change"
+            ],
+            "slot_correct": 1,
+            "slot_denominator": 2,
+            "slot_completion_rate": 0.5,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "desired_change"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": null,
+            "gold_weighted_coverage": 0.5,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "desired_change"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": false,
+            "required_handoff_scenario": false,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "9bc8f2f7ace71e73414a5ecf5b685ddd8d63e91502380197cc0215748a5fdcc0",
+  "protocol_sha256": "b378f1b074b4b7eb3579d9d3aae4dd72a93ee44d8d5c5d62dbae41571b63a583"
+}

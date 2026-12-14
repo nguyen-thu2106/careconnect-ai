@@ -1,0 +1,1160 @@
+{
+  "source": "M7.4 run3 usage_summary.json",
+  "scope": "partial historical experimental traffic; excludes preflight, diagnostics, aborted runs; not production per-conversation cost or billing",
+  "observed_prompt_tokens": 1463349,
+  "observed_output_tokens": 64687,
+  "http_with_usage": 458,
+  "http_without_usage": 36,
+  "estimated_usd_observed_only": null,
+  "input_usd_per_million": null,
+  "output_usd_per_million": null,
+  "pricing_source": "N/A; provide verified rates for exact Gemini model/tier, date, caching/thinking/batch rules",
+  "limitations": [
+    "Unknown billed tokens and missing usage prevent a complete bill. Reasoning/cache token breakdown is unavailable here.",
+    "No model invocation, no production threshold or model switch.",
+    "p95 in experiments is measured per variant/split on completed outputs; warm HTTP/catalog timing is a different quantity."
+  ],
+  "evaluations": [
+    {
+      "id": "dataset",
+      "title": "M7.2 · Bộ dữ liệu",
+      "run": "v1",
+      "status": "prepared",
+      "updated_at": "2026-12-11T19:00:14.102480+00:00",
+      "metrics": [],
+      "progress": [
+        {
+          "label": "qa",
+          "value": 300,
+          "total": null
+        },
+        {
+          "label": "feedback",
+          "value": 120,
+          "total": null
+        },
+        {
+          "label": "gaps",
+          "value": 60,
+          "total": null
+        },
+        {
+          "label": "integration",
+          "value": 20,
+          "total": null
+        }
+      ],
+      "notes": [
+        "Dữ liệu giả lập đã chuẩn bị; số lượng kịch bản không phải kết quả chạy mô hình hoặc integration test."
+      ]
+    },
+    {
+      "id": "embedding",
+      "title": "M7.3 · Embedding",
+      "run": "BKAI / BGE-M3",
+      "status": "completed",
+      "updated_at": "2026-12-11T20:38:37.036776+00:00",
+      "metrics": [
+        {
+          "name": "recall_at_5",
+          "value": 0.72,
+          "variant": "bkai",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 50
+        },
+        {
+          "name": "mrr_at_10",
+          "value": 0.6103333333333333,
+          "variant": "bkai",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 50
+        },
+        {
+          "name": "ndcg_at_10",
+          "value": 0.6738029541790925,
+          "variant": "bkai",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 50
+        },
+        {
+          "name": "latency_p95",
+          "value": 177.99638499564023,
+          "variant": "bkai",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 50
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.68,
+          "variant": "bkai",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "mrr_at_10",
+          "value": 0.5357777777777778,
+          "variant": "bkai",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "ndcg_at_10",
+          "value": 0.5804539448674516,
+          "variant": "bkai",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "latency_p95",
+          "value": 204.88028999534433,
+          "variant": "bkai",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 25
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.6,
+          "variant": "bkai",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "mrr_at_10",
+          "value": 0.4466666666666667,
+          "variant": "bkai",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "ndcg_at_10",
+          "value": 0.5042081453972166,
+          "variant": "bkai",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "latency_p95",
+          "value": 188.2147299940697,
+          "variant": "bkai",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 25
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.66,
+          "variant": "bge_m3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 50
+        },
+        {
+          "name": "mrr_at_10",
+          "value": 0.5623333333333334,
+          "variant": "bge_m3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 50
+        },
+        {
+          "name": "ndcg_at_10",
+          "value": 0.6003932433134895,
+          "variant": "bge_m3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 50
+        },
+        {
+          "name": "latency_p95",
+          "value": 554.0761650016063,
+          "variant": "bge_m3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 50
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.72,
+          "variant": "bge_m3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "mrr_at_10",
+          "value": 0.6466666666666666,
+          "variant": "bge_m3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "ndcg_at_10",
+          "value": 0.6652371901428583,
+          "variant": "bge_m3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "latency_p95",
+          "value": 520.4299000091851,
+          "variant": "bge_m3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 25
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.68,
+          "variant": "bge_m3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "mrr_at_10",
+          "value": 0.61,
+          "variant": "bge_m3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "ndcg_at_10",
+          "value": 0.6277014426086523,
+          "variant": "bge_m3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 25
+        },
+        {
+          "name": "latency_p95",
+          "value": 651.4824699785094,
+          "variant": "bge_m3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 25
+        }
+      ],
+      "progress": [],
+      "notes": [
+        "Chỉ BKAI và BGE-M3. Kết quả trên tập giả lập có nhóm và corpus chung; không thay model production từ màn hình này."
+      ]
+    },
+    {
+      "id": "rag",
+      "title": "M7.4 · RAG",
+      "run": "run3",
+      "status": "blocked_provider",
+      "updated_at": "2026-12-12T14:13:43.565725+00:00",
+      "metrics": [
+        {
+          "name": "recall_at_5",
+          "value": 0.375,
+          "variant": "V1",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 64
+        },
+        {
+          "name": "correctness",
+          "value": 0.7777777777777778,
+          "variant": "V1",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "faithfulness",
+          "value": 0.8333333333333334,
+          "variant": "V1",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "latency_p95",
+          "value": 2675.4399999999973,
+          "variant": "V1",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 67
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.38095238095238093,
+          "variant": "V2",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 63
+        },
+        {
+          "name": "correctness",
+          "value": 0.8888888888888888,
+          "variant": "V2",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "faithfulness",
+          "value": 0.8888888888888888,
+          "variant": "V2",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "latency_p95",
+          "value": 3670.6135,
+          "variant": "V2",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 66
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.6615384615384615,
+          "variant": "V3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 65
+        },
+        {
+          "name": "correctness",
+          "value": 0.7777777777777778,
+          "variant": "V3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "faithfulness",
+          "value": 0.8333333333333334,
+          "variant": "V3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "latency_p95",
+          "value": 3177.7686,
+          "variant": "V3",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 68
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.6774193548387096,
+          "variant": "V4",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 62
+        },
+        {
+          "name": "correctness",
+          "value": 0.7777777777777778,
+          "variant": "V4",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "faithfulness",
+          "value": 0.8333333333333334,
+          "variant": "V4",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 9
+        },
+        {
+          "name": "latency_p95",
+          "value": 5583.2008,
+          "variant": "V4",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 65
+        },
+        {
+          "name": "recall_at_5",
+          "value": 0.6721311475409836,
+          "variant": "V5",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 61
+        },
+        {
+          "name": "correctness",
+          "value": 0.5714285714285714,
+          "variant": "V5",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 7
+        },
+        {
+          "name": "faithfulness",
+          "value": 0.75,
+          "variant": "V5",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 6
+        },
+        {
+          "name": "latency_p95",
+          "value": 6736.635699999998,
+          "variant": "V5",
+          "split": "development",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 64
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V1",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V1",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V1",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V1",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V2",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V2",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V2",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V2",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V3",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V4",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V4",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V4",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V4",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V5",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V5",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V5",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V5",
+          "split": "validation",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V1",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V1",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V1",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V1",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V2",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V2",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V2",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V2",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V3",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V4",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V4",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V4",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V4",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        },
+        {
+          "name": "recall_at_5",
+          "value": null,
+          "variant": "V5",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "correctness",
+          "value": null,
+          "variant": "V5",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "faithfulness",
+          "value": null,
+          "variant": "V5",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "latency_p95",
+          "value": null,
+          "variant": "V5",
+          "split": "test",
+          "scope": "Thực nghiệm",
+          "unit": "ms",
+          "denominator": 0
+        }
+      ],
+      "progress": [
+        {
+          "label": "Lượt đo",
+          "value": 345,
+          "total": 1500
+        },
+        {
+          "label": "Output hoàn tất",
+          "value": 330,
+          "total": null
+        },
+        {
+          "label": "Lỗi pipeline",
+          "value": 15,
+          "total": null
+        },
+        {
+          "label": "Output hậu kiểm",
+          "value": 43,
+          "total": null
+        }
+      ],
+      "notes": [
+        "Điểm dựa trên output đã có hậu kiểm, không gán 0 cho lượt chưa chạy. Judge cùng họ Gemini, chưa phải người duyệt độc lập."
+      ]
+    },
+    {
+      "id": "confidence",
+      "title": "M7.5 · Confidence",
+      "run": "run2",
+      "status": "blocked_provider",
+      "updated_at": "2026-12-12T01:15:28.332463+00:00",
+      "metrics": [
+        {
+          "name": "score_available",
+          "value": 30,
+          "variant": "cosine",
+          "split": "",
+          "scope": "Availability",
+          "unit": "count",
+          "denominator": null
+        },
+        {
+          "name": "auroc",
+          "value": null,
+          "variant": "cosine",
+          "split": "",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 2
+        },
+        {
+          "name": "score_available",
+          "value": 30,
+          "variant": "reranker",
+          "split": "",
+          "scope": "Availability",
+          "unit": "count",
+          "denominator": null
+        },
+        {
+          "name": "auroc",
+          "value": null,
+          "variant": "reranker",
+          "split": "",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 2
+        },
+        {
+          "name": "score_available",
+          "value": 1,
+          "variant": "llm_self",
+          "split": "",
+          "scope": "Availability",
+          "unit": "count",
+          "denominator": null
+        },
+        {
+          "name": "auroc",
+          "value": null,
+          "variant": "llm_self",
+          "split": "",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 1
+        },
+        {
+          "name": "score_available",
+          "value": 48,
+          "variant": "weighted",
+          "split": "",
+          "scope": "Availability",
+          "unit": "count",
+          "denominator": null
+        },
+        {
+          "name": "auroc",
+          "value": null,
+          "variant": "weighted",
+          "split": "",
+          "scope": "Thực nghiệm",
+          "unit": "ratio",
+          "denominator": 6
+        }
+      ],
+      "progress": [
+        {
+          "label": "Draft có căn cứ",
+          "value": 52,
+          "total": 300
+        },
+        {
+          "label": "Draft có nhãn",
+          "value": 6,
+          "total": null
+        },
+        {
+          "label": "Giao đủ 4 phương pháp",
+          "value": 0,
+          "total": null
+        }
+      ],
+      "notes": [
+        "Heuristic confidence không phải xác suất đã calibration. AUROC một lớp hoặc chưa đủ dữ liệu là N/A; không xếp hạng từ cohort khác nhau."
+      ]
+    },
+    {
+      "id": "feedback",
+      "title": "M7.6 · Feedback",
+      "run": "run5",
+      "status": "blocked_provider",
+      "updated_at": "2026-12-12T16:45:08.081940+00:00",
+      "metrics": [
+        {
+          "name": "slot_completion_rate_micro",
+          "value": null,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "summary_faithfulness_clause_support",
+          "value": null,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "agent_additional_questions",
+          "value": null,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "count",
+          "denominator": 0
+        },
+        {
+          "name": "average_collection_turns_observed",
+          "value": null,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "count",
+          "denominator": 0
+        },
+        {
+          "name": "handoff_information_completeness",
+          "value": null,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "slot_completion_rate_micro",
+          "value": null,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "summary_faithfulness_clause_support",
+          "value": null,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "agent_additional_questions",
+          "value": null,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "count",
+          "denominator": 0
+        },
+        {
+          "name": "average_collection_turns_observed",
+          "value": null,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "count",
+          "denominator": 0
+        },
+        {
+          "name": "handoff_information_completeness",
+          "value": null,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Gemini thực",
+          "unit": "ratio",
+          "denominator": 0
+        },
+        {
+          "name": "slot_completion_rate_micro",
+          "value": 0.6242603550295858,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "ratio",
+          "denominator": 338
+        },
+        {
+          "name": "summary_faithfulness_clause_support",
+          "value": 1.0,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "ratio",
+          "denominator": 290
+        },
+        {
+          "name": "agent_additional_questions",
+          "value": null,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "count",
+          "denominator": 120
+        },
+        {
+          "name": "average_collection_turns_observed",
+          "value": 0,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "count",
+          "denominator": 120
+        },
+        {
+          "name": "handoff_information_completeness",
+          "value": 0.5450980392156862,
+          "variant": "baseline",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "ratio",
+          "denominator": 120
+        },
+        {
+          "name": "slot_completion_rate_micro",
+          "value": 0.6467065868263473,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "ratio",
+          "denominator": 334
+        },
+        {
+          "name": "summary_faithfulness_clause_support",
+          "value": 1.0,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "ratio",
+          "denominator": 302
+        },
+        {
+          "name": "agent_additional_questions",
+          "value": null,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "count",
+          "denominator": 118
+        },
+        {
+          "name": "average_collection_turns_observed",
+          "value": 0.3728813559322034,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "count",
+          "denominator": 118
+        },
+        {
+          "name": "handoff_information_completeness",
+          "value": 0.6963585434173669,
+          "variant": "proposed",
+          "split": "",
+          "scope": "Kiểm soát · oracle/template, không phải Gemini",
+          "unit": "ratio",
+          "denominator": 70
+        }
+      ],
+      "progress": [
+        {
+          "label": "Hội thoại Gemini",
+          "value": 0,
+          "total": 120
+        },
+        {
+          "label": "Hội thoại kiểm soát",
+          "value": 120,
+          "total": 120
+        }
+      ],
+      "notes": [
+        "Controlled replay dùng oracle/template, không phải chất lượng Gemini. Số câu hỏi nhân viên thực tế chưa đo; proxy trường thiếu được tách riêng. Không so mean handoff khác mẫu số để tuyên bố cải thiện."
+      ]
+    }
+  ]
+}

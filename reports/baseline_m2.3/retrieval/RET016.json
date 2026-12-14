@@ -1,0 +1,344 @@
+{
+  "id": "RET016",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:20:58.926780+00:00",
+  "query": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "1d305561-6ef3-5535-96ac-c9ee401c0041",
+      "document_id": "DOC-POL-005",
+      "version": 1,
+      "title": "Đối soát và hoàn tiền",
+      "content": "## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+      "source": "knowledge_base/policies/pol005.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 540,
+        "display_char_end": 814,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4941655397415161,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-005",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7a465311-13c7-59b7-b536-e998e4729999",
+      "document_id": "DOC-FAQ-138",
+      "version": 1,
+      "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "content": "## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+      "source": "knowledge_base/faq/faq138.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 222,
+        "display_char_end": 433,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.4840940237045288,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "source": "knowledge_base/faq/faq138.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-FAQ-138",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+      "document_id": "DOC-FAQ-138",
+      "version": 1,
+      "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "content": "## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "source": "knowledge_base/faq/faq138.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 149,
+        "display_char_end": 220,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 26,
+        "source_line_end": 28
+      },
+      "score": 0.4774457514286041,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "source": "knowledge_base/faq/faq138.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-FAQ-138",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+      "document_id": "DOC-POL-005",
+      "version": 1,
+      "title": "Đối soát và hoàn tiền",
+      "content": "## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.",
+      "source": "knowledge_base/policies/pol005.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 261,
+        "display_char_end": 538,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.3954380750656128,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-005",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+      "document_id": "DOC-FAQ-137",
+      "version": 1,
+      "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+      "content": "## Câu hỏi\n\nTôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+      "source": "knowledge_base/faq/faq137.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 147,
+        "display_char_end": 216,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 26,
+        "source_line_end": 28
+      },
+      "score": 0.3318515717983246,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+        "source": "knowledge_base/faq/faq137.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-FAQ-137",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "chunk_id": "1d305561-6ef3-5535-96ac-c9ee401c0041",
+        "version": 1,
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 540,
+          "display_char_end": 814,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+        "score": 0.4941655397415161,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "chunk_id": "7a465311-13c7-59b7-b536-e998e4729999",
+        "version": 1,
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 222,
+          "display_char_end": 433,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+        "score": 0.4840940237045288,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "version": 1,
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 26,
+          "source_line_end": 28
+        },
+        "content": "## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "score": 0.4774457514286041,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "chunk_id": "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+        "version": 1,
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 261,
+          "display_char_end": 538,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.",
+        "score": 0.3954380750656128,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-137",
+        "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+        "version": 1,
+        "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+        "source": "knowledge_base/faq/faq137.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 147,
+          "display_char_end": 216,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 26,
+          "source_line_end": 28
+        },
+        "content": "## Câu hỏi\n\nTôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+        "score": 0.3318515717983246,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 3640,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 151.0114000120666,
+    "retrieval_total_ms": 2010.6251999968663,
+    "retrieval_without_embedding_ms": 1859.6137999847997,
+    "context_ms": 2027.636699989671,
+    "total_ms": 4040.594499994768
+  },
+  "ranked_documents": [
+    "DOC-POL-005",
+    "DOC-FAQ-138",
+    "DOC-FAQ-137"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0
+  },
+  "sql_context_coverage": null
+}

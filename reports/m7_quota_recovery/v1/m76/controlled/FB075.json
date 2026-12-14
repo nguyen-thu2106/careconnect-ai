@@ -1,0 +1,1303 @@
+{
+  "id": "FB075",
+  "group_id": "G-f7dd3bcb53480e1f30",
+  "split": "development",
+  "category": "website_issue",
+  "behavior": "incremental",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "function",
+          "incident_time",
+          "error_description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "function",
+          "incident_time"
+        ],
+        "missing_or_incorrect_slots": [
+          "error_description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 2,
+        "summary_clause_count": 2,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+          "categories": [
+            "website_issue"
+          ],
+          "slots": {
+            "function": {
+              "status": "provided",
+              "value": {
+                "text": "gửi yêu cầu"
+              },
+              "quote": "gửi yêu cầu",
+              "start": 55,
+              "end": 66,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-10",
+                "date": "2026-12-10"
+              },
+              "quote": "2026-12-10",
+              "start": 68,
+              "end": 78,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "error_description"
+          ],
+          "case_id": "bf55b707-36a6-5e57-a807-62d473f0fda8",
+          "case_revision": 1,
+          "case_report_sha256": "ebad0d6abf59bc5071b20b0d71004e90ea4647e0e01e3ab8af83ae9b65369716"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: gửi yêu cầu\nThời điểm sự việc theo khách: 2026-12-10\nThông tin còn thiếu/chưa rõ: Mô tả lỗi.",
+          "slot_refs": [
+            "function",
+            "incident_time"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "function": 1.0,
+            "incident_time": 1.0,
+            "error_description": 1.0
+          },
+          "numerator": 2.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "function",
+            "incident_time"
+          ],
+          "missing_required": [
+            "error_description"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "website_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "website_issue"
+            ],
+            "missing_slots": [
+              "error_description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+                "categories": [
+                  "website_issue"
+                ],
+                "slots": {
+                  "function": {
+                    "status": "provided",
+                    "value": {
+                      "text": "gửi yêu cầu"
+                    },
+                    "quote": "gửi yêu cầu",
+                    "start": 55,
+                    "end": 66,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-10",
+                      "date": "2026-12-10"
+                    },
+                    "quote": "2026-12-10",
+                    "start": 68,
+                    "end": 78,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "error_description"
+                ],
+                "case_id": "bf55b707-36a6-5e57-a807-62d473f0fda8",
+                "case_revision": 1,
+                "case_report_sha256": "ebad0d6abf59bc5071b20b0d71004e90ea4647e0e01e3ab8af83ae9b65369716"
+              }
+            ],
+            "active_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 1.7502999980933964,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "function",
+            "incident_time",
+            "error_description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "function",
+            "incident_time"
+          ],
+          "missing_or_incorrect_slots": [
+            "error_description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 2,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "categories": [
+              "website_issue"
+            ],
+            "slots": {
+              "function": {
+                "status": "provided",
+                "value": {
+                  "text": "gửi yêu cầu"
+                },
+                "quote": "gửi yêu cầu",
+                "start": 55,
+                "end": 66,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-10",
+                  "date": "2026-12-10"
+                },
+                "quote": "2026-12-10",
+                "start": 68,
+                "end": 78,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "error_description"
+            ],
+            "case_id": "bf55b707-36a6-5e57-a807-62d473f0fda8",
+            "case_revision": 1,
+            "case_report_sha256": "ebad0d6abf59bc5071b20b0d71004e90ea4647e0e01e3ab8af83ae9b65369716"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: gửi yêu cầu\nThời điểm sự việc theo khách: 2026-12-10\nThông tin còn thiếu/chưa rõ: Mô tả lỗi.",
+            "slot_refs": [
+              "function",
+              "incident_time"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "function": 1.0,
+              "incident_time": 1.0,
+              "error_description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "function",
+              "incident_time"
+            ],
+            "missing_required": [
+              "error_description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "website_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "website_issue"
+              ],
+              "missing_slots": [
+                "error_description"
+              ],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+                  "categories": [
+                    "website_issue"
+                  ],
+                  "slots": {
+                    "function": {
+                      "status": "provided",
+                      "value": {
+                        "text": "gửi yêu cầu"
+                      },
+                      "quote": "gửi yêu cầu",
+                      "start": 55,
+                      "end": 66,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-10",
+                        "date": "2026-12-10"
+                      },
+                      "quote": "2026-12-10",
+                      "start": 68,
+                      "end": 78,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "error_description"
+                  ],
+                  "case_id": "bf55b707-36a6-5e57-a807-62d473f0fda8",
+                  "case_revision": 1,
+                  "case_report_sha256": "ebad0d6abf59bc5071b20b0d71004e90ea4647e0e01e3ab8af83ae9b65369716"
+                }
+              ],
+              "active_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 1.7502999980933964,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "function",
+              "incident_time",
+              "error_description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "function",
+              "incident_time"
+            ],
+            "missing_or_incorrect_slots": [
+              "error_description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 2,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "function",
+          "incident_time",
+          "error_description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "function",
+          "incident_time"
+        ],
+        "missing_or_incorrect_slots": [
+          "error_description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "error_description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "error_description"
+        ],
+        "observed_ai_collection_questions": 1,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M3",
+        "query": "Tôi bổ sung: Màn hình hiện thông báo không tải được dữ liệu.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+          "categories": [
+            "website_issue"
+          ],
+          "slots": {
+            "function": {
+              "status": "provided",
+              "value": {
+                "text": "gửi yêu cầu"
+              },
+              "quote": "gửi yêu cầu",
+              "start": 55,
+              "end": 66,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-10",
+                "date": "2026-12-10"
+              },
+              "quote": "2026-12-10",
+              "start": 68,
+              "end": 78,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "error_description": {
+              "status": "provided",
+              "value": {
+                "text": "Màn hình hiện thông báo không tải được dữ liệu"
+              },
+              "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+              "start": 13,
+              "end": 59,
+              "source_message_id": 3,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [
+            "error_description"
+          ],
+          "pending_slot": null,
+          "collection_turns": 1,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "b1e6121f-68a3-56ed-87ff-640ee888bdea",
+          "case_revision": 1,
+          "case_report_sha256": "a403951859a4e56664e08197efeecbe2056e86eee71da1776f2c798f3e23f900"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: gửi yêu cầu\nThời điểm sự việc theo khách: 2026-12-10\nMô tả lỗi theo khách: Màn hình hiện thông báo không tải được dữ liệu",
+          "slot_refs": [
+            "function",
+            "incident_time",
+            "error_description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "function": 1.0,
+            "incident_time": 1.0,
+            "error_description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "function",
+            "incident_time",
+            "error_description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "website_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "website_issue"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+                "categories": [
+                  "website_issue"
+                ],
+                "slots": {
+                  "function": {
+                    "status": "provided",
+                    "value": {
+                      "text": "gửi yêu cầu"
+                    },
+                    "quote": "gửi yêu cầu",
+                    "start": 55,
+                    "end": 66,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-10",
+                      "date": "2026-12-10"
+                    },
+                    "quote": "2026-12-10",
+                    "start": 68,
+                    "end": 78,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "error_description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                    },
+                    "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                    "start": 13,
+                    "end": 59,
+                    "source_message_id": 3,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [
+                  "error_description"
+                ],
+                "pending_slot": null,
+                "collection_turns": 1,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "b1e6121f-68a3-56ed-87ff-640ee888bdea",
+                "case_revision": 1,
+                "case_report_sha256": "a403951859a4e56664e08197efeecbe2056e86eee71da1776f2c798f3e23f900"
+              }
+            ],
+            "active_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "unavailable",
+          "sources": [],
+          "reason": "m76_controlled_qa_unavailable",
+          "http_calls": 1
+        },
+        "http": [],
+        "native_turn_ms": 1.7410000000381842,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10."
+          },
+          {
+            "sequence": 3,
+            "content": "Tôi bổ sung: Màn hình hiện thông báo không tải được dữ liệu."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "function",
+            "incident_time",
+            "error_description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "function",
+            "incident_time"
+          ],
+          "missing_or_incorrect_slots": [
+            "error_description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "error_description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "error_description"
+          ],
+          "observed_ai_collection_questions": 1,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Website hiển thị lỗi gì hoặc thao tác nào không thực hiện được?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website trong cuộc trò chuyện này.\n\nWebsite hiển thị lỗi gì hoặc thao tác nào không thực hiện được?",
+          "draft": {
+            "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "categories": [
+              "website_issue"
+            ],
+            "slots": {
+              "function": {
+                "status": "provided",
+                "value": {
+                  "text": "gửi yêu cầu"
+                },
+                "quote": "gửi yêu cầu",
+                "start": 55,
+                "end": 66,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-10",
+                  "date": "2026-12-10"
+                },
+                "quote": "2026-12-10",
+                "start": 68,
+                "end": 78,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "error_description"
+            ],
+            "pending_slot": "error_description",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "error_description"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "function": 1.0,
+              "incident_time": 1.0,
+              "error_description": 1.0
+            },
+            "numerator": 2.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "function",
+              "incident_time"
+            ],
+            "missing_required": [
+              "error_description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "website_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "website_issue"
+              ],
+              "missing_slots": [
+                "error_description"
+              ],
+              "pending_slot": "error_description",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+                  "categories": [
+                    "website_issue"
+                  ],
+                  "slots": {
+                    "function": {
+                      "status": "provided",
+                      "value": {
+                        "text": "gửi yêu cầu"
+                      },
+                      "quote": "gửi yêu cầu",
+                      "start": 55,
+                      "end": 66,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-10",
+                        "date": "2026-12-10"
+                      },
+                      "quote": "2026-12-10",
+                      "start": 68,
+                      "end": 78,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "error_description"
+                  ],
+                  "pending_slot": "error_description",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "error_description"
+                  ]
+                }
+              ],
+              "active_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Website hiển thị lỗi gì hoặc thao tác nào không thực hiện được?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 1.2523999976110645,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi bổ sung: Màn hình hiện thông báo không tải được dữ liệu.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+            "categories": [
+              "website_issue"
+            ],
+            "slots": {
+              "function": {
+                "status": "provided",
+                "value": {
+                  "text": "gửi yêu cầu"
+                },
+                "quote": "gửi yêu cầu",
+                "start": 55,
+                "end": 66,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-10",
+                  "date": "2026-12-10"
+                },
+                "quote": "2026-12-10",
+                "start": 68,
+                "end": 78,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "error_description": {
+                "status": "provided",
+                "value": {
+                  "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                },
+                "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                "start": 13,
+                "end": 59,
+                "source_message_id": 3,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "error_description"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "b1e6121f-68a3-56ed-87ff-640ee888bdea",
+            "case_revision": 1,
+            "case_report_sha256": "a403951859a4e56664e08197efeecbe2056e86eee71da1776f2c798f3e23f900"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: gửi yêu cầu\nThời điểm sự việc theo khách: 2026-12-10\nMô tả lỗi theo khách: Màn hình hiện thông báo không tải được dữ liệu",
+            "slot_refs": [
+              "function",
+              "incident_time",
+              "error_description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "function": 1.0,
+              "incident_time": 1.0,
+              "error_description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "function",
+              "incident_time",
+              "error_description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "website_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "website_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+                  "categories": [
+                    "website_issue"
+                  ],
+                  "slots": {
+                    "function": {
+                      "status": "provided",
+                      "value": {
+                        "text": "gửi yêu cầu"
+                      },
+                      "quote": "gửi yêu cầu",
+                      "start": 55,
+                      "end": 66,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-10",
+                        "date": "2026-12-10"
+                      },
+                      "quote": "2026-12-10",
+                      "start": 68,
+                      "end": 78,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "error_description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                      },
+                      "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                      "start": 13,
+                      "end": 59,
+                      "source_message_id": 3,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "error_description"
+                  ],
+                  "pending_slot": null,
+                  "collection_turns": 1,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "b1e6121f-68a3-56ed-87ff-640ee888bdea",
+                  "case_revision": 1,
+                  "case_report_sha256": "a403951859a4e56664e08197efeecbe2056e86eee71da1776f2c798f3e23f900"
+                }
+              ],
+              "active_id": "adb6c77c-0ff5-58e0-9859-a97455b1c125",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "unavailable",
+            "sources": [],
+            "reason": "m76_controlled_qa_unavailable",
+            "http_calls": 1
+          },
+          "http": [],
+          "native_turn_ms": 1.7410000000381842,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi báo lỗi chức năng trên website không sử dụng được. gửi yêu cầu; 2026-12-10."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi bổ sung: Màn hình hiện thông báo không tải được dữ liệu."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "function",
+              "incident_time",
+              "error_description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "function",
+              "incident_time"
+            ],
+            "missing_or_incorrect_slots": [
+              "error_description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "error_description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "error_description"
+            ],
+            "observed_ai_collection_questions": 1,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "80e5907df63fcc4afdae941962e22636162b04fee812a1f11fe703a5eccbfc86",
+  "protocol_sha256": "db19ec93130dbab4760748e1b554dc254a421df14007323d8ec553c05135f29c"
+}

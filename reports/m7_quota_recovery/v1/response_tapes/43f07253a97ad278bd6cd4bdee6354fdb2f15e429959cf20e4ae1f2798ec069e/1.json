@@ -1,0 +1,37 @@
+{
+  "identity": "622637103fa7f6631b4f79351b0d45397ac5329e75cb9be4f46ffc40fb3aa9a9",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "[\n  {\n    \"id\": \"A1\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời đúng, đủ ý, cung cấp mức giá niêm yết cho Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 đồng đúng yêu cầu.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A2\",\n    \"correctness\": 0,\n    \"faithfulness\": null,\n    \"reason\": \"Câu hỏi yêu cầu tra cứu tiếp cơ sở và dịch vụ ở tin trước (Tư vấn nội tổng quát tại Trung Tâm), lịch sử đã rõ ràng nhưng đáp án lại hỏi lại dịch vụ (ASK_FOLLOW_UP), không đúng action ANSWER.\",\n    \"witnesses\": [],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A3\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời chính xác giá 220.000 đồng cho Tư vấn nội tổng quát tại Trung Tâm, trích dẫn đúng từ nguồn hỗ trợ.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S2\",\n        \"quote\": \"Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A4\",\n    \"correctness\": 0,\n    \"faithfulness\": null,\n    \"reason\": \"Đáp án chọn ASK_FOLLOW_UP thay vì ANSWER trong khi ngữ cảnh lịch sử đã nêu rõ dịch vụ và chi nhánh.\",\n    \"witnesses\": [],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A5\",\n    \"correctness\": 0,\n    \"faithfulness\": null,\n    \"reason\": \"Đáp án chọn ASK_FOLLOW_UP thay vì trả lời câu hỏi có thể giải quyết dựa trên ngữ cảnh lịch sử.\",\n    \"witnesses\": [],\n    \"error_quote\": null\n  }\n]",
+              "thoughtSignature": "EqQBCqEBAVjVB3vhHXwC9t23ICyqDGHoRkhX0l++efavpBanDx+eVTqsvkRd0Jo0kvmWVM7Q7Iqkn1Pa/VXcATDsN1LZXcE9TzkqfZoXDxhPLMrj4jOcKwchEHSdU0jMvIaGoxzGwRpAGJZFiYCFWQwNHr7pywWV7n7LLn/A4dIWahh3MvQEidP3QTK6r2q50JSyQg8SWEEh1G0FInDMVCbLNyFMJlk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 7422,
+      "candidatesTokenCount": 569,
+      "totalTokenCount": 7991,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7422
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "M9Uea8_iI8z50PoPjNu_6Q4"
+  },
+  "network_seconds": 1.8518343000032473,
+  "ledger_request_id": 208,
+  "envelope_sha256": "3f5cc4eaca25cc22a5f2799499c46b9300d0ebd8df808de0aaca921430a67451"
+}

@@ -1,0 +1,549 @@
+{
+  "id": "QA117",
+  "variant": "V1",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-4357700eb3e648d197",
+  "identity": "8b952f09dd90741716c8cb546ccf55412400d28a7e4a214b9172b814887f5737",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Theo quy định, bạn có thể đề nghị thay đổi lịch hẹn tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu [S1][S2]. Bạn nên báo trước ít nhất 2 giờ [S1][S2]. Nhân viên sẽ kiểm tra chỗ trống và gửi xác nhận mới, tuy nhiên đây không phải cam kết luôn còn lịch [S1][S2].",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 2045.064,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3697,
+        "candidatesTokenCount": 117,
+        "totalTokenCount": 3814,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3697
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1657.573
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Lịch của tôi đã được đề nghị thay đổi; quy định đặt giới hạn số lần đổi như thế nào?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-131",
+        "version": 1,
+        "chunk_id": "4cb9276c-0a12-55d8-81bd-7940abb8e092",
+        "chunk_ids": [
+          "7e019254-96b4-5b95-9158-55f9e71f5cb1",
+          "4cb9276c-0a12-55d8-81bd-7940abb8e092",
+          "837599bd-8e85-597e-b041-71269e7298a9",
+          "5cea0b96-092b-53ba-8f4c-7359ee376282"
+        ],
+        "title": "Một lịch được đề nghị đổi mấy lần?",
+        "content": "# Một lịch được đề nghị đổi mấy lần?\n\n## Câu hỏi\n\nMột lịch được đề nghị đổi mấy lần?\n\n## Trả lời\n\nCó thể đề nghị tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu, nên báo trước ít nhất 2 giờ. Nhân viên kiểm tra chỗ trống và gửi xác nhận mới; đây không phải cam kết luôn còn lịch.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+        "source": "knowledge_base/faq/faq131.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 170,
+          "source_line_start": 22,
+          "display_char_start": 124,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.802932620048523
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-003",
+        "version": 1,
+        "chunk_id": "070732e2-dc39-595b-b190-07ca1438d0a7",
+        "chunk_ids": [
+          "63d845c1-b5c2-56d1-9cfb-d8c305c56cf1",
+          "68c58958-653d-5c95-b85e-fee8fcbc0e7f",
+          "070732e2-dc39-595b-b190-07ca1438d0a7",
+          "3c2a07ec-809c-5f30-adad-ea420bc15d37",
+          "5e1d3296-7206-52aa-af73-5ac77ff1b282",
+          "6ced3b41-4c0d-580b-8942-77b69a442fda"
+        ],
+        "title": "Đổi lịch và đổi chi nhánh",
+        "content": "# Đổi lịch và đổi chi nhánh\n\n## Phạm vi\n\nThay đổi lịch hẹn, địa điểm hoặc dịch vụ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## limits — Một lịch được đề nghị đổi mấy lần?\n\nCó thể đề nghị tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu, nên báo trước ít nhất 2 giờ. Nhân viên kiểm tra chỗ trống và gửi xác nhận mới; đây không phải cam kết luôn còn lịch.\n\n## branch_price — Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\nKhông tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.\n\n## service_change — Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol003.md",
+        "locator": {
+          "line_end": 42,
+          "line_start": 19,
+          "source_line_end": 42,
+          "display_char_end": 480,
+          "source_line_start": 20,
+          "display_char_start": 239,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.7453585267066956
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-128",
+        "version": 1,
+        "chunk_id": "80149dd6-2bc0-5a78-8ca0-1e10c41fd050",
+        "chunk_ids": [
+          "74c9177c-3aa3-52e3-8b62-0c8290f33444",
+          "80149dd6-2bc0-5a78-8ca0-1e10c41fd050",
+          "46b7dc2e-e248-5333-bf92-8daae085448c",
+          "624487bf-0a1a-50ec-bc2a-324f0e15e8d1"
+        ],
+        "title": "Cần báo trước bao lâu để hủy lịch theo quy định giả lập?",
+        "content": "# Cần báo trước bao lâu để hủy lịch theo quy định giả lập?\n\n## Câu hỏi\n\nCần báo trước bao lâu để hủy lịch theo quy định giả lập?\n\n## Trả lời\n\nĐề nghị báo trước ít nhất 2 giờ so với giờ hẹn. Cung cấp mã hẹn và chi nhánh để nhân viên đối chiếu. Việc hủy chỉ hoàn tất sau khi nhân viên xác nhận trạng thái.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+        "source": "knowledge_base/faq/faq128.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 214,
+          "source_line_start": 22,
+          "display_char_start": 146,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.6737284064292908
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-133",
+        "version": 1,
+        "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "chunk_ids": [
+          "87ce546c-7c81-57b1-b4d0-13acd1b2d538",
+          "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+          "fc5d6cba-c458-5ac2-9ce4-35ba3cd6aa2e",
+          "18e7c8dc-66c8-5d4f-b350-f8ed66255990"
+        ],
+        "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+        "content": "# Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Trả lời\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+        "source": "knowledge_base/faq/faq133.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 186,
+          "source_line_start": 22,
+          "display_char_start": 132,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.6673575639724731
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-130",
+        "version": 1,
+        "chunk_id": "1b680d27-c303-518d-b1db-d6f8760eeedd",
+        "chunk_ids": [
+          "a6c34d6b-4cd2-553f-afb2-08eae1a32a51",
+          "1b680d27-c303-518d-b1db-d6f8760eeedd",
+          "0b80757a-0e89-54a7-ac73-38c454d9121a",
+          "0a7e12b7-b9a6-5296-b698-df3c65f302e6"
+        ],
+        "title": "Tôi báo hủy sát giờ hẹn thì xử lý thế nào?",
+        "content": "# Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Câu hỏi\n\nTôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Trả lời\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+        "source": "knowledge_base/faq/faq130.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 186,
+          "source_line_start": 22,
+          "display_char_start": 132,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.6466846466064453
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Theo quy định, bạn có thể đề nghị thay đổi lịch hẹn tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu [S1][S2]. Bạn nên báo trước ít nhất 2 giờ [S1][S2]. Nhân viên sẽ kiểm tra chỗ trống và gửi xác nhận mới, tuy nhiên đây không phải cam kết luôn còn lịch [S1][S2].",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3697,
+        "candidatesTokenCount": 117,
+        "totalTokenCount": 3814,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3697
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-131",
+      "version": 1,
+      "chunk_id": "4cb9276c-0a12-55d8-81bd-7940abb8e092",
+      "chunk_ids": [
+        "7e019254-96b4-5b95-9158-55f9e71f5cb1",
+        "4cb9276c-0a12-55d8-81bd-7940abb8e092",
+        "837599bd-8e85-597e-b041-71269e7298a9",
+        "5cea0b96-092b-53ba-8f4c-7359ee376282"
+      ],
+      "title": "Một lịch được đề nghị đổi mấy lần?",
+      "content": "# Một lịch được đề nghị đổi mấy lần?\n\n## Câu hỏi\n\nMột lịch được đề nghị đổi mấy lần?\n\n## Trả lời\n\nCó thể đề nghị tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu, nên báo trước ít nhất 2 giờ. Nhân viên kiểm tra chỗ trống và gửi xác nhận mới; đây không phải cam kết luôn còn lịch.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+      "source": "knowledge_base/faq/faq131.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 170,
+        "source_line_start": 22,
+        "display_char_start": 124,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.802932620048523
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-POL-003",
+      "version": 1,
+      "chunk_id": "070732e2-dc39-595b-b190-07ca1438d0a7",
+      "chunk_ids": [
+        "63d845c1-b5c2-56d1-9cfb-d8c305c56cf1",
+        "68c58958-653d-5c95-b85e-fee8fcbc0e7f",
+        "070732e2-dc39-595b-b190-07ca1438d0a7",
+        "3c2a07ec-809c-5f30-adad-ea420bc15d37",
+        "5e1d3296-7206-52aa-af73-5ac77ff1b282",
+        "6ced3b41-4c0d-580b-8942-77b69a442fda"
+      ],
+      "title": "Đổi lịch và đổi chi nhánh",
+      "content": "# Đổi lịch và đổi chi nhánh\n\n## Phạm vi\n\nThay đổi lịch hẹn, địa điểm hoặc dịch vụ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## limits — Một lịch được đề nghị đổi mấy lần?\n\nCó thể đề nghị tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu, nên báo trước ít nhất 2 giờ. Nhân viên kiểm tra chỗ trống và gửi xác nhận mới; đây không phải cam kết luôn còn lịch.\n\n## branch_price — Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\nKhông tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.\n\n## service_change — Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+      "source": "knowledge_base/policies/pol003.md",
+      "locator": {
+        "line_end": 42,
+        "line_start": 19,
+        "source_line_end": 42,
+        "display_char_end": 480,
+        "source_line_start": 20,
+        "display_char_start": 239,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.7453585267066956
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-128",
+      "version": 1,
+      "chunk_id": "80149dd6-2bc0-5a78-8ca0-1e10c41fd050",
+      "chunk_ids": [
+        "74c9177c-3aa3-52e3-8b62-0c8290f33444",
+        "80149dd6-2bc0-5a78-8ca0-1e10c41fd050",
+        "46b7dc2e-e248-5333-bf92-8daae085448c",
+        "624487bf-0a1a-50ec-bc2a-324f0e15e8d1"
+      ],
+      "title": "Cần báo trước bao lâu để hủy lịch theo quy định giả lập?",
+      "content": "# Cần báo trước bao lâu để hủy lịch theo quy định giả lập?\n\n## Câu hỏi\n\nCần báo trước bao lâu để hủy lịch theo quy định giả lập?\n\n## Trả lời\n\nĐề nghị báo trước ít nhất 2 giờ so với giờ hẹn. Cung cấp mã hẹn và chi nhánh để nhân viên đối chiếu. Việc hủy chỉ hoàn tất sau khi nhân viên xác nhận trạng thái.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+      "source": "knowledge_base/faq/faq128.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 214,
+        "source_line_start": 22,
+        "display_char_start": 146,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.6737284064292908
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-133",
+      "version": 1,
+      "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+      "chunk_ids": [
+        "87ce546c-7c81-57b1-b4d0-13acd1b2d538",
+        "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "fc5d6cba-c458-5ac2-9ce4-35ba3cd6aa2e",
+        "18e7c8dc-66c8-5d4f-b350-f8ed66255990"
+      ],
+      "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+      "content": "# Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Trả lời\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+      "source": "knowledge_base/faq/faq133.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 186,
+        "source_line_start": 22,
+        "display_char_start": 132,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.6673575639724731
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-130",
+      "version": 1,
+      "chunk_id": "1b680d27-c303-518d-b1db-d6f8760eeedd",
+      "chunk_ids": [
+        "a6c34d6b-4cd2-553f-afb2-08eae1a32a51",
+        "1b680d27-c303-518d-b1db-d6f8760eeedd",
+        "0b80757a-0e89-54a7-ac73-38c454d9121a",
+        "0a7e12b7-b9a6-5296-b698-df3c65f302e6"
+      ],
+      "title": "Tôi báo hủy sát giờ hẹn thì xử lý thế nào?",
+      "content": "# Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Câu hỏi\n\nTôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Trả lời\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+      "source": "knowledge_base/faq/faq130.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 186,
+        "source_line_start": 22,
+        "display_char_start": 132,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.6466846466064453
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-131",
+    "DOC-POL-003",
+    "DOC-FAQ-128",
+    "DOC-FAQ-133",
+    "DOC-FAQ-130"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

@@ -1,0 +1,937 @@
+{
+  "id": "QA065",
+  "variant": "V3",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-92134461a4d43adba8",
+  "identity": "b5c9eb2ff1d951bdca64b45d3c3635c5e66eef6ee768c1c7e11447033a200731",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Dịch vụ Tư vấn tai mũi họng có thời lượng dự kiến là 25 phút và các thông tin, trao đổi sẽ diễn ra trong buổi hẹn [S1, S4]. Thời gian này là dự kiến, nếu có thay đổi cần nhân viên xác nhận và chatbot không diễn giải kết quả cá nhân [S4].\n\nNguồn: [S1]",
+    "source_ids": [
+      "S1",
+      "S4"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC004",
+        "record_table": "services",
+        "record": {
+          "name": "Tư vấn tai mũi họng",
+          "active": true,
+          "category": "consultation",
+          "service_id": "SVC004",
+          "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn."
+        },
+        "document_id": "REC-SVC004",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng",
+        "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "branch_id": null,
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "chunk_ids": [
+          "6116b62b-f6d5-5604-bb92-bf1662adb756",
+          "119b5c74-a091-57bf-9e91-37c96c238f69",
+          "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+          "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+        ],
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+        "source": "knowledge_base/faq/faq016.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 250,
+          "source_line_start": 23,
+          "display_char_start": 164,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.8396787047386169,
+          "bm25": 21.47808892806113
+        },
+        "rrf_score": 0.032018442622950824,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": null,
+    "latency_ms": 1941,
+    "retrieval": [
+      {
+        "document_id": "REC-SVC004",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-SVC004",
+        "version": 1,
+        "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+        "score": 0.032266458495966696,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-013",
+        "version": 1,
+        "chunk_id": "68f70d06-1571-5fa4-bc52-5f30fcb33464",
+        "score": 0.03225806451612903,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "score": 0.032018442622950824,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "score": 0.030303030303030304,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-014",
+        "version": 1,
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "score": 0.015873015873015872,
+        "retriever": "rrf"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi dự trù thời gian cho Tư vấn tai mũi họng; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+      "rewritten_query": "Thời lượng dự kiến của Tư vấn tai mũi họng là bao nhiêu phút?",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC004",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "SERVICE",
+          "query": "Thời lượng dự kiến của Tư vấn tai mũi họng là bao nhiêu phút?",
+          "branch_id": null,
+          "service_id": "SVC004",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi dự trù thời gian cho Tư vấn tai mũi họng; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 18,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 3,
+        "generation_ms": 965
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "services",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 12,
+          "timings": {
+            "sql_ms": 282,
+            "dense_ms": 428,
+            "bm25_ms": 20,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": "SVC004",
+          "rrf_documents": [
+            "DOC-SVC004",
+            "DOC-FAQ-013",
+            "DOC-FAQ-016",
+            "DOC-FAQ-032",
+            "DOC-FAQ-014",
+            "DOC-FAQ-005",
+            "DOC-FAQ-036",
+            "DOC-FAQ-015",
+            "DOC-FAQ-020",
+            "DOC-SVC002",
+            "DOC-FAQ-012",
+            "DOC-FAQ-008"
+          ],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": [
+            "DOC-SVC004",
+            "DOC-FAQ-013",
+            "DOC-FAQ-016",
+            "DOC-FAQ-032",
+            "DOC-FAQ-014",
+            "DOC-FAQ-005",
+            "DOC-FAQ-036",
+            "DOC-FAQ-015",
+            "DOC-FAQ-020",
+            "DOC-SVC002",
+            "DOC-FAQ-012",
+            "DOC-FAQ-008"
+          ]
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "SERVICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 12
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4267,
+        "candidatesTokenCount": 109,
+        "totalTokenCount": 4376,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4267
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 1941.01,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4267,
+        "candidatesTokenCount": 109,
+        "totalTokenCount": 4376,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4267
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 961.344
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "services",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 12,
+      "timings": {
+        "sql_ms": 282,
+        "dense_ms": 428,
+        "bm25_ms": 20,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": "SVC004"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Tôi dự trù thời gian cho Tư vấn tai mũi họng; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?\", \"interpreted_questions\": [{\"intent\": \"SERVICE\", \"query\": \"Thời lượng dự kiến của Tư vấn tai mũi họng là bao nhiêu phút?\", \"branch_id\": null, \"service_id\": \"SVC004\", \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}]}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "SVC004",
+        "record_table": "services",
+        "record": {
+          "name": "Tư vấn tai mũi họng",
+          "active": true,
+          "category": "consultation",
+          "service_id": "SVC004",
+          "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn."
+        },
+        "document_id": "REC-SVC004",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng",
+        "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "branch_id": null,
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC004",
+        "version": 1,
+        "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+        "chunk_ids": [
+          "c0cba273-b80b-5c5f-b52d-05940534fe42",
+          "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+          "81888eda-855e-5995-a39b-412cce8a00b0",
+          "52a0bb3e-06fe-589e-91de-e7864cb70c42",
+          "560a5438-0fb1-5507-b97e-96a80e626a32"
+        ],
+        "title": "Tư vấn tai mũi họng",
+        "content": "# Tư vấn tai mũi họng\n\n## Dịch vụ\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI007 | Trung Tâm | 240.000 đồng |\n| PRI008 | Ven Sông | 250.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc004.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 255,
+          "source_line_start": 42,
+          "display_char_start": 109,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7904735803604126,
+          "bm25": 25.91443734492118
+        },
+        "rrf_score": 0.032266458495966696,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-013",
+        "version": 1,
+        "chunk_id": "68f70d06-1571-5fa4-bc52-5f30fcb33464",
+        "chunk_ids": [
+          "1deff6d8-463d-52ef-b32e-48b9217a0361",
+          "244cc46a-7053-52d7-ba47-53c4ffebb250",
+          "68f70d06-1571-5fa4-bc52-5f30fcb33464",
+          "5610aa29-2a86-5a78-9e9e-040a714a0611"
+        ],
+        "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, SVC004",
+        "source": "knowledge_base/faq/faq013.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 364,
+          "source_line_start": 23,
+          "display_char_start": 218,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.8086440563201904,
+          "bm25": 23.997132884800642
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "chunk_ids": [
+          "6116b62b-f6d5-5604-bb92-bf1662adb756",
+          "119b5c74-a091-57bf-9e91-37c96c238f69",
+          "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+          "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+        ],
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+        "source": "knowledge_base/faq/faq016.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 250,
+          "source_line_start": 23,
+          "display_char_start": 164,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.8396787047386169,
+          "bm25": 21.47808892806113
+        },
+        "rrf_score": 0.032018442622950824,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "chunk_ids": [
+          "27133bdf-4f1e-53fa-b670-26152ddd6355",
+          "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+          "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+          "2d01d422-deb1-569d-ac48-048db97834bf"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+        "source": "knowledge_base/faq/faq032.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 256,
+          "source_line_start": 23,
+          "display_char_start": 167,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.7040222883224487,
+          "bm25": 11.660650348094766
+        },
+        "rrf_score": 0.030303030303030304,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-014",
+        "version": 1,
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "chunk_ids": [
+          "1963c026-553c-5335-b35c-3e9643617923",
+          "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+          "abb71546-bb58-5046-afc4-6d1781b909a3",
+          "d0dcd22b-52f7-5060-b185-0483b6120223"
+        ],
+        "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI007, DOC-SVC004, DOC-POL-004",
+        "source": "knowledge_base/faq/faq014.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 218,
+          "source_line_start": 24,
+          "display_char_start": 148,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 3
+        },
+        "channel_scores": {
+          "bm25": 23.5916311878823
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Dịch vụ Tư vấn tai mũi họng có thời lượng dự kiến là 25 phút và các thông tin, trao đổi sẽ diễn ra trong buổi hẹn [S1, S4]. Thời gian này là dự kiến, nếu có thay đổi cần nhân viên xác nhận và chatbot không diễn giải kết quả cá nhân [S4].\n\nNguồn: [S1]",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4267,
+        "candidatesTokenCount": 109,
+        "totalTokenCount": 4376,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4267
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "SVC004",
+      "record_table": "services",
+      "record": {
+        "name": "Tư vấn tai mũi họng",
+        "active": true,
+        "category": "consultation",
+        "service_id": "SVC004",
+        "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn."
+      },
+      "document_id": "REC-SVC004",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng",
+      "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 4,
+        "physical_line_end": 5
+      },
+      "branch_id": null,
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC004",
+      "version": 1,
+      "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+      "chunk_ids": [
+        "c0cba273-b80b-5c5f-b52d-05940534fe42",
+        "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+        "81888eda-855e-5995-a39b-412cce8a00b0",
+        "52a0bb3e-06fe-589e-91de-e7864cb70c42",
+        "560a5438-0fb1-5507-b97e-96a80e626a32"
+      ],
+      "title": "Tư vấn tai mũi họng",
+      "content": "# Tư vấn tai mũi họng\n\n## Dịch vụ\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI007 | Trung Tâm | 240.000 đồng |\n| PRI008 | Ven Sông | 250.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc004.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 255,
+        "source_line_start": 42,
+        "display_char_start": 109,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7904735803604126,
+        "bm25": 25.91443734492118
+      },
+      "rrf_score": 0.032266458495966696,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-013",
+      "version": 1,
+      "chunk_id": "68f70d06-1571-5fa4-bc52-5f30fcb33464",
+      "chunk_ids": [
+        "1deff6d8-463d-52ef-b32e-48b9217a0361",
+        "244cc46a-7053-52d7-ba47-53c4ffebb250",
+        "68f70d06-1571-5fa4-bc52-5f30fcb33464",
+        "5610aa29-2a86-5a78-9e9e-040a714a0611"
+      ],
+      "title": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, SVC004",
+      "source": "knowledge_base/faq/faq013.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 364,
+        "source_line_start": 23,
+        "display_char_start": 218,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.8086440563201904,
+        "bm25": 23.997132884800642
+      },
+      "rrf_score": 0.03225806451612903,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-016",
+      "version": 1,
+      "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+      "chunk_ids": [
+        "6116b62b-f6d5-5604-bb92-bf1662adb756",
+        "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+        "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+      ],
+      "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+      "source": "knowledge_base/faq/faq016.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 250,
+        "source_line_start": 23,
+        "display_char_start": 164,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.8396787047386169,
+        "bm25": 21.47808892806113
+      },
+      "rrf_score": 0.032018442622950824,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-032",
+      "version": 1,
+      "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+      "chunk_ids": [
+        "27133bdf-4f1e-53fa-b670-26152ddd6355",
+        "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+        "2d01d422-deb1-569d-ac48-048db97834bf"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+      "source": "knowledge_base/faq/faq032.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 256,
+        "source_line_start": 23,
+        "display_char_start": 167,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.7040222883224487,
+        "bm25": 11.660650348094766
+      },
+      "rrf_score": 0.030303030303030304,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-014",
+      "version": 1,
+      "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+      "chunk_ids": [
+        "1963c026-553c-5335-b35c-3e9643617923",
+        "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "abb71546-bb58-5046-afc4-6d1781b909a3",
+        "d0dcd22b-52f7-5060-b185-0483b6120223"
+      ],
+      "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI007, DOC-SVC004, DOC-POL-004",
+      "source": "knowledge_base/faq/faq014.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 218,
+        "source_line_start": 24,
+        "display_char_start": 148,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 3
+      },
+      "channel_scores": {
+        "bm25": 23.5916311878823
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "SVC004",
+    "DOC-SVC004",
+    "DOC-FAQ-013",
+    "DOC-FAQ-016",
+    "DOC-FAQ-032"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

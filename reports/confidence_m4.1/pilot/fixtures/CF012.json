@@ -1,0 +1,237 @@
+{
+  "id": "CF012",
+  "draft": {
+    "answer": "PRO001 không cộng dồn; nhân viên xác nhận trước khi áp dụng [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRO001",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO001",
+          "title": "Buổi sáng Trung Tâm",
+          "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR001",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO001",
+        "version": 1,
+        "title": "Buổi sáng Trung Tâm",
+        "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 224,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "247b31962017a51276199bf706ff1f10b7b84ab54680ae14c9ac0fc36d857ff9",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "PRO001 không cộng dồn",
+          "start": 0,
+          "end": 21,
+          "category": "promotion",
+          "critical": true,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Không cộng dồn"
+            }
+          ],
+          "reason": "Nguồn S1 ghi rõ điều kiện Không cộng dồn đối với PRO001.",
+          "method": "semantic_entailment"
+        },
+        {
+          "id": "C2",
+          "text": "nhân viên xác nhận trước khi áp dụng [S1]",
+          "start": 23,
+          "end": 64,
+          "category": "operation",
+          "critical": true,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "nhân viên xác nhận trước khi áp dụng"
+            }
+          ],
+          "reason": "Complete declarative source clause copied without changing its meaning.",
+          "method": "exact_source_clause"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "promotion_scope",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "discount",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "validity_period",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "eligibility_conditions",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "non_stacking",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              },
+              {
+                "id": "staff_confirmation",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Curated evidence fixture; relevance/coverage are controlled inputs, not measured predictions.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "e722acc90ac586ccee952cbb3be2e882ffaf29a0e40002c9f7c7c80b7a1f5d61"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_sha256": "6c9c39049299e6288267c979450b376d1551318125d42b638624fea495022bd4",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-flash-lite-latest",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 685,
+          "candidatesTokenCount": 114,
+          "totalTokenCount": 799,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 685
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 1313
+      },
+      "latency_ms": 1321
+    }
+  },
+  "expected": "supported",
+  "passed": true,
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T12:09:03.993912+00:00",
+      "http_status": 200,
+      "kind": "grounding",
+      "latency_ms": 1312.827,
+      "usage": {
+        "promptTokenCount": 685,
+        "candidatesTokenCount": 114,
+        "totalTokenCount": 799
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 1322,
+  "methodology": "Evaluator-only curated evidence. Expected verdict not supplied to assessor/model; controlled R/C are not retrieval accuracy."
+}

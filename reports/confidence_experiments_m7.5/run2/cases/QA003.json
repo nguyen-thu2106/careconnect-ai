@@ -1,0 +1,331 @@
+{
+  "id": "QA003",
+  "split": "development",
+  "group_id": "G-13f96461edaf67ef7e",
+  "query": "Ngày 08/12/2026, nếu chọn Tư vấn nội tổng quát tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "history": [],
+  "as_of": "2026-12-12",
+  "category": "services_prices",
+  "source_path": "reports/rag_experiments_m7.4/run2/cases/QA003/V5.json",
+  "source_sha256": "936637fc8cb97cc9265c7a5c4b2bdd5a361ac22689bbdf8d4299439e86decfc9",
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI003",
+      "record_table": "service_prices",
+      "record": {
+        "price": "220000",
+        "currency": "VND",
+        "price_id": "PRI003",
+        "branch_id": "BR001",
+        "service_id": "SVC002",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI003",
+      "version": 1,
+      "title": "Giá Tư vấn nội tổng quát — Trung Tâm",
+      "content": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 3,
+        "physical_line_end": 4
+      },
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Ngày 08/12/2026, nếu chọn Tư vấn nội tổng quát tại Trung Tâm thì mức niêm yết nào được dùng?",
+    "rewritten_query": "Giá Tư vấn nội tổng quát ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+    "intents": [
+      "PRICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC002",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "branch": {
+        "value": "BR001",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      },
+      "date": {
+        "value": "2026-12-08",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "PRICE",
+        "query": "Giá Tư vấn nội tổng quát ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+        "branch_id": "BR001",
+        "service_id": "SVC002",
+        "requested_date": "2026-12-08",
+        "weekday": null,
+        "strategy": "SQL"
+      }
+    ],
+    "strategy": "SQL",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "corrective-router-v1"
+    },
+    "anchor_date": "2026-12-12",
+    "topic_query": "Ngày 08/12/2026, nếu chọn Tư vấn nội tổng quát tại Trung Tâm thì mức niêm yết nào được dùng?",
+    "topic_source_message_id": 1
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND [S1]",
+          "start": 0,
+          "end": 106,
+          "category": "money",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc."
+            }
+          ],
+          "reason": "Nguồn S1 xác nhận vào ngày 08/12/2026 (nằm trong khoảng từ 2026-12-01 đến chưa có ngày kết thúc), giá dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm đúng là 220.000 VND.",
+          "method": "semantic_entailment"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "current_listed_price",
+                "status": "supported",
+                "source_ids": [
+                  "S1"
+                ],
+                "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-PRI003",
+            "version": 1,
+            "as_of": "2026-12-08",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "1b2b3eea8adcaa7cd33932bdc31e207089efaabfd79e5be375f8bfeac52f5daa"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND [S1].",
+      "draft_sha256": "3c38b539cd21c1a0a6c27d3ef0ef20c6c9b07f83a6e6845a90a45bd2bc86dedf",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 620,
+          "candidatesTokenCount": 196,
+          "totalTokenCount": 816,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 620
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 1670
+      },
+      "latency_ms": 1680,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER",
+      "decision": {
+        "policy": {
+          "version": "decision-engine-m42-v1",
+          "answer_threshold": 0.85,
+          "strategy_switch_threshold": 0.65,
+          "threshold_status": "provisional_not_validation_selected",
+          "max_retrieval_rounds": 2,
+          "retrieval_budget_seconds": 40,
+          "max_generation_calls": 1,
+          "max_grounding_calls": 1,
+          "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+          "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+        },
+        "history": [
+          {
+            "action": "ANSWER",
+            "reason": "evidence_ready_for_verification",
+            "phase": "evidence",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": true,
+            "round": 1,
+            "remaining_retrieval_rounds": 1,
+            "remaining_seconds": 39.724,
+            "target_parts": [],
+            "strategy": "target_missing",
+            "optimistic_score_bound": 1.0,
+            "measured_confidence": null,
+            "gates": [],
+            "component_availability": {
+              "relevance": true,
+              "coverage": true,
+              "grounding": false,
+              "reliability": true,
+              "freshness": true
+            }
+          },
+          {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        ],
+        "final": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      }
+    }
+  },
+  "published_action": "ANSWER",
+  "published_answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND [S1].",
+  "draft": {
+    "answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND [S1].",
+    "action": "ANSWER",
+    "source_ids": [
+      "S1"
+    ]
+  },
+  "state": "canonical_draft",
+  "features": {
+    "cosine": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part",
+      "extraction_ms": 0.007599999662488699
+    },
+    "reranker": {
+      "value": null,
+      "reason": "not_applicable_structured_or_no_text_part"
+    },
+    "llm_self": {
+      "value": null,
+      "reason": "provider_or_schema_error",
+      "binding": "082e4347b1be7ac03e971a942eff126d5f1d5548296a39662100e6b94bfd05bb"
+    },
+    "weighted": {
+      "value": 1.0,
+      "reason": null,
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "interpretation": "heuristic_not_probability",
+      "gates": [],
+      "original_assessment_ms": 1680,
+      "shared_pre_draft_review_cost_excluded": true
+    }
+  },
+  "label": {
+    "fully_correct": true,
+    "critical_error": false,
+    "correctness": 1,
+    "source": "exact_published_draft_review_reuse",
+    "review_sha256": "4304733c117a1f559ff04b0caf17716d4bf1079af13b27d93178432741e53466",
+    "independent_human_review": false
+  },
+  "collection_status": "completed",
+  "binding": "082e4347b1be7ac03e971a942eff126d5f1d5548296a39662100e6b94bfd05bb",
+  "label_status": "labeled_exact_reuse",
+  "source_kind": "archived_m74_v5",
+  "reranker_feature_origin": {
+    "path": "reports/confidence_experiments_m7.5/run1/cases/QA003.json",
+    "sha256": "7e885930da67ac0b673e0d5cad502724bfed29cc1fc8e2cc9370885d84d681ce",
+    "scoring_function_ast_identical": true,
+    "draft_context_binding_identical": true
+  }
+}

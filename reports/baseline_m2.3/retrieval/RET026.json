@@ -1,0 +1,350 @@
+{
+  "id": "RET026",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:21:30.852304+00:00",
+  "query": "Nhân viên cần thực hiện theo những bước nào khi đề nghị xóa dữ liệu?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "3852f87f-5c46-5fbd-a1fb-4ba5041d2909",
+      "document_id": "DOC-PROC-010",
+      "version": 1,
+      "title": "Chuyển giao cho nhân viên",
+      "content": "## Các bước\n\n1. Ưu tiên yêu cầu gặp nhân viên, không buộc hoàn tất thu thập thông tin mới chuyển.\n2. Tóm tắt lịch sử, mong muốn, lý do chuyển, nguồn và các trường còn thiếu vào hồ sơ nội bộ.\n3. Chỉ báo đã chuyển sau khi lưu trạng thái thành công; không tuyên bố có nhân viên tiếp quản khi chưa có xác nhận.\n4. Khi nhân viên tiếp quản, AI ngừng trả lời tự động; không yêu cầu khách trình bày lại dữ liệu đã có.",
+      "source": "knowledge_base/procedures/proc010.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 254,
+        "display_char_end": 663,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.3571327030658722,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chuyển giao cho nhân viên",
+        "source": "knowledge_base/procedures/proc010.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-011",
+          "DOC-POL-007"
+        ],
+        "document_id": "DOC-PROC-010",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "9860ef04-4dc2-5606-a4f5-731f675cb791",
+      "document_id": "DOC-POL-008",
+      "version": 1,
+      "title": "Dữ liệu cá nhân và quyền riêng tư",
+      "content": "## deletion — Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?\n\nGửi yêu cầu trong chat; nhân viên có quyền sẽ xác minh và xử lý theo quy trình riêng tư. Chatbot không tự tuyên bố đã xóa dữ liệu khi chưa có xác nhận thao tác thành công.",
+      "source": "knowledge_base/policies/pol008.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 514,
+        "display_char_end": 758,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.3302345275878906,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dữ liệu cá nhân và quyền riêng tư",
+        "source": "knowledge_base/policies/pol008.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-008",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "74809871-3f74-5b95-bcd1-00464dbc5877",
+      "document_id": "DOC-FAQ-147",
+      "version": 1,
+      "title": "Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?",
+      "content": "## Câu hỏi\n\nTôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?",
+      "source": "knowledge_base/faq/faq147.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 147,
+        "display_char_end": 216,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 26,
+        "source_line_end": 28
+      },
+      "score": 0.3092045783996582,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?",
+        "source": "knowledge_base/faq/faq147.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-008"
+        ],
+        "document_id": "DOC-FAQ-147",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "95e47037-038f-5032-ae9e-b09cb8eafd44",
+      "document_id": "DOC-FAQ-180",
+      "version": 1,
+      "title": "Nhân viên tiếp quản thì khách có phải kể lại toàn bộ không?",
+      "content": "## Trả lời\n\nKhông yêu cầu kể lại thông tin đã có. Nhân viên nhận lịch sử và hồ sơ nội bộ phù hợp quyền truy cập; AI ngừng phản hồi tự động khi nhân viên tiếp quản.",
+      "source": "knowledge_base/faq/faq180.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 222,
+        "display_char_end": 385,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.30651840567588806,
+      "branch_id": null,
+      "metadata": {
+        "title": "Nhân viên tiếp quản thì khách có phải kể lại toàn bộ không?",
+        "source": "knowledge_base/faq/faq180.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-PROC-010",
+          "DOC-POL-011"
+        ],
+        "document_id": "DOC-FAQ-180",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7b407469-3f26-5971-9133-c77ea69ad7f9",
+      "document_id": "DOC-FAQ-145",
+      "version": 1,
+      "title": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+      "content": "## Trả lời\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.",
+      "source": "knowledge_base/faq/faq145.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 234,
+        "display_char_end": 421,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.29657822847366333,
+      "branch_id": null,
+      "metadata": {
+        "title": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+        "source": "knowledge_base/faq/faq145.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-007"
+        ],
+        "document_id": "DOC-FAQ-145",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-010",
+        "chunk_id": "3852f87f-5c46-5fbd-a1fb-4ba5041d2909",
+        "version": 1,
+        "title": "Chuyển giao cho nhân viên",
+        "source": "knowledge_base/procedures/proc010.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 254,
+          "display_char_end": 663,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ưu tiên yêu cầu gặp nhân viên, không buộc hoàn tất thu thập thông tin mới chuyển.\n2. Tóm tắt lịch sử, mong muốn, lý do chuyển, nguồn và các trường còn thiếu vào hồ sơ nội bộ.\n3. Chỉ báo đã chuyển sau khi lưu trạng thái thành công; không tuyên bố có nhân viên tiếp quản khi chưa có xác nhận.\n4. Khi nhân viên tiếp quản, AI ngừng trả lời tự động; không yêu cầu khách trình bày lại dữ liệu đã có.",
+        "score": 0.3571327030658722,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-008",
+        "chunk_id": "9860ef04-4dc2-5606-a4f5-731f675cb791",
+        "version": 1,
+        "title": "Dữ liệu cá nhân và quyền riêng tư",
+        "source": "knowledge_base/policies/pol008.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 514,
+          "display_char_end": 758,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## deletion — Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?\n\nGửi yêu cầu trong chat; nhân viên có quyền sẽ xác minh và xử lý theo quy trình riêng tư. Chatbot không tự tuyên bố đã xóa dữ liệu khi chưa có xác nhận thao tác thành công.",
+        "score": 0.3302345275878906,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-147",
+        "chunk_id": "74809871-3f74-5b95-bcd1-00464dbc5877",
+        "version": 1,
+        "title": "Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?",
+        "source": "knowledge_base/faq/faq147.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 147,
+          "display_char_end": 216,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 26,
+          "source_line_end": 28
+        },
+        "content": "## Câu hỏi\n\nTôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?",
+        "score": 0.3092045783996582,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-180",
+        "chunk_id": "95e47037-038f-5032-ae9e-b09cb8eafd44",
+        "version": 1,
+        "title": "Nhân viên tiếp quản thì khách có phải kể lại toàn bộ không?",
+        "source": "knowledge_base/faq/faq180.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 222,
+          "display_char_end": 385,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nKhông yêu cầu kể lại thông tin đã có. Nhân viên nhận lịch sử và hồ sơ nội bộ phù hợp quyền truy cập; AI ngừng phản hồi tự động khi nhân viên tiếp quản.",
+        "score": 0.30651840567588806,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-145",
+        "chunk_id": "7b407469-3f26-5971-9133-c77ea69ad7f9",
+        "version": 1,
+        "title": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+        "source": "knowledge_base/faq/faq145.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 234,
+          "display_char_end": 421,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.",
+        "score": 0.29657822847366333,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 3843,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 196.8200999981491,
+    "retrieval_total_ms": 1957.3317000031238,
+    "retrieval_without_embedding_ms": 1760.5116000049748,
+    "context_ms": 1526.156699997955,
+    "total_ms": 3485.973799994099
+  },
+  "ranked_documents": [
+    "DOC-PROC-010",
+    "DOC-POL-008",
+    "DOC-FAQ-147",
+    "DOC-FAQ-180",
+    "DOC-FAQ-145"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

@@ -1,0 +1,214 @@
+{
+  "id": "AC148",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 8,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 14,
+            "timings": {
+              "sql_ms": 382,
+              "dense_ms": 1929,
+              "bm25_ms": 1513,
+              "fusion_ms": 0,
+              "rerank_ms": 11
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "cooldown",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5806667804718018,
+            0.5253140926361084,
+            0.4814103841781616,
+            0.43132662773132324,
+            0.4242391586303711,
+            0.4163247346878052
+          ]
+        },
+        {
+          "strategy": "HYBRID",
+          "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.\nThông tin cần tìm bổ sung: Đúng mã/chương trình, dịch vụ và chi nhánh. Mức giảm được công bố trong SQL. Điều kiện cụ thể của chương trình, không chỉ mức giảm.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 9,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 13,
+            "timings": {
+              "sql_ms": 274,
+              "dense_ms": 1576,
+              "bm25_ms": 1535,
+              "fusion_ms": 0,
+              "rerank_ms": 27
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "warming",
+              "fallback": "rrf"
+            },
+            "round": 2,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5946714878082275,
+            0.4998031258583069,
+            0.4111788868904114,
+            0.44946181774139404,
+            0.41418564319610596,
+            0.41222503781318665,
+            0.40102654695510864
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:22:45.840581+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 3708.908,
+          "usage": {
+            "promptTokenCount": 4269,
+            "candidatesTokenCount": 450,
+            "totalTokenCount": 4719
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:22:52.995151+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 6407.7,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 20448,
+      "cosine": 0.5946714878082275
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 8,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 14,
+            "timings": {
+              "sql_ms": 396,
+              "dense_ms": 1899,
+              "bm25_ms": 1934,
+              "fusion_ms": 0,
+              "rerank_ms": 10
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "warming",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5806667804718018,
+            0.5253140926361084,
+            0.4814103841781616,
+            0.43132662773132324,
+            0.4242391586303711,
+            0.4163247346878052
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:23:06.355715+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 4665.412,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 11618,
+      "cosine": 0.5806667804718018
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:23:11.034022+00:00"
+}

@@ -1,0 +1,615 @@
+{
+  "id": "QA016",
+  "split": "test",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:26:11.768975+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Xét nghiệm nước tiểu tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Ngày 08/12/2026, dịch vụ Xét nghiệm nước tiểu tại chi nhánh Trung Tâm có mức niêm yết là 80.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI031",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI031",
+          "service_id": "SVC016",
+          "branch_id": "BR001",
+          "price": "80000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI031",
+        "title": "Giá Xét nghiệm nước tiểu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 31,
+          "physical_line_end": 32
+        },
+        "content": "Giá Xét nghiệm nước tiểu — Trung Tâm: 80.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 7558,
+    "retrieval": [
+      {
+        "chunk_id": "6dede8fd-9412-57d1-8bf6-46589ea5c468",
+        "document_id": "DOC-FAQ-062",
+        "version": 1,
+        "score": 0.6144822835922241
+      },
+      {
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "document_id": "DOC-FAQ-082",
+        "version": 1,
+        "score": 0.4518222510814667
+      },
+      {
+        "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+        "document_id": "DOC-SVC021",
+        "version": 1,
+        "score": 0.4340307414531708
+      },
+      {
+        "chunk_id": "c709eea0-25ef-5b84-a579-530778968887",
+        "document_id": "DOC-FAQ-063",
+        "version": 1,
+        "score": 0.43327778577804565
+      },
+      {
+        "chunk_id": "13bddb7e-96b3-5b9c-9d7e-d0a1a6e0c187",
+        "document_id": "DOC-FAQ-054",
+        "version": 1,
+        "score": 0.4263426661491394
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7277,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3409,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 3487,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3409
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "6dede8fd-9412-57d1-8bf6-46589ea5c468",
+      "document_id": "DOC-FAQ-062",
+      "version": 1,
+      "title": "Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nXét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq062.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 149,
+        "display_char_end": 220,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.6144822835922241,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq062.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI031",
+          "DOC-SVC016",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-062",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+      "document_id": "DOC-FAQ-082",
+      "version": 1,
+      "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq082.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 139,
+        "display_char_end": 200,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.4518222510814667,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI041",
+          "DOC-SVC021",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-082",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+      "document_id": "DOC-SVC021",
+      "version": 1,
+      "title": "Đo thị lực",
+      "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI041 | Trung Tâm | 100.000 đồng |",
+      "source": "knowledge_base/services/svc021.md",
+      "locator": {
+        "line_start": 34,
+        "line_end": 57,
+        "display_char_start": 237,
+        "display_char_end": 437,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 16,
+        "source_line_start": 43,
+        "source_line_end": 49
+      },
+      "score": 0.4340307414531708,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "100000",
+            "rendered": "100.000 đồng",
+            "record_id": "PRI041"
+          }
+        ],
+        "title": "Đo thị lực",
+        "source": "knowledge_base/services/svc021.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC021",
+          "PRI041",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC021",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC021"
+        ]
+      }
+    },
+    {
+      "chunk_id": "c709eea0-25ef-5b84-a579-530778968887",
+      "document_id": "DOC-FAQ-063",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Xét nghiệm nước tiểu ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Xét nghiệm nước tiểu ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq063.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 147,
+        "display_char_end": 216,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.43327778577804565,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Xét nghiệm nước tiểu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq063.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC016",
+          "PRI031",
+          "PRI032",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-063",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "13bddb7e-96b3-5b9c-9d7e-d0a1a6e0c187",
+      "document_id": "DOC-FAQ-054",
+      "version": 1,
+      "title": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nXét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq054.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 154,
+        "display_char_end": 230,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.4263426661491394,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq054.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI027",
+          "DOC-SVC014",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-054",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI031",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI031",
+          "service_id": "SVC016",
+          "branch_id": "BR001",
+          "price": "80000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI031",
+        "title": "Giá Xét nghiệm nước tiểu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 31,
+          "physical_line_end": 32
+        },
+        "content": "Giá Xét nghiệm nước tiểu — Trung Tâm: 80.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC016",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC016",
+          "name": "Xét nghiệm nước tiểu",
+          "description": "Dịch vụ xét nghiệm nước tiểu theo danh mục; quy cách tiếp nhận do nhân viên hướng dẫn. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC016",
+        "title": "Xét nghiệm nước tiểu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 16,
+          "physical_line_end": 17
+        },
+        "content": "Xét nghiệm nước tiểu: Dịch vụ xét nghiệm nước tiểu theo danh mục; quy cách tiếp nhận do nhân viên hướng dẫn. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-062",
+        "chunk_id": "6dede8fd-9412-57d1-8bf6-46589ea5c468",
+        "version": 1,
+        "title": "Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq062.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nXét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.6144822835922241,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI041",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI041",
+          "service_id": "SVC021",
+          "branch_id": "BR001",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI041",
+        "title": "Giá Đo thị lực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 41,
+          "physical_line_end": 42
+        },
+        "content": "Giá Đo thị lực — Trung Tâm: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC021",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC021",
+          "name": "Đo thị lực",
+          "description": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC021",
+        "title": "Đo thị lực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Đo thị lực: Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-082",
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "version": 1,
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 139,
+          "display_char_end": 200,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.4518222510814667,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC021",
+        "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+        "version": 1,
+        "title": "Đo thị lực",
+        "source": "knowledge_base/services/svc021.md",
+        "locator": {
+          "line_start": 34,
+          "line_end": 57,
+          "display_char_start": 237,
+          "display_char_end": 437,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 16,
+          "source_line_start": 43,
+          "source_line_end": 49
+        },
+        "content": "## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI041 | Trung Tâm | 100.000 đồng |",
+        "score": 0.4340307414531708,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-063",
+        "chunk_id": "c709eea0-25ef-5b84-a579-530778968887",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Xét nghiệm nước tiểu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq063.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 147,
+          "display_char_end": 216,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Xét nghiệm nước tiểu ở chi nhánh nào?",
+        "score": 0.43327778577804565,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI027",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI027",
+          "service_id": "SVC014",
+          "branch_id": "BR001",
+          "price": "170000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI027",
+        "title": "Giá Xét nghiệm chức năng thận — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 27,
+          "physical_line_end": 28
+        },
+        "content": "Giá Xét nghiệm chức năng thận — Trung Tâm: 170.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC014",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC014",
+          "name": "Xét nghiệm chức năng thận",
+          "description": "Dịch vụ xét nghiệm chức năng thận theo danh mục giả lập; không bao gồm chẩn đoán qua chat. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC014",
+        "title": "Xét nghiệm chức năng thận",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "content": "Xét nghiệm chức năng thận: Dịch vụ xét nghiệm chức năng thận theo danh mục giả lập; không bao gồm chẩn đoán qua chat. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-054",
+        "chunk_id": "13bddb7e-96b3-5b9c-9d7e-d0a1a6e0c187",
+        "version": 1,
+        "title": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq054.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 154,
+          "display_char_end": 230,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nXét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.4263426661491394,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7277,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 93.803,
+    "retrieval_total_ms": 892.162,
+    "retrieval_without_embedding_ms": 798.359,
+    "context_ms": 1104.702,
+    "generation_ms": 5556.267,
+    "total_ms": 7557.631
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:26:13.769401+00:00",
+      "http_status": 200,
+      "latency_ms": 5553.332,
+      "usage": {
+        "promptTokenCount": 3409,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 3487
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:26:19.327446+00:00"
+}

@@ -1,0 +1,344 @@
+{
+  "id": "RET018",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:21:02.977097+00:00",
+  "query": "Khi gửi yêu cầu hẹn, có cần tải ảnh giấy tờ nhận dạng cá nhân lên không?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+      "document_id": "DOC-POL-001",
+      "version": 1,
+      "title": "Đặt lịch",
+      "content": "## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.",
+      "source": "knowledge_base/policies/pol001.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 503,
+        "display_char_end": 762,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.5047475695610046,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đặt lịch",
+        "source": "knowledge_base/policies/pol001.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+      "document_id": "DOC-FAQ-126",
+      "version": 1,
+      "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+      "content": "## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.",
+      "source": "knowledge_base/faq/faq126.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 176,
+        "display_char_end": 388,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.47787758708000183,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+        "source": "knowledge_base/faq/faq126.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-126",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a28a162c-56fc-5d53-8482-f5e32a340269",
+      "document_id": "DOC-POL-008",
+      "version": 1,
+      "title": "Dữ liệu cá nhân và quyền riêng tư",
+      "content": "## minimum — Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.",
+      "source": "knowledge_base/policies/pol008.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 256,
+        "display_char_end": 512,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.4372793138027191,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dữ liệu cá nhân và quyền riêng tư",
+        "source": "knowledge_base/policies/pol008.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-008",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+      "document_id": "DOC-FAQ-146",
+      "version": 1,
+      "title": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+      "content": "## Câu hỏi\n\nChatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+      "source": "knowledge_base/faq/faq146.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 153,
+        "display_char_end": 228,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 26,
+        "source_line_end": 28
+      },
+      "score": 0.4058753252029419,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+        "source": "knowledge_base/faq/faq146.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-008"
+        ],
+        "document_id": "DOC-FAQ-146",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+      "document_id": "DOC-POL-011",
+      "version": 1,
+      "title": "Phạm vi chatbot và chuyển nhân viên",
+      "content": "## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+      "source": "knowledge_base/policies/pol011.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 525,
+        "display_char_end": 766,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4057074189186096,
+      "branch_id": null,
+      "metadata": {
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "source": "knowledge_base/policies/pol011.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-011",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-001",
+        "chunk_id": "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+        "version": 1,
+        "title": "Đặt lịch",
+        "source": "knowledge_base/policies/pol001.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 503,
+          "display_char_end": 762,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.",
+        "score": 0.5047475695610046,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-126",
+        "chunk_id": "dc9b1cce-a54d-5433-b34a-b1d05e93a602",
+        "version": 1,
+        "title": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+        "source": "knowledge_base/faq/faq126.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 176,
+          "display_char_end": 388,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.",
+        "score": 0.47787758708000183,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-008",
+        "chunk_id": "a28a162c-56fc-5d53-8482-f5e32a340269",
+        "version": 1,
+        "title": "Dữ liệu cá nhân và quyền riêng tư",
+        "source": "knowledge_base/policies/pol008.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 256,
+          "display_char_end": 512,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## minimum — Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?\n\nKhông. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.",
+        "score": 0.4372793138027191,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-146",
+        "chunk_id": "a890702a-53ed-5b0d-ae89-0e56e34e4af0",
+        "version": 1,
+        "title": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+        "source": "knowledge_base/faq/faq146.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 153,
+          "display_char_end": 228,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 26,
+          "source_line_end": 28
+        },
+        "content": "## Câu hỏi\n\nChatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+        "score": 0.4058753252029419,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-011",
+        "chunk_id": "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+        "version": 1,
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "source": "knowledge_base/policies/pol011.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 525,
+          "display_char_end": 766,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+        "score": 0.4057074189186096,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 3747,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 368.72369999764487,
+    "retrieval_total_ms": 2214.7412999911467,
+    "retrieval_without_embedding_ms": 1846.0175999935018,
+    "context_ms": 2185.227699999814,
+    "total_ms": 4401.96940000169
+  },
+  "ranked_documents": [
+    "DOC-POL-001",
+    "DOC-FAQ-126",
+    "DOC-POL-008",
+    "DOC-FAQ-146",
+    "DOC-POL-011"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.3333333333333333
+  },
+  "sql_context_coverage": null
+}

@@ -1,0 +1,594 @@
+{
+  "id": "QA024",
+  "variant": "V2",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-761515821123a204d3",
+  "identity": "2324460b9b8ab80c19975a2fc84481308dac6cc1c843b72a577e3d0fe7a4a74a",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Mức giá niêm yết cho dịch vụ Điện tâm đồ tại chi nhánh Trung Tâm vào ngày 08/12/2026 là 160.000 đồng, áp dụng từ ngày 2026-12-01 [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1618.859,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3827,
+        "candidatesTokenCount": 90,
+        "totalTokenCount": 3917,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3827
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1154.608
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-074",
+        "version": 1,
+        "chunk_id": "4bd6ef45-0779-5258-aad6-c27bc728f051",
+        "chunk_ids": [
+          "468f2e7c-7f0e-5d8f-9412-7c1689a57a7d",
+          "4bd6ef45-0779-5258-aad6-c27bc728f051",
+          "a91c6327-811a-56d4-8cfc-f45b0ec4e0b5",
+          "f1ebf286-ff5a-55e6-bc8b-341af02acece"
+        ],
+        "title": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐiện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI037, DOC-SVC019, DOC-POL-004",
+        "source": "knowledge_base/faq/faq074.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 202,
+          "source_line_start": 24,
+          "display_char_start": 140,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7856529951095581,
+          "bm25": 24.787262826681662
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-082",
+        "version": 1,
+        "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "chunk_ids": [
+          "e3baf82b-5ed6-57a0-932d-38a617acebcb",
+          "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+          "65d3570c-83fb-54f9-acf1-d798b96f325d",
+          "3643940c-6904-5329-b74a-e88f954d8d29"
+        ],
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI041, DOC-SVC021, DOC-POL-004",
+        "source": "knowledge_base/faq/faq082.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 200,
+          "source_line_start": 24,
+          "display_char_start": 139,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.7156477570533752,
+          "bm25": 15.389057751503397
+        },
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-066",
+        "version": 1,
+        "chunk_id": "2e111e1e-d039-50b4-b5e0-a0958fe40980",
+        "chunk_ids": [
+          "7c82ecab-71d3-53fa-8b69-8df5370f6844",
+          "883ed17d-0bca-52fe-b224-87d8aae99bb4",
+          "2e111e1e-d039-50b4-b5e0-a0958fe40980",
+          "2120b13f-ab31-52a9-bda9-108d14cef036"
+        ],
+        "title": "Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nSiêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 250.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI033, DOC-SVC017, DOC-POL-004",
+        "source": "knowledge_base/faq/faq066.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 373,
+          "source_line_start": 24,
+          "display_char_start": 206,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.6902921199798584,
+          "bm25": 15.389057751503397
+        },
+        "rrf_score": 0.03125763125763126,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-026",
+        "version": 1,
+        "chunk_id": "cad4767b-a738-595c-91b3-2434ca74b356",
+        "chunk_ids": [
+          "2e5560d7-63b0-5c8e-af14-357f8b4192a6",
+          "6de607b1-3241-50f4-8c5a-4a20ad3240b9",
+          "cad4767b-a738-595c-91b3-2434ca74b356",
+          "c5e33742-425f-58ef-a7dd-2d789c480105"
+        ],
+        "title": "Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 280.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI013, DOC-SVC007, DOC-POL-004",
+        "source": "knowledge_base/faq/faq026.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 383,
+          "source_line_start": 24,
+          "display_char_start": 216,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.6820365190505981,
+          "bm25": 15.389057751503397
+        },
+        "rrf_score": 0.030303030303030304,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-062",
+        "version": 1,
+        "chunk_id": "6b60bbb7-eeae-555e-a188-47ad79a14262",
+        "chunk_ids": [
+          "fa228e72-29ec-5ead-bd2f-7ef831cc5482",
+          "6dede8fd-9412-57d1-8bf6-46589ea5c468",
+          "6b60bbb7-eeae-555e-a188-47ad79a14262",
+          "9c579629-bc19-5596-b457-a80a26259388"
+        ],
+        "title": "Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 80.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI031, DOC-SVC016, DOC-POL-004",
+        "source": "knowledge_base/faq/faq062.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 388,
+          "source_line_start": 24,
+          "display_char_start": 222,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 9,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.68022221326828,
+          "bm25": 15.389057751503397
+        },
+        "rrf_score": 0.029877369007803793,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Mức giá niêm yết cho dịch vụ Điện tâm đồ tại chi nhánh Trung Tâm vào ngày 08/12/2026 là 160.000 đồng, áp dụng từ ngày 2026-12-01 [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3827,
+        "candidatesTokenCount": 90,
+        "totalTokenCount": 3917,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3827
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-074",
+      "version": 1,
+      "chunk_id": "4bd6ef45-0779-5258-aad6-c27bc728f051",
+      "chunk_ids": [
+        "468f2e7c-7f0e-5d8f-9412-7c1689a57a7d",
+        "4bd6ef45-0779-5258-aad6-c27bc728f051",
+        "a91c6327-811a-56d4-8cfc-f45b0ec4e0b5",
+        "f1ebf286-ff5a-55e6-bc8b-341af02acece"
+      ],
+      "title": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐiện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI037, DOC-SVC019, DOC-POL-004",
+      "source": "knowledge_base/faq/faq074.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 202,
+        "source_line_start": 24,
+        "display_char_start": 140,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7856529951095581,
+        "bm25": 24.787262826681662
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-082",
+      "version": 1,
+      "chunk_id": "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+      "chunk_ids": [
+        "e3baf82b-5ed6-57a0-932d-38a617acebcb",
+        "ba5fa402-01f7-5832-950c-262d3e2b1d08",
+        "65d3570c-83fb-54f9-acf1-d798b96f325d",
+        "3643940c-6904-5329-b74a-e88f954d8d29"
+      ],
+      "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐo thị lực tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI041, DOC-SVC021, DOC-POL-004",
+      "source": "knowledge_base/faq/faq082.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 200,
+        "source_line_start": 24,
+        "display_char_start": 139,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.7156477570533752,
+        "bm25": 15.389057751503397
+      },
+      "rrf_score": 0.031754032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-066",
+      "version": 1,
+      "chunk_id": "2e111e1e-d039-50b4-b5e0-a0958fe40980",
+      "chunk_ids": [
+        "7c82ecab-71d3-53fa-8b69-8df5370f6844",
+        "883ed17d-0bca-52fe-b224-87d8aae99bb4",
+        "2e111e1e-d039-50b4-b5e0-a0958fe40980",
+        "2120b13f-ab31-52a9-bda9-108d14cef036"
+      ],
+      "title": "Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nSiêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 250.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI033, DOC-SVC017, DOC-POL-004",
+      "source": "knowledge_base/faq/faq066.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 373,
+        "source_line_start": 24,
+        "display_char_start": 206,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.6902921199798584,
+        "bm25": 15.389057751503397
+      },
+      "rrf_score": 0.03125763125763126,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-026",
+      "version": 1,
+      "chunk_id": "cad4767b-a738-595c-91b3-2434ca74b356",
+      "chunk_ids": [
+        "2e5560d7-63b0-5c8e-af14-357f8b4192a6",
+        "6de607b1-3241-50f4-8c5a-4a20ad3240b9",
+        "cad4767b-a738-595c-91b3-2434ca74b356",
+        "c5e33742-425f-58ef-a7dd-2d789c480105"
+      ],
+      "title": "Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 280.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI013, DOC-SVC007, DOC-POL-004",
+      "source": "knowledge_base/faq/faq026.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 383,
+        "source_line_start": 24,
+        "display_char_start": 216,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.6820365190505981,
+        "bm25": 15.389057751503397
+      },
+      "rrf_score": 0.030303030303030304,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-062",
+      "version": 1,
+      "chunk_id": "6b60bbb7-eeae-555e-a188-47ad79a14262",
+      "chunk_ids": [
+        "fa228e72-29ec-5ead-bd2f-7ef831cc5482",
+        "6dede8fd-9412-57d1-8bf6-46589ea5c468",
+        "6b60bbb7-eeae-555e-a188-47ad79a14262",
+        "9c579629-bc19-5596-b457-a80a26259388"
+      ],
+      "title": "Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 80.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI031, DOC-SVC016, DOC-POL-004",
+      "source": "knowledge_base/faq/faq062.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 388,
+        "source_line_start": 24,
+        "display_char_start": 222,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 9,
+        "bm25": 5
+      },
+      "channel_scores": {
+        "dense": 0.68022221326828,
+        "bm25": 15.389057751503397
+      },
+      "rrf_score": 0.029877369007803793,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-074",
+    "DOC-FAQ-082",
+    "DOC-FAQ-066",
+    "DOC-FAQ-026",
+    "DOC-FAQ-062"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

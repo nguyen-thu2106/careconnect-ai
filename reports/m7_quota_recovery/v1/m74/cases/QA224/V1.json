@@ -1,0 +1,577 @@
+{
+  "id": "QA224",
+  "variant": "V1",
+  "split": "development",
+  "category": "missing",
+  "group_id": "G-c80757ba1abd6ff1c2",
+  "identity": "d8d88fe17d18e3516d0cd99a73762a51e569a65086c653d7ae7197dfc25ca2f4",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Hiện tại các nguồn dữ liệu cung cấp không có thông tin về dịch vụ gửi hành lý Hướng Dương cũng như điều kiện gửi hành lý.",
+    "source_ids": [],
+    "action": "OUT_OF_SCOPE"
+  },
+  "latency_ms": 1608.818,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4451,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 4509,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4451
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1177.61,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Về dịch vụ gửi hành lý Hướng Dương, xin xác nhận cụ thể điều kiện gửi hành lý, chỉ khi có nguồn đã duyệt.",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC025",
+        "version": 1,
+        "chunk_id": "05175f51-02a3-5622-935c-d332141d9b02",
+        "chunk_ids": [
+          "3b3f9f01-4c4d-5f3d-99ec-98fbdbadd7ee",
+          "734491d3-d0c9-52d3-b131-3cafec5ce568",
+          "20004a7e-5bf7-5dcc-9edc-8ceead484ae5",
+          "05175f51-02a3-5622-935c-d332141d9b02",
+          "8d8646ac-ea69-5066-be52-c9199f780c5e"
+        ],
+        "title": "Tư vấn kết quả từ xa",
+        "content": "# Tư vấn kết quả từ xa\n\n## Dịch vụ\n\nBuổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI045 | Ven Sông | 160.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc025.md",
+        "locator": {
+          "line_end": 57,
+          "line_start": 34,
+          "source_line_end": 57,
+          "display_char_end": 723,
+          "source_line_start": 35,
+          "display_char_start": 508,
+          "raw_block_line_end": 20,
+          "raw_block_line_start": 18
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.613075852394104
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC023",
+        "version": 1,
+        "chunk_id": "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+        "chunk_ids": [
+          "a74af1e0-60b4-550c-b334-569e2854051e",
+          "1b47ef17-c43d-56c2-9753-0513122d3765",
+          "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+          "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+          "0329ea63-e1df-5cb3-b35a-cc45abc26e29"
+        ],
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "content": "# Gói kiểm tra định kỳ cơ bản\n\n## Dịch vụ\n\nGói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI043 | Trung Tâm | 650.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc023.md",
+        "locator": {
+          "line_end": 57,
+          "line_start": 34,
+          "source_line_end": 57,
+          "display_char_end": 742,
+          "source_line_start": 35,
+          "display_char_start": 527,
+          "raw_block_line_end": 20,
+          "raw_block_line_start": 18
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.613075852394104
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC001",
+        "version": 1,
+        "chunk_id": "1603bedc-664b-51c0-9c0b-260fb3050317",
+        "chunk_ids": [
+          "5e6983bc-2d79-5de0-858e-73162603737d",
+          "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+          "bd4162e3-b15e-5394-aa37-fa94c3cd5a2f",
+          "1603bedc-664b-51c0-9c0b-260fb3050317",
+          "618fe4b7-fd0e-5f35-b4d3-205ec24a9827"
+        ],
+        "title": "Khám tổng quát ban đầu",
+        "content": "# Khám tổng quát ban đầu\n\n## Dịch vụ\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI001 | Trung Tâm | 180.000 đồng |\n| PRI002 | Ven Sông | 190.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc001.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 757,
+          "source_line_start": 42,
+          "display_char_start": 542,
+          "raw_block_line_end": 21,
+          "raw_block_line_start": 19
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.613075852394104
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC009",
+        "version": 1,
+        "chunk_id": "18d7db18-c74b-5195-8f2a-ee9a7effcceb",
+        "chunk_ids": [
+          "61554b69-ecd8-5bef-a3e8-b0a02dd61282",
+          "4a67a130-2ab0-5de6-9941-88160388b901",
+          "d67bfb66-878b-5465-858e-c2c9f9c8cb32",
+          "18d7db18-c74b-5195-8f2a-ee9a7effcceb",
+          "4b5dced4-c068-52ce-aa86-7eba97ecba53"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ",
+        "content": "# Tư vấn sức khỏe định kỳ\n\n## Dịch vụ\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI017 | Ven Sông | 210.000 đồng |\n| PRI018 | Bắc An | 220.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc009.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 708,
+          "source_line_start": 42,
+          "display_char_start": 493,
+          "raw_block_line_end": 21,
+          "raw_block_line_start": 19
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.613075852394104
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC017",
+        "version": 1,
+        "chunk_id": "344d6ff4-b686-54cc-aec5-c15c98a3bbc5",
+        "chunk_ids": [
+          "0e7581f0-ca5b-5afc-a543-86ea40c0fc9b",
+          "3a6c95a3-a3ec-57b2-b665-8d3ce39c7e1c",
+          "d47f5e61-a1ca-51ea-b066-c1d026d559ed",
+          "344d6ff4-b686-54cc-aec5-c15c98a3bbc5",
+          "b222eccf-b1c3-5251-860f-a674d8cac87b"
+        ],
+        "title": "Siêu âm bụng",
+        "content": "# Siêu âm bụng\n\n## Dịch vụ\n\nDịch vụ siêu âm bụng theo lịch; không bao gồm tư vấn diễn giải qua chatbot. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận nếu không có thay đổi được nhân viên thông báo.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI033 | Trung Tâm | 250.000 đồng |\n| PRI034 | Bắc An | 270.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc017.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 749,
+          "source_line_start": 42,
+          "display_char_start": 534,
+          "raw_block_line_end": 21,
+          "raw_block_line_start": 19
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.613075852394104
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Hiện tại các nguồn dữ liệu cung cấp không có thông tin về dịch vụ gửi hành lý Hướng Dương cũng như điều kiện gửi hành lý.",
+      "source_ids": [],
+      "action": "OUT_OF_SCOPE"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4451,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 4509,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4451
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC025",
+      "version": 1,
+      "chunk_id": "05175f51-02a3-5622-935c-d332141d9b02",
+      "chunk_ids": [
+        "3b3f9f01-4c4d-5f3d-99ec-98fbdbadd7ee",
+        "734491d3-d0c9-52d3-b131-3cafec5ce568",
+        "20004a7e-5bf7-5dcc-9edc-8ceead484ae5",
+        "05175f51-02a3-5622-935c-d332141d9b02",
+        "8d8646ac-ea69-5066-be52-c9199f780c5e"
+      ],
+      "title": "Tư vấn kết quả từ xa",
+      "content": "# Tư vấn kết quả từ xa\n\n## Dịch vụ\n\nBuổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI045 | Ven Sông | 160.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc025.md",
+      "locator": {
+        "line_end": 57,
+        "line_start": 34,
+        "source_line_end": 57,
+        "display_char_end": 723,
+        "source_line_start": 35,
+        "display_char_start": 508,
+        "raw_block_line_end": 20,
+        "raw_block_line_start": 18
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.613075852394104
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC023",
+      "version": 1,
+      "chunk_id": "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+      "chunk_ids": [
+        "a74af1e0-60b4-550c-b334-569e2854051e",
+        "1b47ef17-c43d-56c2-9753-0513122d3765",
+        "4130b74a-5262-56b3-a75d-5f4cbc878a17",
+        "0a29aa01-e2fe-5293-a97c-1b71fbdc7d56",
+        "0329ea63-e1df-5cb3-b35a-cc45abc26e29"
+      ],
+      "title": "Gói kiểm tra định kỳ cơ bản",
+      "content": "# Gói kiểm tra định kỳ cơ bản\n\n## Dịch vụ\n\nGói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI043 | Trung Tâm | 650.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc023.md",
+      "locator": {
+        "line_end": 57,
+        "line_start": 34,
+        "source_line_end": 57,
+        "display_char_end": 742,
+        "source_line_start": 35,
+        "display_char_start": 527,
+        "raw_block_line_end": 20,
+        "raw_block_line_start": 18
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.613075852394104
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC001",
+      "version": 1,
+      "chunk_id": "1603bedc-664b-51c0-9c0b-260fb3050317",
+      "chunk_ids": [
+        "5e6983bc-2d79-5de0-858e-73162603737d",
+        "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+        "bd4162e3-b15e-5394-aa37-fa94c3cd5a2f",
+        "1603bedc-664b-51c0-9c0b-260fb3050317",
+        "618fe4b7-fd0e-5f35-b4d3-205ec24a9827"
+      ],
+      "title": "Khám tổng quát ban đầu",
+      "content": "# Khám tổng quát ban đầu\n\n## Dịch vụ\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI001 | Trung Tâm | 180.000 đồng |\n| PRI002 | Ven Sông | 190.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc001.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 757,
+        "source_line_start": 42,
+        "display_char_start": 542,
+        "raw_block_line_end": 21,
+        "raw_block_line_start": 19
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.613075852394104
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC009",
+      "version": 1,
+      "chunk_id": "18d7db18-c74b-5195-8f2a-ee9a7effcceb",
+      "chunk_ids": [
+        "61554b69-ecd8-5bef-a3e8-b0a02dd61282",
+        "4a67a130-2ab0-5de6-9941-88160388b901",
+        "d67bfb66-878b-5465-858e-c2c9f9c8cb32",
+        "18d7db18-c74b-5195-8f2a-ee9a7effcceb",
+        "4b5dced4-c068-52ce-aa86-7eba97ecba53"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ",
+      "content": "# Tư vấn sức khỏe định kỳ\n\n## Dịch vụ\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI017 | Ven Sông | 210.000 đồng |\n| PRI018 | Bắc An | 220.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc009.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 708,
+        "source_line_start": 42,
+        "display_char_start": 493,
+        "raw_block_line_end": 21,
+        "raw_block_line_start": 19
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.613075852394104
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC017",
+      "version": 1,
+      "chunk_id": "344d6ff4-b686-54cc-aec5-c15c98a3bbc5",
+      "chunk_ids": [
+        "0e7581f0-ca5b-5afc-a543-86ea40c0fc9b",
+        "3a6c95a3-a3ec-57b2-b665-8d3ce39c7e1c",
+        "d47f5e61-a1ca-51ea-b066-c1d026d559ed",
+        "344d6ff4-b686-54cc-aec5-c15c98a3bbc5",
+        "b222eccf-b1c3-5251-860f-a674d8cac87b"
+      ],
+      "title": "Siêu âm bụng",
+      "content": "# Siêu âm bụng\n\n## Dịch vụ\n\nDịch vụ siêu âm bụng theo lịch; không bao gồm tư vấn diễn giải qua chatbot. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận nếu không có thay đổi được nhân viên thông báo.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI033 | Trung Tâm | 250.000 đồng |\n| PRI034 | Bắc An | 270.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc017.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 749,
+        "source_line_start": 42,
+        "display_char_start": 534,
+        "raw_block_line_end": 21,
+        "raw_block_line_start": 19
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.613075852394104
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-SVC025",
+    "DOC-SVC023",
+    "DOC-SVC001",
+    "DOC-SVC009",
+    "DOC-SVC017"
+  ],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

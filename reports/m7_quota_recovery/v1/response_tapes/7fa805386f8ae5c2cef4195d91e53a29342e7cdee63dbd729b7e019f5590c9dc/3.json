@@ -1,0 +1,37 @@
+{
+  "identity": "d819b03c79445a8e4725a64199aa08cdc31b60468c2ef1eb328535bd72b38c84",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"claims\": [\n    {\n      \"id\": \"C1\",\n      \"text\": \"Khi chứng từ ban đầu không còn và bạn muốn xin lại chứng từ thanh toán, bạn cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu [S1, S2]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu.\"\n        }\n      ],\n      \"reason\": \"Nguồn S1 và S2 đều nêu rõ cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu khi xin lại chứng từ.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"text\": \"Lưu ý không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat, sau đó nhân viên sẽ xác nhận cách gửi chứng từ phù hợp [S1, S2]\",\n      \"verdict\": \"supported\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\"\n        }\n      ],\n      \"reason\": \"Nguồn S1 và S2 đều quy định không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat, và nhân viên sẽ xác nhận cách gửi chứng từ phù hợp.\"\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uK0mpKrjYNJoGwcdWuzE0Y4DVa03EmVk25SJm0GPWbVYhJIaaE4weIhk28+4dR5fWbRRemsYssz9XPG0uhJOcDT7BvxjkPKXqH01izN1xcdXq3AGhcmazPMn/7NEhmvOfBL+qhw1LSoU6HgUOyWUIypZlZYWIrR8qUwCxDsUqBn5Z4kHUFhpZIOOCf6jaVO207QZNlFLrTTwDQvbE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1028,
+      "candidatesTokenCount": 366,
+      "totalTokenCount": 1394,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1028
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "7Msea8D0MNG4g8UPv-aSwAg"
+  },
+  "network_seconds": 1.5264736999961315,
+  "ledger_request_id": 90,
+  "envelope_sha256": "4704ccd5648f4f716ad536cf3ed4c244f2ed46cb1d9a83f33d319b1cbab9cc95"
+}

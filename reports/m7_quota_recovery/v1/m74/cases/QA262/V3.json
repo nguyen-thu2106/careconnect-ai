@@ -1,0 +1,340 @@
+{
+  "id": "QA262",
+  "variant": "V3",
+  "split": "development",
+  "category": "temporal_conflict",
+  "group_id": "G-4df1e2832c99adf1e5",
+  "identity": "27b4171e48af4d53faac88f8178967edcc5c785e9b19d4ca04a541a916066641",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Tại ngày 2026-12-12, mức giá hiện hành cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Ven Sông là 190.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI002",
+        "record_table": "service_prices",
+        "record": {
+          "price": "190000",
+          "currency": "VND",
+          "price_id": "PRI002",
+          "branch_id": "BR002",
+          "service_id": "SVC001",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI002",
+        "version": 1,
+        "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+        "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": "BR002",
+    "latency_ms": 1057,
+    "retrieval": [
+      {
+        "document_id": "REC-PRI002",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi có bản giá cũ 179000 đồng cho Khám tổng quát ban đầu ở Ven Sông, hết hạn cuối tháng Chín. Tại ngày 2026-12-12, mức nào có căn cứ hiện hành?",
+      "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-12.",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR002",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "date": {
+          "value": "2026-12-12",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-12.",
+          "branch_id": "BR002",
+          "service_id": "SVC001",
+          "requested_date": "2026-12-12",
+          "weekday": null,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi có bản giá cũ 179000 đồng cho Khám tổng quát ban đầu ở Ven Sông, hết hạn cuối tháng Chín. Tại ngày 2026-12-12, mức nào có căn cứ hiện hành?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 13,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 2,
+        "generation_ms": 743
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 149,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR002",
+          "service_id": "SVC001",
+          "rrf_documents": [],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": []
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 858,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 940,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 858
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 1194.595,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 858,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 940,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 858
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 739.498,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "service_prices",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 149,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR002",
+      "service_id": "SVC001"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Tôi có bản giá cũ 179000 đồng cho Khám tổng quát ban đầu ở Ven Sông, hết hạn cuối tháng Chín. Tại ngày 2026-12-12, mức nào có căn cứ hiện hành?\", \"interpreted_questions\": [{\"intent\": \"PRICE\", \"query\": \"Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu? Ngày cần hỏi: 2026-12-12.\", \"branch_id\": \"BR002\", \"service_id\": \"SVC001\", \"requested_date\": \"2026-12-12\", \"weekday\": null, \"strategy\": \"SQL\"}]}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "PRI002",
+        "record_table": "service_prices",
+        "record": {
+          "price": "190000",
+          "currency": "VND",
+          "price_id": "PRI002",
+          "branch_id": "BR002",
+          "service_id": "SVC001",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI002",
+        "version": 1,
+        "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+        "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Tại ngày 2026-12-12, mức giá hiện hành cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Ven Sông là 190.000 VND [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 858,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 940,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 858
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI002",
+      "record_table": "service_prices",
+      "record": {
+        "price": "190000",
+        "currency": "VND",
+        "price_id": "PRI002",
+        "branch_id": "BR002",
+        "service_id": "SVC001",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI002",
+      "version": 1,
+      "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+      "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 2,
+        "physical_line_end": 3
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRI002"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

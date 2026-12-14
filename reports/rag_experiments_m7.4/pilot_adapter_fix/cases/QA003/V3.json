@@ -1,0 +1,49 @@
+{
+  "id": "QA003",
+  "variant": "V3",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-13f96461edaf67ef7e",
+  "identity": "3e8c56c8f333135d03e88929b7a58cbb719321cbfd075274df13479f5431247f",
+  "phase_started": "pilot",
+  "status": "error",
+  "error_code": "AttributeError",
+  "latency_ms": 565.722,
+  "http": [],
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "service_prices",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 286,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR001",
+      "service_id": "SVC002"
+    }
+  ],
+  "generation": null,
+  "context": [],
+  "retrieval_top_5": [],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 0
+  }
+}

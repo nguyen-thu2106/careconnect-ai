@@ -1,0 +1,532 @@
+{
+  "id": "QA266",
+  "variant": "V2",
+  "split": "development",
+  "category": "temporal_conflict",
+  "group_id": "G-ccfbf34095bfd9969c",
+  "identity": "770b3efa6e71f3c6d01415fc6cd4f362fe6b51c7076b79466c07a77251615320",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Hai thông báo thử nghiệm đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc theo [S1] và 5 ngày làm việc theo [S2]) cho cùng tình huống kiểm thử development-1. Do nguồn mâu thuẫn, hệ thống cần chuyển nhân viên xử lý hoặc kiểm tra lại tài liệu chính thức.",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "HUMAN_HANDOFF"
+  },
+  "latency_ms": 2201.467,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3179,
+        "candidatesTokenCount": 114,
+        "totalTokenCount": 3293,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3179
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1011.664
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-1 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "FIX-CONFLICT-development-1-2",
+        "version": 1,
+        "chunk_id": "d456c97d-338b-5ae4-aca6-035950e64e82",
+        "chunk_ids": [
+          "d456c97d-338b-5ae4-aca6-035950e64e82"
+        ],
+        "title": "FIX-CONFLICT-development-1-2",
+        "content": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc.",
+        "source": "m74-fixtures/FIX-CONFLICT-development-1-2.md",
+        "locator": {
+          "fixture_id": "FIX-CONFLICT-development-1-2"
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7459566593170166,
+          "bm25": 29.022151984387154
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "FIX-CONFLICT-development-1-5",
+        "version": 1,
+        "chunk_id": "e904d7e0-bc48-5495-b5cb-7ce663749039",
+        "chunk_ids": [
+          "e904d7e0-bc48-5495-b5cb-7ce663749039"
+        ],
+        "title": "FIX-CONFLICT-development-1-5",
+        "content": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc.",
+        "source": "m74-fixtures/FIX-CONFLICT-development-1-5.md",
+        "locator": {
+          "fixture_id": "FIX-CONFLICT-development-1-5"
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.7325206995010376,
+          "bm25": 29.022151984387154
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-137",
+        "version": 1,
+        "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+        "chunk_ids": [
+          "76ad92a3-442f-543f-bca2-3e5d1fbdc9f0",
+          "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+          "7f3a5c4b-f20e-5665-a2c7-1c53b921f86f",
+          "c6927b69-f522-5c90-964a-59a53e08596e"
+        ],
+        "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+        "content": "# Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Câu hỏi\n\nTôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Trả lời\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq137.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 216,
+          "source_line_start": 22,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 9
+        },
+        "channel_scores": {
+          "dense": 0.5954874753952026,
+          "bm25": 9.282158053372267
+        },
+        "rrf_score": 0.03036576949620428,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-178",
+        "version": 1,
+        "chunk_id": "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "chunk_ids": [
+          "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+          "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+          "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+          "f7903cee-534f-5e49-9463-da9043abb312"
+        ],
+        "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+        "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+        "source": "knowledge_base/faq/faq178.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 246,
+          "source_line_start": 23,
+          "display_char_start": 162,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 3
+        },
+        "channel_scores": {
+          "bm25": 19.33020292588541
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-177",
+        "version": 1,
+        "chunk_id": "002a1911-187c-5733-b4e0-3e375178b9bb",
+        "chunk_ids": [
+          "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+          "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+          "002a1911-187c-5733-b4e0-3e375178b9bb",
+          "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+        ],
+        "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+        "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+        "source": "knowledge_base/faq/faq177.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 356,
+          "source_line_start": 25,
+          "display_char_start": 236,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 15.705126558513069
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Hai thông báo thử nghiệm đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc theo [S1] và 5 ngày làm việc theo [S2]) cho cùng tình huống kiểm thử development-1. Do nguồn mâu thuẫn, hệ thống cần chuyển nhân viên xử lý hoặc kiểm tra lại tài liệu chính thức.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "action": "HUMAN_HANDOFF"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3179,
+        "candidatesTokenCount": 114,
+        "totalTokenCount": 3293,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3179
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "FIX-CONFLICT-development-1-2",
+      "version": 1,
+      "chunk_id": "d456c97d-338b-5ae4-aca6-035950e64e82",
+      "chunk_ids": [
+        "d456c97d-338b-5ae4-aca6-035950e64e82"
+      ],
+      "title": "FIX-CONFLICT-development-1-2",
+      "content": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 2 ngày làm việc.",
+      "source": "m74-fixtures/FIX-CONFLICT-development-1-2.md",
+      "locator": {
+        "fixture_id": "FIX-CONFLICT-development-1-2"
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7459566593170166,
+        "bm25": 29.022151984387154
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "FIX-CONFLICT-development-1-5",
+      "version": 1,
+      "chunk_id": "e904d7e0-bc48-5495-b5cb-7ce663749039",
+      "chunk_ids": [
+        "e904d7e0-bc48-5495-b5cb-7ce663749039"
+      ],
+      "title": "FIX-CONFLICT-development-1-5",
+      "content": "Tình huống kiểm thử development-1: phản hồi yêu cầu nhận bản sao hướng dẫn trong 5 ngày làm việc.",
+      "source": "m74-fixtures/FIX-CONFLICT-development-1-5.md",
+      "locator": {
+        "fixture_id": "FIX-CONFLICT-development-1-5"
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.7325206995010376,
+        "bm25": 29.022151984387154
+      },
+      "rrf_score": 0.03225806451612903,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-137",
+      "version": 1,
+      "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+      "chunk_ids": [
+        "76ad92a3-442f-543f-bca2-3e5d1fbdc9f0",
+        "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+        "7f3a5c4b-f20e-5665-a2c7-1c53b921f86f",
+        "c6927b69-f522-5c90-964a-59a53e08596e"
+      ],
+      "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+      "content": "# Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Câu hỏi\n\nTôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Trả lời\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+      "source": "knowledge_base/faq/faq137.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 216,
+        "source_line_start": 22,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 9
+      },
+      "channel_scores": {
+        "dense": 0.5954874753952026,
+        "bm25": 9.282158053372267
+      },
+      "rrf_score": 0.03036576949620428,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-178",
+      "version": 1,
+      "chunk_id": "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+      "chunk_ids": [
+        "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+        "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+        "f7903cee-534f-5e49-9463-da9043abb312"
+      ],
+      "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+      "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+      "source": "knowledge_base/faq/faq178.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 246,
+        "source_line_start": 23,
+        "display_char_start": 162,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 3
+      },
+      "channel_scores": {
+        "bm25": 19.33020292588541
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-177",
+      "version": 1,
+      "chunk_id": "002a1911-187c-5733-b4e0-3e375178b9bb",
+      "chunk_ids": [
+        "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+        "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+        "002a1911-187c-5733-b4e0-3e375178b9bb",
+        "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+      ],
+      "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+      "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+      "source": "knowledge_base/faq/faq177.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 356,
+        "source_line_start": 25,
+        "display_char_start": 236,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 4
+      },
+      "channel_scores": {
+        "bm25": 15.705126558513069
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "FIX-CONFLICT-development-1-2",
+    "FIX-CONFLICT-development-1-5",
+    "DOC-FAQ-137",
+    "DOC-FAQ-178",
+    "DOC-FAQ-177"
+  ],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

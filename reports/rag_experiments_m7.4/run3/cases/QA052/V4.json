@@ -1,0 +1,86 @@
+{
+  "id": "QA052",
+  "variant": "V4",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-6a4c316d7852db92a9",
+  "identity": "b0b7bd6a73f3afce27fe26feebe1f29a91db62998c524a0456484557024b8c49",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Bạn muốn hỏi tại chi nhánh Trung Tâm, Ven Sông hay Bắc An?",
+    "action": "ASK_FOLLOW_UP",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 158,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Co the giai thich pham vi duoc mo ta cho Kham tong quat ban dau trong danh muc gia lap giup toi khong?",
+      "rewritten_query": "Co the giai thich pham vi duoc mo ta cho Kham tong quat ban dau trong danh muc gia lap giup toi khong?",
+      "intents": [
+        "PRICE",
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [],
+      "strategy": "CLARIFY",
+      "requested_action": "ASK_FOLLOW_UP",
+      "missing": [
+        "branch"
+      ],
+      "clarification": "Bạn muốn hỏi tại chi nhánh Trung Tâm, Ven Sông hay Bắc An?",
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Co the giai thich pham vi duoc mo ta cho Kham tong quat ban dau trong danh muc gia lap giup toi khong?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 3
+      },
+      "corrective": {
+        "rounds": [],
+        "stop_reason": "direct_action",
+        "semantic_http_calls": 0
+      },
+      "coverage": {},
+      "executions": []
+    }
+  },
+  "latency_ms": 158.058,
+  "http": [],
+  "executions": [],
+  "generation": null,
+  "context": [],
+  "retrieval_top_5": [],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 0
+  }
+}

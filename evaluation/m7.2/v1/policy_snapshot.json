@@ -1,0 +1,115 @@
+{
+  "collection_policy_m5.2.json": {
+    "version": "information-collection-m52-v1",
+    "max_followup_turns": 4,
+    "max_drafts": 8,
+    "max_extraction_http_calls": 1,
+    "max_question_http_calls": 1,
+    "timeout_seconds": 12,
+    "max_output_tokens": 2048,
+    "schemas": {
+      "waiting_time": [
+        "branch",
+        "incident_time",
+        "booking_type",
+        "waiting_duration"
+      ],
+      "staff_attitude": [
+        "branch",
+        "incident_time",
+        "description"
+      ],
+      "pricing_issue": [
+        "service",
+        "quoted_price",
+        "description"
+      ],
+      "service_quality": [
+        "service",
+        "incident_time",
+        "description"
+      ],
+      "booking_issue": [
+        "branch",
+        "booking_time",
+        "description"
+      ],
+      "refund_issue": [
+        "service",
+        "refund_request",
+        "refund_status"
+      ],
+      "website_issue": [
+        "function",
+        "incident_time",
+        "error_description"
+      ],
+      "suggestion": [
+        "description",
+        "desired_change"
+      ],
+      "positive_feedback": [
+        "description"
+      ],
+      "other": [
+        "description"
+      ]
+    },
+    "optional_slots": [
+      "expected_resolution"
+    ],
+    "questions": {
+      "branch": "Bạn gặp tình huống này tại chi nhánh nào?",
+      "incident_time": "Tình huống này xảy ra vào ngày hoặc thời điểm nào?",
+      "booking_type": "Lúc đó bạn đã đặt lịch trước hay đến trực tiếp?",
+      "waiting_duration": "Bạn đã phải chờ khoảng bao lâu?",
+      "service": "Phản hồi này liên quan đến dịch vụ nào?",
+      "quoted_price": "Bạn được thông báo mức giá nào trước đó? Nếu không có báo giá, bạn có thể nói rõ điều đó.",
+      "description": "Bạn có thể mô tả ngắn gọn vấn đề đã gặp không?",
+      "booking_time": "Bạn đã đặt lịch cho thời điểm nào?",
+      "refund_request": "Bạn đã đề nghị hoàn khoản thu nào?",
+      "refund_status": "Hiện yêu cầu hoàn tiền của bạn đang ở tình trạng nào?",
+      "function": "Bạn gặp lỗi ở chức năng nào trên website?",
+      "error_description": "Website hiển thị lỗi gì hoặc thao tác nào không thực hiện được?",
+      "desired_change": "Bạn mong muốn cải thiện hoặc thay đổi cụ thể điều gì?",
+      "expected_resolution": "Bạn mong muốn được hỗ trợ như thế nào?"
+    }
+  },
+  "feedback_decision_policy_m5.3.json": {
+    "version": "feedback-decision-m53-v1",
+    "ics_threshold": 0.85,
+    "threshold_status": "provisional_not_validated",
+    "default_slot_weight": 1.0,
+    "weights": {
+      "waiting_time": {
+        "branch": 0.15,
+        "incident_time": 0.2,
+        "booking_type": 0.15,
+        "waiting_duration": 0.25
+      }
+    },
+    "optional_slots_affect_readiness": false,
+    "record_only_categories": [
+      "positive_feedback",
+      "suggestion",
+      "other"
+    ],
+    "self_service_categories": [
+      "website_issue",
+      "booking_issue"
+    ],
+    "policy_queries": {
+      "waiting_time": "Quy trình tiếp nhận và xử lý phản ánh về thời gian chờ thế nào?",
+      "staff_attitude": "Quy trình tiếp nhận phản ánh về thái độ nhân viên thế nào?",
+      "service_quality": "Quy trình tiếp nhận phản ánh về chất lượng dịch vụ thế nào?",
+      "pricing_issue": "Quy trình đối chiếu khoản thu và chứng từ khi có thắc mắc về chi phí thế nào?",
+      "booking_issue": "Quy định đổi lịch và hủy lịch thế nào?",
+      "refund_issue": "Chính sách và thủ tục đề nghị hoàn tiền thế nào?",
+      "website_issue": "Quy trình thông báo lỗi website và nhận hỗ trợ hành chính thế nào?"
+    },
+    "max_policy_lookups": 1,
+    "max_summary_http_calls": 1,
+    "summary_timeout_seconds": 12,
+    "max_summary_output_tokens": 512
+  }
+}

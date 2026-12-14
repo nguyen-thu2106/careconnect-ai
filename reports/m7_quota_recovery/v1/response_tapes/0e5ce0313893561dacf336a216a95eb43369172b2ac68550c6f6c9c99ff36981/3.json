@@ -1,0 +1,37 @@
+{
+  "identity": "90d93e4663d3e1d77ae51f13377553582816ab77b8abacaaabba5f614d873a18",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"parts\": [\n    {\n      \"part\": 1,\n      \"relevance\": \"relevant\",\n      \"requirements\": [\n        {\n          \"id\": \"answer_to_question\",\n          \"status\": \"conflict\",\n          \"source_ids\": [\n            \"S1\",\n            \"S2\"\n          ],\n          \"reason\": \"Hai nguồn S1 và S2 thuộc hai tình huống kiểm thử (development-4) cùng phạm vi nhưng đưa ra hai thời hạn mâu thuẫn nhau (2 ngày làm việc so với 5 ngày làm việc), và không có văn bản chính sách chính thức nào xác định thời hạn chuẩn cho yêu cầu này.\"\n        }\n      ]\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uG2zXMHjXmdVsxPXaHJlbLJ4xkDEBEd409CyW6g+Ee/qvtYei5URHto4E90b9RkhlCyYppeTtyIdN1XS4E1n7/ieGTFxdmPdwBBZxZFtKdK0/uLk5D3YLIJnCoUpVBH6oETnfmMa6q2u6P38y4dU7kR4g018Lo6ZyVt9cWcc5oXearQvetazdlQzTov7zAzoQsXZmj/iriSlcDgyw="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3568,
+      "candidatesTokenCount": 164,
+      "totalTokenCount": 3732,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3568
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "GNIea72LO4Caz7sP5YKC8A4"
+  },
+  "network_seconds": 1.5475841000006767,
+  "ledger_request_id": 182,
+  "envelope_sha256": "87ee19a8f5502bea4b4c10e20b1849535a4a9c95af974e0bd752f9d8c61c1b25"
+}

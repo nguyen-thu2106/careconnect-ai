@@ -1,0 +1,32 @@
+{
+  "version":"m3.2-retrieval-initial-v1",
+  "created_date":"2026-12-09",
+  "is_synthetic":true,
+  "split_policy":"Scenario-level 12 dev/12 test frozen before first run. Test used once for reporting after configuration freeze.",
+  "items":[
+    {"id":"MS001","split":"dev","query":"Xin tra giá SVC001 tại BR002 theo bảng hiện hành.","as_of":"2026-12-09","branch_id":"BR002","expected_record_ids":["PRI002"],"expected_document_ids":[]},
+    {"id":"MS002","split":"dev","query":"Giá niêm yết Siêu âm bụng tại Trung Tâm?","as_of":"2026-12-09","branch_id":"BR001","expected_record_ids":["PRI033"],"expected_document_ids":[]},
+    {"id":"MS003","split":"dev","query":"Giờ mở cửa Chủ nhật tại Ven Sông là gì?","as_of":"2026-12-09","branch_id":"BR002","expected_record_ids":["HOURS-BR002-6"],"expected_document_ids":[]},
+    {"id":"MS004","split":"dev","query":"Giờ hoạt động thứ Hai tại Trung Tâm?","as_of":"2026-12-09","branch_id":"BR001","expected_record_ids":["HOURS-BR001-0"],"expected_document_ids":[]},
+    {"id":"MS005","split":"dev","query":"Điều kiện ưu đãi PRO001 là gì?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":["PRO001"],"expected_document_ids":["DOC-PRO-001"]},
+    {"id":"MS006","split":"dev","query":"Ưu đãi PRO002 ở Ven Sông còn hiệu lực tới khi nào?","as_of":"2026-12-09","branch_id":"BR002","expected_record_ids":["PRO002"],"expected_document_ids":["DOC-PRO-002"]},
+    {"id":"MS007","split":"dev","query":"Quy định giờ làm việc của bộ phận hỗ trợ hành chính là gì?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":[],"expected_document_ids":["DOC-POL-012","DOC-FAQ-158"]},
+    {"id":"MS008","split":"dev","query":"Quy trình tiếp nhận đề nghị xóa dữ liệu hội thoại?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":[],"expected_document_ids":["DOC-PROC-009","DOC-POL-008"]},
+    {"id":"MS009","split":"dev","query":"Thời lượng dự kiến Tư vấn dinh dưỡng tại Ven Sông?","as_of":"2026-12-09","branch_id":"BR002","expected_record_ids":["SVC007"],"expected_document_ids":["DOC-SVC007"]},
+    {"id":"MS010","split":"dev","query":"Nội dung Khám tổng quát ban đầu trong danh mục?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":["SVC001"],"expected_document_ids":["DOC-SVC001"]},
+    {"id":"MS011","split":"dev","query":"Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?","as_of":"2026-12-09","branch_id":"BR001","expected_record_ids":["PRI001","HOURS-BR001-6"],"expected_document_ids":[]},
+    {"id":"MS012","split":"dev","query":"Nội dung hỗ trợ tiếp cận tại chi nhánh Bắc An?","as_of":"2026-12-09","branch_id":"BR003","expected_record_ids":[],"expected_document_ids":["DOC-BR003","DOC-FAQ-121"]},
+    {"id":"MS013","split":"test","query":"Mức niêm yết SVC019 ở cơ sở Trung Tâm là bao nhiêu?","as_of":"2026-12-09","branch_id":"BR001","expected_record_ids":["PRI037"],"expected_document_ids":[]},
+    {"id":"MS014","split":"test","query":"Giá Tư vấn nội tổng quát tại Bắc An được công bố như thế nào?","as_of":"2026-12-09","branch_id":"BR003","expected_record_ids":["PRI004"],"expected_document_ids":[]},
+    {"id":"MS015","split":"test","query":"Giờ mở cửa thứ Bảy tại Bắc An?","as_of":"2026-12-09","branch_id":"BR003","expected_record_ids":["HOURS-BR003-5"],"expected_document_ids":[]},
+    {"id":"MS016","split":"test","query":"Giờ hoạt động Chủ nhật ở Trung Tâm được niêm yết ra sao?","as_of":"2026-12-09","branch_id":"BR001","expected_record_ids":["HOURS-BR001-6"],"expected_document_ids":[]},
+    {"id":"MS017","split":"test","query":"Điều kiện áp dụng mã PRO005 tại Bắc An?","as_of":"2026-12-09","branch_id":"BR003","expected_record_ids":["PRO005"],"expected_document_ids":["DOC-PRO-005"]},
+    {"id":"MS018","split":"test","query":"Ưu đãi PRO006 áp dụng dịch vụ nào tại Ven Sông?","as_of":"2026-12-09","branch_id":"BR002","expected_record_ids":["PRO006"],"expected_document_ids":["DOC-PRO-006"]},
+    {"id":"MS019","split":"test","query":"Quy định yêu cầu xin lại chứng từ thanh toán cần thông tin nào?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":[],"expected_document_ids":["DOC-POL-004","DOC-FAQ-136"]},
+    {"id":"MS020","split":"test","query":"Quy định áp dụng nhiều mã giảm cùng một lượt dịch vụ?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":[],"expected_document_ids":["DOC-POL-009","DOC-FAQ-150"]},
+    {"id":"MS021","split":"test","query":"Thời lượng tư vấn nội tổng quát dự kiến bao nhiêu phút?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":["SVC002"],"expected_document_ids":["DOC-SVC002"]},
+    {"id":"MS022","split":"test","query":"Nội dung dịch vụ Tư vấn da liễu trong danh mục là gì?","as_of":"2026-12-09","branch_id":null,"expected_record_ids":["SVC003"],"expected_document_ids":["DOC-SVC003"]},
+    {"id":"MS023","split":"test","query":"Giá tư vấn nội tổng quát và giờ mở cửa thứ Bảy tại Bắc An?","as_of":"2026-12-09","branch_id":"BR003","expected_record_ids":["PRI004","HOURS-BR003-5"],"expected_document_ids":[]},
+    {"id":"MS024","split":"test","query":"Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?","as_of":"2026-12-09","branch_id":"BR002","expected_record_ids":[],"expected_document_ids":["DOC-BR002","DOC-FAQ-113"]}
+  ]
+}

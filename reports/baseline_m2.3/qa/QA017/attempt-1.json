@@ -1,0 +1,605 @@
+{
+  "id": "QA017",
+  "split": "test",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:26:16.076116+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Siêu âm bụng tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Ngày 08/12/2026, dịch vụ Siêu âm bụng tại chi nhánh Trung Tâm có mức giá niêm yết là 250.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI033",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI033",
+          "service_id": "SVC017",
+          "branch_id": "BR001",
+          "price": "250000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI033",
+        "title": "Giá Siêu âm bụng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 33,
+          "physical_line_end": 34
+        },
+        "content": "Giá Siêu âm bụng — Trung Tâm: 250.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 19532,
+    "retrieval": [
+      {
+        "chunk_id": "883ed17d-0bca-52fe-b224-87d8aae99bb4",
+        "document_id": "DOC-FAQ-066",
+        "version": 1,
+        "score": 0.6429835557937622
+      },
+      {
+        "chunk_id": "7b90af93-c8b8-580c-bb7e-26cd0fa75953",
+        "document_id": "DOC-FAQ-067",
+        "version": 1,
+        "score": 0.5152148604393005
+      },
+      {
+        "chunk_id": "6b01965d-8365-5a00-9a28-199664213d52",
+        "document_id": "DOC-FAQ-038",
+        "version": 1,
+        "score": 0.4501352310180664
+      },
+      {
+        "chunk_id": "a2cf4586-21cd-5c9c-b05f-9fe06fa39c92",
+        "document_id": "DOC-FAQ-067",
+        "version": 1,
+        "score": 0.44878190755844116
+      },
+      {
+        "chunk_id": "65d3570c-83fb-54f9-acf1-d798b96f325d",
+        "document_id": "DOC-FAQ-082",
+        "version": 1,
+        "score": 0.4475281536579132
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7378,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3461,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 3541,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3461
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "883ed17d-0bca-52fe-b224-87d8aae99bb4",
+      "document_id": "DOC-FAQ-066",
+      "version": 1,
+      "title": "Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nSiêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq066.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 141,
+        "display_char_end": 204,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.6429835557937622,
+      "branch_id": null,
+      "metadata": {
+        "title": "Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq066.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI033",
+          "DOC-SVC017",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-066",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7b90af93-c8b8-580c-bb7e-26cd0fa75953",
+      "document_id": "DOC-FAQ-067",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có Siêu âm bụng tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq067.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 202,
+        "display_char_end": 365,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 33,
+        "source_line_end": 35
+      },
+      "score": 0.5152148604393005,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq067.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC017",
+          "PRI033",
+          "PRI034",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-067",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "6b01965d-8365-5a00-9a28-199664213d52",
+      "document_id": "DOC-FAQ-038",
+      "version": 1,
+      "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq038.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 222,
+        "display_char_end": 389,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4501352310180664,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq038.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI019",
+          "DOC-SVC010",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-038",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a2cf4586-21cd-5c9c-b05f-9fe06fa39c92",
+      "document_id": "DOC-FAQ-067",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq067.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 139,
+        "display_char_end": 200,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.44878190755844116,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq067.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC017",
+          "PRI033",
+          "PRI034",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-067",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "65d3570c-83fb-54f9-acf1-d798b96f325d",
+      "document_id": "DOC-FAQ-082",
+      "version": 1,
+      "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq082.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 202,
+        "display_char_end": 369,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4475281536579132,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI041",
+          "DOC-SVC021",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-082",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI033",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI033",
+          "service_id": "SVC017",
+          "branch_id": "BR001",
+          "price": "250000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI033",
+        "title": "Giá Siêu âm bụng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 33,
+          "physical_line_end": 34
+        },
+        "content": "Giá Siêu âm bụng — Trung Tâm: 250.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC017",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC017",
+          "name": "Siêu âm bụng",
+          "description": "Dịch vụ siêu âm bụng theo lịch; không bao gồm tư vấn diễn giải qua chatbot. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận nếu không có thay đổi được nhân viên thông báo.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC017",
+        "title": "Siêu âm bụng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 17,
+          "physical_line_end": 18
+        },
+        "content": "Siêu âm bụng: Dịch vụ siêu âm bụng theo lịch; không bao gồm tư vấn diễn giải qua chatbot. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận nếu không có thay đổi được nhân viên thông báo. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-066",
+        "chunk_id": "883ed17d-0bca-52fe-b224-87d8aae99bb4",
+        "version": 1,
+        "title": "Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq066.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 141,
+          "display_char_end": 204,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nSiêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.6429835557937622,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-067",
+        "chunk_id": "7b90af93-c8b8-580c-bb7e-26cd0fa75953",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq067.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 202,
+          "display_char_end": 365,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 33,
+          "source_line_end": 35
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có Siêu âm bụng tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.5152148604393005,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI019",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI019",
+          "service_id": "SVC010",
+          "branch_id": "BR001",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI019",
+        "title": "Giá Tư vấn cơ xương khớp — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 19,
+          "physical_line_end": 20
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Trung Tâm: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "title": "Tư vấn cơ xương khớp",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-038",
+        "chunk_id": "6b01965d-8365-5a00-9a28-199664213d52",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq038.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 222,
+          "display_char_end": 389,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.4501352310180664,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-067",
+        "chunk_id": "a2cf4586-21cd-5c9c-b05f-9fe06fa39c92",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq067.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 139,
+          "display_char_end": 200,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+        "score": 0.44878190755844116,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI041",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI041",
+          "service_id": "SVC021",
+          "branch_id": "BR001",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI041",
+        "title": "Giá Đo thị lực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 41,
+          "physical_line_end": 42
+        },
+        "content": "Giá Đo thị lực — Trung Tâm: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC021",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC021",
+          "name": "Đo thị lực",
+          "description": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC021",
+        "title": "Đo thị lực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Đo thị lực: Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-082",
+        "chunk_id": "65d3570c-83fb-54f9-acf1-d798b96f325d",
+        "version": 1,
+        "title": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq082.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 202,
+          "display_char_end": 369,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.4475281536579132,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7378,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 83.663,
+    "retrieval_total_ms": 848.027,
+    "retrieval_without_embedding_ms": 764.364,
+    "context_ms": 1147.519,
+    "generation_ms": 17532.572,
+    "total_ms": 19532.111
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:26:18.077060+00:00",
+      "http_status": 200,
+      "latency_ms": 17530.303,
+      "usage": {
+        "promptTokenCount": 3461,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 3541
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:26:35.612303+00:00"
+}

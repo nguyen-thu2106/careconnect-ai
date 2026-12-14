@@ -1,0 +1,494 @@
+{
+  "$defs": {
+    "ExpectedQA": {
+      "additionalProperties": false,
+      "properties": {
+        "answerable": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Answerable"
+        },
+        "action": {
+          "enum": [
+            "ANSWER",
+            "ASK_FOLLOW_UP",
+            "HUMAN_HANDOFF",
+            "OUT_OF_SCOPE",
+            "RECORD",
+            "RECORD_PARTIAL",
+            "AI_SUPPORT"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "allowed_actions": {
+          "items": {
+            "enum": [
+              "ANSWER",
+              "ASK_FOLLOW_UP",
+              "HUMAN_HANDOFF",
+              "OUT_OF_SCOPE",
+              "RECORD",
+              "RECORD_PARTIAL",
+              "AI_SUPPORT"
+            ],
+            "type": "string"
+          },
+          "title": "Allowed Actions",
+          "type": "array"
+        },
+        "answer": {
+          "minLength": 1,
+          "title": "Answer",
+          "type": "string"
+        },
+        "required_facts": {
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "title": "Required Facts",
+          "type": "array"
+        },
+        "forbidden_claims": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Forbidden Claims",
+          "type": "array"
+        },
+        "missing_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing Fields",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "answerable",
+        "action",
+        "allowed_actions",
+        "answer",
+        "required_facts",
+        "forbidden_claims",
+        "missing_fields",
+        "reason"
+      ],
+      "title": "ExpectedQA",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "source_key": {
+          "title": "Source Key",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value"
+        },
+        "claim": {
+          "minLength": 1,
+          "title": "Claim",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_key",
+        "field",
+        "value",
+        "claim"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Injection": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "description": "Sandbox only. suppress_current excludes keys and their documents/chunks from the entire scenario corpus, including SQL/dense/BM25; drop_relevant_hits keeps the corpus intact and faults retrieval. Never mutate live stores.",
+          "enum": [
+            "none",
+            "retrieval_overlay",
+            "suppress_current",
+            "drop_relevant_hits",
+            "provider_error"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "fixture_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fixture Ids",
+          "type": "array"
+        },
+        "suppress_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Suppress Keys",
+          "type": "array"
+        },
+        "expected_error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Expected Error"
+        },
+        "live_corpus_writes": {
+          "const": 0,
+          "default": 0,
+          "title": "Live Corpus Writes",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mode",
+        "fixture_ids",
+        "suppress_keys",
+        "expected_error"
+      ],
+      "title": "Injection",
+      "type": "object"
+    },
+    "Lineage": {
+      "additionalProperties": false,
+      "properties": {
+        "origin": {
+          "enum": [
+            "legacy_reuse",
+            "new_source_based",
+            "new_dialogue",
+            "new_controlled_scenario"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "legacy_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Legacy Refs",
+          "type": "array"
+        },
+        "concept_key": {
+          "title": "Concept Key",
+          "type": "string"
+        },
+        "historical_concept_seen": {
+          "title": "Historical Concept Seen",
+          "type": "boolean"
+        },
+        "shared_knowledge": {
+          "const": true,
+          "default": true,
+          "title": "Shared Knowledge",
+          "type": "boolean"
+        },
+        "authoring": {
+          "const": "single_author_source_based_synthetic",
+          "default": "single_author_source_based_synthetic",
+          "title": "Authoring",
+          "type": "string"
+        },
+        "review_status": {
+          "const": "source_checked_single_author",
+          "default": "source_checked_single_author",
+          "title": "Review Status",
+          "type": "string"
+        },
+        "independent_human_review": {
+          "const": false,
+          "default": false,
+          "title": "Independent Human Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "origin",
+        "legacy_refs",
+        "concept_key",
+        "historical_concept_seen"
+      ],
+      "title": "Lineage",
+      "type": "object"
+    },
+    "Message": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "customer",
+            "assistant",
+            "employee",
+            "system"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "content"
+      ],
+      "title": "Message",
+      "type": "object"
+    },
+    "Retrieval": {
+      "additionalProperties": false,
+      "properties": {
+        "scorable": {
+          "title": "Scorable",
+          "type": "boolean"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "required_groups": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Required Groups",
+          "type": "array"
+        },
+        "unjudged_policy": {
+          "const": "not_automatically_irrelevant",
+          "default": "not_automatically_irrelevant",
+          "title": "Unjudged Policy",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scorable",
+        "reason",
+        "required_groups"
+      ],
+      "title": "Retrieval",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "document",
+            "record",
+            "fixture"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Grade",
+          "type": "integer"
+        },
+        "role": {
+          "enum": [
+            "answer",
+            "workflow",
+            "counterevidence"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "chunk_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Chunk Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "key",
+        "kind",
+        "version",
+        "sha256",
+        "quote",
+        "grade",
+        "role",
+        "chunk_ids"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "minLength": 4,
+      "title": "Id",
+      "type": "string"
+    },
+    "group_id": {
+      "minLength": 4,
+      "title": "Group Id",
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "validation",
+        "test"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true,
+      "default": true,
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "lineage": {
+      "$ref": "#/$defs/Lineage"
+    },
+    "category": {
+      "enum": [
+        "simple",
+        "services_prices",
+        "policy",
+        "multi_turn",
+        "multi_request",
+        "missing",
+        "temporal_conflict",
+        "ambiguous"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "query": {
+      "maxLength": 2000,
+      "minLength": 5,
+      "title": "Query",
+      "type": "string"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/Message"
+      },
+      "title": "History",
+      "type": "array"
+    },
+    "as_of": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "title": "As Of",
+      "type": "string"
+    },
+    "branch_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Branch Id"
+    },
+    "language_style": {
+      "enum": [
+        "standard",
+        "conversational",
+        "no_diacritics",
+        "typo"
+      ],
+      "title": "Language Style",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "expected": {
+      "$ref": "#/$defs/ExpectedQA"
+    },
+    "retrieval": {
+      "$ref": "#/$defs/Retrieval"
+    },
+    "injection": {
+      "$ref": "#/$defs/Injection"
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "split",
+    "lineage",
+    "category",
+    "query",
+    "history",
+    "as_of",
+    "branch_id",
+    "language_style",
+    "sources",
+    "expected",
+    "retrieval",
+    "injection"
+  ],
+  "title": "QA",
+  "type": "object"
+}

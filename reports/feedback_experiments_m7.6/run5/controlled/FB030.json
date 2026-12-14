@@ -1,0 +1,1709 @@
+{
+  "id": "FB030",
+  "group_id": "G-8630ecd37684e3d58d",
+  "split": "development",
+  "category": "pricing_issue",
+  "behavior": "correction",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "quoted_price",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "service",
+          "quoted_price"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+          "categories": [
+            "pricing_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Tu van suc khoe dinh ky",
+                "catalog_id": "SVC009",
+                "name": "Tư vấn sức khỏe định kỳ"
+              },
+              "quote": "Tu van suc khoe dinh ky",
+              "start": 60,
+              "end": 83,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "quoted_price": {
+              "status": "provided",
+              "value": {
+                "text": "191.000 dong",
+                "amount_vnd": 191000.0
+              },
+              "quote": "191.000 dong",
+              "start": 85,
+              "end": 97,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+              },
+              "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+              "start": 99,
+              "end": 159,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "715a891f-e897-556d-9d64-4db3ee945825",
+          "case_revision": 1,
+          "case_report_sha256": "d5c46201c7f515803ce43c76c8b9e586facd06fdb40d7f770076e71f4e397ad4"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tu van suc khoe dinh ky\nGiá được thông báo theo khách: 191.000 dong\nNội dung phản hồi theo khách: Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+          "slot_refs": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "quoted_price": 1.0,
+            "description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "pricing_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "pricing_issue"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+                "categories": [
+                  "pricing_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tu van suc khoe dinh ky",
+                      "catalog_id": "SVC009",
+                      "name": "Tư vấn sức khỏe định kỳ"
+                    },
+                    "quote": "Tu van suc khoe dinh ky",
+                    "start": 60,
+                    "end": 83,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "quoted_price": {
+                    "status": "provided",
+                    "value": {
+                      "text": "191.000 dong",
+                      "amount_vnd": 191000.0
+                    },
+                    "quote": "191.000 dong",
+                    "start": 85,
+                    "end": 97,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                    },
+                    "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                    "start": 99,
+                    "end": 159,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "715a891f-e897-556d-9d64-4db3ee945825",
+                "case_revision": 1,
+                "case_report_sha256": "d5c46201c7f515803ce43c76c8b9e586facd06fdb40d7f770076e71f4e397ad4"
+              }
+            ],
+            "active_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 4.619500003173016,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Tu van suc khoe dinh ky",
+                  "catalog_id": "SVC009",
+                  "name": "Tư vấn sức khỏe định kỳ"
+                },
+                "quote": "Tu van suc khoe dinh ky",
+                "start": 60,
+                "end": 83,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "quoted_price": {
+                "status": "provided",
+                "value": {
+                  "text": "191.000 dong",
+                  "amount_vnd": 191000.0
+                },
+                "quote": "191.000 dong",
+                "start": 85,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                },
+                "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                "start": 99,
+                "end": 159,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "715a891f-e897-556d-9d64-4db3ee945825",
+            "case_revision": 1,
+            "case_report_sha256": "d5c46201c7f515803ce43c76c8b9e586facd06fdb40d7f770076e71f4e397ad4"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tu van suc khoe dinh ky\nGiá được thông báo theo khách: 191.000 dong\nNội dung phản hồi theo khách: Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+            "slot_refs": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tu van suc khoe dinh ky",
+                        "catalog_id": "SVC009",
+                        "name": "Tư vấn sức khỏe định kỳ"
+                      },
+                      "quote": "Tu van suc khoe dinh ky",
+                      "start": 60,
+                      "end": 83,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "quoted_price": {
+                      "status": "provided",
+                      "value": {
+                        "text": "191.000 dong",
+                        "amount_vnd": 191000.0
+                      },
+                      "quote": "191.000 dong",
+                      "start": 85,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                      },
+                      "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                      "start": 99,
+                      "end": 159,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "715a891f-e897-556d-9d64-4db3ee945825",
+                  "case_revision": 1,
+                  "case_report_sha256": "d5c46201c7f515803ce43c76c8b9e586facd06fdb40d7f770076e71f4e397ad4"
+                }
+              ],
+              "active_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 4.619500003173016,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "quoted_price",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "service",
+          "quoted_price"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+          "categories": [
+            "pricing_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Tu van suc khoe dinh ky",
+                "catalog_id": "SVC009",
+                "name": "Tư vấn sức khỏe định kỳ"
+              },
+              "quote": "Tu van suc khoe dinh ky",
+              "start": 60,
+              "end": 83,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "quoted_price": {
+              "status": "provided",
+              "value": {
+                "text": "191.000 dong",
+                "amount_vnd": 191000.0
+              },
+              "quote": "191.000 dong",
+              "start": 85,
+              "end": 97,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+              },
+              "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+              "start": 99,
+              "end": 159,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+          "case_revision": 1,
+          "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tu van suc khoe dinh ky\nGiá được thông báo theo khách: 191.000 dong\nNội dung phản hồi theo khách: Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+          "slot_refs": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "quoted_price": 1.0,
+            "description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "pricing_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "pricing_issue"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+                "categories": [
+                  "pricing_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tu van suc khoe dinh ky",
+                      "catalog_id": "SVC009",
+                      "name": "Tư vấn sức khỏe định kỳ"
+                    },
+                    "quote": "Tu van suc khoe dinh ky",
+                    "start": 60,
+                    "end": 83,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "quoted_price": {
+                    "status": "provided",
+                    "value": {
+                      "text": "191.000 dong",
+                      "amount_vnd": 191000.0
+                    },
+                    "quote": "191.000 dong",
+                    "start": 85,
+                    "end": 97,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                    },
+                    "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                    "start": 99,
+                    "end": 159,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+                "case_revision": 1,
+                "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+              }
+            ],
+            "active_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "unavailable",
+          "sources": [],
+          "reason": "m76_controlled_qa_unavailable",
+          "http_calls": 1
+        },
+        "http": [],
+        "native_turn_ms": 3.9848999949754216,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": {
+        "source_message_id": "M3",
+        "query": "Toi dinh chinh, thong tin dung la Dieu toi thac mac la khoan phat sinh chua duoc giai thich, khong phai muc niem yet.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+          "categories": [
+            "pricing_issue"
+          ],
+          "slots": {
+            "service": {
+              "status": "provided",
+              "value": {
+                "text": "Tu van suc khoe dinh ky",
+                "catalog_id": "SVC009",
+                "name": "Tư vấn sức khỏe định kỳ"
+              },
+              "quote": "Tu van suc khoe dinh ky",
+              "start": 60,
+              "end": 83,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "quoted_price": {
+              "status": "provided",
+              "value": {
+                "text": "191.000 dong",
+                "amount_vnd": 191000.0
+              },
+              "quote": "191.000 dong",
+              "start": 85,
+              "end": 97,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+              },
+              "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+              "start": 99,
+              "end": 159,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+          "case_revision": 1,
+          "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tu van suc khoe dinh ky\nGiá được thông báo theo khách: 191.000 dong\nNội dung phản hồi theo khách: Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+          "slot_refs": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "quoted_price": 1.0,
+            "description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "pricing_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "pricing_issue"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+                "categories": [
+                  "pricing_issue"
+                ],
+                "slots": {
+                  "service": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tu van suc khoe dinh ky",
+                      "catalog_id": "SVC009",
+                      "name": "Tư vấn sức khỏe định kỳ"
+                    },
+                    "quote": "Tu van suc khoe dinh ky",
+                    "start": 60,
+                    "end": 83,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "quoted_price": {
+                    "status": "provided",
+                    "value": {
+                      "text": "191.000 dong",
+                      "amount_vnd": 191000.0
+                    },
+                    "quote": "191.000 dong",
+                    "start": 85,
+                    "end": 97,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                    },
+                    "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                    "start": 99,
+                    "end": 159,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+                "case_revision": 1,
+                "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+              }
+            ],
+            "active_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": [
+              {
+                "slot": "description",
+                "reason": "invalid_or_ambiguous_value"
+              }
+            ]
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "unavailable",
+          "sources": [],
+          "reason": "m76_controlled_qa_unavailable",
+          "http_calls": 1
+        },
+        "http": [],
+        "native_turn_ms": 2.444500001729466,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau."
+          },
+          {
+            "sequence": 3,
+            "content": "Toi dinh chinh, thong tin dung la Dieu toi thac mac la khoan phat sinh chua duoc giai thich, khong phai muc niem yet."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "service",
+            "quoted_price"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 2,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 0.6666666666666666,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [
+            "description"
+          ],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Tu van suc khoe dinh ky",
+                  "catalog_id": "SVC009",
+                  "name": "Tư vấn sức khỏe định kỳ"
+                },
+                "quote": "Tu van suc khoe dinh ky",
+                "start": 60,
+                "end": 83,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "quoted_price": {
+                "status": "provided",
+                "value": {
+                  "text": "191.000 dong",
+                  "amount_vnd": 191000.0
+                },
+                "quote": "191.000 dong",
+                "start": 85,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                },
+                "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                "start": 99,
+                "end": 159,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+            "case_revision": 1,
+            "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tu van suc khoe dinh ky\nGiá được thông báo theo khách: 191.000 dong\nNội dung phản hồi theo khách: Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+            "slot_refs": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tu van suc khoe dinh ky",
+                        "catalog_id": "SVC009",
+                        "name": "Tư vấn sức khỏe định kỳ"
+                      },
+                      "quote": "Tu van suc khoe dinh ky",
+                      "start": 60,
+                      "end": 83,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "quoted_price": {
+                      "status": "provided",
+                      "value": {
+                        "text": "191.000 dong",
+                        "amount_vnd": 191000.0
+                      },
+                      "quote": "191.000 dong",
+                      "start": 85,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                      },
+                      "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                      "start": 99,
+                      "end": 159,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+                  "case_revision": 1,
+                  "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+                }
+              ],
+              "active_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "unavailable",
+            "sources": [],
+            "reason": "m76_controlled_qa_unavailable",
+            "http_calls": 1
+          },
+          "http": [],
+          "native_turn_ms": 3.9848999949754216,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Toi dinh chinh, thong tin dung la Dieu toi thac mac la khoan phat sinh chua duoc giai thich, khong phai muc niem yet.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "service": {
+                "status": "provided",
+                "value": {
+                  "text": "Tu van suc khoe dinh ky",
+                  "catalog_id": "SVC009",
+                  "name": "Tư vấn sức khỏe định kỳ"
+                },
+                "quote": "Tu van suc khoe dinh ky",
+                "start": 60,
+                "end": 83,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "quoted_price": {
+                "status": "provided",
+                "value": {
+                  "text": "191.000 dong",
+                  "amount_vnd": 191000.0
+                },
+                "quote": "191.000 dong",
+                "start": 85,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                },
+                "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                "start": 99,
+                "end": 159,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+            "case_revision": 1,
+            "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nDịch vụ theo khách: Tu van suc khoe dinh ky\nGiá được thông báo theo khách: 191.000 dong\nNội dung phản hồi theo khách: Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+            "slot_refs": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "service": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tu van suc khoe dinh ky",
+                        "catalog_id": "SVC009",
+                        "name": "Tư vấn sức khỏe định kỳ"
+                      },
+                      "quote": "Tu van suc khoe dinh ky",
+                      "start": 60,
+                      "end": 83,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "quoted_price": {
+                      "status": "provided",
+                      "value": {
+                        "text": "191.000 dong",
+                        "amount_vnd": 191000.0
+                      },
+                      "quote": "191.000 dong",
+                      "start": 85,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau"
+                      },
+                      "quote": "Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau",
+                      "start": 99,
+                      "end": 159,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "2e38a3dd-2740-5f7e-b4b6-916999041f31",
+                  "case_revision": 1,
+                  "case_report_sha256": "9ef7b372951ed31bf150f4dd5ce5f26f697a62f2fc384a48034d5eaafd7d458c"
+                }
+              ],
+              "active_id": "5c975e04-e0e6-533d-9eb5-3dac55e3a53d",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": [
+                {
+                  "slot": "description",
+                  "reason": "invalid_or_ambiguous_value"
+                }
+              ]
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "unavailable",
+            "sources": [],
+            "reason": "m76_controlled_qa_unavailable",
+            "http_calls": 1
+          },
+          "http": [],
+          "native_turn_ms": 2.444500001729466,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi thac mac khoan thu khac voi thong tin bao gia truoc do. Tu van suc khoe dinh ky; 191.000 dong; Khoan thu tren chung tu cao hon phan duoc gioi thieu ban dau."
+            },
+            {
+              "sequence": 3,
+              "content": "Toi dinh chinh, thong tin dung la Dieu toi thac mac la khoan phat sinh chua duoc giai thich, khong phai muc niem yet."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "service",
+              "quoted_price"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 2,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 0.6666666666666666,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [
+              "description"
+            ],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "8918ff3b444bbda767360986980088f6569ae9224aec188afc2a25c69fad2fff",
+  "protocol_sha256": "230221f3d519ba4d07face1a5d5eb77ab058fdc36140c23fd7bb018ad6eb27a2"
+}

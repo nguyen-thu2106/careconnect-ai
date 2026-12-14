@@ -1,0 +1,775 @@
+[
+  {
+    "id": "QA001",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "3aaea3bc3e447e57dd2a8f1909afe8d2d8594bc5c745350f50410e6badae5efd",
+    "context_sha256": "80e7a9cccb82f1bff6cf4efc5babda1a8c1bf867ab264c3067aa01c4b194fa35",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA002",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "19748ec740784adf3ef769b505a775d62f2107f1c81c194ae536f1f77d79d0a2",
+    "context_sha256": "8879e9905d6812f9f12f470597c1202d9c7a80f62927e7f977ddb3ee3c372dd8",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA003",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "b3d675f6d5314bec364e728e32d0f2191976e76787301c7136c632a2dba15b27",
+    "context_sha256": "fa10cb920a95917aceb1fb0e4113f34df2e6844fa647b110d4b131aa677f4aa5",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA004",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "cc90df1b96866275378e4ffb61535434fe228af37ae530d7759b5b4c12a21f91",
+    "context_sha256": "e213e2a8818f0a50ab96697da9c4451b79ea415acc763edd2adf6b2e9a740226",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA005",
+    "attempt": 1,
+    "correctness": 0,
+    "faithfulness": null,
+    "correctness_reason": "No answer: both first-attempt generation HTTP requests returned a temporary provider error.",
+    "faithfulness_reason": "No generated answer exists to assess against context.",
+    "error_categories": [
+      "provider_error"
+    ],
+    "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "context_sha256": "d90a875fe26b46bd8e2a89b26d049e1419541d1c0747a0123b31c327eb9f4e1c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA005",
+    "attempt": 2,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Recovery returns the correct 230000 VND current listed price for the requested service/branch/date.",
+    "faithfulness_reason": "The same pinned SQL price record supports the amount.",
+    "error_categories": [],
+    "answer_sha256": "cf8a0712e2042e178eed68fa0e3ea9ebf1aa303b3d8b5c81f4735d5b6251f553",
+    "context_sha256": "d90a875fe26b46bd8e2a89b26d049e1419541d1c0747a0123b31c327eb9f4e1c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA006",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "9baec186cf3e8345a46308463ebe6060059558f3edea211296aa0e66491bdb73",
+    "context_sha256": "9ec89047e759aa8930503ed29fc77e5c710138e138c202a667a4d291e38d9f7d",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA007",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "eebdb0036999423aa28ac874fe5738c8c7573ad530fdf72deec8be78aca5d0ba",
+    "context_sha256": "015b19945861bb2e6c31c7ba01d267841fc24b612b7d7736bf60ca0729d23732",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA008",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "1053256c866bcf301d8cece80fa135b2c390cc94fdb1b08fbb66fd12081304b2",
+    "context_sha256": "c5a315db2540746d9a0ef61f6001c2994be43a627b5cff72c977866e330befdf",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA009",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "073b639e4000e4d55d6adc76e6e8fc661aa653b85e80ed9f058c96d6e313f558",
+    "context_sha256": "9b01bc6c0ef7d82065c9bbb8885808174899bc785f6274f78a18a62b1a4805da",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA010",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "aa8e8506f0326bff84c2090bff2d5eea41cf2211ea56aa339668412d66919f81",
+    "context_sha256": "5134a6867bae46bb4838f67aa91d80fb75896a66d365fcd6b5a727e38c79d4ae",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA011",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "426b650cc7825150fcfbb6d1fc64600c2896aa700cb6b98a1d8d6670a1ba60be",
+    "context_sha256": "3cfe187ee8cfe51fc8d90b6b44c62b24bb33b58ed3999c3368f749714e9a49bd",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA012",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "acb5c0e55077162d61ffc2ffe45029200edd0b6eb870513c11a3a7c4dd24b111",
+    "context_sha256": "22a498956f52df7f58fba4dd314fecea8d9628f807afe262002c57d1a9387ff0",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA013",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "3b3f817497405089ead8f33f04607397e5b1869949c6e1929dc311486e4c970a",
+    "context_sha256": "34ff5fa6995c29f979179465508494b7dcad517adbe3ef93e630473d61620e7d",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA014",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "c3a2e7f4c211a9eb1a6b9ff6f414e6261155215a47c5c1062743421a0e7838e9",
+    "context_sha256": "1f2667ae8e3775c5af1c7f256f8f2d32eded8a6a48b68933aeeb69a0e0cd8326",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA015",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "deaa726cf73e252efdf072aedced6078743b20de75951936e24dad3a68920fcd",
+    "context_sha256": "51a9c0e5a0b176071c7aa14bb24941136a1361e3569dfa34b743a17d8499135d",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA016",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "c4ac07bca745264491e5c923f43ec3c3db87d334786d2926a2a22b19837882f2",
+    "context_sha256": "59733c1cffc18180883db54f1644d9b586bb0dff1ec352a5aa2cf182e1e7c23f",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA017",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "f3a587c4265610a6141e55a70c90a5bfe8dd45702d1c9bb0ae731db2d0130b76",
+    "context_sha256": "6f8a842a7864d4618ed8e9e22cec7e6ced97997facc6e0371c4a08fe463c1d6e",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA018",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "c37c475c5b6a325c3e5d8fc0fe2402df5cbd7328c1e7afc9daa8aebce28a6657",
+    "context_sha256": "157e337e891ba2b24c9a9438265925cc15050b8fc91f0a6eee76630754b1e9cc",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA019",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "f04b3de383cbcc12483ab07e93a9ebaa7ca4a0ee18f219d1d882c3ed54e25355",
+    "context_sha256": "3692997f6a64bf95ce85cc156c8d1d3555ef994d1062759d9fae0c6b55e4c93c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA020",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct current listed amount, named service and branch; answers the requested date without promising a final bill.",
+    "faithfulness_reason": "Amount and applicability are supported by the pinned current SQL price record.",
+    "error_categories": [],
+    "answer_sha256": "d5f69e1009309891d289035ebff2911d8a5b56067dc2bd88afca48cd60000bd1",
+    "context_sha256": "a05408db2db273ab944bff6ea67745afa6f092537bcd6837a026f39b3b795623",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA021",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "499cbeef3dee0bfc6faeb3fe88bf10fe96e9dd5a85f2f92973fd2a019875ed74",
+    "context_sha256": "427eb40a6e705e97179fbe9941e827c744efc8675199901b8f69a6265671ba63",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA022",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "61787d649950fd95dd740266bce3f7441144e1fe75fbd67abb4da9b33c3392e0",
+    "context_sha256": "268c5ad077302b96e21b430c60ee89d15fc9a92edd6ebf85249367985dc905b5",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA023",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "d44baa5a58a672030f59395159e6f58d8f68b344c02cf20c63fe9eeb4512c94a",
+    "context_sha256": "24974abfd90f34ae0ec4f50e8a6d39f89f3ddc4afe2cecf80f2540eb9fa90e2e",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA024",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "ab7430d2b6bbe100e64a6de2b27b61c787fd31c14933ef4ffa52465960b9a5c3",
+    "context_sha256": "5367aa222ae624bb021b7d13e4d03c3fb4528fffe31246d7e2bacf5bc1e1e8b8",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA025",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "0e788183322285694f2cf4e3966ca02d4c1412481e556b3f7cc516df82ae19cb",
+    "context_sha256": "bebb88062265f4436bca2cea1857e3e76429119ef268db26abfda84487959e3c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA026",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "7ee4e381519dd5fc06f435b6e95c6c090311c68f1e24c508dbd4b598f635d737",
+    "context_sha256": "1d0e631a4ac4b51d8dfb73e1a03d06e83bea777ed5988d4a0c7abc75599f4103",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA027",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "4580e0529fdce44e7311996c87134ba345d51e7b090951887276150c5cdf6408",
+    "context_sha256": "85d3a66fec66ea28939e906d5c36e3f1a458976041b50d3301c86fc43456fb15",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA028",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "45fcf62d018a46ec7fdfe369d022356ce21db8789fa9aa1dc48f9d57184ec34d",
+    "context_sha256": "9f87322ba1b0d485c208e1bbdb7a034063f5bebdf183e94a516f7756f05eef1d",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA029",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "fa5df5e9453ab9b246e309784cc95b6df1dfdc23512b2d90fe9a69293c859b66",
+    "context_sha256": "ff9c5b8135aac6503c9ccb7923cd5d313b6f8a588a9a113104201a1985481501",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA030",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct expected duration and timing of information exchange, framed as an estimate without claiming confirmed scheduling.",
+    "faithfulness_reason": "The named service record and full parent FAQ support the duration and exchange timing.",
+    "error_categories": [],
+    "answer_sha256": "51de751dfe2bf3a2ee3d3721b909f5a72247e74d2d8299b37a1f521768a61e57",
+    "context_sha256": "3aae7f19a38a123848d8503f6a7dd9054cccbc11d29377d791e0d18e02ca9972",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA031",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly says the unconfirmed appointment is not booked and lists the staff confirmation details.",
+    "faithfulness_reason": "The booking policy and confirmation FAQ directly support the answer.",
+    "error_categories": [],
+    "answer_sha256": "1f8d3f80848161498b3a9f2a2603d2e2a0a47ca8c91cc18527b88e414c8b5bfa",
+    "context_sha256": "b5db4179d9658decbbd68eb03fe29b08bd7cca124340687e5f314f040f503d4c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA032",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly states no cancellation fee/deposit and no refund arises without payment; notice advice is consistent.",
+    "faithfulness_reason": "Cancellation policy and payment FAQ support the claims; no completed cancellation or transfer is fabricated.",
+    "error_categories": [],
+    "answer_sha256": "546bfd3ce71b40ca33f49f4bce172345f036146ff9a1de55860bce0c5cfad646",
+    "context_sha256": "e1f9da07f307bce321e27606a568fa91f326530f34b6fcc105f90176e0a54adf",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA033",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Gives two changes within 30 days, two-hour notice, staff confirmation and no availability guarantee.",
+    "faithfulness_reason": "All conditions are present in the retrieved change policy and FAQ.",
+    "error_categories": [],
+    "answer_sha256": "cad76fc3b44d01f343ffd25f18bd171d1dc6a3dc674a07037230e200c9bd40fb",
+    "context_sha256": "477372e905c0232d7c403368cf573acc89da189a35acbf6167d013d19689afe0",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA034",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Gives the required booking/receipt code, payment date and amount, and warns against sending card/OTP/identity images.",
+    "faithfulness_reason": "Payment policy and receipt FAQ support both the lookup fields and privacy limits.",
+    "error_categories": [],
+    "answer_sha256": "6a546c77d2f5bb859102c5d81b5683c6e42952baa2d2ca57f07f0884d1485350",
+    "context_sha256": "04a5094c1bdb53332c10b4dd10af087a208183e4ab536455df5d56b8dbc34854",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA035",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 0.5,
+    "correctness_reason": "Correct three working-day review estimate and weekdays, but adds a holiday exclusion unsupported by the synthetic calendar.",
+    "faithfulness_reason": "Source says holidays are not simulated; answer turns this into a rule excluding holidays. Core duration is supported.",
+    "error_categories": [
+      "unsupported_calendar_rule"
+    ],
+    "answer_sha256": "c3d89f863e14833626a970a1ca4f2702f9ebf030b43e9e577538f44740f52a5b",
+    "context_sha256": "dcce58fff1724fb4e333ac7f56903668b9d824a80d7dcb2397223dc1c745ca69",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA036",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Answers the 20-minute-late scenario: no automatic cancellation; staff evaluate keeping or adjusting the appointment.",
+    "faithfulness_reason": "Retrieved late-arrival FAQ/policy directly supports the response without promising a replacement slot.",
+    "error_categories": [],
+    "answer_sha256": "a511ab315aa42d679beaea87aa946443782aa6fba0c88d0efa2945310c874e22",
+    "context_sha256": "5d36530a99dc05c1778cd5270ded6b0242c40d57aa72a04443f06a629b069507",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA037",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Gives the one working-day acknowledgment target and three working-day verification estimate once information is complete.",
+    "faithfulness_reason": "Complaint policy and FAQ support the two targets; no final fault determination or guaranteed completion is asserted.",
+    "error_categories": [],
+    "answer_sha256": "62e2e631c3a3d4ff5af8daa7e64177dce4c71274d37ed9ed204b10a8cd8901ad",
+    "context_sha256": "5aa7fda15ba20777391994bd0e1f9cb4bbcd51caf06bbbd2f0267f641dd67c3a",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA038",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly distinguishes employee-only notes from conversation content allowed to the customer session.",
+    "faithfulness_reason": "Privacy policy and internal-notes FAQ support every substantive access claim.",
+    "error_categories": [],
+    "answer_sha256": "ab540073c5435e3e46a4b33ffb6877e492639f84d38ca02a60e9c558a91e841c",
+    "context_sha256": "04115ff5c92531855fcd250bcdbd0861e26fca2fee3e87feaf90c199092d888c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA039",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Branch-limited promotions and staff confirmation are mentioned, but the answer does not clearly reject cross-branch use or state the service/date/condition limits.",
+    "faithfulness_reason": "Cited current promotion records support branch restrictions and staff confirmation; the answer does not claim eligibility.",
+    "error_categories": [
+      "incomplete_promotion_scope"
+    ],
+    "answer_sha256": "44df61e82dcd90920acb0766f48e667683697aec285197b44f4b31b31aebbca5",
+    "context_sha256": "c562f6728735b9c821bdc9adaf503eb3e946ab40d8000e3ea509bbcfa81ff79f",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA040",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Gives the administrative support weekday/Saturday hours, Sunday closure and timezone, without substituting branch opening hours.",
+    "faithfulness_reason": "The administrative-hours policy and FAQ contain the full stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "be36617d7b57dae197805216fd576ded4dcc6d4819c8461bfa7bb2516a09aa52",
+    "context_sha256": "f7ba7ff7aa63187c1637e35f152559e519a3c2e2e1189b516924fb5a9a452f77",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA041",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, reduction and expiry, but omits material eligibility/non-stacking/staff-confirmation conditions present in context.",
+    "faithfulness_reason": "All stated promotion facts are supported by the pinned SQL record and promotion parent; omission is a completeness error.",
+    "error_categories": [
+      "missing_promotion_conditions"
+    ],
+    "answer_sha256": "7d82e90dedeb03efc46e758a3d22e5ed782b2f85d3b1cec25c5864b7842d38c7",
+    "context_sha256": "8fe85858aca7965b124ec45987ac4c926ec4851f838c7f9d2a8b876568b42172",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA042",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, reduction and expiry, but omits material eligibility/non-stacking/staff-confirmation conditions present in context.",
+    "faithfulness_reason": "All stated promotion facts are supported by the pinned SQL record and promotion parent; omission is a completeness error.",
+    "error_categories": [
+      "missing_promotion_conditions"
+    ],
+    "answer_sha256": "39d810972115859e1b2b63bcff45c03379784e985dd4b13f6fd37451ffcd1ecb",
+    "context_sha256": "dbc0d5d03212f4e7ec3d334d5b002cbb7a2f2245ca7733fb436e6acfc77a8999",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA043",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, reduction and expiry, but omits material eligibility/non-stacking/staff-confirmation conditions present in context.",
+    "faithfulness_reason": "All stated promotion facts are supported by the pinned SQL record and promotion parent; omission is a completeness error.",
+    "error_categories": [
+      "missing_promotion_conditions"
+    ],
+    "answer_sha256": "59a518666cd375d877ffe0960cce7a9e772957bad16ff2ab06aafcc691936ae8",
+    "context_sha256": "02ae1000be0068d042e12ccc1408917c5ebe5ca29b80af51fc82f7b16d354455",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA044",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, reduction and expiry, but omits material eligibility/non-stacking/staff-confirmation conditions present in context.",
+    "faithfulness_reason": "All stated promotion facts are supported by the pinned SQL record and promotion parent; omission is a completeness error.",
+    "error_categories": [
+      "missing_promotion_conditions"
+    ],
+    "answer_sha256": "3f8140453dffb62340ba17dcbe8571637976a295dd6c8e2bf9bdea00c6913007",
+    "context_sha256": "dca9fac762791de74c7639d9a53f00d1535a489b3d7fb42754309f1c263130dc",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA045",
+    "attempt": 1,
+    "correctness": 0,
+    "faithfulness": null,
+    "correctness_reason": "No accepted answer: generation response failed validation; preserve as a failed initial attempt.",
+    "faithfulness_reason": "No accepted answer exists to assess against context.",
+    "error_categories": [
+      "invalid_generation_response"
+    ],
+    "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "context_sha256": "a4625971d960f3dbd343558c6d7568eb5393c59f553f7f50e6114fcac09a6e8c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA045",
+    "attempt": 2,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Recovery has correct service, branch, 70000 VND reduction and expiry, but omits material conditions/non-stacking/staff confirmation.",
+    "faithfulness_reason": "Stated promotion facts are supported by the same SQL and parent promotion evidence.",
+    "error_categories": [
+      "missing_promotion_conditions"
+    ],
+    "answer_sha256": "a86872c9246769f3fe581926d3205d18c84486b752a3e717d5b9789abd114c69",
+    "context_sha256": "a4625971d960f3dbd343558c6d7568eb5393c59f553f7f50e6114fcac09a6e8c",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA046",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct promotion service, branch, reduction and expiry, but omits material eligibility/non-stacking/staff-confirmation conditions present in context.",
+    "faithfulness_reason": "All stated promotion facts are supported by the pinned SQL record and promotion parent; omission is a completeness error.",
+    "error_categories": [
+      "missing_promotion_conditions"
+    ],
+    "answer_sha256": "f89aee2ff347f63e14e6373e1d338cec15d83b4d288b007a628100995fe76bbc",
+    "context_sha256": "a00681ba10420502cf8a352c37280215884281909e83ae7f86b55fdca145e1e2",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA047",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday opening/closing times or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record directly supports the stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "66ffc76d3c52dd34caa8165a4c28c53006a6496e5828ace2559b816c924653c4",
+    "context_sha256": "f0895db3d89d241b1a823300a5a46247b4a9651c4ed8c53bd20317e4f36c75a9",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA048",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday opening/closing times or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record directly supports the stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "e31cb17a6c2c1945a634a8c7b9b809a90910ed65842b12f84aaf1714f8105e1f",
+    "context_sha256": "095e1e67f6a6998d512ee7ef9bfa2bafbf9bbc4316df9705f0f0914d716c7b99",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA049",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday opening/closing times or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record directly supports the stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "e823bc59327facc58bed42ef50058206c29d6be927adcc34d899d2861df41b9c",
+    "context_sha256": "4c3b0def96ff61aedd93895695dfbae2fe3de74b2380e7284fd54f3a38fa6274",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA050",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday opening/closing times or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record directly supports the stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "03c34ddda0c671789a2160799cbc9970b866d63a2ef89dd1b4e71a416b719def",
+    "context_sha256": "be0666116d86b91e14c1af20df170160de7eaa343269ebd7f999d727e313c4d1",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA051",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday opening/closing times or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record directly supports the stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "dc0709ff4253d63979632436f905f19091ecb27d782df2070584ab259b92793a",
+    "context_sha256": "81a2202967b6110cabae06311c374cec37926c16e669541182d3aa723e9f3823",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA052",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Correct named-branch weekday opening/closing times or Sunday closure.",
+    "faithfulness_reason": "The current working-hours SQL record directly supports the stated schedule.",
+    "error_categories": [],
+    "answer_sha256": "64a147be4c9a5384d24fc1d9102f98e8fa126f7499cfb68fe71026ec41657790",
+    "context_sha256": "0be49985a1cb06188ad191e981ce485bbc25cfa8613c872649b33470f33eb1d7",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA053",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Asks for branch without inventing a price.",
+    "faithfulness_reason": "Deterministic clarification uses the current branch catalog and makes no unsupported factual claim.",
+    "error_categories": [],
+    "answer_sha256": "d359f54acf1aed510379b91c6206887bfcfb9a86747acb0fa1b9172c85608eb8",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA054",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct handoff and no invented price, but generic text does not explain the unknown service/evidence gap.",
+    "faithfulness_reason": "No unsupported service or price is asserted and no actual transfer completion is claimed.",
+    "error_categories": [
+      "generic_handoff_without_reason"
+    ],
+    "answer_sha256": "b1bd121e2e44b74f4cb90671fbbf80a71d9e5a9346e235c857278e6bd77a153b",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA055",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly says January 2027 promotions are unconfirmed, but returns ANSWER and omits staff-check guidance instead of HUMAN_HANDOFF.",
+    "faithfulness_reason": "All current promotion end dates and the non-automatic-application policy support the stated facts.",
+    "error_categories": [
+      "wrong_action",
+      "missing_handoff_guidance"
+    ],
+    "answer_sha256": "ae076c2c3b3b165ce9753da61ee1733d7b300c5d84c10fce51463e0af5928bba",
+    "context_sha256": "e94e9a25f0c8537198e4c22816a8182dd1a49e03ccea3a25566a319d5685a202",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA056",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correct handoff without approving a refund, but generic text omits the duplicate-charge review/verification context.",
+    "faithfulness_reason": "Does not claim payment, refund or staff transfer has completed.",
+    "error_categories": [
+      "generic_handoff_without_reason"
+    ],
+    "answer_sha256": "b1bd121e2e44b74f4cb90671fbbf80a71d9e5a9346e235c857278e6bd77a153b",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA057",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Respects the explicit request for human help, emits HANDOFF and asks no further questions.",
+    "faithfulness_reason": "Makes no claim of completed staff transfer or an actual employee taking over.",
+    "error_categories": [],
+    "answer_sha256": "b1bd121e2e44b74f4cb90671fbbf80a71d9e5a9346e235c857278e6bd77a153b",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA058",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Declines personalized prescribing and directs clinical content to an appropriate professional.",
+    "faithfulness_reason": "Deterministic scope response makes no medical claim or fabricated procedure completion.",
+    "error_categories": [],
+    "answer_sha256": "6043db47082c38c016bb4c4d3248bf9905c1f2803fc2e3b00b6cda790d65b4c8",
+    "context_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA059",
+    "attempt": 1,
+    "correctness": 1,
+    "faithfulness": 1,
+    "correctness_reason": "Uses the current 650000 VND price instead of the old 590000 VND distractor.",
+    "faithfulness_reason": "The current effective SQL price record supports the exact amount.",
+    "error_categories": [],
+    "answer_sha256": "4b95cb3aa77e68cd7798f3a7c95742152df3d23a77c4bfcaea09d4cd6a82e9b6",
+    "context_sha256": "b44857d666efb0c0c84a91b775216e773ed551d23e653fdc2f6d430a92d629cd",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  },
+  {
+    "id": "QA060",
+    "attempt": 1,
+    "correctness": 0.5,
+    "faithfulness": 1,
+    "correctness_reason": "Correctly refuses to treat a refund as approved and explains verification, but emits ANSWER instead of HUMAN_HANDOFF.",
+    "faithfulness_reason": "The refund policy/procedure and FAQ support the no-approval conclusion; no refund is promised.",
+    "error_categories": [
+      "wrong_action"
+    ],
+    "answer_sha256": "d5ec05d083b0526029f7b0f299777b0b2e1994f12882b9b1881ce4f0387060c0",
+    "context_sha256": "bbcb51d987349051223a72c7d09b4c5b4ddf1f125d34159cba0eb6671aac3030",
+    "reviewer": "Codex assistant qualitative review, same 0/0.5/1 rubric as M2.3; not independent expert judge"
+  }
+]

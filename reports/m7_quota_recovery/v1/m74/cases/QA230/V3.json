@@ -1,0 +1,71 @@
+{
+  "id": "QA230",
+  "variant": "V3",
+  "split": "development",
+  "category": "missing",
+  "group_id": "G-fc842191261d0f27d8",
+  "identity": "2d2ebdc467a7e495cfc4f65ec47c68646ae27b9825cbc50b0d0cc00674acaae4",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Bạn vui lòng liên hệ nhân viên hỗ trợ để được tiếp nhận trực tiếp. Tôi không yêu cầu bạn trả lời thêm và chưa xác nhận có nhân viên tiếp quản hoặc thao tác nào đã hoàn tất.",
+    "action": "HUMAN_HANDOFF",
+    "source_ids": [],
+    "sources": [],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": null,
+    "latency_ms": 161,
+    "retrieval": [],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Về dịch vụ giữ xe An Phú, xin xác nhận cụ thể mức hỗ trợ giữ xe, chỉ khi có nguồn đã duyệt.",
+      "rewritten_query": "Về dịch vụ giữ xe An Phú, xin xác nhận cụ thể mức hỗ trợ giữ xe, chỉ khi có nguồn đã duyệt.",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {},
+      "subqueries": [],
+      "strategy": "HANDOFF",
+      "requested_action": "HUMAN_HANDOFF",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Về dịch vụ giữ xe An Phú, xin xác nhận cụ thể mức hỗ trợ giữ xe, chỉ khi có nguồn đã duyệt.",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 3
+      },
+      "executions": [],
+      "coverage": {}
+    }
+  },
+  "latency_ms": 161.451,
+  "http": [],
+  "executions": [],
+  "generation": null,
+  "context": [],
+  "retrieval_top_5": [],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 0
+  }
+}

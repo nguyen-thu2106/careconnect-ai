@@ -1,0 +1,565 @@
+{
+  "id": "QA067",
+  "variant": "V1",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-fb2ba04f8b1722144b",
+  "identity": "cb365ba496d7df379f12ab0fdafaa2c76b2465d8badaf97b5b0bafb03146883c",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Dịch vụ Tư vấn sức khỏe trẻ em trong danh mục là buổi tư vấn trong đó người đặt lịch cung cấp tên gọi và nhu cầu hành chính [S1]. Thời lượng dự kiến là 30 phút, trao đổi trực tiếp trong buổi hẹn và các hướng dẫn chuyên môn sẽ do nhân viên xác nhận [S1]. Dịch vụ này hiện có tại chi nhánh Trung Tâm (giá 230.000 đồng, mã PRI009) và Bắc An (giá 250.000 đồng, mã PRI010) [S2, S4].\n\nNguồn: [S2], [S4]",
+    "source_ids": [
+      "S1",
+      "S2",
+      "S4"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1967.888,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3758,
+        "candidatesTokenCount": 173,
+        "totalTokenCount": 3931,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3758
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1408.051
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi muốn hiểu nội dung của Tư vấn sức khỏe trẻ em; danh mục mô tả dịch vụ này ra sao?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "chunk_ids": [
+          "85993cac-8117-50f0-8e07-d9a352a360a4",
+          "a5eee8e7-f78e-59b1-8036-3880916b310a",
+          "1bc3f21a-e484-5898-907f-8bc942225b98",
+          "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+        "source": "knowledge_base/faq/faq017.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 222,
+          "source_line_start": 23,
+          "display_char_start": 150,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.7995986938476562
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-019",
+        "version": 1,
+        "chunk_id": "cc2e3fe7-0979-549b-99e1-c5cfc818fbc0",
+        "chunk_ids": [
+          "19d995e4-7c99-5adf-8b3e-0cbf14744573",
+          "cc2e3fe7-0979-549b-99e1-c5cfc818fbc0",
+          "a533df17-6c51-599e-94e9-59a907628af3",
+          "37b966eb-6adc-57a0-8aa3-128ce8c3da97"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe trẻ em tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, PRI009, PRI010, DOC-POL-001",
+        "source": "knowledge_base/faq/faq019.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 220,
+          "source_line_start": 25,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.7424941062927246
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-020",
+        "version": 1,
+        "chunk_id": "7bbf5df7-a0f2-5c7d-8850-20a592f967d9",
+        "chunk_ids": [
+          "1dd6d8bf-a0e8-5f63-8239-b3adcf8c0092",
+          "7bbf5df7-a0f2-5c7d-8850-20a592f967d9",
+          "3def70f4-893a-5829-a4f9-ca56ee2acaca",
+          "a3ebdf58-fac1-5968-b20d-266f4cc948a6"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, DOC-POL-010",
+        "source": "knowledge_base/faq/faq020.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 256,
+          "source_line_start": 23,
+          "display_char_start": 167,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.7363373637199402
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC005",
+        "version": 1,
+        "chunk_id": "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+        "chunk_ids": [
+          "ac71fa35-3ce8-5223-a7b4-497a630bc959",
+          "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+          "bb197421-a5b1-5bc4-9fcf-6096a66c78fa",
+          "da032e61-0e0c-574e-9c64-6d6f55239cc8",
+          "bdb10b4b-beaf-51a2-bc4f-807f3c4edf66"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em",
+        "content": "# Tư vấn sức khỏe trẻ em\n\n## Dịch vụ\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI009 | Trung Tâm | 230.000 đồng |\n| PRI010 | Bắc An | 250.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc005.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 305,
+          "source_line_start": 42,
+          "display_char_start": 112,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.7200590372085571
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-018",
+        "version": 1,
+        "chunk_id": "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+        "chunk_ids": [
+          "a4a36a8f-d72c-5397-a1b7-629eb82b42c0",
+          "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+          "6cbf0182-c5c5-556b-ac6e-f92743457f43",
+          "acf28ec4-ec47-56cd-ae37-0fbb8ad23afa"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 230.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI009, DOC-SVC005, DOC-POL-004",
+        "source": "knowledge_base/faq/faq018.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 224,
+          "source_line_start": 24,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.6887675523757935
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Dịch vụ Tư vấn sức khỏe trẻ em trong danh mục là buổi tư vấn trong đó người đặt lịch cung cấp tên gọi và nhu cầu hành chính [S1]. Thời lượng dự kiến là 30 phút, trao đổi trực tiếp trong buổi hẹn và các hướng dẫn chuyên môn sẽ do nhân viên xác nhận [S1]. Dịch vụ này hiện có tại chi nhánh Trung Tâm (giá 230.000 đồng, mã PRI009) và Bắc An (giá 250.000 đồng, mã PRI010) [S2, S4].\n\nNguồn: [S2], [S4]",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3758,
+        "candidatesTokenCount": 173,
+        "totalTokenCount": 3931,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3758
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-017",
+      "version": 1,
+      "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+      "chunk_ids": [
+        "85993cac-8117-50f0-8e07-d9a352a360a4",
+        "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "1bc3f21a-e484-5898-907f-8bc942225b98",
+        "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+      ],
+      "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+      "source": "knowledge_base/faq/faq017.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 222,
+        "source_line_start": 23,
+        "display_char_start": 150,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.7995986938476562
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-019",
+      "version": 1,
+      "chunk_id": "cc2e3fe7-0979-549b-99e1-c5cfc818fbc0",
+      "chunk_ids": [
+        "19d995e4-7c99-5adf-8b3e-0cbf14744573",
+        "cc2e3fe7-0979-549b-99e1-c5cfc818fbc0",
+        "a533df17-6c51-599e-94e9-59a907628af3",
+        "37b966eb-6adc-57a0-8aa3-128ce8c3da97"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe trẻ em tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, PRI009, PRI010, DOC-POL-001",
+      "source": "knowledge_base/faq/faq019.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 220,
+        "source_line_start": 25,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.7424941062927246
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-020",
+      "version": 1,
+      "chunk_id": "7bbf5df7-a0f2-5c7d-8850-20a592f967d9",
+      "chunk_ids": [
+        "1dd6d8bf-a0e8-5f63-8239-b3adcf8c0092",
+        "7bbf5df7-a0f2-5c7d-8850-20a592f967d9",
+        "3def70f4-893a-5829-a4f9-ca56ee2acaca",
+        "a3ebdf58-fac1-5968-b20d-266f4cc948a6"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, DOC-POL-010",
+      "source": "knowledge_base/faq/faq020.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 256,
+        "source_line_start": 23,
+        "display_char_start": 167,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.7363373637199402
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC005",
+      "version": 1,
+      "chunk_id": "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+      "chunk_ids": [
+        "ac71fa35-3ce8-5223-a7b4-497a630bc959",
+        "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+        "bb197421-a5b1-5bc4-9fcf-6096a66c78fa",
+        "da032e61-0e0c-574e-9c64-6d6f55239cc8",
+        "bdb10b4b-beaf-51a2-bc4f-807f3c4edf66"
+      ],
+      "title": "Tư vấn sức khỏe trẻ em",
+      "content": "# Tư vấn sức khỏe trẻ em\n\n## Dịch vụ\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI009 | Trung Tâm | 230.000 đồng |\n| PRI010 | Bắc An | 250.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc005.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 305,
+        "source_line_start": 42,
+        "display_char_start": 112,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.7200590372085571
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-018",
+      "version": 1,
+      "chunk_id": "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+      "chunk_ids": [
+        "a4a36a8f-d72c-5397-a1b7-629eb82b42c0",
+        "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+        "6cbf0182-c5c5-556b-ac6e-f92743457f43",
+        "acf28ec4-ec47-56cd-ae37-0fbb8ad23afa"
+      ],
+      "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 230.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI009, DOC-SVC005, DOC-POL-004",
+      "source": "knowledge_base/faq/faq018.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.6887675523757935
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-017",
+    "DOC-FAQ-019",
+    "DOC-FAQ-020",
+    "DOC-SVC005",
+    "DOC-FAQ-018"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

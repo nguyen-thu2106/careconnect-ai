@@ -1,0 +1,688 @@
+{
+  "id": "QA028",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:23:20.422593+00:00",
+  "query": "Một buổi Tư vấn sức khỏe phụ nữ trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Một buổi Tư vấn sức khỏe phụ nữ có thời lượng dự kiến là 30 phút và thông tin được trao đổi trong buổi hẹn [S3], [S4], [S5].",
+    "source_ids": [
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC008",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC008",
+          "name": "Tư vấn sức khỏe phụ nữ",
+          "description": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC008",
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "content": "Tư vấn sức khỏe phụ nữ: Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-029",
+        "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+        "version": 1,
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq029.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 224,
+          "display_char_end": 375,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.6455046534538269,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC008",
+        "chunk_id": "4a195f91-1d27-5b5a-8cf8-949792b2cd37",
+        "version": 1,
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "source": "knowledge_base/services/svc008.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 112,
+          "display_char_end": 263,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.6072136759757996,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 12175,
+    "retrieval": [
+      {
+        "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+        "document_id": "DOC-FAQ-029",
+        "version": 1,
+        "score": 0.6455046534538269
+      },
+      {
+        "chunk_id": "4a195f91-1d27-5b5a-8cf8-949792b2cd37",
+        "document_id": "DOC-SVC008",
+        "version": 1,
+        "score": 0.6072136759757996
+      },
+      {
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "score": 0.5825616717338562
+      },
+      {
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "document_id": "DOC-SVC006",
+        "version": 1,
+        "score": 0.5249873399734497
+      },
+      {
+        "chunk_id": "9ff58b2f-c44e-5389-b480-15df58e36cd4",
+        "document_id": "DOC-FAQ-031",
+        "version": 1,
+        "score": 0.5247395634651184
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7262,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3437,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 3513,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3437
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+      "document_id": "DOC-FAQ-029",
+      "version": 1,
+      "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/faq/faq029.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 224,
+        "display_char_end": 375,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.6455046534538269,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq029.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC008",
+          "SVC008"
+        ],
+        "document_id": "DOC-FAQ-029",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "4a195f91-1d27-5b5a-8cf8-949792b2cd37",
+      "document_id": "DOC-SVC008",
+      "version": 1,
+      "title": "Tư vấn sức khỏe phụ nữ",
+      "content": "## Dịch vụ\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc008.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 112,
+        "display_char_end": 263,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.6072136759757996,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "300000",
+            "rendered": "300.000 đồng",
+            "record_id": "PRI015"
+          },
+          {
+            "field": "price",
+            "value": "320000",
+            "rendered": "320.000 đồng",
+            "record_id": "PRI016"
+          }
+        ],
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "source": "knowledge_base/services/svc008.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC008",
+          "PRI015",
+          "PRI016",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC008",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC008"
+        ]
+      }
+    },
+    {
+      "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+      "document_id": "DOC-FAQ-032",
+      "version": 1,
+      "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "source": "knowledge_base/faq/faq032.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 167,
+        "display_char_end": 256,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5825616717338562,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq032.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC008",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-032",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+      "document_id": "DOC-SVC006",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi",
+      "content": "## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc006.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 120,
+        "display_char_end": 253,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.5249873399734497,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "270000",
+            "rendered": "270.000 đồng",
+            "record_id": "PRI011"
+          },
+          {
+            "field": "price",
+            "value": "280000",
+            "rendered": "280.000 đồng",
+            "record_id": "PRI012"
+          }
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "knowledge_base/services/svc006.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC006",
+          "PRI011",
+          "PRI012",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC006",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC006"
+        ]
+      }
+    },
+    {
+      "chunk_id": "9ff58b2f-c44e-5389-b480-15df58e36cd4",
+      "document_id": "DOC-FAQ-031",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq031.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 149,
+        "display_char_end": 220,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.5247395634651184,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq031.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC008",
+          "PRI015",
+          "PRI016",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-031",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI015",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI015",
+          "service_id": "SVC008",
+          "branch_id": "BR001",
+          "price": "300000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI015",
+        "title": "Giá Tư vấn sức khỏe phụ nữ — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 15,
+          "physical_line_end": 16
+        },
+        "content": "Giá Tư vấn sức khỏe phụ nữ — Trung Tâm: 300.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI016",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI016",
+          "service_id": "SVC008",
+          "branch_id": "BR003",
+          "price": "320000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI016",
+        "title": "Giá Tư vấn sức khỏe phụ nữ — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 16,
+          "physical_line_end": 17
+        },
+        "content": "Giá Tư vấn sức khỏe phụ nữ — Bắc An: 320.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC008",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC008",
+          "name": "Tư vấn sức khỏe phụ nữ",
+          "description": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC008",
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "content": "Tư vấn sức khỏe phụ nữ: Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-029",
+        "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+        "version": 1,
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq029.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 224,
+          "display_char_end": 375,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.6455046534538269,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC008",
+        "chunk_id": "4a195f91-1d27-5b5a-8cf8-949792b2cd37",
+        "version": 1,
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "source": "knowledge_base/services/svc008.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 112,
+          "display_char_end": 263,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.6072136759757996,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-032",
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "version": 1,
+        "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq032.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 167,
+          "display_char_end": 256,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "score": 0.5825616717338562,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI011",
+          "service_id": "SVC006",
+          "branch_id": "BR002",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI011",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI012",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI012",
+          "service_id": "SVC006",
+          "branch_id": "BR003",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI012",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 12,
+          "physical_line_end": 13
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Bắc An: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC006",
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "knowledge_base/services/svc006.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 120,
+          "display_char_end": 253,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.5249873399734497,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-031",
+        "chunk_id": "9ff58b2f-c44e-5389-b480-15df58e36cd4",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq031.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+        "score": 0.5247395634651184,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7262,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 109.338,
+    "retrieval_total_ms": 1182.293,
+    "retrieval_without_embedding_ms": 1072.955,
+    "context_ms": 1254.368,
+    "generation_ms": 9735.341,
+    "total_ms": 12175.246
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:23:22.865354+00:00",
+      "http_status": 200,
+      "latency_ms": 9728.89,
+      "usage": {
+        "promptTokenCount": 3437,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 3513
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:23:32.598672+00:00"
+}

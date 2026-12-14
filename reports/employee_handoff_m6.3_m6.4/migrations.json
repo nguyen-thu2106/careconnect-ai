@@ -1,0 +1,11 @@
+{
+  "stage": "M6.3-M6.4",
+  "status": "passed",
+  "checks": [
+    "upgrade_preserves_legacy_records_and_deduplicates_active_only",
+    "alembic_metadata_matches_models",
+    "populated_downgrade_guard",
+    "empty_new_features_downgrade_and_reupgrade_preserve_conversation"
+  ],
+  "test_schema_cleaned": true
+}

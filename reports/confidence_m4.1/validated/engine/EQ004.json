@@ -1,0 +1,936 @@
+{
+  "id": "EQ004",
+  "query": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+  "status": "succeeded",
+  "result": {
+    "answer": "Thời gian kiểm tra yêu cầu hoàn tiền dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát [S1, S3]. Ngày làm việc được tính từ thứ Hai đến thứ Sáu và không mô phỏng lịch nghỉ lễ [S1, S3]. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản [S1, S3].\n\nNguồn: [S1], [S3]",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "chunk_ids": [
+          "6d2ed940-2b58-52d9-9e32-74ef5cdf9b85",
+          "c67bb371-56df-5fbc-9f18-f8dba12cd7fd",
+          "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+          "1d305561-6ef3-5535-96ac-c9ee401c0041",
+          "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+          "a8bc56f3-3222-5588-bbd5-2b6af3ecc84b"
+        ],
+        "title": "Đối soát và hoàn tiền",
+        "content": "# Đối soát và hoàn tiền\n\n## Phạm vi\n\nSai lệch khoản thu hoặc yêu cầu hoàn khoản thanh toán đã phát sinh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 816,
+          "display_char_end": 1120,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.5804484486579895,
+          "bm25": 22.204098
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-139",
+        "version": 1,
+        "chunk_id": "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+        "chunk_ids": [
+          "644dbe59-7fc3-5b2b-bbe6-ca681e5b7d23",
+          "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+          "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+          "2e413f89-5316-53b6-b00d-70e630401983"
+        ],
+        "title": "Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?",
+        "content": "# Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Câu hỏi\n\nMất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Trả lời\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq139.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 208,
+          "display_char_end": 456,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.37563541531562805,
+          "bm25": 20.99096
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "score": 0.03278688524590164,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "score": 0.03225806451612903,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-139",
+        "version": 1,
+        "chunk_id": "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+        "score": 0.031746031746031744,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-POL-002",
+        "version": 1,
+        "chunk_id": "ca8e901e-7a4d-580e-9b6f-8159384c6bdc",
+        "score": 0.030309988518943745,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-003",
+        "version": 1,
+        "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+        "score": 0.029709507042253523,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-09",
+    "latency_ms": 19326,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+      "rewritten_query": "Quy định đối soát. Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Quy định đối soát. Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1",
+        "administrative_disambiguation": true
+      },
+      "anchor_date": "2026-12-09",
+      "topic_query": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "confidence-estimation-m41-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 23,
+        "corrective_ms": 9193,
+        "generation_ms": 1419,
+        "confidence_ms": 1844
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "40fc5aa67d11fb1b15d2eb2c10ac38107ab29cc41c123eee3f945538524b88dc",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S3"
+                      ],
+                      "reason": "Nguồn nêu rõ thời gian kiểm tra yêu cầu hoàn tiền dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-flash-lite-latest",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4497,
+                  "candidatesTokenCount": 129,
+                  "totalTokenCount": 4626,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4497
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1309
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-POL-005",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-PROC-008",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-139",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-POL-002",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-PROC-003",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-09",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 13,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 2313,
+                  "bm25_ms": 2396,
+                  "fusion_ms": 0,
+                  "rerank_ms": 12
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "cooldown",
+                  "fallback": "rrf"
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 9193,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 13
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 13,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 2313,
+            "bm25_ms": 2396,
+            "fusion_ms": 0,
+            "rerank_ms": 12
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "cooldown",
+            "fallback": "rrf"
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4665,
+        "candidatesTokenCount": 123,
+        "totalTokenCount": 4788,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4665
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    },
+    "confidence": {
+      "status": "assessed",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": 1.0,
+      "gates": [],
+      "reason": null,
+      "calibrated_probability": false,
+      "threshold_selected": false
+    }
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Thời gian kiểm tra yêu cầu hoàn tiền dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát [S1, S3]",
+          "start": 0,
+          "end": 107,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát."
+            },
+            {
+              "source_id": "S3",
+              "quote": "Thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát."
+            }
+          ],
+          "reason": "Nguồn S1 và S3 đều xác nhận thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát.",
+          "method": "semantic_entailment"
+        },
+        {
+          "id": "C2",
+          "text": "Ngày làm việc được tính từ thứ Hai đến thứ Sáu và không mô phỏng lịch nghỉ lễ [S1, S3]",
+          "start": 109,
+          "end": 195,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ."
+            },
+            {
+              "source_id": "S3",
+              "quote": "Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ."
+            }
+          ],
+          "reason": "Nguồn S1 và S3 đều nêu rõ ngày làm việc là thứ Hai đến thứ Sáu và không mô phỏng lịch nghỉ lễ.",
+          "method": "semantic_entailment"
+        },
+        {
+          "id": "C3",
+          "text": "Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản [S1, S3]",
+          "start": 197,
+          "end": 275,
+          "category": "operation",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản"
+            }
+          ],
+          "reason": "Complete declarative source clause copied without changing its meaning.",
+          "method": "exact_source_clause"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "answer_to_question",
+                "status": "supported",
+                "source_ids": [
+                  "S1",
+                  "S3"
+                ],
+                "reason": "Nguồn nêu rõ thời gian kiểm tra yêu cầu hoàn tiền dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "DOC-POL-005",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "ef16ed1aab7eb84f6246f85a8eeae4578f1e3c78b3154d7261124e1c01f771e3"
+          },
+          {
+            "id": "S2",
+            "document_id": "DOC-PROC-008",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "0cd21166de146885b584ff42631ce899c8f6e408c2ac9c9f456cf864b7d461a7"
+          },
+          {
+            "id": "S3",
+            "document_id": "DOC-FAQ-139",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "68c17cc1df44ddfd2286ca9852bd52bddb7a17ebc0e9a0431bb520565a2f70a3"
+          },
+          {
+            "id": "S4",
+            "document_id": "DOC-POL-002",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "016412f7fc018853258265a6e3ed4a46312a901574500214375249aeb4adc9ba"
+          },
+          {
+            "id": "S5",
+            "document_id": "DOC-PROC-003",
+            "version": 1,
+            "as_of": "2026-12-09",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "c78937f5ffb6673529ca2bc674258db02680d03b09d8a482368f9c9db96f13d0"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Thời gian kiểm tra yêu cầu hoàn tiền dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát [S1, S3]. Ngày làm việc được tính từ thứ Hai đến thứ Sáu và không mô phỏng lịch nghỉ lễ [S1, S3]. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản [S1, S3].\n\nNguồn: [S1], [S3]",
+      "draft_sha256": "11001900841794f2d8543e4d08d580485bf2cd18020879c6d5096a2e1047111b",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-flash-lite-latest",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 1055,
+          "candidatesTokenCount": 406,
+          "totalTokenCount": 1461,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1055
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 1802
+      },
+      "latency_ms": 1844,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER"
+    }
+  },
+  "draft": {
+    "answer": "Thời gian kiểm tra yêu cầu hoàn tiền dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát [S1, S3]. Ngày làm việc được tính từ thứ Hai đến thứ Sáu và không mô phỏng lịch nghỉ lễ [S1, S3]. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản [S1, S3].\n\nNguồn: [S1], [S3]",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "action": "ANSWER"
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "chunk_ids": [
+          "6d2ed940-2b58-52d9-9e32-74ef5cdf9b85",
+          "c67bb371-56df-5fbc-9f18-f8dba12cd7fd",
+          "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+          "1d305561-6ef3-5535-96ac-c9ee401c0041",
+          "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+          "a8bc56f3-3222-5588-bbd5-2b6af3ecc84b"
+        ],
+        "title": "Đối soát và hoàn tiền",
+        "content": "# Đối soát và hoàn tiền\n\n## Phạm vi\n\nSai lệch khoản thu hoặc yêu cầu hoàn khoản thanh toán đã phát sinh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 816,
+          "display_char_end": 1120,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.5804484486579895,
+          "bm25": 22.204098
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "chunk_ids": [
+          "1cba27c1-d389-5d7f-ab6c-448709cae02b",
+          "3bd01144-2339-55ea-b005-e82d1e3cd817",
+          "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+          "4a653040-3d8a-5670-aa1a-028d2cb596d9",
+          "6d1633c1-103e-54d2-afa7-7ae5f0c1b751"
+        ],
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "content": "# Chuyển yêu cầu kiểm tra hoàn tiền\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-005, DOC-POL-004",
+        "source": "knowledge_base/procedures/proc008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 262,
+          "display_char_end": 651,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 23,
+          "source_line_end": 44
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.38641491532325745,
+          "bm25": 21.084648
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-139",
+        "version": 1,
+        "chunk_id": "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+        "chunk_ids": [
+          "644dbe59-7fc3-5b2b-bbe6-ca681e5b7d23",
+          "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+          "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+          "2e413f89-5316-53b6-b00d-70e630401983"
+        ],
+        "title": "Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?",
+        "content": "# Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Câu hỏi\n\nMất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Trả lời\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq139.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 208,
+          "display_char_end": 456,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.37563541531562805,
+          "bm25": 20.99096
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-002",
+        "version": 1,
+        "chunk_id": "ca8e901e-7a4d-580e-9b6f-8159384c6bdc",
+        "chunk_ids": [
+          "ee09d549-6211-5efa-834a-cfd428841cc3",
+          "a0742bc3-89c2-5c21-8ddd-cd9941fb09bb",
+          "ca8e901e-7a4d-580e-9b6f-8159384c6bdc",
+          "cb6df80f-141d-56df-b971-7f9a7625cb4b",
+          "bf815e78-52bc-5fc8-9e37-7f8db1394c47",
+          "6404a134-5a6f-59ac-8ba7-a9cd115e826d"
+        ],
+        "title": "Hủy lịch",
+        "content": "# Hủy lịch\n\n## Phạm vi\n\nHủy một lịch đã được nhân viên xác nhận. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## notice — Cần báo trước bao lâu để hủy lịch theo quy định giả lập?\n\nĐề nghị báo trước ít nhất 2 giờ so với giờ hẹn. Cung cấp mã hẹn và chi nhánh để nhân viên đối chiếu. Việc hủy chỉ hoàn tất sau khi nhân viên xác nhận trạng thái.\n\n## fee — Hủy lịch có bị thu phí không?\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.\n\n## late_notice — Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol002.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 221,
+          "display_char_end": 452,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.31888073682785034,
+          "bm25": 12.886723
+        },
+        "rrf_score": 0.030309988518943745,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-003",
+        "version": 1,
+        "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+        "chunk_ids": [
+          "56b5bf3f-7c79-576d-aadf-0c6b4ccdaaff",
+          "c36294b0-74c5-535e-8b83-62a26240a377",
+          "ca960663-0557-5019-8565-425bc02fc9ad",
+          "f2dfc43b-3f0b-53a0-a501-e287b9d02234",
+          "b09b0881-c710-5b6b-8d64-00dabba85507"
+        ],
+        "title": "Xử lý đề nghị hủy lịch",
+        "content": "# Xử lý đề nghị hủy lịch\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn và chi nhánh cần hủy, tránh yêu cầu lại thông tin khách đã cung cấp.\n2. Thông báo quy tắc báo trước, không thu phí hủy trong dữ liệu giả lập và không có đặt cọc mặc định.\n3. Chuyển nhân viên đối chiếu lịch; chỉ báo hủy thành công sau khi có xác nhận.\n4. Nếu khách đồng thời hỏi khoản thanh toán, tách yêu cầu đối soát; không tự kết luận được hoàn tiền.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-002, DOC-POL-005",
+        "source": "knowledge_base/procedures/proc003.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 251,
+          "display_char_end": 635,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 23,
+          "source_line_end": 44
+        },
+        "as_of": "2026-12-09",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 11
+        },
+        "channel_scores": {
+          "dense": 0.33215123414993286,
+          "bm25": 12.319376
+        },
+        "rrf_score": 0.029709507042253523,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 4189,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T12:22:37.203973+00:00",
+      "http_status": 200,
+      "kind": "evidence_evaluation",
+      "latency_ms": 1308.587,
+      "usage": {
+        "promptTokenCount": 4497,
+        "candidatesTokenCount": 129,
+        "totalTokenCount": 4626
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-09T12:22:41.349384+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 1410.872,
+      "usage": {
+        "promptTokenCount": 4665,
+        "candidatesTokenCount": 123,
+        "totalTokenCount": 4788
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    },
+    {
+      "number": 3,
+      "started_at": "2026-12-09T12:22:42.818145+00:00",
+      "http_status": 200,
+      "kind": "grounding",
+      "latency_ms": 1801.893,
+      "usage": {
+        "promptTokenCount": 1055,
+        "candidatesTokenCount": 406,
+        "totalTokenCount": 1461
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 19346
+}

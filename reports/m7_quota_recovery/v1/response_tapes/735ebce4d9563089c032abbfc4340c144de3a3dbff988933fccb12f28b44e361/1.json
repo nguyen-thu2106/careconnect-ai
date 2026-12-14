@@ -1,0 +1,37 @@
+{
+  "identity": "9321f831fdc2263217b8ea5a7dd76cea6360b1a840b7769c707bd5a74f6d7d65",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"reviews\": [\n    {\n      \"id\": \"A1\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án trả lời đúng, đầy đủ thông tin yêu cầu và dựa hoàn toàn vào ngữ cảnh được cung cấp.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A2\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án đúng và đủ, trích dẫn nguồn hỗ trợ chính xác từ context.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A3\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án trả lời chính xác, mọi khẳng định đều có sự hỗ trợ của context.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A4\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án cung cấp đầy đủ thông tin chuẩn xác theo context.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A5\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án hoàn toàn chính xác và được hỗ trợ bởi các tài liệu trong context.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat.\"\n        }\n      ],\n      \"error_quote\": null\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tfhisPotQbPt453+Uu8Cx68O9I3OMRV0h+jHRxfeDpne/z/c1vv/DWBELYk31de31RvyuXB5dBWSxi11SUdNWNFvdxwurgUCuhPaFPr//PotloH++39qsfFLmef+H/A5B1GJzXTfgXezm4TOxI7AGKykID/T2OVh8as3N/UlSlNrNheJngMYKRtaWzcAA7U8tfpngbuNDHWo2iov8="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 19000,
+      "candidatesTokenCount": 700,
+      "totalTokenCount": 19700,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19000
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "pdQea5qNH7_AjuMP35eo2AE"
+  },
+  "network_seconds": 2.5873955999995815,
+  "ledger_request_id": 204,
+  "envelope_sha256": "621f318eed0ce85e34e04cac73aafe2686bb592443d3093b4de4c40774af1b8c"
+}

@@ -1,0 +1,2175 @@
+{
+  "stage": "M5.3",
+  "scope": "controlled_state_acceptance",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "waiting_time-full",
+      "group_id": "waiting_time-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "waiting_time"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "branch": {
+            "status": "provided",
+            "value": {
+              "text": "Trung Tâm",
+              "catalog_id": "BR001",
+              "name": "Trung Tâm"
+            },
+            "start": 0,
+            "end": 9,
+            "quote": "Trung Tâm",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "booking_type": {
+            "status": "provided",
+            "value": {
+              "text": "đã đặt lịch trước",
+              "kind": "pre_booked"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "đã đặt lịch trước",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "waiting_duration": {
+            "status": "provided",
+            "value": {
+              "text": "90 phút",
+              "minutes": 90.0,
+              "approximate": false
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "90 phút",
+            "source_message_id": 7,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "đã đặt lịch trước",
+        "7": "90 phút"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "HUMAN_REVIEW",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "waiting_time-collect_missing",
+      "group_id": "waiting_time-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "waiting_time"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "booking_type": {
+            "status": "provided",
+            "value": {
+              "text": "đã đặt lịch trước",
+              "kind": "pre_booked"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "đã đặt lịch trước",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "waiting_duration": {
+            "status": "provided",
+            "value": {
+              "text": "90 phút",
+              "minutes": 90.0,
+              "approximate": false
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "90 phút",
+            "source_message_id": 7,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "đã đặt lịch trước",
+        "7": "90 phút"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.8,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "branch"
+        ]
+      }
+    },
+    {
+      "id": "waiting_time-stop",
+      "group_id": "waiting_time-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "waiting_time"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "branch": {
+            "status": "provided",
+            "value": {
+              "text": "Trung Tâm",
+              "catalog_id": "BR001",
+              "name": "Trung Tâm"
+            },
+            "start": 0,
+            "end": 9,
+            "quote": "Trung Tâm",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "booking_type": {
+            "status": "provided",
+            "value": {
+              "text": "đã đặt lịch trước",
+              "kind": "pre_booked"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "đã đặt lịch trước",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "waiting_duration": {
+            "status": "provided",
+            "value": {
+              "text": "90 phút",
+              "minutes": 90.0,
+              "approximate": false
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "90 phút",
+            "source_message_id": 7,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "đã đặt lịch trước",
+        "7": "90 phút"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "waiting_time-limit_missing",
+      "group_id": "waiting_time-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "waiting_time"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "booking_type": {
+            "status": "provided",
+            "value": {
+              "text": "đã đặt lịch trước",
+              "kind": "pre_booked"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "đã đặt lịch trước",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "waiting_duration": {
+            "status": "provided",
+            "value": {
+              "text": "90 phút",
+              "minutes": 90.0,
+              "approximate": false
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "90 phút",
+            "source_message_id": 7,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "đã đặt lịch trước",
+        "7": "90 phút"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.8,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "branch"
+        ]
+      }
+    },
+    {
+      "id": "staff_attitude-full",
+      "group_id": "staff_attitude-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "staff_attitude"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "branch": {
+            "status": "provided",
+            "value": {
+              "text": "Trung Tâm",
+              "catalog_id": "BR001",
+              "name": "Trung Tâm"
+            },
+            "start": 0,
+            "end": 9,
+            "quote": "Trung Tâm",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "HUMAN_REVIEW",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "staff_attitude-collect_missing",
+      "group_id": "staff_attitude-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "staff_attitude"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "branch"
+        ]
+      }
+    },
+    {
+      "id": "staff_attitude-stop",
+      "group_id": "staff_attitude-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "staff_attitude"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "branch": {
+            "status": "provided",
+            "value": {
+              "text": "Trung Tâm",
+              "catalog_id": "BR001",
+              "name": "Trung Tâm"
+            },
+            "start": 0,
+            "end": 9,
+            "quote": "Trung Tâm",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "staff_attitude-limit_missing",
+      "group_id": "staff_attitude-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "staff_attitude"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "branch"
+        ]
+      }
+    },
+    {
+      "id": "pricing_issue-full",
+      "group_id": "pricing_issue-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "pricing_issue"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "service": {
+            "status": "provided",
+            "value": {
+              "text": "Tư vấn dinh dưỡng",
+              "catalog_id": "SVC007",
+              "name": "Tư vấn dinh dưỡng"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "Tư vấn dinh dưỡng",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "quoted_price": {
+            "status": "provided",
+            "value": {
+              "text": "200.000 đồng",
+              "amount_vnd": 200000.0
+            },
+            "start": 0,
+            "end": 12,
+            "quote": "200.000 đồng",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "200.000 đồng",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "HUMAN_REVIEW",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "pricing_issue-collect_missing",
+      "group_id": "pricing_issue-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "pricing_issue"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "quoted_price": {
+            "status": "provided",
+            "value": {
+              "text": "200.000 đồng",
+              "amount_vnd": 200000.0
+            },
+            "start": 0,
+            "end": 12,
+            "quote": "200.000 đồng",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "200.000 đồng",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "service"
+        ]
+      }
+    },
+    {
+      "id": "pricing_issue-stop",
+      "group_id": "pricing_issue-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "pricing_issue"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "service": {
+            "status": "provided",
+            "value": {
+              "text": "Tư vấn dinh dưỡng",
+              "catalog_id": "SVC007",
+              "name": "Tư vấn dinh dưỡng"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "Tư vấn dinh dưỡng",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "quoted_price": {
+            "status": "provided",
+            "value": {
+              "text": "200.000 đồng",
+              "amount_vnd": 200000.0
+            },
+            "start": 0,
+            "end": 12,
+            "quote": "200.000 đồng",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "200.000 đồng",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "pricing_issue-limit_missing",
+      "group_id": "pricing_issue-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "pricing_issue"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "quoted_price": {
+            "status": "provided",
+            "value": {
+              "text": "200.000 đồng",
+              "amount_vnd": 200000.0
+            },
+            "start": 0,
+            "end": 12,
+            "quote": "200.000 đồng",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "200.000 đồng",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "service"
+        ]
+      }
+    },
+    {
+      "id": "service_quality-full",
+      "group_id": "service_quality-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "service_quality"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "service": {
+            "status": "provided",
+            "value": {
+              "text": "Tư vấn dinh dưỡng",
+              "catalog_id": "SVC007",
+              "name": "Tư vấn dinh dưỡng"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "Tư vấn dinh dưỡng",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "HUMAN_REVIEW",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "service_quality-collect_missing",
+      "group_id": "service_quality-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "service_quality"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "service"
+        ]
+      }
+    },
+    {
+      "id": "service_quality-stop",
+      "group_id": "service_quality-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "service_quality"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "service": {
+            "status": "provided",
+            "value": {
+              "text": "Tư vấn dinh dưỡng",
+              "catalog_id": "SVC007",
+              "name": "Tư vấn dinh dưỡng"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "Tư vấn dinh dưỡng",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "service_quality-limit_missing",
+      "group_id": "service_quality-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "service_quality"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Hôm qua",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "service"
+        ]
+      }
+    },
+    {
+      "id": "booking_issue-full",
+      "group_id": "booking_issue-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "booking_issue"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "branch": {
+            "status": "provided",
+            "value": {
+              "text": "Trung Tâm",
+              "catalog_id": "BR001",
+              "name": "Trung Tâm"
+            },
+            "start": 0,
+            "end": 9,
+            "quote": "Trung Tâm",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "booking_time": {
+            "status": "provided",
+            "value": {
+              "text": "2026-12-09 lúc 14h",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 18,
+            "quote": "2026-12-09 lúc 14h",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "2026-12-09 lúc 14h",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "AI_SUPPORT",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "booking_issue-collect_missing",
+      "group_id": "booking_issue-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "booking_issue"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "booking_time": {
+            "status": "provided",
+            "value": {
+              "text": "2026-12-09 lúc 14h",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 18,
+            "quote": "2026-12-09 lúc 14h",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "2026-12-09 lúc 14h",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "branch"
+        ]
+      }
+    },
+    {
+      "id": "booking_issue-stop",
+      "group_id": "booking_issue-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "booking_issue"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "branch": {
+            "status": "provided",
+            "value": {
+              "text": "Trung Tâm",
+              "catalog_id": "BR001",
+              "name": "Trung Tâm"
+            },
+            "start": 0,
+            "end": 9,
+            "quote": "Trung Tâm",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "booking_time": {
+            "status": "provided",
+            "value": {
+              "text": "2026-12-09 lúc 14h",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 18,
+            "quote": "2026-12-09 lúc 14h",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "2026-12-09 lúc 14h",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "booking_issue-limit_missing",
+      "group_id": "booking_issue-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "booking_issue"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "booking_time": {
+            "status": "provided",
+            "value": {
+              "text": "2026-12-09 lúc 14h",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 18,
+            "quote": "2026-12-09 lúc 14h",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Trung Tâm",
+        "3": "2026-12-09 lúc 14h",
+        "5": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "branch"
+        ]
+      }
+    },
+    {
+      "id": "refund_issue-full",
+      "group_id": "refund_issue-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "refund_issue"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "service": {
+            "status": "provided",
+            "value": {
+              "text": "Tư vấn dinh dưỡng",
+              "catalog_id": "SVC007",
+              "name": "Tư vấn dinh dưỡng"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "Tư vấn dinh dưỡng",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "refund_request": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi yêu cầu hoàn khoản đã thanh toán"
+            },
+            "start": 0,
+            "end": 36,
+            "quote": "Tôi yêu cầu hoàn khoản đã thanh toán",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "refund_status": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi chưa nhận được tiền hoàn"
+            },
+            "start": 0,
+            "end": 28,
+            "quote": "Tôi chưa nhận được tiền hoàn",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Tôi yêu cầu hoàn khoản đã thanh toán",
+        "5": "Tôi chưa nhận được tiền hoàn"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "HUMAN_REVIEW",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "refund_issue-collect_missing",
+      "group_id": "refund_issue-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "refund_issue"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "refund_request": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi yêu cầu hoàn khoản đã thanh toán"
+            },
+            "start": 0,
+            "end": 36,
+            "quote": "Tôi yêu cầu hoàn khoản đã thanh toán",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "refund_status": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi chưa nhận được tiền hoàn"
+            },
+            "start": 0,
+            "end": 28,
+            "quote": "Tôi chưa nhận được tiền hoàn",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Tôi yêu cầu hoàn khoản đã thanh toán",
+        "5": "Tôi chưa nhận được tiền hoàn"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "service"
+        ]
+      }
+    },
+    {
+      "id": "refund_issue-stop",
+      "group_id": "refund_issue-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "refund_issue"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "service": {
+            "status": "provided",
+            "value": {
+              "text": "Tư vấn dinh dưỡng",
+              "catalog_id": "SVC007",
+              "name": "Tư vấn dinh dưỡng"
+            },
+            "start": 0,
+            "end": 17,
+            "quote": "Tư vấn dinh dưỡng",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "refund_request": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi yêu cầu hoàn khoản đã thanh toán"
+            },
+            "start": 0,
+            "end": 36,
+            "quote": "Tôi yêu cầu hoàn khoản đã thanh toán",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "refund_status": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi chưa nhận được tiền hoàn"
+            },
+            "start": 0,
+            "end": 28,
+            "quote": "Tôi chưa nhận được tiền hoàn",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Tôi yêu cầu hoàn khoản đã thanh toán",
+        "5": "Tôi chưa nhận được tiền hoàn"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "refund_issue-limit_missing",
+      "group_id": "refund_issue-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "refund_issue"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "refund_request": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi yêu cầu hoàn khoản đã thanh toán"
+            },
+            "start": 0,
+            "end": 36,
+            "quote": "Tôi yêu cầu hoàn khoản đã thanh toán",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "refund_status": {
+            "status": "provided",
+            "value": {
+              "text": "Tôi chưa nhận được tiền hoàn"
+            },
+            "start": 0,
+            "end": 28,
+            "quote": "Tôi chưa nhận được tiền hoàn",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Tư vấn dinh dưỡng",
+        "3": "Tôi yêu cầu hoàn khoản đã thanh toán",
+        "5": "Tôi chưa nhận được tiền hoàn"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "service"
+        ]
+      }
+    },
+    {
+      "id": "website_issue-full",
+      "group_id": "website_issue-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "website_issue"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "function": {
+            "status": "provided",
+            "value": {
+              "text": "nút gửi biểu mẫu"
+            },
+            "start": 0,
+            "end": 16,
+            "quote": "nút gửi biểu mẫu",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "error_description": {
+            "status": "provided",
+            "value": {
+              "text": "Báo lỗi khi bấm gửi"
+            },
+            "start": 0,
+            "end": 19,
+            "quote": "Báo lỗi khi bấm gửi",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "nút gửi biểu mẫu",
+        "3": "Hôm qua",
+        "5": "Báo lỗi khi bấm gửi"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "AI_SUPPORT",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "website_issue-collect_missing",
+      "group_id": "website_issue-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "website_issue"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "error_description": {
+            "status": "provided",
+            "value": {
+              "text": "Báo lỗi khi bấm gửi"
+            },
+            "start": 0,
+            "end": 19,
+            "quote": "Báo lỗi khi bấm gửi",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "nút gửi biểu mẫu",
+        "3": "Hôm qua",
+        "5": "Báo lỗi khi bấm gửi"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "function"
+        ]
+      }
+    },
+    {
+      "id": "website_issue-stop",
+      "group_id": "website_issue-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "website_issue"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "function": {
+            "status": "provided",
+            "value": {
+              "text": "nút gửi biểu mẫu"
+            },
+            "start": 0,
+            "end": 16,
+            "quote": "nút gửi biểu mẫu",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "error_description": {
+            "status": "provided",
+            "value": {
+              "text": "Báo lỗi khi bấm gửi"
+            },
+            "start": 0,
+            "end": 19,
+            "quote": "Báo lỗi khi bấm gửi",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "nút gửi biểu mẫu",
+        "3": "Hôm qua",
+        "5": "Báo lỗi khi bấm gửi"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "website_issue-limit_missing",
+      "group_id": "website_issue-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "website_issue"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "incident_time": {
+            "status": "provided",
+            "value": {
+              "text": "Hôm qua",
+              "date": "2026-12-09"
+            },
+            "start": 0,
+            "end": 7,
+            "quote": "Hôm qua",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "error_description": {
+            "status": "provided",
+            "value": {
+              "text": "Báo lỗi khi bấm gửi"
+            },
+            "start": 0,
+            "end": 19,
+            "quote": "Báo lỗi khi bấm gửi",
+            "source_message_id": 5,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "nút gửi biểu mẫu",
+        "3": "Hôm qua",
+        "5": "Báo lỗi khi bấm gửi"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.66666667,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "function"
+        ]
+      }
+    },
+    {
+      "id": "suggestion-full",
+      "group_id": "suggestion-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "suggestion"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "desired_change": {
+            "status": "provided",
+            "value": {
+              "text": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+            },
+            "start": 0,
+            "end": 38,
+            "quote": "Thêm biển hướng dẫn tới quầy tiếp nhận",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy",
+        "3": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "suggestion-collect_missing",
+      "group_id": "suggestion-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "suggestion"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {
+          "desired_change": {
+            "status": "provided",
+            "value": {
+              "text": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+            },
+            "start": 0,
+            "end": 38,
+            "quote": "Thêm biển hướng dẫn tới quầy tiếp nhận",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy",
+        "3": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.5,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "description"
+        ]
+      }
+    },
+    {
+      "id": "suggestion-stop",
+      "group_id": "suggestion-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "suggestion"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          },
+          "desired_change": {
+            "status": "provided",
+            "value": {
+              "text": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+            },
+            "start": 0,
+            "end": 38,
+            "quote": "Thêm biển hướng dẫn tới quầy tiếp nhận",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy",
+        "3": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "suggestion-limit_missing",
+      "group_id": "suggestion-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "suggestion"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {
+          "desired_change": {
+            "status": "provided",
+            "value": {
+              "text": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+            },
+            "start": 0,
+            "end": 38,
+            "quote": "Thêm biển hướng dẫn tới quầy tiếp nhận",
+            "source_message_id": 3,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy",
+        "3": "Thêm biển hướng dẫn tới quầy tiếp nhận"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.5,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "description"
+        ]
+      }
+    },
+    {
+      "id": "positive_feedback-full",
+      "group_id": "positive_feedback-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "positive_feedback"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "positive_feedback-collect_missing",
+      "group_id": "positive_feedback-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "positive_feedback"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {},
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.0,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "description"
+        ]
+      }
+    },
+    {
+      "id": "positive_feedback-stop",
+      "group_id": "positive_feedback-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "positive_feedback"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "positive_feedback-limit_missing",
+      "group_id": "positive_feedback-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "positive_feedback"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {},
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.0,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "description"
+        ]
+      }
+    },
+    {
+      "id": "other-full",
+      "group_id": "other-full",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "other"
+        ],
+        "status": "READY_FOR_REVIEW",
+        "slots": {
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "other-collect_missing",
+      "group_id": "other-collect_missing",
+      "split": "development",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "other"
+        ],
+        "status": "COLLECTING_INFORMATION",
+        "slots": {},
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.0,
+        "ready": false,
+        "action": "ASK_FOLLOW_UP",
+        "missing_required": [
+          "description"
+        ]
+      }
+    },
+    {
+      "id": "other-stop",
+      "group_id": "other-stop",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "other"
+        ],
+        "status": "STOPPED_CUSTOMER",
+        "slots": {
+          "description": {
+            "status": "provided",
+            "value": {
+              "text": "Khách mô tả trải nghiệm tại quầy"
+            },
+            "start": 0,
+            "end": 32,
+            "quote": "Khách mô tả trải nghiệm tại quầy",
+            "source_message_id": 1,
+            "provenance": "customer_reported",
+            "verified": false
+          }
+        },
+        "collection_turns": 1
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 1.0,
+        "ready": true,
+        "action": "RECORD_PARTIAL",
+        "missing_required": []
+      }
+    },
+    {
+      "id": "other-limit_missing",
+      "group_id": "other-limit_missing",
+      "split": "test",
+      "draft": {
+        "id": "00000000-0000-0000-0000-000000000001",
+        "categories": [
+          "other"
+        ],
+        "status": "LIMIT_REACHED",
+        "slots": {},
+        "collection_turns": 4
+      },
+      "messages": {
+        "1": "Khách mô tả trải nghiệm tại quầy"
+      },
+      "policy_status": "verified",
+      "expected": {
+        "score": 0.0,
+        "ready": false,
+        "action": "HUMAN_REVIEW",
+        "missing_required": [
+          "description"
+        ]
+      }
+    }
+  ]
+}

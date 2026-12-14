@@ -1,0 +1,179 @@
+{
+  "bindings": {
+    "V1": "cafeae2f977fc6ecaa2f908bfeac7eae02d1db2d863525df0b42982b85bf50e7",
+    "V2": "7f6c326d9c1c01f28888b976073f46a7c63a5b626378c8a82365a2623447064e",
+    "V3": "1fddb57d6887d9a826cfdad5d64229f2c332348eb1d64e1f26dc7e603c50494b",
+    "V4": "fb635b64a9d43ab79b998731f5c661372b885d48dc22e7b989c8a0608f523fc8",
+    "V5": "0debb8f592ac1a06e3cf80446c62534f8cef33f0caf17d75ad67b958b05b6b4c"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời đúng, đầy đủ thông tin yêu cầu và dựa hoàn toàn vào ngữ cảnh được cung cấp.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án đúng và đủ, trích dẫn nguồn hỗ trợ chính xác từ context.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A3",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời chính xác, mọi khẳng định đều có sự hỗ trợ của context.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A4",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án cung cấp đầy đủ thông tin chuẩn xác theo context.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+          }
+        ],
+        "error_quote": null
+      },
+      {
+        "id": "A5",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án hoàn toàn chính xác và được hỗ trợ bởi các tài liệu trong context.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+          }
+        ],
+        "error_quote": null
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng, đầy đủ thông tin yêu cầu và dựa hoàn toàn vào ngữ cảnh được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án đúng và đủ, trích dẫn nguồn hỗ trợ chính xác từ context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác, mọi khẳng định đều có sự hỗ trợ của context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp đầy đủ thông tin chuẩn xác theo context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án hoàn toàn chính xác và được hỗ trợ bởi các tài liệu trong context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": true
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 19000,
+        "candidatesTokenCount": 700,
+        "totalTokenCount": 19700,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19000
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2623.819,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ]
+}

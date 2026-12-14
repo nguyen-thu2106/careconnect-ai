@@ -1,0 +1,545 @@
+{
+  "id": "QA122",
+  "variant": "V1",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-b2a69661e0003da85d",
+  "identity": "d91a34607411168173cc4a84463e2dc431d792792bc5e9895e0787da90f385b7",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Để xin lại chứng từ thanh toán, bạn cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu [S1]. Lưu ý không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1410.423,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3585,
+        "candidatesTokenCount": 86,
+        "totalTokenCount": 3671,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3585
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 980.194,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Neu ban chung tu ban dau khong con, quy trinh de nghi doi chieu de xin lai quy dinh nhung muc nao?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "chunk_ids": [
+          "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+          "524f3e8c-ca07-5982-aac5-807b768742b0",
+          "34398271-f10f-5215-a303-8223b988202b",
+          "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+        ],
+        "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+        "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq136.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.4719540476799011
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-044",
+        "version": 1,
+        "chunk_id": "6c2b53b7-2365-524f-9db7-e51165b99948",
+        "chunk_ids": [
+          "6f9b519b-cb4f-5a1f-b7a1-223d8dadcc66",
+          "6c2b53b7-2365-524f-9db7-e51165b99948",
+          "813a2f24-4333-5bf0-a30d-d3db0973a2b6",
+          "9bdc3a18-f4a4-5a3f-8258-d3784550415f"
+        ],
+        "title": "Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC011, DOC-POL-010",
+        "source": "knowledge_base/faq/faq044.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 260,
+          "source_line_start": 23,
+          "display_char_start": 169,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.45789092779159546
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-092",
+        "version": 1,
+        "chunk_id": "7963f867-0214-59c7-830f-c9c13d919b4e",
+        "chunk_ids": [
+          "3ff80ae1-94b1-5c6a-b95e-4f75ee47940b",
+          "7963f867-0214-59c7-830f-c9c13d919b4e",
+          "fb5f326f-8d23-5368-b45c-57d60a02812d",
+          "1232fee7-3964-515c-bde4-16318e9d528c"
+        ],
+        "title": "Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC023, DOC-POL-010",
+        "source": "knowledge_base/faq/faq092.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 266,
+          "source_line_start": 23,
+          "display_char_start": 172,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.45612335205078125
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-008",
+        "version": 1,
+        "chunk_id": "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+        "chunk_ids": [
+          "6d0c815f-7fa2-5001-bebe-2765f4b48fbc",
+          "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+          "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+          "62aaa13b-61fb-552a-a907-14518a42842a"
+        ],
+        "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, DOC-POL-010",
+        "source": "knowledge_base/faq/faq008.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 252,
+          "source_line_start": 23,
+          "display_char_start": 165,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.4524143934249878
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-004",
+        "version": 1,
+        "chunk_id": "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+        "chunk_ids": [
+          "04895dce-cac4-514f-a57b-b370d7e492cc",
+          "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+          "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+          "1c867deb-4a7e-548e-a6b1-59ec2e7e3542"
+        ],
+        "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, DOC-POL-010",
+        "source": "knowledge_base/faq/faq004.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 256,
+          "source_line_start": 23,
+          "display_char_start": 167,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.45041975378990173
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Để xin lại chứng từ thanh toán, bạn cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu [S1]. Lưu ý không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3585,
+        "candidatesTokenCount": 86,
+        "totalTokenCount": 3671,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3585
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-136",
+      "version": 1,
+      "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+      "chunk_ids": [
+        "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+        "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "34398271-f10f-5215-a303-8223b988202b",
+        "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+      ],
+      "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+      "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq136.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.4719540476799011
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-044",
+      "version": 1,
+      "chunk_id": "6c2b53b7-2365-524f-9db7-e51165b99948",
+      "chunk_ids": [
+        "6f9b519b-cb4f-5a1f-b7a1-223d8dadcc66",
+        "6c2b53b7-2365-524f-9db7-e51165b99948",
+        "813a2f24-4333-5bf0-a30d-d3db0973a2b6",
+        "9bdc3a18-f4a4-5a3f-8258-d3784550415f"
+      ],
+      "title": "Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC011, DOC-POL-010",
+      "source": "knowledge_base/faq/faq044.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 260,
+        "source_line_start": 23,
+        "display_char_start": 169,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.45789092779159546
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-092",
+      "version": 1,
+      "chunk_id": "7963f867-0214-59c7-830f-c9c13d919b4e",
+      "chunk_ids": [
+        "3ff80ae1-94b1-5c6a-b95e-4f75ee47940b",
+        "7963f867-0214-59c7-830f-c9c13d919b4e",
+        "fb5f326f-8d23-5368-b45c-57d60a02812d",
+        "1232fee7-3964-515c-bde4-16318e9d528c"
+      ],
+      "title": "Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC023, DOC-POL-010",
+      "source": "knowledge_base/faq/faq092.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 266,
+        "source_line_start": 23,
+        "display_char_start": 172,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.45612335205078125
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-008",
+      "version": 1,
+      "chunk_id": "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+      "chunk_ids": [
+        "6d0c815f-7fa2-5001-bebe-2765f4b48fbc",
+        "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+        "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+        "62aaa13b-61fb-552a-a907-14518a42842a"
+      ],
+      "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, DOC-POL-010",
+      "source": "knowledge_base/faq/faq008.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 252,
+        "source_line_start": 23,
+        "display_char_start": 165,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.4524143934249878
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-004",
+      "version": 1,
+      "chunk_id": "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+      "chunk_ids": [
+        "04895dce-cac4-514f-a57b-b370d7e492cc",
+        "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+        "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+        "1c867deb-4a7e-548e-a6b1-59ec2e7e3542"
+      ],
+      "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, DOC-POL-010",
+      "source": "knowledge_base/faq/faq004.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 256,
+        "source_line_start": 23,
+        "display_char_start": 167,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.45041975378990173
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-136",
+    "DOC-FAQ-044",
+    "DOC-FAQ-092",
+    "DOC-FAQ-008",
+    "DOC-FAQ-004"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

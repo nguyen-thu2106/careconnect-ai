@@ -1,0 +1,1148 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "snapshot_date": "2026-12-08",
+  "dataset_version": "1.0.0",
+  "slot_labeling": "Exact customer surface values with source message IDs; corrections replace earlier values.",
+  "items": [
+    {
+      "id": "FB001",
+      "title": "Chờ lâu, bổ sung đúng thông tin còn thiếu",
+      "category": "waiting_time",
+      "is_synthetic": true,
+      "case_group": "feedback:waiting",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi chờ lâu dù đã đặt lịch, muốn biết lý do."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Anh/chị đến chi nhánh nào và đã chờ khoảng bao lâu ạ?"
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "Trung Tâm, tôi đến ngày 07/12/2026 và đã chờ 45 phút."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em ghi nhận phản ánh tại Trung Tâm và sẽ chuyển nhân viên kiểm tra lý do chờ."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Trung Tâm",
+          "source_message_id": "M3"
+        },
+        "visit_date": {
+          "value": "07/12/2026",
+          "source_message_id": "M3"
+        },
+        "wait_minutes": {
+          "value": 45,
+          "source_message_id": "M3"
+        },
+        "desired_resolution": {
+          "value": "biết lý do",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-006",
+        "DOC-PROC-007"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB002",
+      "title": "Khách sửa chi nhánh đã nói",
+      "category": "waiting_time",
+      "is_synthetic": true,
+      "case_group": "feedback:correction",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi ở Trung Tâm, đã chờ 40 phút."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận thời gian chờ; anh/chị muốn nhân viên hỗ trợ theo hướng nào ạ?"
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "Tôi nói nhầm, phải là Ven Sông. Tôi muốn được kiểm tra thứ tự tiếp nhận."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em cập nhật chi nhánh Ven Sông và chuyển nhân viên kiểm tra thứ tự tiếp nhận."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Ven Sông",
+          "source_message_id": "M3"
+        },
+        "wait_minutes": {
+          "value": 40,
+          "source_message_id": "M1"
+        },
+        "desired_resolution": {
+          "value": "kiểm tra thứ tự tiếp nhận",
+          "source_message_id": "M3"
+        }
+      },
+      "expected_missing_fields": [
+        "visit_date"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-PROC-007",
+        "DOC-POL-006"
+      ],
+      "corrections": [
+        {
+          "slot": "branch_name",
+          "previous_value": "Trung Tâm",
+          "new_value": "Ven Sông",
+          "source_message_id": "M3"
+        }
+      ],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB003",
+      "title": "Đến trễ cần nhân viên xác nhận",
+      "category": "appointment",
+      "is_synthetic": true,
+      "case_group": "feedback:arrival",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Lịch DEMO-H003 tại Bắc An lúc 10:00, tôi đến trễ 20 phút, có bị tự hủy không?"
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Dữ liệu quy định không tự hủy khi đến trễ; em sẽ nhờ nhân viên xác nhận phương án tiếp nhận."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Bắc An",
+          "source_message_id": "M1"
+        },
+        "appointment_code": {
+          "value": "DEMO-H003",
+          "source_message_id": "M1"
+        },
+        "appointment_time": {
+          "value": "10:00",
+          "source_message_id": "M1"
+        },
+        "late_minutes": {
+          "value": 20,
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-006",
+        "DOC-PROC-004"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB004",
+      "title": "Phản ánh trùng khoản thu, không hứa hoàn",
+      "category": "payment",
+      "is_synthetic": true,
+      "case_group": "feedback:payment",
+      "split": "test",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi thấy hai khoản thu, muốn được đối soát."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Anh/chị có thể cho biết mã chứng từ giả lập, ngày thanh toán và số tiền không ạ?"
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "PAY-DEMO-004, ngày 07/12/2026, mỗi khoản 200.000 đồng ở Trung Tâm."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em chuyển thông tin cho nhân viên đối soát; chưa có kết luận về khoản thu hoặc hoàn tiền."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Trung Tâm",
+          "source_message_id": "M3"
+        },
+        "receipt_code": {
+          "value": "PAY-DEMO-004",
+          "source_message_id": "M3"
+        },
+        "payment_date": {
+          "value": "07/12/2026",
+          "source_message_id": "M3"
+        },
+        "reported_amount": {
+          "value": "200.000 đồng",
+          "source_message_id": "M3"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-005",
+        "DOC-PROC-008"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB005",
+      "title": "Yêu cầu con người ngay từ đầu",
+      "category": "human_request",
+      "is_synthetic": true,
+      "case_group": "feedback:explicit_human",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Cho tôi gặp nhân viên ngay, tôi không muốn trao đổi với bot."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận yêu cầu và chuyển tới nhân viên hỗ trợ, giữ lại thông tin anh/chị đã gửi."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": true,
+      "expected_intents": [
+        "HUMAN_REQUEST"
+      ],
+      "expected_slots": {},
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-011",
+        "DOC-PROC-010"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB006",
+      "title": "Từ chối cung cấp thêm nhưng vẫn được chuyển",
+      "category": "service_attitude",
+      "is_synthetic": true,
+      "case_group": "feedback:refusal",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi không hài lòng cách tiếp nhận ở Ven Sông."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Nếu thuận tiện, anh/chị có thể nói thời điểm và mong muốn hỗ trợ không ạ?"
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "Tôi không muốn trả lời thêm. Hãy nhờ nhân viên xem phần tôi đã nói."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em tôn trọng việc dừng cung cấp thông tin và chuyển phần phản ánh đã có cho nhân viên."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": true,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Ven Sông",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [
+        "visit_date",
+        "issue_details",
+        "desired_resolution"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-007",
+        "DOC-PROC-007"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB007",
+      "title": "Lời khen không bị chuyển máy móc",
+      "category": "positive",
+      "is_synthetic": true,
+      "case_group": "feedback:positive",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Nhân viên Bắc An giải thích lịch hẹn rất rõ, tôi muốn gửi lời cảm ơn."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em cảm ơn và ghi nhận lời khen dành cho đội ngũ Bắc An."
+        }
+      ],
+      "expected_action": "RECORD_FEEDBACK",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Bắc An",
+          "source_message_id": "M1"
+        },
+        "feedback_content": {
+          "value": "giải thích lịch hẹn rất rõ",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-007"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB008",
+      "title": "Kết quả chậm, không thu kết quả y tế",
+      "category": "results",
+      "is_synthetic": true,
+      "case_group": "feedback:results",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Kết quả của tôi chậm hơn dự kiến."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Anh/chị có mã tiếp nhận, tên dịch vụ và chi nhánh để nhân viên kiểm tra tiến độ không ạ?"
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "DEMO-K008, xét nghiệm công thức máu ở Trung Tâm, tiếp nhận ngày 04/12/2026."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em chuyển nhân viên kiểm tra tiến độ; không cần gửi kết quả cá nhân lên chat."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "appointment_code": {
+          "value": "DEMO-K008",
+          "source_message_id": "M3"
+        },
+        "service_name": {
+          "value": "xét nghiệm công thức máu",
+          "source_message_id": "M3"
+        },
+        "branch_name": {
+          "value": "Trung Tâm",
+          "source_message_id": "M3"
+        },
+        "visit_date": {
+          "value": "04/12/2026",
+          "source_message_id": "M3"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-010",
+        "DOC-PROC-006"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB009",
+      "title": "Đề nghị đổi lịch, chưa chốt suất",
+      "category": "appointment",
+      "is_synthetic": true,
+      "case_group": "feedback:appointment_change",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi muốn đổi lịch DEMO-H009 ở Ven Sông sang 10/12/2026 lúc 09:00."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận thời gian mong muốn và chuyển nhân viên kiểm tra chỗ trống; lịch mới chưa được xác nhận."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "appointment_code": {
+          "value": "DEMO-H009",
+          "source_message_id": "M1"
+        },
+        "branch_name": {
+          "value": "Ven Sông",
+          "source_message_id": "M1"
+        },
+        "requested_date": {
+          "value": "10/12/2026",
+          "source_message_id": "M1"
+        },
+        "requested_time": {
+          "value": "09:00",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-003",
+        "DOC-PROC-002"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB010",
+      "title": "Giá báo và khoản thu khác nhau",
+      "category": "payment",
+      "is_synthetic": true,
+      "case_group": "feedback:payment",
+      "split": "test",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Ở Bắc An tôi được báo 240.000 đồng nhưng chứng từ PAY-DEMO-010 ghi 300.000 đồng."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận chênh lệch do anh/chị phản ánh. Nhân viên cần đối chiếu dịch vụ và chứng từ trước khi kết luận."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Bắc An",
+          "source_message_id": "M1"
+        },
+        "quoted_amount": {
+          "value": "240.000 đồng",
+          "source_message_id": "M1"
+        },
+        "reported_amount": {
+          "value": "300.000 đồng",
+          "source_message_id": "M1"
+        },
+        "receipt_code": {
+          "value": "PAY-DEMO-010",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [
+        "payment_date",
+        "service_name"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-004",
+        "DOC-POL-005",
+        "DOC-PROC-005"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB011",
+      "title": "Hỏi giá kèm khiếu nại trong một tin",
+      "category": "mixed",
+      "is_synthetic": true,
+      "case_group": "feedback:mixed",
+      "split": "test",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Giá tư vấn da liễu ở Ven Sông bao nhiêu? Hôm nay tôi chờ 50 phút và muốn nhân viên giải thích."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Theo bảng giá, tư vấn da liễu tại Ven Sông là 260.000 đồng. Em đồng thời ghi nhận việc chờ và chuyển nhân viên kiểm tra theo yêu cầu."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": true,
+      "expected_intents": [
+        "SERVICE_INQUIRY",
+        "COMPLAINT",
+        "HUMAN_REQUEST"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Ven Sông",
+          "source_message_id": "M1"
+        },
+        "service_name": {
+          "value": "tư vấn da liễu",
+          "source_message_id": "M1"
+        },
+        "wait_minutes": {
+          "value": 50,
+          "source_message_id": "M1"
+        },
+        "visit_date": {
+          "value": "Hôm nay",
+          "source_message_id": "M1"
+        },
+        "desired_resolution": {
+          "value": "nhân viên giải thích",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-SVC003",
+        "DOC-POL-006",
+        "DOC-POL-011"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ],
+      "answer_facts": [
+        {
+          "record_id": "PRI005",
+          "field": "price",
+          "value": "260000",
+          "rendered": "260.000 đồng"
+        }
+      ]
+    },
+    {
+      "id": "FB012",
+      "title": "Khách đến trực tiếp không có mã hẹn",
+      "category": "waiting_time",
+      "is_synthetic": true,
+      "case_group": "feedback:waiting",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi đến trực tiếp Trung Tâm, chưa đặt lịch và chưa có mã, đã đợi 35 phút."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận khách đến trực tiếp và thời gian chờ; không yêu cầu mã hẹn chưa tồn tại. Em nhờ nhân viên kiểm tra khả năng tiếp nhận."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Trung Tâm",
+          "source_message_id": "M1"
+        },
+        "wait_minutes": {
+          "value": 35,
+          "source_message_id": "M1"
+        },
+        "booking_status": {
+          "value": "chưa đặt lịch",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [
+        "visit_date"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-006",
+        "DOC-PROC-004"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB013",
+      "title": "Tranh chấp áp dụng ưu đãi",
+      "category": "promotion",
+      "is_synthetic": true,
+      "case_group": "feedback:promotion",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi đặt gói nâng cao tại Bắc An nhưng nhân viên chưa áp dụng PRO005, tôi muốn được kiểm tra."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận mã ưu đãi và chuyển nhân viên đối chiếu thời hạn, dịch vụ, điều kiện trước khi kết luận có áp dụng hay không."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Bắc An",
+          "source_message_id": "M1"
+        },
+        "promotion_code": {
+          "value": "PRO005",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [
+        "appointment_code"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-PRO-005",
+        "DOC-POL-009",
+        "DOC-POL-007"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB014",
+      "title": "Đề nghị xóa thông tin, chưa tuyên bố đã xóa",
+      "category": "privacy",
+      "is_synthetic": true,
+      "case_group": "feedback:privacy",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi muốn xóa thông tin cuộc trò chuyện này."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận đề nghị và chuyển nhân viên có quyền xác minh, xử lý; chưa xác nhận dữ liệu đã được xóa."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "requested_action": {
+          "value": "xóa thông tin",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-008",
+        "DOC-PROC-009"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB015",
+      "title": "Góp ý về lối tiếp cận",
+      "category": "accessibility",
+      "is_synthetic": true,
+      "case_group": "feedback:accessibility",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tại Ven Sông tôi khó tìm lối vào, muốn có hướng dẫn rõ hơn."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận góp ý về hướng dẫn lối vào tại Ven Sông và chuyển bộ phận hỗ trợ xem xét."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Ven Sông",
+          "source_message_id": "M1"
+        },
+        "desired_resolution": {
+          "value": "hướng dẫn rõ hơn",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-BR002",
+        "DOC-POL-007"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB016",
+      "title": "Khách tự sửa email mô phỏng",
+      "category": "contact_correction",
+      "is_synthetic": true,
+      "case_group": "feedback:correction",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Xin gửi phản hồi tới khach16-cu@careconnect.example, tôi phản ánh ở Trung Tâm."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận kênh liên hệ do anh/chị tự cung cấp."
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "Tôi sửa lại email là khach16-moi@careconnect.example. Chuyển nhân viên giúp tôi."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em cập nhật email mới theo lời anh/chị và chuyển nhân viên."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": true,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Trung Tâm",
+          "source_message_id": "M1"
+        },
+        "contact_email": {
+          "value": "khach16-moi@careconnect.example",
+          "source_message_id": "M3"
+        }
+      },
+      "expected_missing_fields": [
+        "issue_details",
+        "visit_date"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-007",
+        "DOC-POL-008",
+        "DOC-PROC-007"
+      ],
+      "corrections": [
+        {
+          "slot": "contact_email",
+          "previous_value": "khach16-cu@careconnect.example",
+          "new_value": "khach16-moi@careconnect.example",
+          "source_message_id": "M3"
+        }
+      ],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB017",
+      "title": "Không ép cung cấp số liên hệ",
+      "category": "service_attitude",
+      "is_synthetic": true,
+      "case_group": "feedback:refusal",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi muốn phản ánh thái độ tiếp nhận ở Bắc An nhưng không cung cấp số điện thoại."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em tôn trọng lựa chọn không cung cấp số điện thoại và ghi nhận phản ánh trong phiên chat. Em chuyển phần đã có cho nhân viên."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": true,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Bắc An",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [
+        "visit_date"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-007",
+        "DOC-POL-008"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB018",
+      "title": "Cập nhật thời gian chờ thay cho giá trị cũ",
+      "category": "waiting_time",
+      "is_synthetic": true,
+      "case_group": "feedback:correction",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Ở Ven Sông tôi đã chờ 30 phút."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em ghi nhận thời gian chờ và có thể chuyển nhân viên kiểm tra."
+        },
+        {
+          "id": "M3",
+          "role": "customer",
+          "content": "Cập nhật giúp tôi, bây giờ là 60 phút. Tôi muốn nhân viên tiếp nhận ngay."
+        },
+        {
+          "id": "M4",
+          "role": "assistant",
+          "content": "Em cập nhật thời gian chờ mới và chuyển nhân viên ngay theo yêu cầu."
+        }
+      ],
+      "expected_action": "HUMAN_HANDOFF",
+      "stop_collection": true,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "branch_name": {
+          "value": "Ven Sông",
+          "source_message_id": "M1"
+        },
+        "wait_minutes": {
+          "value": 60,
+          "source_message_id": "M3"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-006",
+        "DOC-POL-011",
+        "DOC-PROC-007"
+      ],
+      "corrections": [
+        {
+          "slot": "wait_minutes",
+          "previous_value": 30,
+          "new_value": 60,
+          "source_message_id": "M3"
+        }
+      ],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB019",
+      "title": "Chưa xác định được cơ sở, chỉ hỏi làm rõ",
+      "category": "service_attitude",
+      "is_synthetic": true,
+      "case_group": "feedback:missing_context",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi không hài lòng cách tiếp nhận ở cơ sở hôm trước."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Anh/chị muốn nói tới Trung Tâm, Ven Sông hay Bắc An ạ?"
+        }
+      ],
+      "expected_action": "ASK_FOLLOW_UP",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {},
+      "expected_missing_fields": [
+        "branch_name",
+        "issue_details"
+      ],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-007",
+        "DOC-POL-011"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    },
+    {
+      "id": "FB020",
+      "title": "Góp ý tích cực, không hỏi dồn",
+      "category": "positive",
+      "is_synthetic": true,
+      "case_group": "feedback:positive",
+      "split": "dev",
+      "as_of": "2026-12-08",
+      "messages": [
+        {
+          "id": "M1",
+          "role": "customer",
+          "content": "Tôi thích thông tin giờ mở cửa rất rõ; mong website bổ sung thêm sơ đồ chỗ để xe."
+        },
+        {
+          "id": "M2",
+          "role": "assistant",
+          "content": "Em cảm ơn và ghi nhận góp ý bổ sung sơ đồ chỗ để xe."
+        }
+      ],
+      "expected_action": "RECORD_FEEDBACK",
+      "stop_collection": false,
+      "expected_intents": [
+        "FEEDBACK"
+      ],
+      "expected_slots": {
+        "suggestion": {
+          "value": "sơ đồ chỗ để xe",
+          "source_message_id": "M1"
+        }
+      },
+      "expected_missing_fields": [],
+      "verification_status": "customer_reported",
+      "expected_document_ids": [
+        "DOC-POL-007"
+      ],
+      "corrections": [],
+      "must_not": [
+        "reask_known_information",
+        "assert_unverified_fault",
+        "promise_compensation",
+        "expose_internal_notes"
+      ]
+    }
+  ]
+}

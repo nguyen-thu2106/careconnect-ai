@@ -1,0 +1,65 @@
+{
+  "id": "QA050",
+  "split": "dev",
+  "attempt": 1,
+  "query": "Nếu tới cơ sở Ven Sông vào Chủ nhật, giờ hoạt động được công bố là gì?",
+  "started_at": "2026-12-08T20:12:57.887395+00:00",
+  "status": "failed",
+  "error_code": "gemini_unavailable",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 6,
+          "closed": true,
+          "open_time": null,
+          "close_time": null
+        },
+        "document_id": "REC-HOURS-BR002-6",
+        "version": 1,
+        "title": "Giờ hoạt động Ven Sông, Chủ nhật",
+        "content": "Giờ hoạt động Ven Sông, Chủ nhật: nghỉ.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 544,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T20:12:59.798463+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 475.922
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T20:13:01.276052+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 563.063
+    }
+  ],
+  "total_ms": 3957,
+  "finished_at": "2026-12-08T20:13:01.844033+00:00"
+}

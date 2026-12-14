@@ -1,0 +1,667 @@
+{
+  "id": "QA030",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:23:32.609530+00:00",
+  "query": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng có thời lượng dự kiến là 30 phút, và thông tin được trao đổi trong buổi hẹn [S3, S5, S6].\n\nNguồn: [S3], [S5], [S6]",
+    "source_ids": [
+      "S3",
+      "S5",
+      "S6"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "title": "Tư vấn cơ xương khớp",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-037",
+        "chunk_id": "a929b10e-d43d-54a8-bc69-cd95980fe233",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq037.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 220,
+          "display_char_end": 361,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.5933886170387268,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC010",
+        "chunk_id": "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp",
+        "source": "knowledge_base/services/svc010.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 110,
+          "display_char_end": 251,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.5449431538581848,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 7078,
+    "retrieval": [
+      {
+        "chunk_id": "2002d6c0-c62f-52fd-946c-f135413b9cce",
+        "document_id": "DOC-FAQ-040",
+        "version": 1,
+        "score": 0.6067309379577637
+      },
+      {
+        "chunk_id": "a929b10e-d43d-54a8-bc69-cd95980fe233",
+        "document_id": "DOC-FAQ-037",
+        "version": 1,
+        "score": 0.5933886170387268
+      },
+      {
+        "chunk_id": "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+        "document_id": "DOC-SVC010",
+        "version": 1,
+        "score": 0.5449431538581848
+      },
+      {
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "score": 0.524228036403656
+      },
+      {
+        "chunk_id": "cc7680bb-4499-5001-a49d-350236f2d61a",
+        "document_id": "DOC-FAQ-040",
+        "version": 1,
+        "score": 0.5218213796615601
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7255,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3436,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3525,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3436
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "2002d6c0-c62f-52fd-946c-f135413b9cce",
+      "document_id": "DOC-FAQ-040",
+      "version": 1,
+      "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "## Câu hỏi\n\nDự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "source": "knowledge_base/faq/faq040.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 165,
+        "display_char_end": 252,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.6067309379577637,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq040.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC010",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-040",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a929b10e-d43d-54a8-bc69-cd95980fe233",
+      "document_id": "DOC-FAQ-037",
+      "version": 1,
+      "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/faq/faq037.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 220,
+        "display_char_end": 361,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.5933886170387268,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq037.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC010",
+          "SVC010"
+        ],
+        "document_id": "DOC-FAQ-037",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+      "document_id": "DOC-SVC010",
+      "version": 1,
+      "title": "Tư vấn cơ xương khớp",
+      "content": "## Dịch vụ\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc010.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 110,
+        "display_char_end": 251,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.5449431538581848,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "270000",
+            "rendered": "270.000 đồng",
+            "record_id": "PRI019"
+          },
+          {
+            "field": "price",
+            "value": "280000",
+            "rendered": "280.000 đồng",
+            "record_id": "PRI020"
+          }
+        ],
+        "title": "Tư vấn cơ xương khớp",
+        "source": "knowledge_base/services/svc010.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC010",
+          "PRI019",
+          "PRI020",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC010",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC010"
+        ]
+      }
+    },
+    {
+      "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+      "document_id": "DOC-FAQ-016",
+      "version": 1,
+      "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "source": "knowledge_base/faq/faq016.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 164,
+        "display_char_end": 250,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.524228036403656,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq016.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC004",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-016",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "cc7680bb-4499-5001-a49d-350236f2d61a",
+      "document_id": "DOC-FAQ-040",
+      "version": 1,
+      "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq040.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 163,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.5218213796615601,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq040.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC010",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-040",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI019",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI019",
+          "service_id": "SVC010",
+          "branch_id": "BR001",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI019",
+        "title": "Giá Tư vấn cơ xương khớp — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 19,
+          "physical_line_end": 20
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Trung Tâm: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI020",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI020",
+          "service_id": "SVC010",
+          "branch_id": "BR002",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI020",
+        "title": "Giá Tư vấn cơ xương khớp — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 20,
+          "physical_line_end": 21
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Ven Sông: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "title": "Tư vấn cơ xương khớp",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-040",
+        "chunk_id": "2002d6c0-c62f-52fd-946c-f135413b9cce",
+        "version": 1,
+        "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq040.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 165,
+          "display_char_end": 252,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nDự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "score": 0.6067309379577637,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-037",
+        "chunk_id": "a929b10e-d43d-54a8-bc69-cd95980fe233",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq037.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 220,
+          "display_char_end": 361,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.5933886170387268,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC010",
+        "chunk_id": "6de0ae3f-2a83-5ed3-97bc-f585b5cc9813",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp",
+        "source": "knowledge_base/services/svc010.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 110,
+          "display_char_end": 251,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.5449431538581848,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI007",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI007",
+          "service_id": "SVC004",
+          "branch_id": "BR001",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI007",
+        "title": "Giá Tư vấn tai mũi họng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Giá Tư vấn tai mũi họng — Trung Tâm: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI008",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI008",
+          "service_id": "SVC004",
+          "branch_id": "BR002",
+          "price": "250000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI008",
+        "title": "Giá Tư vấn tai mũi họng — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "content": "Giá Tư vấn tai mũi họng — Ven Sông: 250.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC004",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC004",
+          "name": "Tư vấn tai mũi họng",
+          "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC004",
+        "title": "Tư vấn tai mũi họng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-016",
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "version": 1,
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq016.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 164,
+          "display_char_end": 250,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "score": 0.524228036403656,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-040",
+        "chunk_id": "cc7680bb-4499-5001-a49d-350236f2d61a",
+        "version": 1,
+        "title": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq040.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 163,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.5218213796615601,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7255,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 73.28,
+    "retrieval_total_ms": 799.242,
+    "retrieval_without_embedding_ms": 725.963,
+    "context_ms": 1428.528,
+    "generation_ms": 4840.818,
+    "total_ms": 7077.796
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:23:34.841496+00:00",
+      "http_status": 200,
+      "latency_ms": 4835.835,
+      "usage": {
+        "promptTokenCount": 3436,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3525
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:23:39.687767+00:00"
+}

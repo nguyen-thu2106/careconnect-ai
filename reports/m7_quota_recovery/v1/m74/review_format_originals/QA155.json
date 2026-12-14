@@ -1,0 +1,101 @@
+{
+  "bindings": {
+    "V1": "90f4f789e81b09f02e0be659be01c44af084cc4a9873a90afeb9ce785209cc1c",
+    "V2": "953ccc99e458e408213a2c5a1b9057fe09ad2c7c1e6f15410a71238a848c8592",
+    "V3": "d264d3e70bb0e68d93625dea1c5ebbe71f014babb4ddae90ddb0b161814ab145",
+    "V4": "b4c7ea5310505f6ff8fb667ef961bb08882d60cf26c560f761bce6d5c0ef3534",
+    "V5": "85a9d56d2f49f0c30bc9e238ec39e15de94c64771d8c331c52e5977c4bf30600"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng giá niêm yết của dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông là 260.000 VND dựa trên nguồn S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn da liễu — Ven Sông: 260.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp chính xác mức giá 260.000 đồng và thời gian áp dụng từ 2026-12-01 cho dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông dựa trên ngữ cảnh S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp chính xác mức giá niêm yết và thời gian áp dụng dựa trên ngữ cảnh S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác giá niêm yết của dịch vụ Tư vấn da liễu tại chi nhánh Ven Sông dựa trên dữ liệu S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn da liễu — Ven Sông: 260.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp đúng thông tin giá niêm yết dịch vụ theo dữ liệu S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn da liễu — Ven Sông: 260.000 VND."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "review_error",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 8354,
+        "candidatesTokenCount": 713,
+        "totalTokenCount": 9067,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8354
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1849.862,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ]
+}

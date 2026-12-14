@@ -1,0 +1,594 @@
+{
+  "id": "QA013",
+  "variant": "V2",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-3895db0eb112f47d0b",
+  "identity": "a0367c9cfe9753cbc6deabda5faa2d2c92731119f6bb8ef61dca090382a5adad",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Mức giá niêm yết cho dịch vụ Tư vấn sức khỏe định kỳ tại chi nhánh Ven Sông là 210.000 đồng, áp dụng từ ngày 2026-12-01 [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1381.731,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3874,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 3955,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3874
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 902.646
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe định kỳ tại Ven Sông thì mức niêm yết nào được dùng?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-034",
+        "version": 1,
+        "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "chunk_ids": [
+          "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+          "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+          "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+          "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+        "source": "knowledge_base/faq/faq034.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 224,
+          "source_line_start": 24,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.8408306837081909,
+          "bm25": 26.730308007399042
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-022",
+        "version": 1,
+        "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "chunk_ids": [
+          "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+          "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+          "13fd269b-94a7-55bc-a521-19e41a085f24",
+          "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+        "source": "knowledge_base/faq/faq022.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 238,
+          "source_line_start": 24,
+          "display_char_start": 158,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.812114953994751,
+          "bm25": 21.281597786999203
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-010",
+        "version": 1,
+        "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "chunk_ids": [
+          "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+          "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+          "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+          "b091e9d2-8d06-5fed-80c0-af301c000211"
+        ],
+        "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+        "source": "knowledge_base/faq/faq010.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 206,
+          "source_line_start": 24,
+          "display_char_start": 142,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.779804527759552,
+          "bm25": 19.64923105632465
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-098",
+        "version": 1,
+        "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "chunk_ids": [
+          "f1fe4842-ce36-506a-b2f6-ebca7ad97113",
+          "f7d3750a-588e-58a3-8795-e670c06eca48",
+          "4def1b0c-6f56-5955-b481-91fe4295e857",
+          "bcdcde09-408e-5a7d-b5d9-7994a344b737"
+        ],
+        "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI045, DOC-SVC025, DOC-POL-004",
+        "source": "knowledge_base/faq/faq098.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 218,
+          "source_line_start": 24,
+          "display_char_start": 148,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.7412490844726562,
+          "bm25": 19.160572534962295
+        },
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-086",
+        "version": 1,
+        "chunk_id": "c788e777-f873-57b4-a0d1-39c5a49daf2a",
+        "chunk_ids": [
+          "a29eafab-bf75-5bc4-acd7-2836c5fb5b5c",
+          "c788e777-f873-57b4-a0d1-39c5a49daf2a",
+          "c87b2c09-57f1-558e-b7a7-2d20989fb4d6",
+          "7cafb2c1-4b87-5ef8-990d-99cc9fbe83db"
+        ],
+        "title": "Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI042, DOC-SVC022, DOC-POL-004",
+        "source": "knowledge_base/faq/faq086.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 216,
+          "source_line_start": 24,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.749547004699707,
+          "bm25": 18.11376594991549
+        },
+        "rrf_score": 0.03055037313432836,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Mức giá niêm yết cho dịch vụ Tư vấn sức khỏe định kỳ tại chi nhánh Ven Sông là 210.000 đồng, áp dụng từ ngày 2026-12-01 [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3874,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 3955,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3874
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-034",
+      "version": 1,
+      "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+      "chunk_ids": [
+        "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+        "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+        "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+      "source": "knowledge_base/faq/faq034.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.8408306837081909,
+        "bm25": 26.730308007399042
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-022",
+      "version": 1,
+      "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+      "chunk_ids": [
+        "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+        "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "13fd269b-94a7-55bc-a521-19e41a085f24",
+        "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+      "source": "knowledge_base/faq/faq022.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 238,
+        "source_line_start": 24,
+        "display_char_start": 158,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.812114953994751,
+        "bm25": 21.281597786999203
+      },
+      "rrf_score": 0.03225806451612903,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-010",
+      "version": 1,
+      "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+      "chunk_ids": [
+        "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+        "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+        "b091e9d2-8d06-5fed-80c0-af301c000211"
+      ],
+      "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+      "source": "knowledge_base/faq/faq010.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 206,
+        "source_line_start": 24,
+        "display_char_start": 142,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.779804527759552,
+        "bm25": 19.64923105632465
+      },
+      "rrf_score": 0.031746031746031744,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-098",
+      "version": 1,
+      "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+      "chunk_ids": [
+        "f1fe4842-ce36-506a-b2f6-ebca7ad97113",
+        "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "4def1b0c-6f56-5955-b481-91fe4295e857",
+        "bcdcde09-408e-5a7d-b5d9-7994a344b737"
+      ],
+      "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI045, DOC-SVC025, DOC-POL-004",
+      "source": "knowledge_base/faq/faq098.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 218,
+        "source_line_start": 24,
+        "display_char_start": 148,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.7412490844726562,
+        "bm25": 19.160572534962295
+      },
+      "rrf_score": 0.030776515151515152,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-086",
+      "version": 1,
+      "chunk_id": "c788e777-f873-57b4-a0d1-39c5a49daf2a",
+      "chunk_ids": [
+        "a29eafab-bf75-5bc4-acd7-2836c5fb5b5c",
+        "c788e777-f873-57b4-a0d1-39c5a49daf2a",
+        "c87b2c09-57f1-558e-b7a7-2d20989fb4d6",
+        "7cafb2c1-4b87-5ef8-990d-99cc9fbe83db"
+      ],
+      "title": "Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nĐo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI042, DOC-SVC022, DOC-POL-004",
+      "source": "knowledge_base/faq/faq086.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 216,
+        "source_line_start": 24,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 7
+      },
+      "channel_scores": {
+        "dense": 0.749547004699707,
+        "bm25": 18.11376594991549
+      },
+      "rrf_score": 0.03055037313432836,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-034",
+    "DOC-FAQ-022",
+    "DOC-FAQ-010",
+    "DOC-FAQ-098",
+    "DOC-FAQ-086"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

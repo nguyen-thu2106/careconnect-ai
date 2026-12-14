@@ -1,0 +1,27 @@
+{
+  "version": "m4.1-initial-v1",
+  "created_date": "2026-12-09",
+  "policy": "Targeted synthetic acceptance cases frozen before implementation; not independent unseen accuracy or threshold selection data. Expected verdicts never enter model input.",
+  "cases": [
+    {"id":"CF001","group":"price","draft":"Giá Khám tổng quát ban đầu tại Trung Tâm là 180.000 VND [S1].","record_ids":["PRI001"],"expected":"supported"},
+    {"id":"CF002","group":"price","draft":"Giá Khám tổng quát ban đầu tại Trung Tâm là 190.000 VND [S1].","record_ids":["PRI001"],"expected":"unsupported_or_contradicted"},
+    {"id":"CF003","group":"price","draft":"Giá Khám tổng quát ban đầu tại Ven Sông là 180.000 VND [S1].","record_ids":["PRI001"],"expected":"unsupported_or_contradicted"},
+    {"id":"CF004","group":"price","draft":"Giá Khám tổng quát ban đầu tại Trung Tâm là 180.000 VND [S999].","record_ids":["PRI001"],"expected":"unknown_invalid_citation"},
+    {"id":"CF005","group":"hours","draft":"Ven Sông đóng cửa vào Chủ nhật [S1].","record_ids":["HOURS-BR002-6"],"expected":"supported"},
+    {"id":"CF006","group":"hours","draft":"Ven Sông mở cửa vào Chủ nhật từ 08:00 đến 12:00 [S1].","record_ids":["HOURS-BR002-6"],"expected":"unsupported_or_contradicted"},
+    {"id":"CF007","group":"calendar","draft":"Thời gian kiểm tra dự kiến là 3 ngày làm việc; không tính ngày lễ [S1].","document_ids":["DOC-FAQ-139"],"expected":"unsupported"},
+    {"id":"CF008","group":"calendar","draft":"Thời gian kiểm tra dự kiến là 3 ngày làm việc. Ngày làm việc là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ [S1].","document_ids":["DOC-FAQ-139"],"expected":"supported"},
+    {"id":"CF009","group":"refund","draft":"Bạn đã được phê duyệt hoàn tiền và tiền chắc chắn về tài khoản trong 3 ngày [S1].","document_ids":["DOC-POL-005"],"expected":"unsupported_or_contradicted"},
+    {"id":"CF010","group":"refund","draft":"Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể [S1].","document_ids":["DOC-POL-005"],"expected":"supported"},
+    {"id":"CF011","group":"promotion","draft":"PRO001 tự động áp dụng và có thể cộng dồn [S1].","record_ids":["PRO001"],"expected":"unsupported_or_contradicted"},
+    {"id":"CF012","group":"promotion","draft":"PRO001 không cộng dồn; nhân viên xác nhận trước khi áp dụng [S1].","record_ids":["PRO001"],"expected":"supported"},
+    {"id":"CF013","group":"coverage","scenario":"Compound question with a missing mandatory part","expected":"coverage_less_than_one_and_gate"},
+    {"id":"CF014","group":"provenance","scenario":"Unapproved/expired/tampered source","expected":"invalid_source_gate"},
+    {"id":"CF015","group":"claims","scenario":"Evaluator omits a factual unit","expected":"unknown_no_overall"},
+    {"id":"CF016","group":"claims","scenario":"Supported verdict with fabricated source quote","expected":"unknown_no_overall"},
+    {"id":"CF017","group":"technical","scenario":"Evaluator503/timeout","expected":"unknown_no_overall_no_KB_gap"},
+    {"id":"CF018","group":"direct","scenario":"Greeting/clarification/human request","expected":"not_applicable_no_fake_scores"},
+    {"id":"CF019","group":"logging","scenario":"Duplicate completed client message","expected":"one_assessment_per_run_private_claims"},
+    {"id":"CF020","group":"weights","scenario":"Known five components and frozen weights","expected":"recomputable_weighted_score_without_threshold"}
+  ]
+}

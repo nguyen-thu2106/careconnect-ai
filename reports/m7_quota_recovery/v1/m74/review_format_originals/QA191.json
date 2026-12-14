@@ -1,0 +1,117 @@
+{
+  "bindings": {
+    "V1": "3fd360c32f881ad3b6dc64ae8978f16c7ee7e102c2c933e3db9601dbedb656db",
+    "V2": "70066598957adb1db49b6d698603b8fbdf24ea6edee8dcb386f132431e3cacfa",
+    "V3": "97669d1765b75fd598be308c9a606f8633df02b52a8ca6467b1ee5e7df7197bc",
+    "V4": "099960132f693f368089f5fec9471dfb727ef32cc83c72406328f4225ae1ca6c",
+    "V5": "e7e53cea763182e67cf7fa7ec9e33a5adedae607956ad8b8e375dc3816fbb5bd"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Đáp án từ chối trả lời (action là ASK_FOLLOW_UP) trong khi thông tin có đầy đủ trong context (SQL), dẫn đến correctness bằng 0.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm"
+        }
+      ],
+      "error_quote": "các tài liệu hiện tại không cung cấp thông tin về giờ mở cửa thông thường vào thứ Hai"
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác cả hai ý: giá niêm yết khám tổng quát ban đầu tại Trung Tâm và giờ mở cửa thứ Hai dựa trên context cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án hoàn toàn chính xác và đầy đủ các yêu cầu từ câu hỏi, được hỗ trợ trực tiếp bởi các bản ghi SQL trong context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án sử dụng tài liệu văn bản (FAQ) để cung cấp đúng mức giá và giờ hoạt động ngày thứ Hai của chi nhánh Trung Tâm.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm"
+        },
+        {
+          "source_id": "S3",
+          "quote": "Chi nhánh Trung Tâm 08:00–20:00 vào ngày thứ Hai đến thứ Sáu"
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác, cung cấp đủ thông tin giá và giờ mở cửa ngày thứ Hai đúng với dữ liệu nguồn.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "review_error",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 9311,
+        "candidatesTokenCount": 865,
+        "totalTokenCount": 10176,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 9311
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2460.873,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ]
+}

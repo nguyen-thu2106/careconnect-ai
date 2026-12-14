@@ -1,0 +1,652 @@
+{
+  "id": "QA059",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:25:36.592185+00:00",
+  "query": "Tài liệu cũ nói gói cơ bản ở Trung Tâm là 590.000 đồng; giá hiện hành theo snapshot là bao nhiêu?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Theo snapshot hiện hành tại chi nhánh Trung Tâm (BR001), mức giá của Gói kiểm tra định kỳ cơ bản là 650.000 VND, áp dụng từ ngày 2026-12-01 [S1, S3].\n\nNguồn: [S1], [S3]",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI043",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI043",
+          "service_id": "SVC023",
+          "branch_id": "BR001",
+          "price": "650000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI043",
+        "title": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 43,
+          "physical_line_end": 44
+        },
+        "content": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm: 650.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-090",
+        "chunk_id": "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+        "version": 1,
+        "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq090.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 236,
+          "display_char_end": 403,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.3829842507839203,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 21479,
+    "retrieval": [
+      {
+        "chunk_id": "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+        "document_id": "DOC-FAQ-090",
+        "version": 1,
+        "score": 0.3829842507839203
+      },
+      {
+        "chunk_id": "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+        "document_id": "DOC-FAQ-002",
+        "version": 1,
+        "score": 0.37921443581581116
+      },
+      {
+        "chunk_id": "6cbf0182-c5c5-556b-ac6e-f92743457f43",
+        "document_id": "DOC-FAQ-018",
+        "version": 1,
+        "score": 0.3788674473762512
+      },
+      {
+        "chunk_id": "7e961f51-ba98-5155-ac4b-5985fbe05a6b",
+        "document_id": "DOC-FAQ-042",
+        "version": 1,
+        "score": 0.3758113384246826
+      },
+      {
+        "chunk_id": "cad4767b-a738-595c-91b3-2434ca74b356",
+        "document_id": "DOC-FAQ-026",
+        "version": 1,
+        "score": 0.3704085052013397
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 8770,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3875,
+        "candidatesTokenCount": 100,
+        "totalTokenCount": 3975,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3875
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+      "document_id": "DOC-FAQ-090",
+      "version": 1,
+      "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq090.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 236,
+        "display_char_end": 403,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.3829842507839203,
+      "branch_id": null,
+      "metadata": {
+        "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq090.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI043",
+          "DOC-SVC023",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-090",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+      "document_id": "DOC-FAQ-002",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 226,
+        "display_char_end": 393,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.37921443581581116,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI001",
+          "DOC-SVC001",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "6cbf0182-c5c5-556b-ac6e-f92743457f43",
+      "document_id": "DOC-FAQ-018",
+      "version": 1,
+      "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 230.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq018.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 226,
+        "display_char_end": 393,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.3788674473762512,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq018.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI009",
+          "DOC-SVC005",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-018",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7e961f51-ba98-5155-ac4b-5985fbe05a6b",
+      "document_id": "DOC-FAQ-042",
+      "version": 1,
+      "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq042.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 230,
+        "display_char_end": 397,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.3758113384246826,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq042.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI021",
+          "DOC-SVC011",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-042",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "cad4767b-a738-595c-91b3-2434ca74b356",
+      "document_id": "DOC-FAQ-026",
+      "version": 1,
+      "title": "Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 280.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq026.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 216,
+        "display_char_end": 383,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.3704085052013397,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq026.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI013",
+          "DOC-SVC007",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-026",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI043",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI043",
+          "service_id": "SVC023",
+          "branch_id": "BR001",
+          "price": "650000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI043",
+        "title": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 43,
+          "physical_line_end": 44
+        },
+        "content": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm: 650.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC023",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC023",
+          "name": "Gói kiểm tra định kỳ cơ bản",
+          "description": "Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.",
+          "category": "package",
+          "active": true
+        },
+        "document_id": "REC-SVC023",
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 23,
+          "physical_line_end": 24
+        },
+        "content": "Gói kiểm tra định kỳ cơ bản: Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-090",
+        "chunk_id": "32ae2ff3-5953-52ba-9f43-a3a4cae4aca7",
+        "version": 1,
+        "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq090.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 236,
+          "display_char_end": 403,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.3829842507839203,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "title": "Khám tổng quát ban đầu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-002",
+        "chunk_id": "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 226,
+          "display_char_end": 393,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.37921443581581116,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI009",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI009",
+          "service_id": "SVC005",
+          "branch_id": "BR001",
+          "price": "230000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI009",
+        "title": "Giá Tư vấn sức khỏe trẻ em — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "content": "Giá Tư vấn sức khỏe trẻ em — Trung Tâm: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC005",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC005",
+          "name": "Tư vấn sức khỏe trẻ em",
+          "description": "Buổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC005",
+        "title": "Tư vấn sức khỏe trẻ em",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "content": "Tư vấn sức khỏe trẻ em: Buổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-018",
+        "chunk_id": "6cbf0182-c5c5-556b-ac6e-f92743457f43",
+        "version": 1,
+        "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq018.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 226,
+          "display_char_end": 393,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 230.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.3788674473762512,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI021",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI021",
+          "service_id": "SVC011",
+          "branch_id": "BR001",
+          "price": "120000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI021",
+        "title": "Giá Xét nghiệm công thức máu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC011",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC011",
+          "name": "Xét nghiệm công thức máu",
+          "description": "Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC011",
+        "title": "Xét nghiệm công thức máu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Xét nghiệm công thức máu: Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-042",
+        "chunk_id": "7e961f51-ba98-5155-ac4b-5985fbe05a6b",
+        "version": 1,
+        "title": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq042.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 230,
+          "display_char_end": 397,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.3758113384246826,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 8770,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 72.85,
+    "retrieval_total_ms": 819.03,
+    "retrieval_without_embedding_ms": 746.179,
+    "context_ms": 1448.283,
+    "generation_ms": 19206.724,
+    "total_ms": 21479.496
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:25:38.859145+00:00",
+      "http_status": 200,
+      "latency_ms": 19202.933,
+      "usage": {
+        "promptTokenCount": 3875,
+        "candidatesTokenCount": 100,
+        "totalTokenCount": 3975
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:25:58.072300+00:00"
+}

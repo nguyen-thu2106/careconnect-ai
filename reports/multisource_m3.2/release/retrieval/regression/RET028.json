@@ -1,0 +1,442 @@
+{
+  "id": "RET028",
+  "split": "test",
+  "dataset": "regression",
+  "query": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+    "rewritten_query": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+    "intents": [
+      "POLICY"
+    ],
+    "slots": {
+      "branch": {
+        "value": "BR001",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "POLICY",
+        "query": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+        "branch_id": "BR001",
+        "service_id": null,
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "gemini_intents",
+    "analyzer_metadata": {
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 227,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 245,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 227
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 6551,
+      "http_attempts": 1,
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-105",
+        "version": 1,
+        "chunk_id": "3d5b5c91-e49b-588c-8a0c-15f0dc5f4959",
+        "chunk_ids": [
+          "fe94f936-3a16-5ae8-8554-c309611f413b",
+          "878ddf77-13ff-51fb-bbe9-ce7b14379acc",
+          "3d5b5c91-e49b-588c-8a0c-15f0dc5f4959",
+          "ef1ffcb6-ab47-5873-9afe-413a18021906"
+        ],
+        "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?",
+        "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?\n\n## Trả lời\n\nKhu tiếp nhận ở tầng một, có lối dốc và 12 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR001",
+        "source": "knowledge_base/faq/faq105.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 214,
+          "display_char_end": 349,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.44723013043403625,
+          "bm25": 15.330085
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": 1.2228461503982544,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-BR001",
+        "version": 1,
+        "chunk_id": "573d2623-385a-595f-a093-a760414b28ec",
+        "chunk_ids": [
+          "a475b52a-1b51-50a3-86b5-7394336eeded",
+          "50f56b06-e1b2-5363-ade3-7c973d769fb4",
+          "a0ae4c18-ccf6-583e-85b7-352dddbec114",
+          "573d2623-385a-595f-a093-a760414b28ec",
+          "4511316a-a6b5-5139-b80d-c6a362b414db",
+          "008f7026-9829-58e5-b8da-78f3108e77b0"
+        ],
+        "title": "Chi nhánh Trung Tâm",
+        "content": "# Chi nhánh Trung Tâm\n\n## Địa điểm\n\nChi nhánh Trung Tâm: Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh. Đây không phải địa chỉ cơ sở y tế thật.\n\n## Giờ hoạt động\n\nMúi giờ Asia/Ho_Chi_Minh; day_of_week 0 là thứ Hai, 6 là Chủ nhật.\n\n| Ngày | Mở | Đóng | Nghỉ |\n| --- | --- | --- | --- |\n| 0 | 08:00 | 20:00 | false |\n| 1 | 08:00 | 20:00 | false |\n| 2 | 08:00 | 20:00 | false |\n| 3 | 08:00 | 20:00 | false |\n| 4 | 08:00 | 20:00 | false |\n| 5 | 08:00 | 17:00 | false |\n| 6 | 08:00 | 12:00 | false |\n\n## Liên hệ và tiếp cận\n\nEmail mô phỏng: trungtam@careconnect.example. Không có số điện thoại công khai trong dữ liệu. Khu tiếp nhận ở tầng một, có lối dốc và 12 chỗ để xe máy giả lập.\n\n## Tiếp nhận cuối ngày\n\nNgừng tiếp nhận yêu cầu đến trực tiếp trước giờ đóng cửa 20 phút. Nhân viên xác nhận giờ hẹn phù hợp với thời lượng dịch vụ; không cam kết còn suất từ giờ mở cửa.\n\n## Dịch vụ có trong danh mục tại chi nhánh\n\nKhám tổng quát ban đầu; Tư vấn nội tổng quát; Tư vấn tai mũi họng; Tư vấn sức khỏe trẻ em; Tư vấn dinh dưỡng; Tư vấn sức khỏe phụ nữ; Tư vấn cơ xương khớp; Xét nghiệm công thức máu; Xét nghiệm chức năng gan; Xét nghiệm chức năng thận; Xét nghiệm nước tiểu; Siêu âm bụng; Điện tâm đồ; X-quang ngực; Đo thị lực; Gói kiểm tra định kỳ cơ bản.\n\nĐổi chi nhánh phải đối chiếu giá mới theo DOC-POL-003.",
+        "source": "knowledge_base/clinic_information/br001.md",
+        "locator": {
+          "line_end": 64,
+          "line_start": 29,
+          "source_line_end": 64,
+          "display_char_end": 776,
+          "source_line_start": 30,
+          "display_char_start": 593,
+          "raw_block_line_end": 26,
+          "raw_block_line_start": 24
+        },
+        "as_of": "2026-12-08",
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 14.703457
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": -1.0193696022033691,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-104",
+        "version": 1,
+        "chunk_id": "b37d24df-0b58-5892-910a-a4c0e4238e92",
+        "chunk_ids": [
+          "f212386c-14d9-51df-a232-56edc4adeb21",
+          "5be85884-69ab-5423-918d-410cb216c358",
+          "b37d24df-0b58-5892-910a-a4c0e4238e92",
+          "46a7d9a9-b090-59b3-9004-e3ff486a88ed"
+        ],
+        "title": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+        "content": "# Trung Tâm hoạt động như thế nào vào Chủ nhật?\n\n## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào Chủ nhật?\n\n## Trả lời\n\nChi nhánh Trung Tâm 08:00–12:00 vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR001, HOURS-BR001-6",
+        "source": "knowledge_base/faq/faq104.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 194,
+          "display_char_end": 330,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.3396516442298889
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": -5.5572428703308105,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-101",
+        "version": 1,
+        "chunk_id": "1e86b3d2-c48a-5e3a-8937-cb7d34c8067e",
+        "chunk_ids": [
+          "b70c4e60-9407-5f6a-95f5-242efe229707",
+          "a76aea20-84a7-5ef2-bdeb-88eb2061f4e7",
+          "1e86b3d2-c48a-5e3a-8937-cb7d34c8067e",
+          "941185e1-8fcb-5caa-9b9c-25c1fccd7943"
+        ],
+        "title": "Chi nhánh Trung Tâm có địa chỉ trong bộ giả lập ở đâu?",
+        "content": "# Chi nhánh Trung Tâm có địa chỉ trong bộ giả lập ở đâu?\n\n## Câu hỏi\n\nChi nhánh Trung Tâm có địa chỉ trong bộ giả lập ở đâu?\n\n## Trả lời\n\nLô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.\n\n## Nguồn đối chiếu\n\nDOC-BR001, BR001",
+        "source": "knowledge_base/faq/faq101.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 337,
+          "source_line_start": 23,
+          "display_char_start": 212,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 3
+        },
+        "channel_scores": {
+          "bm25": 8.348626
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": -5.928589820861816,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-103",
+        "version": 1,
+        "chunk_id": "097667fb-8c8d-53ec-b782-7d0ccffe6cb9",
+        "chunk_ids": [
+          "14f5b025-eb57-554b-85e7-c35f5cc76f40",
+          "097667fb-8c8d-53ec-b782-7d0ccffe6cb9",
+          "9762010d-b878-5ec8-a892-dd4a70b02136",
+          "da0a1dc3-1b31-5659-ac71-7bf3b23555b0"
+        ],
+        "title": "Trung Tâm hoạt động như thế nào vào thứ Bảy?",
+        "content": "# Trung Tâm hoạt động như thế nào vào thứ Bảy?\n\n## Câu hỏi\n\nTrung Tâm hoạt động như thế nào vào thứ Bảy?\n\n## Trả lời\n\nChi nhánh Trung Tâm 08:00–17:00 vào thứ Bảy, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR001, HOURS-BR001-5",
+        "source": "knowledge_base/faq/faq103.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 134,
+          "display_char_end": 190,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.33041122555732727
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": -6.2368693351745605,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 7428,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 8,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 15,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 2621,
+        "bm25_ms": 1909,
+        "fusion_ms": 0,
+        "rerank_ms": 10733
+      },
+      "branch_id": "BR001",
+      "service_id": null,
+      "rrf_documents": [
+        "DOC-FAQ-105",
+        "DOC-FAQ-167",
+        "DOC-BR001",
+        "DOC-FAQ-102",
+        "DOC-FAQ-101",
+        "DOC-FAQ-104",
+        "DOC-FAQ-158",
+        "DOC-FAQ-103",
+        "DOC-FAQ-106",
+        "DOC-FAQ-160",
+        "DOC-FAQ-108",
+        "DOC-FAQ-145",
+        "DOC-FAQ-142",
+        "DOC-POL-007",
+        "DOC-POL-012"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 8,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          1.2228461503982544,
+          -6.293923377990723,
+          -1.0193696022033691,
+          -6.265766620635986,
+          -5.928589820861816,
+          -5.5572428703308105,
+          -8.647978782653809,
+          -6.2368693351745605
+        ],
+        "inference_ms": 10720,
+        "rss_mib": 2513.7,
+        "worker_load_ms": 7796
+      },
+      "ranked_documents": [
+        "DOC-FAQ-105",
+        "DOC-BR001",
+        "DOC-FAQ-104",
+        "DOC-FAQ-101",
+        "DOC-FAQ-103",
+        "DOC-FAQ-102",
+        "DOC-FAQ-167",
+        "DOC-FAQ-158",
+        "DOC-FAQ-106",
+        "DOC-FAQ-160",
+        "DOC-FAQ-108",
+        "DOC-FAQ-145",
+        "DOC-FAQ-142",
+        "DOC-POL-007",
+        "DOC-POL-012"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "parts": [
+      {
+        "part": 1,
+        "intent": "POLICY",
+        "sql_records_found": 0,
+        "sql_records_in_context": 0,
+        "text_candidates": 15
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 2100,
+    "aggregation_ms": 12
+  },
+  "status": "succeeded",
+  "total_ms": 24337,
+  "ranked_documents": [
+    "DOC-FAQ-105",
+    "DOC-BR001",
+    "DOC-FAQ-104",
+    "DOC-FAQ-101",
+    "DOC-FAQ-103"
+  ],
+  "rrf_documents": [
+    "DOC-FAQ-105",
+    "DOC-FAQ-167",
+    "DOC-BR001",
+    "DOC-FAQ-102",
+    "DOC-FAQ-101"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.3333333333333333
+  },
+  "sql_context_coverage": null
+}

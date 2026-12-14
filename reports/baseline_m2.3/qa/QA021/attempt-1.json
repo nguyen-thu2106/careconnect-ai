@@ -1,0 +1,643 @@
+{
+  "id": "QA021",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:22:48.105279+00:00",
+  "query": "Một buổi Khám tổng quát ban đầu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Buổi Khám tổng quát ban đầu có thời lượng dự kiến là 30 phút. Thông tin được trao đổi trong buổi hẹn, và thông tin phát sinh sẽ được nhân viên xác nhận [S3], [S6].",
+    "source_ids": [
+      "S3",
+      "S6"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "title": "Khám tổng quát ban đầu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC001",
+        "chunk_id": "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu",
+        "source": "knowledge_base/services/svc001.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 112,
+          "display_char_end": 301,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+        "score": 0.43534359335899353,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 11623,
+    "retrieval": [
+      {
+        "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+        "document_id": "DOC-FAQ-001",
+        "version": 1,
+        "score": 0.4487422704696655
+      },
+      {
+        "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "document_id": "DOC-FAQ-002",
+        "version": 1,
+        "score": 0.43818169832229614
+      },
+      {
+        "chunk_id": "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+        "document_id": "DOC-SVC001",
+        "version": 1,
+        "score": 0.43534359335899353
+      },
+      {
+        "chunk_id": "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+        "document_id": "DOC-FAQ-008",
+        "version": 1,
+        "score": 0.4113610088825226
+      },
+      {
+        "chunk_id": "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+        "document_id": "DOC-FAQ-005",
+        "version": 1,
+        "score": 0.40968436002731323
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7457,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3470,
+        "candidatesTokenCount": 88,
+        "totalTokenCount": 3558,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3470
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+      "document_id": "DOC-FAQ-001",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nKhám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq001.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 150,
+        "display_char_end": 222,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.4487422704696655,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq001.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC001",
+          "SVC001"
+        ],
+        "document_id": "DOC-FAQ-001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+      "document_id": "DOC-FAQ-002",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.43818169832229614,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI001",
+          "DOC-SVC001",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+      "document_id": "DOC-SVC001",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu",
+      "content": "## Dịch vụ\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+      "source": "knowledge_base/services/svc001.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 112,
+        "display_char_end": 301,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.43534359335899353,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "180000",
+            "rendered": "180.000 đồng",
+            "record_id": "PRI001"
+          },
+          {
+            "field": "price",
+            "value": "190000",
+            "rendered": "190.000 đồng",
+            "record_id": "PRI002"
+          }
+        ],
+        "title": "Khám tổng quát ban đầu",
+        "source": "knowledge_base/services/svc001.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC001",
+          "PRI001",
+          "PRI002",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC001"
+        ]
+      }
+    },
+    {
+      "chunk_id": "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+      "document_id": "DOC-FAQ-008",
+      "version": 1,
+      "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "source": "knowledge_base/faq/faq008.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 254,
+        "display_char_end": 457,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.4113610088825226,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq008.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC002",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-008",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+      "document_id": "DOC-FAQ-005",
+      "version": 1,
+      "title": "Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.",
+      "source": "knowledge_base/faq/faq005.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 220,
+        "display_char_end": 382,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.40968436002731323,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq005.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC002",
+          "SVC002"
+        ],
+        "document_id": "DOC-FAQ-005",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI002",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI002",
+          "service_id": "SVC001",
+          "branch_id": "BR002",
+          "price": "190000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI002",
+        "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "title": "Khám tổng quát ban đầu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-001",
+        "chunk_id": "1a303151-850b-5473-9076-a526b8e6decb",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq001.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nKhám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.4487422704696655,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-002",
+        "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.43818169832229614,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC001",
+        "chunk_id": "9ef0a6d2-3e6a-515b-984f-3b00271072c3",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu",
+        "source": "knowledge_base/services/svc001.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 112,
+          "display_char_end": 301,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+        "score": 0.43534359335899353,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI003",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI003",
+          "service_id": "SVC002",
+          "branch_id": "BR001",
+          "price": "220000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI003",
+        "title": "Giá Tư vấn nội tổng quát — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI004",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI004",
+          "service_id": "SVC002",
+          "branch_id": "BR003",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI004",
+        "title": "Giá Tư vấn nội tổng quát — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Giá Tư vấn nội tổng quát — Bắc An: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC002",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC002",
+          "name": "Tư vấn nội tổng quát",
+          "description": "Buổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC002",
+        "title": "Tư vấn nội tổng quát",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Tư vấn nội tổng quát: Buổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-008",
+        "chunk_id": "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+        "version": 1,
+        "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 254,
+          "display_char_end": 457,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+        "score": 0.4113610088825226,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-005",
+        "chunk_id": "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+        "version": 1,
+        "title": "Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq005.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 220,
+          "display_char_end": 382,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.",
+        "score": 0.40968436002731323,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7457,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 102.689,
+    "retrieval_total_ms": 881.904,
+    "retrieval_without_embedding_ms": 779.214,
+    "context_ms": 1214.252,
+    "generation_ms": 9522.325,
+    "total_ms": 11622.591
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:22:50.203997+00:00",
+      "http_status": 200,
+      "latency_ms": 9519.962,
+      "usage": {
+        "promptTokenCount": 3470,
+        "candidatesTokenCount": 88,
+        "totalTokenCount": 3558
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:22:59.728325+00:00"
+}

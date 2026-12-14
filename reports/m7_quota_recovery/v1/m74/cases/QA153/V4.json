@@ -1,0 +1,430 @@
+{
+  "id": "QA153",
+  "variant": "V4",
+  "split": "development",
+  "category": "multi_turn",
+  "group_id": "G-13f96461edaf67ef7e",
+  "identity": "a7d06de3cd4165deb048aca7bcff12dc3e28a44f238d1be2045d62039fa8230b",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Giá niêm yết cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI003",
+        "record_table": "service_prices",
+        "record": {
+          "price": "220000",
+          "currency": "VND",
+          "price_id": "PRI003",
+          "branch_id": "BR001",
+          "service_id": "SVC002",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI003",
+        "version": 1,
+        "title": "Giá Tư vấn nội tổng quát — Trung Tâm",
+        "content": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-PRI003",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001",
+    "as_of": "2026-12-12",
+    "latency_ms": 1011,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?",
+      "rewritten_query": "Giá Tư vấn nội tổng quát ở chi nhánh Trung Tâm là bao nhiêu?",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC002",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR001",
+          "source_message_id": 3,
+          "origin": "catalog_reference"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Tư vấn nội tổng quát ở chi nhánh Trung Tâm là bao nhiêu?",
+          "branch_id": "BR001",
+          "service_id": "SVC002",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [
+        1,
+        2
+      ],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "175e2ccd3976755bf630eb9237959b202679f38edabdf68e420b5e85165f0fa4",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?",
+      "topic_source_message_id": 3
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 8,
+        "corrective_ms": 151,
+        "generation_ms": 700
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "04bccdad7fd49684af36d08805d94a40f4dbe2ab19996859bdcdf22235f5e71f",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "current_listed_price",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1"
+                      ],
+                      "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "http_attempts": 0
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-PRI003",
+                "version": 1,
+                "record_id": "PRI003",
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "SQL",
+                "executed_channels": [
+                  "SQL"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "service_prices",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {},
+                "fusion": null,
+                "candidate_count": 0,
+                "timings": {
+                  "sql_ms": 143,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": "BR001",
+                "service_id": "SVC002",
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 151,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 0,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 143,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR001",
+          "service_id": "SVC002",
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 900,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 961,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 900
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 1011.161,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 900,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 961,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 900
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 691.03,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "service_prices",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 143,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR001",
+      "service_id": "SVC002"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?\", \"interpreted_questions\": [{\"intent\": \"PRICE\", \"query\": \"Giá Tư vấn nội tổng quát ở chi nhánh Trung Tâm là bao nhiêu?\", \"branch_id\": \"BR001\", \"service_id\": \"SVC002\", \"requested_date\": null, \"weekday\": null, \"strategy\": \"SQL\"}], \"evidence_requirements\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"current_listed_price\", \"status\": \"supported\", \"source_ids\": [\"S1\"], \"reason\": \"Exact approved current SQL lookup for the requested entity/scope.\"}]}], \"answer_contract\": \"Trả đủ các yêu cầu supported, giữ đầy đủ điều kiện ưu đãi. Không tự thêm quy tắc ngày lễ hoặc công nhận thao tác hoàn tất.\"}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "PRI003",
+        "record_table": "service_prices",
+        "record": {
+          "price": "220000",
+          "currency": "VND",
+          "price_id": "PRI003",
+          "branch_id": "BR001",
+          "service_id": "SVC002",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI003",
+        "version": 1,
+        "title": "Giá Tư vấn nội tổng quát — Trung Tâm",
+        "content": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Giá niêm yết cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 900,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 961,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 900
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI003",
+      "record_table": "service_prices",
+      "record": {
+        "price": "220000",
+        "currency": "VND",
+        "price_id": "PRI003",
+        "branch_id": "BR001",
+        "service_id": "SVC002",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI003",
+      "version": 1,
+      "title": "Giá Tư vấn nội tổng quát — Trung Tâm",
+      "content": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 3,
+        "physical_line_end": 4
+      },
+      "branch_id": "BR001",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRI003"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

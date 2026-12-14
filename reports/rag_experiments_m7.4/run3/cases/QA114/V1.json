@@ -1,0 +1,543 @@
+{
+  "id": "QA114",
+  "variant": "V1",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-e09d29a1b841d2d829",
+  "identity": "b2a518b24e69d014941667770a83e02c67c310f0d7ae578df61f9770488be6ef",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Xin lỗi, hiện tại tôi không tìm thấy thông tin quy định về mốc thời gian báo hủy lịch hẹn trong hệ thống dữ liệu.",
+    "source_ids": [],
+    "action": "ASK_FOLLOW_UP"
+  },
+  "latency_ms": 1539.542,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3482,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 3539,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3482
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1155.986
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "chunk_ids": [
+          "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+          "524f3e8c-ca07-5982-aac5-807b768742b0",
+          "34398271-f10f-5215-a303-8223b988202b",
+          "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+        ],
+        "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+        "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq136.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.4695032238960266
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "version": 1,
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "chunk_ids": [
+          "fc53b747-d226-5930-8447-7060585c4a33",
+          "b4af5871-2757-5747-87fd-9dbced25d2b7",
+          "7a465311-13c7-59b7-b536-e998e4729999",
+          "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+        ],
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 220,
+          "source_line_start": 22,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.46897706389427185
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-072",
+        "version": 1,
+        "chunk_id": "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+        "chunk_ids": [
+          "27bb8661-2edd-5dc6-8a00-bbf7c614d7c2",
+          "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+          "d6393a9a-17bc-5547-9fa4-fcbe56d7fefd",
+          "dc60391b-b0a2-53fb-bde3-d932b0fe206b"
+        ],
+        "title": "Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC018, DOC-POL-010",
+        "source": "knowledge_base/faq/faq072.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 248,
+          "source_line_start": 23,
+          "display_char_start": 163,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.46463441848754883
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-117",
+        "version": 1,
+        "chunk_id": "0c1e7bda-cc08-5fb2-b9f2-a8586fa2cc6c",
+        "chunk_ids": [
+          "a5bf3d89-aadf-5b90-889d-978138d4257d",
+          "e43dbb2a-6aea-53d7-95f3-b6038ce2c705",
+          "0c1e7bda-cc08-5fb2-b9f2-a8586fa2cc6c",
+          "4a47633a-5a85-569e-aa49-093ff9d455d4"
+        ],
+        "title": "Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?",
+        "content": "# Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?\n\n## Câu hỏi\n\nChi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?\n\n## Trả lời\n\nLô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.\n\n## Nguồn đối chiếu\n\nDOC-BR003, BR003",
+        "source": "knowledge_base/faq/faq117.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 328,
+          "source_line_start": 23,
+          "display_char_start": 206,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.46137571334838867
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-178",
+        "version": 1,
+        "chunk_id": "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "chunk_ids": [
+          "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+          "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+          "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+          "f7903cee-534f-5e49-9463-da9043abb312"
+        ],
+        "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+        "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+        "source": "knowledge_base/faq/faq178.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 246,
+          "source_line_start": 23,
+          "display_char_start": 162,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.46016791462898254
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Xin lỗi, hiện tại tôi không tìm thấy thông tin quy định về mốc thời gian báo hủy lịch hẹn trong hệ thống dữ liệu.",
+      "source_ids": [],
+      "action": "ASK_FOLLOW_UP"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3482,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 3539,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3482
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-136",
+      "version": 1,
+      "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+      "chunk_ids": [
+        "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+        "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "34398271-f10f-5215-a303-8223b988202b",
+        "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+      ],
+      "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+      "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq136.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.4695032238960266
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-138",
+      "version": 1,
+      "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+      "chunk_ids": [
+        "fc53b747-d226-5930-8447-7060585c4a33",
+        "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "7a465311-13c7-59b7-b536-e998e4729999",
+        "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+      ],
+      "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+      "source": "knowledge_base/faq/faq138.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 220,
+        "source_line_start": 22,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.46897706389427185
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-072",
+      "version": 1,
+      "chunk_id": "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+      "chunk_ids": [
+        "27bb8661-2edd-5dc6-8a00-bbf7c614d7c2",
+        "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+        "d6393a9a-17bc-5547-9fa4-fcbe56d7fefd",
+        "dc60391b-b0a2-53fb-bde3-d932b0fe206b"
+      ],
+      "title": "Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC018, DOC-POL-010",
+      "source": "knowledge_base/faq/faq072.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 248,
+        "source_line_start": 23,
+        "display_char_start": 163,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.46463441848754883
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-117",
+      "version": 1,
+      "chunk_id": "0c1e7bda-cc08-5fb2-b9f2-a8586fa2cc6c",
+      "chunk_ids": [
+        "a5bf3d89-aadf-5b90-889d-978138d4257d",
+        "e43dbb2a-6aea-53d7-95f3-b6038ce2c705",
+        "0c1e7bda-cc08-5fb2-b9f2-a8586fa2cc6c",
+        "4a47633a-5a85-569e-aa49-093ff9d455d4"
+      ],
+      "title": "Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?",
+      "content": "# Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?\n\n## Câu hỏi\n\nChi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?\n\n## Trả lời\n\nLô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.\n\n## Nguồn đối chiếu\n\nDOC-BR003, BR003",
+      "source": "knowledge_base/faq/faq117.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 328,
+        "source_line_start": 23,
+        "display_char_start": 206,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.46137571334838867
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-178",
+      "version": 1,
+      "chunk_id": "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+      "chunk_ids": [
+        "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+        "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+        "f7903cee-534f-5e49-9463-da9043abb312"
+      ],
+      "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+      "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+      "source": "knowledge_base/faq/faq178.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 246,
+        "source_line_start": 23,
+        "display_char_start": 162,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.46016791462898254
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-136",
+    "DOC-FAQ-138",
+    "DOC-FAQ-072",
+    "DOC-FAQ-117",
+    "DOC-FAQ-178"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

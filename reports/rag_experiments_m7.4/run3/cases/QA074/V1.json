@@ -1,0 +1,555 @@
+{
+  "id": "QA074",
+  "variant": "V1",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-65d25a8905046e38b4",
+  "identity": "8b5a57f7c0e54dccfe370bbfd4c31347647623d7d22acc4d41aceda8850384af",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Xin lỗi, hiện tại tôi không có thông tin trong tài liệu về thời gian thực hiện và trả kết quả dự kiến đối với dịch vụ Tư vấn sức khỏe người cao tuổi.",
+    "source_ids": [],
+    "action": "ASK_FOLLOW_UP"
+  },
+  "latency_ms": 1568.334,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3599,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 3664,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3599
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1117.637
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Voi Tu van suc khoe nguoi cao tuoi, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-171",
+        "version": 1,
+        "chunk_id": "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+        "chunk_ids": [
+          "4d5c61ea-e8a9-53ff-bf27-6187ba43bdf3",
+          "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+          "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+          "43c95a98-9361-5c3a-aaaa-9f902ffe088b"
+        ],
+        "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-006, PRO006, DOC-POL-009",
+        "source": "knowledge_base/faq/faq171.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 214,
+          "source_line_start": 24,
+          "display_char_start": 146,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.4217245876789093
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-163",
+        "version": 1,
+        "chunk_id": "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+        "chunk_ids": [
+          "5c63688a-1328-5d4e-9d42-ccc95eb7997b",
+          "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+          "3f0951c8-9e90-5622-8145-ea76f065b539",
+          "3a25abb1-0586-5a97-a3e5-abdc4dfbf323"
+        ],
+        "title": "Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC007 tại Ven Sông từ 2026-12-01 đến hết 2026-12-20. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-002, PRO002, DOC-POL-009",
+        "source": "knowledge_base/faq/faq163.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 216,
+          "source_line_start": 24,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.4033169746398926
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-116",
+        "version": 1,
+        "chunk_id": "7ec8e650-1877-5b87-b6d5-e9a983bc9c3c",
+        "chunk_ids": [
+          "9c16da9d-7219-5c45-a1d6-c13ba65115ec",
+          "7ec8e650-1877-5b87-b6d5-e9a983bc9c3c",
+          "8b321fdf-0b85-5582-9813-1a1a4d57b159",
+          "0372d7f9-6334-57c7-be05-fd5d8a096b5b"
+        ],
+        "title": "Nếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?",
+        "content": "# Nếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?\n\n## Câu hỏi\n\nNếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?\n\n## Trả lời\n\nKhông tự giữ giá cũ khi chuyển sang Ven Sông. Cần tra dịch vụ và bảng giá tại chi nhánh mới, kiểm tra ưu đãi rồi nhờ nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR002, DOC-POL-003, DOC-POL-009",
+        "source": "knowledge_base/faq/faq116.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 250,
+          "source_line_start": 24,
+          "display_char_start": 164,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.3924347758293152
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-113",
+        "version": 1,
+        "chunk_id": "05d4b2b4-2863-531a-aacf-7bf97d1924f7",
+        "chunk_ids": [
+          "db01d040-b737-521f-b185-d6f5681bd04d",
+          "05d4b2b4-2863-531a-aacf-7bf97d1924f7",
+          "52db5aea-8568-595c-82f8-b05e7719ae2a",
+          "329ecf0f-8a04-57ba-b319-13311fe84a29"
+        ],
+        "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?",
+        "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?\n\n## Trả lời\n\nKhu tiếp nhận ở tầng một, có 8 chỗ để xe máy giả lập; cần báo trước nếu cần hỗ trợ tiếp cận. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR002",
+        "source": "knowledge_base/faq/faq113.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 210,
+          "source_line_start": 22,
+          "display_char_start": 144,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.3876572251319885
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-151",
+        "version": 1,
+        "chunk_id": "bb83bd2f-1193-5b39-abb9-cf63320aa257",
+        "chunk_ids": [
+          "da133fec-655e-5cd2-ba5c-3ed46366dcc2",
+          "bb83bd2f-1193-5b39-abb9-cf63320aa257",
+          "8ec5d9c4-5e66-59a1-a3b1-0c80003939d7",
+          "9cf0b66d-f6a4-5679-aa98-0f044e8e1600"
+        ],
+        "title": "Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?",
+        "content": "# Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\n## Câu hỏi\n\nTôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\n## Trả lời\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Nguồn đối chiếu\n\nDOC-POL-009",
+        "source": "knowledge_base/faq/faq151.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 236,
+          "source_line_start": 22,
+          "display_char_start": 157,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.38401228189468384
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Xin lỗi, hiện tại tôi không có thông tin trong tài liệu về thời gian thực hiện và trả kết quả dự kiến đối với dịch vụ Tư vấn sức khỏe người cao tuổi.",
+      "source_ids": [],
+      "action": "ASK_FOLLOW_UP"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3599,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 3664,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3599
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-171",
+      "version": 1,
+      "chunk_id": "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+      "chunk_ids": [
+        "4d5c61ea-e8a9-53ff-bf27-6187ba43bdf3",
+        "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+        "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+        "43c95a98-9361-5c3a-aaaa-9f902ffe088b"
+      ],
+      "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-006, PRO006, DOC-POL-009",
+      "source": "knowledge_base/faq/faq171.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 214,
+        "source_line_start": 24,
+        "display_char_start": 146,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.4217245876789093
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-163",
+      "version": 1,
+      "chunk_id": "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+      "chunk_ids": [
+        "5c63688a-1328-5d4e-9d42-ccc95eb7997b",
+        "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+        "3f0951c8-9e90-5622-8145-ea76f065b539",
+        "3a25abb1-0586-5a97-a3e5-abdc4dfbf323"
+      ],
+      "title": "Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC007 tại Ven Sông từ 2026-12-01 đến hết 2026-12-20. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-002, PRO002, DOC-POL-009",
+      "source": "knowledge_base/faq/faq163.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 216,
+        "source_line_start": 24,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.4033169746398926
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-116",
+      "version": 1,
+      "chunk_id": "7ec8e650-1877-5b87-b6d5-e9a983bc9c3c",
+      "chunk_ids": [
+        "9c16da9d-7219-5c45-a1d6-c13ba65115ec",
+        "7ec8e650-1877-5b87-b6d5-e9a983bc9c3c",
+        "8b321fdf-0b85-5582-9813-1a1a4d57b159",
+        "0372d7f9-6334-57c7-be05-fd5d8a096b5b"
+      ],
+      "title": "Nếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?",
+      "content": "# Nếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?\n\n## Câu hỏi\n\nNếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?\n\n## Trả lời\n\nKhông tự giữ giá cũ khi chuyển sang Ven Sông. Cần tra dịch vụ và bảng giá tại chi nhánh mới, kiểm tra ưu đãi rồi nhờ nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR002, DOC-POL-003, DOC-POL-009",
+      "source": "knowledge_base/faq/faq116.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 250,
+        "source_line_start": 24,
+        "display_char_start": 164,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.3924347758293152
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-113",
+      "version": 1,
+      "chunk_id": "05d4b2b4-2863-531a-aacf-7bf97d1924f7",
+      "chunk_ids": [
+        "db01d040-b737-521f-b185-d6f5681bd04d",
+        "05d4b2b4-2863-531a-aacf-7bf97d1924f7",
+        "52db5aea-8568-595c-82f8-b05e7719ae2a",
+        "329ecf0f-8a04-57ba-b319-13311fe84a29"
+      ],
+      "title": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?",
+      "content": "# Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?\n\n## Câu hỏi\n\nTôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?\n\n## Trả lời\n\nKhu tiếp nhận ở tầng một, có 8 chỗ để xe máy giả lập; cần báo trước nếu cần hỗ trợ tiếp cận. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-BR002",
+      "source": "knowledge_base/faq/faq113.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 210,
+        "source_line_start": 22,
+        "display_char_start": 144,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.3876572251319885
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-151",
+      "version": 1,
+      "chunk_id": "bb83bd2f-1193-5b39-abb9-cf63320aa257",
+      "chunk_ids": [
+        "da133fec-655e-5cd2-ba5c-3ed46366dcc2",
+        "bb83bd2f-1193-5b39-abb9-cf63320aa257",
+        "8ec5d9c4-5e66-59a1-a3b1-0c80003939d7",
+        "9cf0b66d-f6a4-5679-aa98-0f044e8e1600"
+      ],
+      "title": "Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?",
+      "content": "# Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\n## Câu hỏi\n\nTôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\n## Trả lời\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Nguồn đối chiếu\n\nDOC-POL-009",
+      "source": "knowledge_base/faq/faq151.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 236,
+        "source_line_start": 22,
+        "display_char_start": 157,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.38401228189468384
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-171",
+    "DOC-FAQ-163",
+    "DOC-FAQ-116",
+    "DOC-FAQ-113",
+    "DOC-FAQ-151"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "changed_at_utc": "2026-12-12T13:24:04.201553+00:00",
+  "reason": "Reserve the maximum next-case request budget by architecture instead of reserving V5 budget for every case",
+  "request_ceiling": 12,
+  "window_seconds": 65,
+  "reserves": {
+    "V1": 1,
+    "V2": 1,
+    "V3": 2,
+    "V4": 5,
+    "V5": 7,
+    "review": 1
+  },
+  "interruption": "only while waiting after a saved case; verified no HTTP journal newer than pacing wait",
+  "pipeline_cases_retried": 0,
+  "source_hashes_frozen_in_protocol_unchanged": true,
+  "source_sha256": "10a8b9dfba53c38e2d25caf93cadc9244f43345dd8f2d6feff53cf30b120b712"
+}

@@ -1,0 +1,1133 @@
+{
+  "id": "QA223",
+  "variant": "V5",
+  "split": "development",
+  "category": "missing",
+  "group_id": "G-c80757ba1abd6ff1c2",
+  "identity": "aea25ef3aa41b01934292dfc93ab90c73b14287886cdb2c546e684e3f9759952",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+    "action": "HUMAN_HANDOFF",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [
+      {
+        "document_id": "DOC-PROC-007",
+        "version": 1,
+        "chunk_id": "68f4854e-c2f2-5c40-9c32-fdb43b20d8af",
+        "score": 0.030330882352941176,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "chunk_id": "4a653040-3d8a-5670-aa1a-028d2cb596d9",
+        "score": 0.01639344262295082,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-156",
+        "version": 1,
+        "chunk_id": "8bec911e-166d-5beb-967e-4521b1d82958",
+        "score": 0.01639344262295082,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-006",
+        "version": 1,
+        "chunk_id": "5d93d6a9-6a01-5cae-a3b7-df29e22c7434",
+        "score": 0.016129032258064516,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-157",
+        "version": 1,
+        "chunk_id": "6697c026-5301-56f2-8f5f-0dd53bfdad30",
+        "score": 0.016129032258064516,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": "MISSING_KNOWLEDGE",
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 3758,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi cần thông tin chính thức về điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương; trong dữ liệu đã duyệt có xác nhận nào không?",
+      "rewritten_query": "Tôi cần thông tin chính thức về điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương; trong dữ liệu đã duyệt có xác nhận nào không?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Tôi cần thông tin chính thức về điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương; trong dữ liệu đã duyệt có xác nhận nào không?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi cần thông tin chính thức về điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương; trong dữ liệu đã duyệt có xác nhận nào không?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "decision-engine-m42-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 8,
+        "corrective_ms": 28918,
+        "confidence_ms": 0
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "773d23683be21e61adda1f9d5882495fc49e11556fcbe3a9357491501f72401d",
+            "review": {
+              "status": "insufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "irrelevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Cac nguon cung cap khong chua thong tin chinh thuc ve dieu kien gui hanh ly cua dich vu gui hanh ly Huong Duong."
+                    }
+                  ]
+                }
+              ],
+              "missing": [
+                {
+                  "part": 1,
+                  "requirement": "answer_to_question",
+                  "reason": "Cac nguon cung cap khong chua thong tin chinh thuc ve dieu kien gui hanh ly cua dich vu gui hanh ly Huong Duong."
+                }
+              ],
+              "conflicts": [],
+              "irrelevant_parts": [
+                1
+              ],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 3760,
+                  "candidatesTokenCount": 83,
+                  "totalTokenCount": 3843,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 3760
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1100
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-FAQ-134",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-FAQ-126",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-149",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-125",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-POL-004",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 20,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 422,
+                  "bm25_ms": 20,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "RETRIEVE_AGAIN",
+              "reason": "evidence_incomplete",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 28.108,
+              "target_parts": [
+                1
+              ],
+              "strategy": "broaden_hybrid",
+              "optimistic_score_bound": 0.45,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          },
+          {
+            "round": 2,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "a76a2733bf328b3d2d191526b7f937298c4c969868074fb5f8999e5ba8b08e5f",
+            "review": {
+              "status": "insufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Các nguồn được cung cấp chỉ chứa quy trình xử lý khiếu nại, hoàn tiền, theo dõi chậm hoặc câu hỏi chung, không có tài liệu nào đề cập đến điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương."
+                    }
+                  ]
+                }
+              ],
+              "missing": [
+                {
+                  "part": 1,
+                  "requirement": "answer_to_question",
+                  "reason": "Các nguồn được cung cấp chỉ chứa quy trình xử lý khiếu nại, hoàn tiền, theo dõi chậm hoặc câu hỏi chung, không có tài liệu nào đề cập đến điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương."
+                }
+              ],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4068,
+                  "candidatesTokenCount": 134,
+                  "totalTokenCount": 4202,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4068
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1182
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-PROC-007",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-PROC-008",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-156",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-PROC-006",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-157",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 20,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 775,
+                  "bm25_ms": 80,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 2,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 2,
+              "remaining_retrieval_rounds": 0,
+              "remaining_seconds": 11.088,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.7,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          }
+        ],
+        "stop_reason": "round_limit",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 28918,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 2,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 38
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 20,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 422,
+            "bm25_ms": 20,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        },
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 20,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 775,
+            "bm25_ms": 80,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 2,
+          "part": 1
+        }
+      ]
+    },
+    "confidence": {
+      "status": "unknown",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 0.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": null,
+      "gates": [
+        "missing_mandatory_requirement"
+      ],
+      "reason": "round_limit",
+      "calibrated_probability": false,
+      "threshold_selected": false,
+      "decision_threshold_configured": true,
+      "answer_threshold": 0.85
+    },
+    "_confidence_record": {
+      "status": "unknown",
+      "policy_version": "confidence-estimation-m41-v1",
+      "relevance": 1.0,
+      "coverage": 0.0,
+      "grounding": null,
+      "reliability": 1.0,
+      "freshness": 1.0,
+      "overall": null,
+      "details": {
+        "stage": "no_answer_draft",
+        "reason": "round_limit",
+        "weights": {
+          "relevance": 0.25,
+          "coverage": 0.3,
+          "grounding": 0.3,
+          "reliability": 0.1,
+          "freshness": 0.05
+        },
+        "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+        "gates": [
+          "missing_mandatory_requirement"
+        ],
+        "evidence": {
+          "parts": [
+            {
+              "part": 1,
+              "relevance": 1.0,
+              "coverage": 0.0,
+              "requirements": [
+                {
+                  "id": "answer_to_question",
+                  "status": "missing",
+                  "source_ids": [],
+                  "reason": "Các nguồn được cung cấp chỉ chứa quy trình xử lý khiếu nại, hoàn tiền, theo dõi chậm hoặc câu hỏi chung, không có tài liệu nào đề cập đến điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương.",
+                  "mandatory": true,
+                  "weight": 2
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "S1",
+              "document_id": "DOC-PROC-007",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "0585232f9b636406a1f35d86788cd6ba93ef954e46adffdb438e8e0f5deabc07"
+            },
+            {
+              "id": "S2",
+              "document_id": "DOC-PROC-008",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "0cd21166de146885b584ff42631ce899c8f6e408c2ac9c9f456cf864b7d461a7"
+            },
+            {
+              "id": "S3",
+              "document_id": "DOC-FAQ-156",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "74452336ab1af8a4df1ea6593986373961a35c3bbec236e6a1f79ae5e11b09b3"
+            },
+            {
+              "id": "S4",
+              "document_id": "DOC-PROC-006",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "33c175a990167ad74c7a667641756d62acbac07d7ee88ce87832aa202d65febc"
+            },
+            {
+              "id": "S5",
+              "document_id": "DOC-FAQ-157",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "84522ddc7b44658a0f4efd4bd28b50933c54becdad839bc841886a26657fe0b1"
+            }
+          ],
+          "rejected_sources": []
+        },
+        "grounding": {
+          "http_attempts": 0
+        },
+        "claims": [],
+        "answer_threshold": null,
+        "score_interpretation": "heuristic_not_probability",
+        "published_action": "HUMAN_HANDOFF",
+        "decision": {
+          "policy": {
+            "version": "decision-engine-m42-v1",
+            "answer_threshold": 0.85,
+            "strategy_switch_threshold": 0.65,
+            "threshold_status": "provisional_not_validation_selected",
+            "max_retrieval_rounds": 2,
+            "retrieval_budget_seconds": 40,
+            "max_generation_calls": 1,
+            "max_grounding_calls": 1,
+            "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+            "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+          },
+          "history": [
+            {
+              "action": "RETRIEVE_AGAIN",
+              "reason": "evidence_incomplete",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 28.108,
+              "target_parts": [
+                1
+              ],
+              "strategy": "broaden_hybrid",
+              "optimistic_score_bound": 0.45,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 2,
+              "remaining_retrieval_rounds": 0,
+              "remaining_seconds": 11.088,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.7,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          ],
+          "final": {
+            "action": "HUMAN_HANDOFF",
+            "reason": "retrieval_round_limit",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": null,
+            "gates": [
+              "missing_mandatory_requirement"
+            ],
+            "published_action": "HUMAN_HANDOFF"
+          }
+        }
+      }
+    },
+    "decision": {
+      "action": "HUMAN_HANDOFF",
+      "reason": "retrieval_round_limit",
+      "phase": "final",
+      "policy_version": "decision-engine-m42-v1",
+      "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+      "threshold_status": "provisional_not_validation_selected",
+      "provisional": false,
+      "answer_threshold": 0.85,
+      "score": null,
+      "gates": [
+        "missing_mandatory_requirement"
+      ],
+      "published_action": "HUMAN_HANDOFF"
+    }
+  },
+  "latency_ms": 3758.116,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3760,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 3843,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3760
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1096.648,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4068,
+        "candidatesTokenCount": 134,
+        "totalTokenCount": 4202,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4068
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1177.057,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 20,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 422,
+        "bm25_ms": 20,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    },
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 20,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 775,
+        "bm25_ms": 80,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    }
+  ],
+  "generation": null,
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-PROC-007",
+      "version": 1,
+      "chunk_id": "68f4854e-c2f2-5c40-9c32-fdb43b20d8af",
+      "chunk_ids": [
+        "c2bef290-5a9f-5a19-89a3-09cf23075036",
+        "45f20332-ebce-5dcd-98f7-9a4f69708ddb",
+        "e793aaf9-5076-5d39-abc1-a807b5a954f3",
+        "68f4854e-c2f2-5c40-9c32-fdb43b20d8af",
+        "ce2c5577-3d85-59cf-bb80-43a876f3a03f"
+      ],
+      "title": "Tiếp nhận và tóm tắt khiếu nại",
+      "content": "# Tiếp nhận và tóm tắt khiếu nại\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Nhận diện phản hồi tiêu cực và ghi lại nội dung khách phản ánh theo ngôn ngữ trung lập.\n2. Trích xuất chi nhánh, thời điểm, sự việc, ảnh hưởng và mong muốn đã có; chỉ hỏi bổ sung phần cần thiết.\n3. Khi khách sửa thông tin, cập nhật giá trị mới và lưu nguồn câu nói; không tiếp tục dùng thông tin bị sửa.\n4. Nếu khách từ chối cung cấp thêm hoặc yêu cầu nhân viên, dừng hỏi và chuyển hồ sơ với các trường còn thiếu.\n5. Ghi rõ phản ánh chưa được xác minh; không kết luận trách nhiệm hoặc cam kết bồi thường.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-007, DOC-POL-011",
+      "source": "knowledge_base/procedures/proc007.md",
+      "locator": {
+        "line_end": 45,
+        "line_start": 22,
+        "source_line_end": 45,
+        "display_char_end": 961,
+        "source_line_start": 23,
+        "display_char_start": 781,
+        "raw_block_line_end": 20,
+        "raw_block_line_start": 18
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 8
+      },
+      "channel_scores": {
+        "dense": 0.6183472871780396,
+        "bm25": 15.119801359956396
+      },
+      "rrf_score": 0.030330882352941176,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PROC-008",
+      "version": 1,
+      "chunk_id": "4a653040-3d8a-5670-aa1a-028d2cb596d9",
+      "chunk_ids": [
+        "1cba27c1-d389-5d7f-ab6c-448709cae02b",
+        "3bd01144-2339-55ea-b005-e82d1e3cd817",
+        "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "4a653040-3d8a-5670-aa1a-028d2cb596d9",
+        "6d1633c1-103e-54d2-afa7-7ae5f0c1b751"
+      ],
+      "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+      "content": "# Chuyển yêu cầu kiểm tra hoàn tiền\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-005, DOC-POL-004",
+      "source": "knowledge_base/procedures/proc008.md",
+      "locator": {
+        "line_end": 44,
+        "line_start": 22,
+        "source_line_end": 44,
+        "display_char_end": 833,
+        "source_line_start": 23,
+        "display_char_start": 653,
+        "raw_block_line_end": 19,
+        "raw_block_line_start": 17
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.6183472871780396
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-156",
+      "version": 1,
+      "chunk_id": "8bec911e-166d-5beb-967e-4521b1d82958",
+      "chunk_ids": [
+        "370129a5-ab01-5ffa-9942-7b154337f978",
+        "8bec911e-166d-5beb-967e-4521b1d82958",
+        "25ba6a08-1afc-53d9-932b-9e4594ddf48a",
+        "0da0bb82-4972-525b-8671-28f784bfc98c"
+      ],
+      "title": "Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?",
+      "content": "# Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\n## Câu hỏi\n\nTôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\n## Trả lời\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.\n\n## Nguồn đối chiếu\n\nDOC-POL-011",
+      "source": "knowledge_base/faq/faq156.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 232,
+        "source_line_start": 22,
+        "display_char_start": 155,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 1
+      },
+      "channel_scores": {
+        "bm25": 23.875253325799175
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PROC-006",
+      "version": 1,
+      "chunk_id": "5d93d6a9-6a01-5cae-a3b7-df29e22c7434",
+      "chunk_ids": [
+        "ae1937b5-b739-5fa0-9b19-cc0f1cb779c1",
+        "3038cead-0671-5ffc-8dee-da611d8300ea",
+        "83ef2f04-e01c-5bf1-bc11-a693ac5a0c07",
+        "5d93d6a9-6a01-5cae-a3b7-df29e22c7434",
+        "39b4e3a6-1a98-5ba6-a12a-3a27ab405062"
+      ],
+      "title": "Theo dõi kết quả chậm",
+      "content": "# Theo dõi kết quả chậm\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn hoặc mã tiếp nhận, dịch vụ, chi nhánh và thời điểm tiếp nhận nếu có.\n2. Đối chiếu thời gian dự kiến trong mô tả dịch vụ; không suy ra trạng thái kết quả thực tế.\n3. Không yêu cầu khách đăng kết quả cá nhân lên chat; chuyển nhân viên có quyền kiểm tra.\n4. Chỉ thông báo kết quả đã sẵn sàng hoặc thời điểm nhận mới khi có xác nhận từ nhân viên.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-010, DOC-POL-008",
+      "source": "knowledge_base/procedures/proc006.md",
+      "locator": {
+        "line_end": 44,
+        "line_start": 22,
+        "source_line_end": 44,
+        "display_char_end": 806,
+        "source_line_start": 23,
+        "display_char_start": 626,
+        "raw_block_line_end": 19,
+        "raw_block_line_start": 17
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.6183472871780396
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-157",
+      "version": 1,
+      "chunk_id": "6697c026-5301-56f2-8f5f-0dd53bfdad30",
+      "chunk_ids": [
+        "45eef7c4-f7d8-5289-b8b2-cc4a8e1ff37e",
+        "382cc1eb-465a-50c5-8fc8-fcfe2f0c939f",
+        "6697c026-5301-56f2-8f5f-0dd53bfdad30",
+        "aebfc07a-d9fd-5415-8579-3a7f8d1bb4d3"
+      ],
+      "title": "Nếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?",
+      "content": "# Nếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?\n\n## Câu hỏi\n\nNếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?\n\n## Trả lời\n\nNếu thiếu ngữ cảnh như chi nhánh hoặc dịch vụ, hỏi làm rõ. Nếu thiếu tri thức đã phê duyệt hoặc có nguồn mâu thuẫn chưa xác minh, chuyển nhân viên thay vì tự tạo câu trả lời hoặc lấy thông tin Internet làm quy định phòng khám.\n\n## Nguồn đối chiếu\n\nDOC-POL-011",
+      "source": "knowledge_base/faq/faq157.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 468,
+        "source_line_start": 22,
+        "display_char_start": 230,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 18.99374032626468
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-PROC-007",
+    "DOC-PROC-008",
+    "DOC-FAQ-156",
+    "DOC-PROC-006",
+    "DOC-FAQ-157"
+  ],
+  "recall_at_5": null,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": true,
+    "reranker": false,
+    "drafts": 0
+  }
+}

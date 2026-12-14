@@ -1,0 +1,1347 @@
+{
+  "id": "QA111",
+  "variant": "V5",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-76b0ff5358be339027",
+  "identity": "fd6318cc25907fc78c1992f70a1b8ef7bedd05d890abfcf3045d151323b42e88",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Việc bạn nhắn tin qua chat mới chỉ ghi nhận yêu cầu và lịch chưa được xác nhận [S1, S3]. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể [S1, S3]. Bạn không nên suy ra lịch đã được xác nhận từ các phản hồi tự động [S1, S3].\n\nNguồn: [S1], [S3]",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-125",
+        "version": 1,
+        "chunk_id": "061490c3-1b8a-5e23-aced-78f88e9576d4",
+        "chunk_ids": [
+          "3c187565-a994-540c-8100-d91a9c1b1471",
+          "cfeadd23-4bac-5661-99f6-a26bc5628f4f",
+          "061490c3-1b8a-5e23-aced-78f88e9576d4",
+          "a057eb7c-3369-5f1e-b83c-6b3d653a7067"
+        ],
+        "title": "Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?",
+        "content": "# Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Câu hỏi\n\nGửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Trả lời\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+        "source": "knowledge_base/faq/faq125.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 411,
+          "source_line_start": 22,
+          "display_char_start": 224,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.6928563714027405,
+          "bm25": 13.669012230131392
+        },
+        "rrf_score": 0.032266458495966696,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-001",
+        "version": 1,
+        "chunk_id": "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+        "chunk_ids": [
+          "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+          "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+          "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+          "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+          "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+          "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+        ],
+        "title": "Đặt lịch",
+        "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol001.md",
+        "locator": {
+          "line_end": 42,
+          "line_start": 19,
+          "source_line_end": 42,
+          "display_char_end": 501,
+          "source_line_start": 20,
+          "display_char_start": 246,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.6642272472381592,
+          "bm25": 13.51052205429696
+        },
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "DOC-FAQ-125",
+        "version": 1,
+        "chunk_id": "061490c3-1b8a-5e23-aced-78f88e9576d4",
+        "score": 0.032266458495966696,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-127",
+        "version": 1,
+        "chunk_id": "a7d0687f-50b2-50ae-8798-fd74fb0b7b72",
+        "score": 0.03131881575727918,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-POL-001",
+        "version": 1,
+        "chunk_id": "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+        "score": 0.03076923076923077,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-142",
+        "version": 1,
+        "chunk_id": "1b729d61-4d84-5220-a892-37ba4a1cb77c",
+        "score": 0.016129032258064516,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-001",
+        "version": 1,
+        "chunk_id": "bfc4bbb7-607e-53f2-8d7d-6ad9085e556c",
+        "score": 0.016129032258064516,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 6023,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?",
+      "rewritten_query": "Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "decision-engine-m42-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 32,
+        "corrective_ms": 2312,
+        "generation_ms": 1784,
+        "confidence_ms": 1328
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "1377c2460325e71037f924a5399578ef589975676ac967115ccc748ace93eb7e",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S3",
+                        "S5"
+                      ],
+                      "reason": "Nguồn nêu rõ việc gửi yêu cầu qua chat mới chỉ ghi nhận yêu cầu và chưa được xác nhận lịch. Lịch chỉ thực sự được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4043,
+                  "candidatesTokenCount": 154,
+                  "totalTokenCount": 4197,
+                  "cachedContentTokenCount": 1846,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4043
+                    }
+                  ],
+                  "cacheTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 1846
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 989
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-FAQ-125",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-FAQ-127",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-POL-001",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-142",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-PROC-001",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 18,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 1259,
+                  "bm25_ms": 49,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "ANSWER",
+              "reason": "evidence_ready_for_verification",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": true,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 37.694,
+              "target_parts": [],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 1.0,
+              "measured_confidence": null,
+              "gates": [],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 2312,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 18
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 18,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 1259,
+            "bm25_ms": 49,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4239,
+        "candidatesTokenCount": 120,
+        "totalTokenCount": 4359,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4239
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    },
+    "confidence": {
+      "status": "assessed",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": 1.0,
+      "gates": [],
+      "reason": null,
+      "calibrated_probability": false,
+      "threshold_selected": false,
+      "decision_threshold_configured": true,
+      "answer_threshold": 0.85
+    },
+    "_confidence_record": {
+      "status": "assessed",
+      "policy_version": "confidence-estimation-m41-v1",
+      "relevance": 1.0,
+      "coverage": 1.0,
+      "grounding": 1.0,
+      "reliability": 1.0,
+      "freshness": 1.0,
+      "overall": 1.0,
+      "details": {
+        "stage": "post_draft",
+        "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+        "weights": {
+          "relevance": 0.25,
+          "coverage": 0.3,
+          "grounding": 0.3,
+          "reliability": 0.1,
+          "freshness": 0.05
+        },
+        "score_interpretation": "heuristic_not_probability",
+        "answer_threshold": null,
+        "gates": [],
+        "unavailable_reason": null,
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Việc bạn nhắn tin qua chat mới chỉ ghi nhận yêu cầu và lịch chưa được xác nhận [S1, S3]",
+            "start": 0,
+            "end": 87,
+            "category": "operation",
+            "critical": true,
+            "weight": 2,
+            "verdict": "supported",
+            "witnesses": [
+              {
+                "source_id": "S1",
+                "quote": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu."
+              }
+            ],
+            "reason": "Nguồn S1 và S3 đều nêu rõ việc nhắn tin qua chat chỉ ghi nhận yêu cầu và lịch chưa được xác nhận.",
+            "method": "semantic_entailment"
+          },
+          {
+            "id": "C2",
+            "text": "Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể [S1, S3]",
+            "start": 89,
+            "end": 185,
+            "category": "operation",
+            "critical": true,
+            "weight": 2,
+            "verdict": "supported",
+            "witnesses": [
+              {
+                "source_id": "S1",
+                "quote": "Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể"
+              }
+            ],
+            "reason": "Complete declarative source clause copied without changing its meaning.",
+            "method": "exact_source_clause"
+          },
+          {
+            "id": "C3",
+            "text": "Bạn không nên suy ra lịch đã được xác nhận từ các phản hồi tự động [S1, S3]",
+            "start": 187,
+            "end": 262,
+            "category": "operation",
+            "critical": true,
+            "weight": 2,
+            "verdict": "supported",
+            "witnesses": [
+              {
+                "source_id": "S1",
+                "quote": "không suy ra xác nhận từ phản hồi tự động."
+              }
+            ],
+            "reason": "Nguồn S1 và S3 đều khẳng định không suy ra xác nhận từ phản hồi tự động.",
+            "method": "semantic_entailment"
+          }
+        ],
+        "evidence": {
+          "parts": [
+            {
+              "part": 1,
+              "relevance": 1.0,
+              "coverage": 1.0,
+              "requirements": [
+                {
+                  "id": "answer_to_question",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S3",
+                    "S5"
+                  ],
+                  "reason": "Nguồn nêu rõ việc gửi yêu cầu qua chat mới chỉ ghi nhận yêu cầu và chưa được xác nhận lịch. Lịch chỉ thực sự được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể.",
+                  "mandatory": true,
+                  "weight": 2
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "S1",
+              "document_id": "DOC-FAQ-125",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "1b3ebb6fe67507bb6fe21f0f040f4c61b209682562470edfb76e8b916105a106"
+            },
+            {
+              "id": "S2",
+              "document_id": "DOC-FAQ-127",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "349b02bd39b58a65692747e25a21b583cfa68a5cc07b9f11e5808ac9d2eda1f5"
+            },
+            {
+              "id": "S3",
+              "document_id": "DOC-POL-001",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "d4120030a9188bc09f008b26caf7cb17dd8ba8219493039934333e0f82a14056"
+            },
+            {
+              "id": "S4",
+              "document_id": "DOC-FAQ-142",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "10e2c94789e5fe904e9fab54675312cdbd33ac4b6c235639b014e239db049325"
+            },
+            {
+              "id": "S5",
+              "document_id": "DOC-PROC-001",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "2331020c33c3dcde12454c2cd5cb877d247c9049e0f3a5fff6070e6f2b663a25"
+            }
+          ],
+          "rejected_sources": []
+        },
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "draft_text": "Việc bạn nhắn tin qua chat mới chỉ ghi nhận yêu cầu và lịch chưa được xác nhận [S1, S3]. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể [S1, S3]. Bạn không nên suy ra lịch đã được xác nhận từ các phản hồi tự động [S1, S3].\n\nNguồn: [S1], [S3]",
+        "draft_sha256": "6ee257fd1ab2f655891aea2f28e6b505918bf06fbeaa89c82583cc46ff2ebdec",
+        "grounding": {
+          "http_attempts": 1,
+          "http_status": 200,
+          "model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 1012,
+            "candidatesTokenCount": 205,
+            "totalTokenCount": 1217,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1012
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "latency_ms": 1317
+        },
+        "latency_ms": 1328,
+        "publication": "v4_answer_verified_no_numeric_threshold",
+        "published_action": "ANSWER",
+        "decision": {
+          "policy": {
+            "version": "decision-engine-m42-v1",
+            "answer_threshold": 0.85,
+            "strategy_switch_threshold": 0.65,
+            "threshold_status": "provisional_not_validation_selected",
+            "max_retrieval_rounds": 2,
+            "retrieval_budget_seconds": 40,
+            "max_generation_calls": 1,
+            "max_grounding_calls": 1,
+            "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+            "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+          },
+          "history": [
+            {
+              "action": "ANSWER",
+              "reason": "evidence_ready_for_verification",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": true,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 37.694,
+              "target_parts": [],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 1.0,
+              "measured_confidence": null,
+              "gates": [],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "ANSWER",
+              "reason": "verified_answer_above_threshold",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": 1.0,
+              "gates": [],
+              "published_action": "ANSWER"
+            }
+          ],
+          "final": {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        }
+      }
+    },
+    "decision": {
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "phase": "final",
+      "policy_version": "decision-engine-m42-v1",
+      "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+      "threshold_status": "provisional_not_validation_selected",
+      "provisional": false,
+      "answer_threshold": 0.85,
+      "score": 1.0,
+      "gates": [],
+      "published_action": "ANSWER"
+    }
+  },
+  "latency_ms": 6023.43,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4043,
+        "candidatesTokenCount": 154,
+        "totalTokenCount": 4197,
+        "cachedContentTokenCount": 1846,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4043
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1846
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 987.797
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4239,
+        "candidatesTokenCount": 120,
+        "totalTokenCount": 4359,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4239
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1781.519
+    },
+    {
+      "request": 3,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 1012,
+        "candidatesTokenCount": 205,
+        "totalTokenCount": 1217,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1012
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1314.398
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 18,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 1259,
+        "bm25_ms": 49,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?\", \"interpreted_questions\": [{\"intent\": \"POLICY\", \"query\": \"Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?\", \"branch_id\": null, \"service_id\": null, \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}], \"evidence_requirements\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"answer_to_question\", \"status\": \"supported\", \"source_ids\": [\"S1\", \"S3\", \"S5\"], \"reason\": \"Nguồn nêu rõ việc gửi yêu cầu qua chat mới chỉ ghi nhận yêu cầu và chưa được xác nhận lịch. Lịch chỉ thực sự được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể.\"}]}], \"answer_contract\": \"Trả đủ các yêu cầu supported, giữ đầy đủ điều kiện ưu đãi. Không tự thêm quy tắc ngày lễ hoặc công nhận thao tác hoàn tất.\"}",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-125",
+        "version": 1,
+        "chunk_id": "061490c3-1b8a-5e23-aced-78f88e9576d4",
+        "chunk_ids": [
+          "3c187565-a994-540c-8100-d91a9c1b1471",
+          "cfeadd23-4bac-5661-99f6-a26bc5628f4f",
+          "061490c3-1b8a-5e23-aced-78f88e9576d4",
+          "a057eb7c-3369-5f1e-b83c-6b3d653a7067"
+        ],
+        "title": "Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?",
+        "content": "# Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Câu hỏi\n\nGửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Trả lời\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+        "source": "knowledge_base/faq/faq125.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 411,
+          "source_line_start": 22,
+          "display_char_start": 224,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.6928563714027405,
+          "bm25": 13.669012230131392
+        },
+        "rrf_score": 0.032266458495966696,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-127",
+        "version": 1,
+        "chunk_id": "a7d0687f-50b2-50ae-8798-fd74fb0b7b72",
+        "chunk_ids": [
+          "82a2d016-953f-53dc-8a01-087715d72060",
+          "a7d0687f-50b2-50ae-8798-fd74fb0b7b72",
+          "f214aaa2-14c9-5ed5-8860-a87ab4ed8ee2",
+          "1f35a0f4-4daa-58b9-bcdd-58d5dbfc0786"
+        ],
+        "title": "CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?",
+        "content": "# CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\n## Câu hỏi\n\nCareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\n## Trả lời\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+        "source": "knowledge_base/faq/faq127.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 212,
+          "source_line_start": 22,
+          "display_char_start": 145,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 7,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.6538854241371155,
+          "bm25": 13.810547542318405
+        },
+        "rrf_score": 0.03131881575727918,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-001",
+        "version": 1,
+        "chunk_id": "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+        "chunk_ids": [
+          "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+          "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+          "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+          "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+          "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+          "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+        ],
+        "title": "Đặt lịch",
+        "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol001.md",
+        "locator": {
+          "line_end": 42,
+          "line_start": 19,
+          "source_line_end": 42,
+          "display_char_end": 501,
+          "source_line_start": 20,
+          "display_char_start": 246,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.6642272472381592,
+          "bm25": 13.51052205429696
+        },
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-142",
+        "version": 1,
+        "chunk_id": "1b729d61-4d84-5220-a892-37ba4a1cb77c",
+        "chunk_ids": [
+          "8effa77b-051d-5fb9-9207-a6b31cd716b3",
+          "1b729d61-4d84-5220-a892-37ba4a1cb77c",
+          "d81e6b11-bcb5-5490-954d-11a3577d4a18",
+          "f820f720-075b-55ed-9ed1-3d13032f03ac"
+        ],
+        "title": "Không đặt lịch trước thì có chắc được tiếp nhận ngay không?",
+        "content": "# Không đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\n## Câu hỏi\n\nKhông đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\n## Trả lời\n\nKhông. Khách có thể gửi nhu cầu hoặc đến trong giờ hoạt động, nhưng nhân viên phải xác nhận khả năng tiếp nhận. Giờ mở cửa không đồng nghĩa mọi dịch vụ đều còn suất trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-006",
+        "source": "knowledge_base/faq/faq142.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 220,
+          "source_line_start": 22,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.685704231262207
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-001",
+        "version": 1,
+        "chunk_id": "bfc4bbb7-607e-53f2-8d7d-6ad9085e556c",
+        "chunk_ids": [
+          "6a9092a0-aecc-5115-90a4-48802ecde4ec",
+          "557314a4-cd9f-516b-9aec-8728d80ee0c2",
+          "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+          "bfc4bbb7-607e-53f2-8d7d-6ad9085e556c",
+          "389f8015-9084-5f2b-9799-d14e9fb1362d"
+        ],
+        "title": "Tiếp nhận yêu cầu đặt lịch",
+        "content": "# Tiếp nhận yêu cầu đặt lịch\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận dịch vụ và chi nhánh khách mong muốn; nếu thiếu thì hỏi đúng trường còn thiếu.\n2. Đối chiếu dịch vụ đang có tại chi nhánh bằng bảng giá; không hứa còn lịch chỉ vì có bảng giá.\n3. Ghi nhận ngày, giờ và tên gọi; chỉ hỏi kênh liên hệ bổ sung khi cần và khi khách đồng ý.\n4. Chuyển yêu cầu cho nhân viên kiểm tra lịch. Chỉ thông báo đã xác nhận khi có mã hẹn và thông tin xác nhận thực tế.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-001, DOC-POL-008",
+        "source": "knowledge_base/procedures/proc001.md",
+        "locator": {
+          "line_end": 44,
+          "line_start": 22,
+          "source_line_end": 44,
+          "display_char_end": 847,
+          "source_line_start": 23,
+          "display_char_start": 667,
+          "raw_block_line_end": 19,
+          "raw_block_line_start": 17
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 13.782642838473608
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Việc bạn nhắn tin qua chat mới chỉ ghi nhận yêu cầu và lịch chưa được xác nhận [S1, S3]. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể [S1, S3]. Bạn không nên suy ra lịch đã được xác nhận từ các phản hồi tự động [S1, S3].\n\nNguồn: [S1], [S3]",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4239,
+        "candidatesTokenCount": 120,
+        "totalTokenCount": 4359,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4239
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-125",
+      "version": 1,
+      "chunk_id": "061490c3-1b8a-5e23-aced-78f88e9576d4",
+      "chunk_ids": [
+        "3c187565-a994-540c-8100-d91a9c1b1471",
+        "cfeadd23-4bac-5661-99f6-a26bc5628f4f",
+        "061490c3-1b8a-5e23-aced-78f88e9576d4",
+        "a057eb7c-3369-5f1e-b83c-6b3d653a7067"
+      ],
+      "title": "Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?",
+      "content": "# Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Câu hỏi\n\nGửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\n## Trả lời\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+      "source": "knowledge_base/faq/faq125.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 411,
+        "source_line_start": 22,
+        "display_char_start": 224,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.6928563714027405,
+        "bm25": 13.669012230131392
+      },
+      "rrf_score": 0.032266458495966696,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-127",
+      "version": 1,
+      "chunk_id": "a7d0687f-50b2-50ae-8798-fd74fb0b7b72",
+      "chunk_ids": [
+        "82a2d016-953f-53dc-8a01-087715d72060",
+        "a7d0687f-50b2-50ae-8798-fd74fb0b7b72",
+        "f214aaa2-14c9-5ed5-8860-a87ab4ed8ee2",
+        "1f35a0f4-4daa-58b9-bcdd-58d5dbfc0786"
+      ],
+      "title": "CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?",
+      "content": "# CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\n## Câu hỏi\n\nCareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\n## Trả lời\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Nguồn đối chiếu\n\nDOC-POL-001",
+      "source": "knowledge_base/faq/faq127.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 212,
+        "source_line_start": 22,
+        "display_char_start": 145,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 7,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.6538854241371155,
+        "bm25": 13.810547542318405
+      },
+      "rrf_score": 0.03131881575727918,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-POL-001",
+      "version": 1,
+      "chunk_id": "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+      "chunk_ids": [
+        "e1b13abe-3b0a-5968-baf9-4aa2c4a77b1f",
+        "2cd8075f-9294-5a5d-8958-4ebe4e6f096a",
+        "9ca82879-31ff-51b9-80d6-f8cf7881307d",
+        "8dbf0b0d-30e4-5bb7-930a-7fcb77027afa",
+        "f24ce9c5-0d1d-56d6-89d1-610c7a528bc2",
+        "a4699e0e-5b35-5f18-9835-5f49be0711b5"
+      ],
+      "title": "Đặt lịch",
+      "content": "# Đặt lịch\n\n## Phạm vi\n\nYêu cầu đặt lịch cho toàn bộ dịch vụ và chi nhánh trong danh mục. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## confirmation — Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?\n\nChưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.\n\n## required_fields — Tôi cần cung cấp gì để nhờ đặt lịch?\n\nCung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.\n\n## channels — CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?\n\nDùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+      "source": "knowledge_base/policies/pol001.md",
+      "locator": {
+        "line_end": 42,
+        "line_start": 19,
+        "source_line_end": 42,
+        "display_char_end": 501,
+        "source_line_start": 20,
+        "display_char_start": 246,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 5
+      },
+      "channel_scores": {
+        "dense": 0.6642272472381592,
+        "bm25": 13.51052205429696
+      },
+      "rrf_score": 0.03076923076923077,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-142",
+      "version": 1,
+      "chunk_id": "1b729d61-4d84-5220-a892-37ba4a1cb77c",
+      "chunk_ids": [
+        "8effa77b-051d-5fb9-9207-a6b31cd716b3",
+        "1b729d61-4d84-5220-a892-37ba4a1cb77c",
+        "d81e6b11-bcb5-5490-954d-11a3577d4a18",
+        "f820f720-075b-55ed-9ed1-3d13032f03ac"
+      ],
+      "title": "Không đặt lịch trước thì có chắc được tiếp nhận ngay không?",
+      "content": "# Không đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\n## Câu hỏi\n\nKhông đặt lịch trước thì có chắc được tiếp nhận ngay không?\n\n## Trả lời\n\nKhông. Khách có thể gửi nhu cầu hoặc đến trong giờ hoạt động, nhưng nhân viên phải xác nhận khả năng tiếp nhận. Giờ mở cửa không đồng nghĩa mọi dịch vụ đều còn suất trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-006",
+      "source": "knowledge_base/faq/faq142.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 220,
+        "source_line_start": 22,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.685704231262207
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PROC-001",
+      "version": 1,
+      "chunk_id": "bfc4bbb7-607e-53f2-8d7d-6ad9085e556c",
+      "chunk_ids": [
+        "6a9092a0-aecc-5115-90a4-48802ecde4ec",
+        "557314a4-cd9f-516b-9aec-8728d80ee0c2",
+        "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+        "bfc4bbb7-607e-53f2-8d7d-6ad9085e556c",
+        "389f8015-9084-5f2b-9799-d14e9fb1362d"
+      ],
+      "title": "Tiếp nhận yêu cầu đặt lịch",
+      "content": "# Tiếp nhận yêu cầu đặt lịch\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận dịch vụ và chi nhánh khách mong muốn; nếu thiếu thì hỏi đúng trường còn thiếu.\n2. Đối chiếu dịch vụ đang có tại chi nhánh bằng bảng giá; không hứa còn lịch chỉ vì có bảng giá.\n3. Ghi nhận ngày, giờ và tên gọi; chỉ hỏi kênh liên hệ bổ sung khi cần và khi khách đồng ý.\n4. Chuyển yêu cầu cho nhân viên kiểm tra lịch. Chỉ thông báo đã xác nhận khi có mã hẹn và thông tin xác nhận thực tế.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-001, DOC-POL-008",
+      "source": "knowledge_base/procedures/proc001.md",
+      "locator": {
+        "line_end": 44,
+        "line_start": 22,
+        "source_line_end": 44,
+        "display_char_end": 847,
+        "source_line_start": 23,
+        "display_char_start": 667,
+        "raw_block_line_end": 19,
+        "raw_block_line_start": 17
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 13.782642838473608
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-125",
+    "DOC-FAQ-127",
+    "DOC-POL-001",
+    "DOC-FAQ-142",
+    "DOC-PROC-001"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": true,
+    "reranker": false,
+    "drafts": 1
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "id": "AC088",
+  "split": "validation",
+  "variant": "strategy090",
+  "strategy_threshold": 0.9,
+  "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 04/2027, không dùng ưu đãi đã hết hạn.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 04/2027, không dùng ưu đãi đã hết hạn.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 8,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 14,
+            "timings": {
+              "sql_ms": 223,
+              "dense_ms": 1495,
+              "bm25_ms": 1077,
+              "fusion_ms": 0,
+              "rerank_ms": 13316
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -1.6550531387329102,
+                -3.165915012359619,
+                -6.294573783874512,
+                -7.762936592102051,
+                -6.3671135902404785,
+                -8.072881698608398,
+                -7.253884792327881,
+                -6.166693210601807
+              ],
+              "inference_ms": 13310,
+              "rss_mib": 2512.0,
+              "worker_load_ms": 5707
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5859628915786743,
+            0.5339919328689575,
+            0.47894877195358276,
+            0.4302069842815399,
+            0.42186594009399414,
+            0.4131258726119995
+          ]
+        },
+        {
+          "strategy": "HYBRID",
+          "query": " Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 04/2027, không dùng ưu đãi đã hết hạn.\nTra cứu quy định chính thức: Đúng mã/chương trình, dịch vụ và chi nhánh. Mức giảm được công bố trong SQL. Ngày bắt đầu/kết thúc hoặc thông tin không có chương trình hiệu lực tại thời điểm yêu cầu. Điều kiện cụ thể của chương trình, không chỉ mức giảm. Quy định không cộng dồn ưu đãi. Cần nhân viên xác nhận điều kiện trước áp dụng, không tự chốt ưu đãi.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 9,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 17,
+            "timings": {
+              "sql_ms": 176,
+              "dense_ms": 1191,
+              "bm25_ms": 1331,
+              "fusion_ms": 0,
+              "rerank_ms": 12
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 2,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5862464308738708,
+            0.45487672090530396,
+            0.3889015018939972,
+            0.45349258184432983,
+            0.411312997341156,
+            0.4049064517021179,
+            0.3991917073726654
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:04:58.758162+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 2386.369,
+          "usage": {
+            "promptTokenCount": 4181,
+            "candidatesTokenCount": 446,
+            "totalTokenCount": 4627
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:05:03.881201+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1407.079,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 24714,
+      "cosine": 0.5862464308738708
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 04/2027, không dùng ưu đãi đã hết hạn.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 8,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 14,
+            "timings": {
+              "sql_ms": 187,
+              "dense_ms": 1193,
+              "bm25_ms": 1360,
+              "fusion_ms": 0,
+              "rerank_ms": 12010
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -1.6550531387329102,
+                -3.165915012359619,
+                -6.294573783874512,
+                -7.762936592102051,
+                -6.3671135902404785,
+                -8.072881698608398,
+                -7.253884792327881,
+                -6.166693210601807
+              ],
+              "inference_ms": 11997,
+              "rss_mib": 2512.1,
+              "worker_load_ms": 5707
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5859628915786743,
+            0.5339919328689575,
+            0.47894877195358276,
+            0.4302069842815399,
+            0.42186594009399414,
+            0.4131258726119995
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:05:21.567205+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 2077.921,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 18340,
+      "cosine": 0.5859628915786743
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:05:23.657239+00:00"
+}

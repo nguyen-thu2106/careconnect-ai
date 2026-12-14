@@ -1,0 +1,62 @@
+{
+  "stage": "M3.1",
+  "status": "passed",
+  "completed_date": "2026-12-09",
+  "steps": {
+    "M3.1.01": "completed",
+    "M3.1.02": "completed",
+    "M3.1.03": "completed",
+    "M3.1.04": "completed",
+    "M3.1.05": "completed"
+  },
+  "backend_tests": 80,
+  "query_plan_turns": 36,
+  "http_smoke_cases": 10,
+  "browser_checks": 6,
+  "release_source_hashes": "verified_against_original_snapshot",
+  "original_files_verified_in_snapshot": [
+    "backend\\app\\understanding\\history.py"
+  ],
+  "evaluation_labels": "unchanged",
+  "baseline_snapshot": "all original manifest entries matched",
+  "corpus": {
+    "status": "passed",
+    "active_documents": 337,
+    "active_chunks": 1114,
+    "active_vectors": 1014,
+    "active_structured_records": 100,
+    "withdrawn_records": 0,
+    "unfinished_runs": 0
+  },
+  "database": {
+    "status": "ok",
+    "postgresql": {
+      "status": "ok",
+      "revision": "0002_m218",
+      "tables": 25
+    },
+    "qdrant": {
+      "status": "ok",
+      "collections": 2,
+      "vector_smoke_test": false
+    }
+  },
+  "leftover_test_schemas": 0,
+  "health": {
+    "status": "ok",
+    "embedding_model": "bkai-foundation-models/vietnamese-bi-encoder",
+    "dimension": 768,
+    "embedding_loaded": true,
+    "gemini_configured": true,
+    "gemini_model": "gemini-flash-lite-latest",
+    "active_vectors": 1014,
+    "chat_engine": "corrective_rag_v1"
+  },
+  "frontend": "http://127.0.0.1:5173",
+  "gemini_calls_for_verification": 0,
+  "limitations": [
+    "This archived M3.1 check does not assess the later M3.2/M3.3 engines.",
+    "Handoff decision is not an executed employee transfer.",
+    "Small plan/smoke tests do not establish production answer quality."
+  ]
+}

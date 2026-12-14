@@ -1,0 +1,66 @@
+{
+  "stage": "M6.2",
+  "status": "passed",
+  "checks": [
+    "services_from_catalog_search_and_empty_state",
+    "effective_prices_and_branch_filter_match_backend",
+    "branches_and_weekly_hours_match_backend",
+    "curated_faq_expandable",
+    "single_widget_and_session_survive_navigation",
+    "human_button_one_request_preserves_draft_and_truthful_state",
+    "customer_receipt_without_internal_report",
+    "closed_widget_stops_polling",
+    "reload_restores_session_cursor_history_and_human_receipt",
+    "hidden_tab_pauses_and_visible_tab_resumes",
+    "offline_online_recovery",
+    "catalog_failure_no_stale_prices_and_retry",
+    "service_cta_prefills_without_automatic_send",
+    "keyboard_escape_returns_focus",
+    "lost_ack_same_id_retry_without_duplicate_message",
+    "mobile_menu_and_all_routes_without_overflow",
+    "mobile_chat_fits_viewport"
+  ],
+  "browser_errors": [],
+  "replies": [
+    {
+      "engine": "feedback_decision_v1",
+      "conversation_id": "16570eef-e88e-40a1-ae7e-2e0bcacbd152",
+      "client_message_id": "f01f43de-6200-45d6-9d87-e591eff70e87",
+      "message_id": 1,
+      "reply_id": 2,
+      "duplicate": false,
+      "run_id": "ef250072-b99d-4d3b-8ef8-431fab558683",
+      "answer": "Chào bạn! Tôi có thể hỗ trợ thông tin hành chính và tiếp nhận ý kiến bạn chia sẻ về CareConnect Clinic giả lập.",
+      "action": "ANSWER",
+      "sources": [],
+      "source_ids": [],
+      "as_of": "2026-12-11",
+      "state": "AI_HANDLING",
+      "delivery": "answered",
+      "feedback_case": null
+    },
+    {
+      "engine": "feedback_decision_v1",
+      "conversation_id": "16570eef-e88e-40a1-ae7e-2e0bcacbd152",
+      "client_message_id": "354dc78f-be6b-4e9f-b47e-26af50e3c2c6",
+      "message_id": 5,
+      "reply_id": 6,
+      "duplicate": false,
+      "run_id": "3b0e0f3d-0222-4922-a798-357c6a3bcec7",
+      "answer": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Tôi đã nhận nội dung bạn gửi trong cuộc trò chuyện; bạn không cần trả lời thêm để yêu cầu gặp nhân viên. Tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+      "action": "HUMAN_HANDOFF",
+      "sources": [],
+      "source_ids": [],
+      "as_of": "2026-12-11",
+      "state": "AI_HANDLING",
+      "delivery": "answered",
+      "feedback_case": {
+        "case_id": "68409431-dd72-58c6-9a5d-1927503b114f",
+        "revision": 1,
+        "saved": true,
+        "status": "received"
+      }
+    }
+  ],
+  "gemini_dependent_messages": 0
+}

@@ -1,0 +1,677 @@
+{
+  "id": "QA074",
+  "split": "development",
+  "group_id": "G-65d25a8905046e38b4",
+  "query": "Voi Tu van suc khoe nguoi cao tuoi, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+  "history": [],
+  "as_of": "2026-12-12",
+  "category": "simple",
+  "source_path": "reports/rag_experiments_m7.4/run2/cases/QA074/V5.json",
+  "source_sha256": "043bf39cd560fc63c93f6c970ebd74b7e58c7c2816b1e95c48d9f0965df4e377",
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "SVC006",
+      "record_table": "services",
+      "record": {
+        "name": "Tư vấn sức khỏe người cao tuổi",
+        "active": true,
+        "category": "consultation",
+        "service_id": "SVC006",
+        "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn."
+      },
+      "document_id": "REC-SVC006",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi",
+      "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 6,
+        "physical_line_end": 7
+      },
+      "branch_id": null,
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-021",
+      "version": 1,
+      "chunk_id": "8f9f2222-1140-5030-a716-e17e25a493de",
+      "chunk_ids": [
+        "e4db15eb-ea54-5146-9f7f-37d5485ac946",
+        "8f9f2222-1140-5030-a716-e17e25a493de",
+        "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "6ccff6f7-0e64-59f3-9bbc-2c6df9d5eac4"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, SVC006",
+      "source": "knowledge_base/faq/faq021.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 238,
+        "source_line_start": 23,
+        "display_char_start": 158,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.8431354761123657,
+        "bm25": 26.871795283858308
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-023",
+      "version": 1,
+      "chunk_id": "d3ef266c-c811-5573-90bf-042c1834a226",
+      "chunk_ids": [
+        "3554fcf0-4ee1-5d42-8a09-41ff0d420660",
+        "d3ef266c-c811-5573-90bf-042c1834a226",
+        "cf0e2683-04c5-504b-a2ba-e4d3ba73d4ef",
+        "36c7df4c-7b0a-5b60-8db6-16182e1cde3e"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, PRI011, PRI012, DOC-POL-001",
+      "source": "knowledge_base/faq/faq023.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 236,
+        "source_line_start": 25,
+        "display_char_start": 157,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7104690074920654,
+        "bm25": 17.877806721057475
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC006",
+      "version": 1,
+      "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+      "chunk_ids": [
+        "0c4065ff-04e5-5eb9-afa2-d86617457167",
+        "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "376bbb24-aef2-5877-a6e3-8b3b16f2d0d0",
+        "7d0b3465-2175-5969-816d-c7e652e56904",
+        "01a3aa4d-6b79-51dc-8be5-58b40c64aa3d"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi",
+      "content": "# Tư vấn sức khỏe người cao tuổi\n\n## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI011 | Ven Sông | 270.000 đồng |\n| PRI012 | Bắc An | 280.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc006.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 253,
+        "source_line_start": 42,
+        "display_char_start": 120,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.6752926111221313,
+        "bm25": 19.668845764420944
+      },
+      "rrf_score": 0.03128054740957967,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-024",
+      "version": 1,
+      "chunk_id": "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+      "chunk_ids": [
+        "58f1523b-235e-50ae-af62-c93438490c39",
+        "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+        "e300f813-90ad-524b-a332-5eee4bc99345",
+        "eeb1e04a-ec09-5262-8734-046704dfa289"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, DOC-POL-010",
+      "source": "knowledge_base/faq/faq024.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 272,
+        "source_line_start": 23,
+        "display_char_start": 175,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 5
+      },
+      "channel_scores": {
+        "dense": 0.6904589533805847,
+        "bm25": 16.238618000342594
+      },
+      "rrf_score": 0.03125763125763126,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-033",
+      "version": 1,
+      "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+      "chunk_ids": [
+        "eb4e8efd-5859-50c5-92e5-0d3719023649",
+        "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "63b749b7-9fe3-5072-9574-d56217669d2b",
+        "3fdb118a-d2e0-5898-b929-11272433bcbb"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, SVC009",
+      "source": "knowledge_base/faq/faq033.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 224,
+        "source_line_start": 23,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.6808481216430664,
+        "bm25": 15.84724477173832
+      },
+      "rrf_score": 0.030776515151515152,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Voi Tu van suc khoe nguoi cao tuoi, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+    "rewritten_query": "Tư vấn sức khỏe người cao tuổi trong danh mục là dịch vụ gì?",
+    "intents": [
+      "SERVICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC006",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "SERVICE",
+        "query": "Tư vấn sức khỏe người cao tuổi trong danh mục là dịch vụ gì?",
+        "branch_id": null,
+        "service_id": "SVC006",
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+    "analyzer": "gemini_intents",
+    "analyzer_metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 244,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 262,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 244
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 870,
+      "http_attempts": 1,
+      "retrieval_policy": "corrective-router-v1"
+    },
+    "anchor_date": "2026-12-12",
+    "topic_query": "Voi Tu van suc khoe nguoi cao tuoi, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+    "topic_source_message_id": 1
+  },
+  "assessment": {
+    "status": "assessed",
+    "policy_version": "confidence-estimation-m41-v1",
+    "relevance": 1.0,
+    "coverage": 1.0,
+    "grounding": 1.0,
+    "reliability": 1.0,
+    "freshness": 1.0,
+    "overall": 1.0,
+    "details": {
+      "stage": "post_draft",
+      "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "score_interpretation": "heuristic_not_probability",
+      "answer_threshold": null,
+      "gates": [],
+      "unavailable_reason": null,
+      "claims": [
+        {
+          "id": "C1",
+          "text": "Đối với dịch vụ Tư vấn sức khỏe người cao tuổi, thời lượng thực hiện dự kiến là 35 phút và các thông tin được trao đổi trực tiếp trong buổi hẹn [S1, S5]",
+          "start": 0,
+          "end": 152,
+          "category": "time",
+          "critical": true,
+          "weight": 2,
+          "verdict": "supported",
+          "witnesses": [
+            {
+              "source_id": "S1",
+              "quote": "Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn."
+            },
+            {
+              "source_id": "S5",
+              "quote": "Thời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn."
+            }
+          ],
+          "reason": "Nguồn S1 và S5 đều xác nhận dịch vụ Tư vấn sức khỏe người cao tuổi có thời lượng dự kiến là 35 phút và thông tin được trao đổi trong buổi hẹn.",
+          "method": "semantic_entailment"
+        }
+      ],
+      "evidence": {
+        "parts": [
+          {
+            "part": 1,
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "requirements": [
+              {
+                "id": "service_description",
+                "status": "supported",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S4"
+                ],
+                "reason": "Dịch vụ Tư vấn sức khỏe người cao tuổi được mô tả là buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi, thời lượng dự kiến 35 phút, trao đổi trong buổi hẹn.",
+                "mandatory": true,
+                "weight": 2
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "S1",
+            "document_id": "REC-SVC006",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "abca3a37c0a85ace51d2dc4b28aeba2b747e28cd6d614ac93e4fff2a549501ce"
+          },
+          {
+            "id": "S2",
+            "document_id": "DOC-FAQ-021",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "83769ee24ee061aec982859aa185fd62bb66be841234f29686323c078b070583"
+          },
+          {
+            "id": "S3",
+            "document_id": "DOC-FAQ-023",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "d1801030200d926c8587c8c7298cd71b94bb87aaf01f583a31f317a66205bef8"
+          },
+          {
+            "id": "S4",
+            "document_id": "DOC-SVC006",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "a33ff2012b08316a53d7dcaea07ad64411868fa466612662297c4f4670b17d42"
+          },
+          {
+            "id": "S5",
+            "document_id": "DOC-FAQ-024",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "7353a4ce047d1c1045e1c1693b731fa6120866ecf06078781d4acccd52e403e2"
+          },
+          {
+            "id": "S6",
+            "document_id": "DOC-FAQ-033",
+            "version": 1,
+            "as_of": "2026-12-12",
+            "reliability": 1.0,
+            "freshness": 1.0,
+            "content_sha256": "25de21e462bd4a6b91a49f86328df1967f6764bcede185d2dc2e09a9b3125b8d"
+          }
+        ],
+        "rejected_sources": []
+      },
+      "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "draft_text": "Đối với dịch vụ Tư vấn sức khỏe người cao tuổi, thời lượng thực hiện dự kiến là 35 phút và các thông tin được trao đổi trực tiếp trong buổi hẹn [S1, S5].\n\nNguồn: [S1], [S5]",
+      "draft_sha256": "92cc0e7c03b44810c5b03d54456914435ffc293b4f58d2bd765f2a58757280b3",
+      "grounding": {
+        "http_attempts": 1,
+        "http_status": 200,
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 808,
+          "candidatesTokenCount": 219,
+          "totalTokenCount": 1027,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 808
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 825
+      },
+      "latency_ms": 829,
+      "publication": "v4_answer_verified_no_numeric_threshold",
+      "published_action": "ANSWER",
+      "decision": {
+        "policy": {
+          "version": "decision-engine-m42-v1",
+          "answer_threshold": 0.85,
+          "strategy_switch_threshold": 0.65,
+          "threshold_status": "provisional_not_validation_selected",
+          "max_retrieval_rounds": 2,
+          "retrieval_budget_seconds": 40,
+          "max_generation_calls": 1,
+          "max_grounding_calls": 1,
+          "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+          "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+        },
+        "history": [
+          {
+            "action": "ANSWER",
+            "reason": "evidence_ready_for_verification",
+            "phase": "evidence",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": true,
+            "round": 1,
+            "remaining_retrieval_rounds": 1,
+            "remaining_seconds": 38.32,
+            "target_parts": [],
+            "strategy": "target_missing",
+            "optimistic_score_bound": 1.0,
+            "measured_confidence": null,
+            "gates": [],
+            "component_availability": {
+              "relevance": true,
+              "coverage": true,
+              "grounding": false,
+              "reliability": true,
+              "freshness": true
+            }
+          },
+          {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        ],
+        "final": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      }
+    }
+  },
+  "published_action": "ANSWER",
+  "published_answer": "Đối với dịch vụ Tư vấn sức khỏe người cao tuổi, thời lượng thực hiện dự kiến là 35 phút và các thông tin được trao đổi trực tiếp trong buổi hẹn [S1, S5].\n\nNguồn: [S1], [S5]",
+  "draft": {
+    "answer": "Đối với dịch vụ Tư vấn sức khỏe người cao tuổi, thời lượng thực hiện dự kiến là 35 phút và các thông tin được trao đổi trực tiếp trong buổi hẹn [S1, S5].\n\nNguồn: [S1], [S5]",
+    "action": "ANSWER",
+    "source_ids": [
+      "S1",
+      "S5"
+    ]
+  },
+  "state": "canonical_draft",
+  "features": {
+    "cosine": {
+      "value": 0.8431354761123657,
+      "reason": null,
+      "aggregation": "min across textual parts of max actual dense cosine among final context sources",
+      "per_part": [
+        0.8431354761123657
+      ],
+      "not_rrf": true
+    },
+    "reranker": {
+      "value": 4.673913955688477,
+      "reason": null,
+      "parts": [
+        {
+          "part": 1,
+          "maximum_logit": 4.673913955688477,
+          "pairs": [
+            {
+              "source_id": "S2",
+              "tokens_before_truncation": 105,
+              "truncated": false
+            },
+            {
+              "source_id": "S3",
+              "tokens_before_truncation": 124,
+              "truncated": false
+            },
+            {
+              "source_id": "S4",
+              "tokens_before_truncation": 249,
+              "truncated": false
+            },
+            {
+              "source_id": "S5",
+              "tokens_before_truncation": 123,
+              "truncated": false
+            },
+            {
+              "source_id": "S6",
+              "tokens_before_truncation": 105,
+              "truncated": false
+            }
+          ],
+          "trace": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 5,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              4.673913955688477,
+              2.991971254348755,
+              2.9225730895996094,
+              -2.502002000808716,
+              0.5946186184883118
+            ],
+            "inference_ms": 5429,
+            "rss_mib": 2514.9,
+            "worker_load_ms": 4792
+          }
+        }
+      ],
+      "missing_parts": [],
+      "latency_ms": 5438.811500032898,
+      "max_length": 256,
+      "quantization": "dynamic_int8_linear",
+      "binding": "9f0b781202f6348df827fb58b26b168781d7c8589376ef0faacd10e39412b838"
+    },
+    "llm_self": {
+      "value": null,
+      "reason": "not_computed"
+    },
+    "weighted": {
+      "value": 1.0,
+      "reason": null,
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "weights": {
+        "relevance": 0.25,
+        "coverage": 0.3,
+        "grounding": 0.3,
+        "reliability": 0.1,
+        "freshness": 0.05
+      },
+      "interpretation": "heuristic_not_probability",
+      "gates": []
+    }
+  },
+  "label": null,
+  "collection_status": "completed",
+  "binding": "9f0b781202f6348df827fb58b26b168781d7c8589376ef0faacd10e39412b838",
+  "source_kind": "archived_m74_v5"
+}

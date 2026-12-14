@@ -1,0 +1,347 @@
+{
+  "id": "RET022",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:21:15.371458+00:00",
+  "query": "Nhân viên cần thực hiện theo những bước nào khi thay đổi giờ hẹn?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "2ae9b84f-d13a-5ed5-a1d6-5213180c32e4",
+      "document_id": "DOC-PROC-002",
+      "version": 1,
+      "title": "Xử lý đề nghị đổi lịch",
+      "content": "## Các bước\n\n1. Ghi nhận mã hẹn, chi nhánh hiện tại và thời gian hoặc dịch vụ muốn đổi.\n2. Đối chiếu giới hạn đề nghị đổi và thời điểm báo trước; trường hợp ngoài điều kiện chuyển nhân viên xem xét.\n3. Nếu đổi chi nhánh hoặc dịch vụ, tra giá và nơi cung cấp mới; không giữ giá hoặc ưu đãi cũ theo suy đoán.\n4. Nhân viên xác nhận suất phù hợp và gửi thông tin hẹn mới. Trước xác nhận, chỉ ghi trạng thái yêu cầu đổi.",
+      "source": "knowledge_base/procedures/proc002.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 251,
+        "display_char_end": 666,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.5608218908309937,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xử lý đề nghị đổi lịch",
+        "source": "knowledge_base/procedures/proc002.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-003",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-PROC-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+      "document_id": "DOC-FAQ-133",
+      "version": 1,
+      "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+      "content": "## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?",
+      "source": "knowledge_base/faq/faq133.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 132,
+        "display_char_end": 186,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 26,
+        "source_line_end": 28
+      },
+      "score": 0.5336883068084717,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+        "source": "knowledge_base/faq/faq133.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-003"
+        ],
+        "document_id": "DOC-FAQ-133",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "5e1d3296-7206-52aa-af73-5ac77ff1b282",
+      "document_id": "DOC-POL-003",
+      "version": 1,
+      "title": "Đổi lịch và đổi chi nhánh",
+      "content": "## service_change — Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.",
+      "source": "knowledge_base/policies/pol003.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 734,
+        "display_char_end": 1010,
+        "raw_block_line_start": 18,
+        "raw_block_line_end": 20,
+        "source_line_start": 36,
+        "source_line_end": 38
+      },
+      "score": 0.4975784420967102,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đổi lịch và đổi chi nhánh",
+        "source": "knowledge_base/policies/pol003.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-003",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "25ba6a08-1afc-53d9-932b-9e4594ddf48a",
+      "document_id": "DOC-FAQ-156",
+      "version": 1,
+      "title": "Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?",
+      "content": "## Trả lời\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+      "source": "knowledge_base/faq/faq156.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 234,
+        "display_char_end": 409,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.46886640787124634,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?",
+        "source": "knowledge_base/faq/faq156.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-011"
+        ],
+        "document_id": "DOC-FAQ-156",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+      "document_id": "DOC-POL-011",
+      "version": 1,
+      "title": "Phạm vi chatbot và chuyển nhân viên",
+      "content": "## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+      "source": "knowledge_base/policies/pol011.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 525,
+        "display_char_end": 766,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.45266038179397583,
+      "branch_id": null,
+      "metadata": {
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "source": "knowledge_base/policies/pol011.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-011",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-002",
+        "chunk_id": "2ae9b84f-d13a-5ed5-a1d6-5213180c32e4",
+        "version": 1,
+        "title": "Xử lý đề nghị đổi lịch",
+        "source": "knowledge_base/procedures/proc002.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 251,
+          "display_char_end": 666,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận mã hẹn, chi nhánh hiện tại và thời gian hoặc dịch vụ muốn đổi.\n2. Đối chiếu giới hạn đề nghị đổi và thời điểm báo trước; trường hợp ngoài điều kiện chuyển nhân viên xem xét.\n3. Nếu đổi chi nhánh hoặc dịch vụ, tra giá và nơi cung cấp mới; không giữ giá hoặc ưu đãi cũ theo suy đoán.\n4. Nhân viên xác nhận suất phù hợp và gửi thông tin hẹn mới. Trước xác nhận, chỉ ghi trạng thái yêu cầu đổi.",
+        "score": 0.5608218908309937,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-133",
+        "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "version": 1,
+        "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+        "source": "knowledge_base/faq/faq133.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 132,
+          "display_char_end": 186,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 26,
+          "source_line_end": 28
+        },
+        "content": "## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?",
+        "score": 0.5336883068084717,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-003",
+        "chunk_id": "5e1d3296-7206-52aa-af73-5ac77ff1b282",
+        "version": 1,
+        "title": "Đổi lịch và đổi chi nhánh",
+        "source": "knowledge_base/policies/pol003.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 734,
+          "display_char_end": 1010,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 36,
+          "source_line_end": 38
+        },
+        "content": "## service_change — Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.",
+        "score": 0.4975784420967102,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-156",
+        "chunk_id": "25ba6a08-1afc-53d9-932b-9e4594ddf48a",
+        "version": 1,
+        "title": "Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?",
+        "source": "knowledge_base/faq/faq156.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 234,
+          "display_char_end": 409,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+        "score": 0.46886640787124634,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-011",
+        "chunk_id": "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+        "version": 1,
+        "title": "Phạm vi chatbot và chuyển nhân viên",
+        "source": "knowledge_base/policies/pol011.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 525,
+          "display_char_end": 766,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+        "score": 0.45266038179397583,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 3888,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 503.42490000184625,
+    "retrieval_total_ms": 2774.3695999961346,
+    "retrieval_without_embedding_ms": 2270.9446999942884,
+    "context_ms": 1725.787899995339,
+    "total_ms": 4502.483999996912
+  },
+  "ranked_documents": [
+    "DOC-PROC-002",
+    "DOC-FAQ-133",
+    "DOC-POL-003",
+    "DOC-FAQ-156",
+    "DOC-POL-011"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0
+  },
+  "sql_context_coverage": null
+}

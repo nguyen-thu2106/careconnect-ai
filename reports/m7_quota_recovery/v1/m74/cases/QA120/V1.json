@@ -1,0 +1,545 @@
+{
+  "id": "QA120",
+  "variant": "V1",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-57e895506b9dbf7576",
+  "identity": "2fd03e9475b913966c3ce81cde1b16fec3ec3620267b284056b985a1d4f1b866",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Khi đổi sang chi nhánh khác, quy định nêu rõ không tự giữ giá cũ mà phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng [S2]. Nhân viên sẽ báo lại giá và xác nhận trước khi chốt, đồng thời ưu đãi của chi nhánh cũ không tự chuyển theo [S2].",
+    "source_ids": [
+      "S2"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1680.535,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3440,
+        "candidatesTokenCount": 99,
+        "totalTokenCount": 3539,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3440
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1251.997,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Khi chi nhanh trong lich duoc thay doi, quy dinh noi gi ve viec su dung muc gia da biet truoc do?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-133",
+        "version": 1,
+        "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "chunk_ids": [
+          "87ce546c-7c81-57b1-b4d0-13acd1b2d538",
+          "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+          "fc5d6cba-c458-5ac2-9ce4-35ba3cd6aa2e",
+          "18e7c8dc-66c8-5d4f-b350-f8ed66255990"
+        ],
+        "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+        "content": "# Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Trả lời\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+        "source": "knowledge_base/faq/faq133.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 186,
+          "source_line_start": 22,
+          "display_char_start": 132,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.5375372171401978
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-132",
+        "version": 1,
+        "chunk_id": "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+        "chunk_ids": [
+          "fad0faab-a097-514f-9f0c-0e6477411674",
+          "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+          "ac1daa80-c794-50b9-b348-e82bbae9f28a",
+          "a361439e-78ce-562b-bafd-2e658c491dfc"
+        ],
+        "title": "Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?",
+        "content": "# Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Câu hỏi\n\nĐổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Trả lời\n\nKhông tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+        "source": "knowledge_base/faq/faq132.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 214,
+          "source_line_start": 22,
+          "display_char_start": 146,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.5141972303390503
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-152",
+        "version": 1,
+        "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+        "chunk_ids": [
+          "41925f18-06be-502c-91a9-58d92054de76",
+          "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+          "816e84a4-499c-5e14-95b7-470706070c47",
+          "6d41f784-d7a8-5898-9b98-077f1d200a4f"
+        ],
+        "title": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+        "content": "# Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Câu hỏi\n\nThời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Trả lời\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+        "source": "knowledge_base/faq/faq152.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 240,
+          "source_line_start": 22,
+          "display_char_start": 159,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.5023404359817505
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-130",
+        "version": 1,
+        "chunk_id": "1b680d27-c303-518d-b1db-d6f8760eeedd",
+        "chunk_ids": [
+          "a6c34d6b-4cd2-553f-afb2-08eae1a32a51",
+          "1b680d27-c303-518d-b1db-d6f8760eeedd",
+          "0b80757a-0e89-54a7-ac73-38c454d9121a",
+          "0a7e12b7-b9a6-5296-b698-df3c65f302e6"
+        ],
+        "title": "Tôi báo hủy sát giờ hẹn thì xử lý thế nào?",
+        "content": "# Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Câu hỏi\n\nTôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Trả lời\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+        "source": "knowledge_base/faq/faq130.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 186,
+          "source_line_start": 22,
+          "display_char_start": 132,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 4
+        },
+        "channel_scores": {
+          "dense": 0.4982108473777771
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-134",
+        "version": 1,
+        "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "chunk_ids": [
+          "29a6fdc5-0f30-5b2b-a003-2e32c9a0d61c",
+          "7dda50b7-5347-59d4-bbfb-157da552316e",
+          "27f319c3-3f7b-5d69-adbe-d0f57eb7aae1",
+          "a717ef83-a62a-55c9-82a3-9fdb83cdf642"
+        ],
+        "title": "Khi nào cần thanh toán và có phải đặt cọc không?",
+        "content": "# Khi nào cần thanh toán và có phải đặt cọc không?\n\n## Câu hỏi\n\nKhi nào cần thanh toán và có phải đặt cọc không?\n\n## Trả lời\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq134.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 5
+        },
+        "channel_scores": {
+          "dense": 0.49542781710624695
+        },
+        "rrf_score": 0.015384615384615385,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Khi đổi sang chi nhánh khác, quy định nêu rõ không tự giữ giá cũ mà phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng [S2]. Nhân viên sẽ báo lại giá và xác nhận trước khi chốt, đồng thời ưu đãi của chi nhánh cũ không tự chuyển theo [S2].",
+      "source_ids": [
+        "S2"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3440,
+        "candidatesTokenCount": 99,
+        "totalTokenCount": 3539,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3440
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-133",
+      "version": 1,
+      "chunk_id": "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+      "chunk_ids": [
+        "87ce546c-7c81-57b1-b4d0-13acd1b2d538",
+        "8e6163f6-b0a0-5a6e-8bc3-0b11be65ea06",
+        "fc5d6cba-c458-5ac2-9ce4-35ba3cd6aa2e",
+        "18e7c8dc-66c8-5d4f-b350-f8ed66255990"
+      ],
+      "title": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+      "content": "# Đổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Câu hỏi\n\nĐổi dịch vụ trong lịch hẹn thì cần làm gì?\n\n## Trả lời\n\nGửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+      "source": "knowledge_base/faq/faq133.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 186,
+        "source_line_start": 22,
+        "display_char_start": 132,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.5375372171401978
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-132",
+      "version": 1,
+      "chunk_id": "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+      "chunk_ids": [
+        "fad0faab-a097-514f-9f0c-0e6477411674",
+        "efb9bf6b-ebf6-5680-961c-8469b1469c81",
+        "ac1daa80-c794-50b9-b348-e82bbae9f28a",
+        "a361439e-78ce-562b-bafd-2e658c491dfc"
+      ],
+      "title": "Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?",
+      "content": "# Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Câu hỏi\n\nĐổi sang chi nhánh khác có được giữ nguyên giá cũ không?\n\n## Trả lời\n\nKhông tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.\n\n## Nguồn đối chiếu\n\nDOC-POL-003",
+      "source": "knowledge_base/faq/faq132.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 214,
+        "source_line_start": 22,
+        "display_char_start": 146,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.5141972303390503
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-152",
+      "version": 1,
+      "chunk_id": "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+      "chunk_ids": [
+        "41925f18-06be-502c-91a9-58d92054de76",
+        "31fb1bd5-0dc8-54c5-8d7b-d7336c19500f",
+        "816e84a4-499c-5e14-95b7-470706070c47",
+        "6d41f784-d7a8-5898-9b98-077f1d200a4f"
+      ],
+      "title": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+      "content": "# Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Câu hỏi\n\nThời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?\n\n## Trả lời\n\nĐó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+      "source": "knowledge_base/faq/faq152.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 240,
+        "source_line_start": 22,
+        "display_char_start": 159,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.5023404359817505
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-130",
+      "version": 1,
+      "chunk_id": "1b680d27-c303-518d-b1db-d6f8760eeedd",
+      "chunk_ids": [
+        "a6c34d6b-4cd2-553f-afb2-08eae1a32a51",
+        "1b680d27-c303-518d-b1db-d6f8760eeedd",
+        "0b80757a-0e89-54a7-ac73-38c454d9121a",
+        "0a7e12b7-b9a6-5296-b698-df3c65f302e6"
+      ],
+      "title": "Tôi báo hủy sát giờ hẹn thì xử lý thế nào?",
+      "content": "# Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Câu hỏi\n\nTôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\n## Trả lời\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+      "source": "knowledge_base/faq/faq130.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 186,
+        "source_line_start": 22,
+        "display_char_start": 132,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 4
+      },
+      "channel_scores": {
+        "dense": 0.4982108473777771
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-134",
+      "version": 1,
+      "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+      "chunk_ids": [
+        "29a6fdc5-0f30-5b2b-a003-2e32c9a0d61c",
+        "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "27f319c3-3f7b-5d69-adbe-d0f57eb7aae1",
+        "a717ef83-a62a-55c9-82a3-9fdb83cdf642"
+      ],
+      "title": "Khi nào cần thanh toán và có phải đặt cọc không?",
+      "content": "# Khi nào cần thanh toán và có phải đặt cọc không?\n\n## Câu hỏi\n\nKhi nào cần thanh toán và có phải đặt cọc không?\n\n## Trả lời\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq134.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 5
+      },
+      "channel_scores": {
+        "dense": 0.49542781710624695
+      },
+      "rrf_score": 0.015384615384615385,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-133",
+    "DOC-FAQ-132",
+    "DOC-FAQ-152",
+    "DOC-FAQ-130",
+    "DOC-FAQ-134"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

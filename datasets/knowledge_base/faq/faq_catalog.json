@@ -1,0 +1,2484 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "items": [
+    {
+      "faq_id": "FAQ001",
+      "document_id": "DOC-FAQ-001",
+      "question": "Khám tổng quát ban đầu trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC001",
+        "SVC001"
+      ],
+      "facts": [],
+      "case_group": "service:SVC001"
+    },
+    {
+      "faq_id": "FAQ002",
+      "document_id": "DOC-FAQ-002",
+      "question": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI001",
+        "DOC-SVC001",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI001",
+          "field": "price",
+          "value": "180000",
+          "rendered": "180.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC001:BR001"
+    },
+    {
+      "faq_id": "FAQ003",
+      "document_id": "DOC-FAQ-003",
+      "question": "Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Khám tổng quát ban đầu tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC001",
+        "PRI001",
+        "PRI002",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC001"
+    },
+    {
+      "faq_id": "FAQ004",
+      "document_id": "DOC-FAQ-004",
+      "question": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC001",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC001"
+    },
+    {
+      "faq_id": "FAQ005",
+      "document_id": "DOC-FAQ-005",
+      "question": "Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.",
+      "references": [
+        "DOC-SVC002",
+        "SVC002"
+      ],
+      "facts": [],
+      "case_group": "service:SVC002"
+    },
+    {
+      "faq_id": "FAQ006",
+      "document_id": "DOC-FAQ-006",
+      "question": "Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI003",
+        "DOC-SVC002",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI003",
+          "field": "price",
+          "value": "220000",
+          "rendered": "220.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC002:BR001"
+    },
+    {
+      "faq_id": "FAQ007",
+      "document_id": "DOC-FAQ-007",
+      "question": "Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn nội tổng quát tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC002",
+        "PRI003",
+        "PRI004",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC002"
+    },
+    {
+      "faq_id": "FAQ008",
+      "document_id": "DOC-FAQ-008",
+      "question": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC002",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC002"
+    },
+    {
+      "faq_id": "FAQ009",
+      "document_id": "DOC-FAQ-009",
+      "question": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.",
+      "references": [
+        "DOC-SVC003",
+        "SVC003"
+      ],
+      "facts": [],
+      "case_group": "service:SVC003"
+    },
+    {
+      "faq_id": "FAQ010",
+      "document_id": "DOC-FAQ-010",
+      "question": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI005",
+        "DOC-SVC003",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI005",
+          "field": "price",
+          "value": "260000",
+          "rendered": "260.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC003:BR002"
+    },
+    {
+      "faq_id": "FAQ011",
+      "document_id": "DOC-FAQ-011",
+      "question": "Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn da liễu tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC003",
+        "PRI005",
+        "PRI006",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC003"
+    },
+    {
+      "faq_id": "FAQ012",
+      "document_id": "DOC-FAQ-012",
+      "question": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC003",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC003"
+    },
+    {
+      "faq_id": "FAQ013",
+      "document_id": "DOC-FAQ-013",
+      "question": "Tư vấn tai mũi họng trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+      "references": [
+        "DOC-SVC004",
+        "SVC004"
+      ],
+      "facts": [],
+      "case_group": "service:SVC004"
+    },
+    {
+      "faq_id": "FAQ014",
+      "document_id": "DOC-FAQ-014",
+      "question": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 240.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI007",
+        "DOC-SVC004",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI007",
+          "field": "price",
+          "value": "240000",
+          "rendered": "240.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC004:BR001"
+    },
+    {
+      "faq_id": "FAQ015",
+      "document_id": "DOC-FAQ-015",
+      "question": "Tôi có thể hỏi lịch Tư vấn tai mũi họng ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn tai mũi họng tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC004",
+        "PRI007",
+        "PRI008",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC004"
+    },
+    {
+      "faq_id": "FAQ016",
+      "document_id": "DOC-FAQ-016",
+      "question": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC004",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC004"
+    },
+    {
+      "faq_id": "FAQ017",
+      "document_id": "DOC-FAQ-017",
+      "question": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC005",
+        "SVC005"
+      ],
+      "facts": [],
+      "case_group": "service:SVC005"
+    },
+    {
+      "faq_id": "FAQ018",
+      "document_id": "DOC-FAQ-018",
+      "question": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 230.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI009",
+        "DOC-SVC005",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI009",
+          "field": "price",
+          "value": "230000",
+          "rendered": "230.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC005:BR001"
+    },
+    {
+      "faq_id": "FAQ019",
+      "document_id": "DOC-FAQ-019",
+      "question": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn sức khỏe trẻ em tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC005",
+        "PRI009",
+        "PRI010",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC005"
+    },
+    {
+      "faq_id": "FAQ020",
+      "document_id": "DOC-FAQ-020",
+      "question": "Dự kiến Tư vấn sức khỏe trẻ em mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC005",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC005"
+    },
+    {
+      "faq_id": "FAQ021",
+      "document_id": "DOC-FAQ-021",
+      "question": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+      "references": [
+        "DOC-SVC006",
+        "SVC006"
+      ],
+      "facts": [],
+      "case_group": "service:SVC006"
+    },
+    {
+      "faq_id": "FAQ022",
+      "document_id": "DOC-FAQ-022",
+      "question": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI011",
+        "DOC-SVC006",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI011",
+          "field": "price",
+          "value": "270000",
+          "rendered": "270.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC006:BR002"
+    },
+    {
+      "faq_id": "FAQ023",
+      "document_id": "DOC-FAQ-023",
+      "question": "Tôi có thể hỏi lịch Tư vấn sức khỏe người cao tuổi ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn sức khỏe người cao tuổi tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC006",
+        "PRI011",
+        "PRI012",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC006"
+    },
+    {
+      "faq_id": "FAQ024",
+      "document_id": "DOC-FAQ-024",
+      "question": "Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC006",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC006"
+    },
+    {
+      "faq_id": "FAQ025",
+      "document_id": "DOC-FAQ-025",
+      "question": "Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.",
+      "references": [
+        "DOC-SVC007",
+        "SVC007"
+      ],
+      "facts": [],
+      "case_group": "service:SVC007"
+    },
+    {
+      "faq_id": "FAQ026",
+      "document_id": "DOC-FAQ-026",
+      "question": "Tư vấn dinh dưỡng tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 280.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI013",
+        "DOC-SVC007",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI013",
+          "field": "price",
+          "value": "280000",
+          "rendered": "280.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC007:BR001"
+    },
+    {
+      "faq_id": "FAQ027",
+      "document_id": "DOC-FAQ-027",
+      "question": "Tôi có thể hỏi lịch Tư vấn dinh dưỡng ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn dinh dưỡng tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC007",
+        "PRI013",
+        "PRI014",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC007"
+    },
+    {
+      "faq_id": "FAQ028",
+      "document_id": "DOC-FAQ-028",
+      "question": "Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC007",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC007"
+    },
+    {
+      "faq_id": "FAQ029",
+      "document_id": "DOC-FAQ-029",
+      "question": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "references": [
+        "DOC-SVC008",
+        "SVC008"
+      ],
+      "facts": [],
+      "case_group": "service:SVC008"
+    },
+    {
+      "faq_id": "FAQ030",
+      "document_id": "DOC-FAQ-030",
+      "question": "Tư vấn sức khỏe phụ nữ tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 300.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI015",
+        "DOC-SVC008",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI015",
+          "field": "price",
+          "value": "300000",
+          "rendered": "300.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC008:BR001"
+    },
+    {
+      "faq_id": "FAQ031",
+      "document_id": "DOC-FAQ-031",
+      "question": "Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn sức khỏe phụ nữ tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC008",
+        "PRI015",
+        "PRI016",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC008"
+    },
+    {
+      "faq_id": "FAQ032",
+      "document_id": "DOC-FAQ-032",
+      "question": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC008",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC008"
+    },
+    {
+      "faq_id": "FAQ033",
+      "document_id": "DOC-FAQ-033",
+      "question": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "references": [
+        "DOC-SVC009",
+        "SVC009"
+      ],
+      "facts": [],
+      "case_group": "service:SVC009"
+    },
+    {
+      "faq_id": "FAQ034",
+      "document_id": "DOC-FAQ-034",
+      "question": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI017",
+        "DOC-SVC009",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI017",
+          "field": "price",
+          "value": "210000",
+          "rendered": "210.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC009:BR002"
+    },
+    {
+      "faq_id": "FAQ035",
+      "document_id": "DOC-FAQ-035",
+      "question": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn sức khỏe định kỳ tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC009",
+        "PRI017",
+        "PRI018",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC009"
+    },
+    {
+      "faq_id": "FAQ036",
+      "document_id": "DOC-FAQ-036",
+      "question": "Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC009",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC009"
+    },
+    {
+      "faq_id": "FAQ037",
+      "document_id": "DOC-FAQ-037",
+      "question": "Tư vấn cơ xương khớp trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "references": [
+        "DOC-SVC010",
+        "SVC010"
+      ],
+      "facts": [],
+      "case_group": "service:SVC010"
+    },
+    {
+      "faq_id": "FAQ038",
+      "document_id": "DOC-FAQ-038",
+      "question": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 270.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI019",
+        "DOC-SVC010",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI019",
+          "field": "price",
+          "value": "270000",
+          "rendered": "270.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC010:BR001"
+    },
+    {
+      "faq_id": "FAQ039",
+      "document_id": "DOC-FAQ-039",
+      "question": "Tôi có thể hỏi lịch Tư vấn cơ xương khớp ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn cơ xương khớp tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC010",
+        "PRI019",
+        "PRI020",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC010"
+    },
+    {
+      "faq_id": "FAQ040",
+      "document_id": "DOC-FAQ-040",
+      "question": "Dự kiến Tư vấn cơ xương khớp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC010",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC010"
+    },
+    {
+      "faq_id": "FAQ041",
+      "document_id": "DOC-FAQ-041",
+      "question": "Xét nghiệm công thức máu trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.",
+      "references": [
+        "DOC-SVC011",
+        "SVC011"
+      ],
+      "facts": [],
+      "case_group": "service:SVC011"
+    },
+    {
+      "faq_id": "FAQ042",
+      "document_id": "DOC-FAQ-042",
+      "question": "Xét nghiệm công thức máu tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI021",
+        "DOC-SVC011",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI021",
+          "field": "price",
+          "value": "120000",
+          "rendered": "120.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC011:BR001"
+    },
+    {
+      "faq_id": "FAQ043",
+      "document_id": "DOC-FAQ-043",
+      "question": "Tôi có thể hỏi lịch Xét nghiệm công thức máu ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Xét nghiệm công thức máu tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC011",
+        "PRI021",
+        "PRI022",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC011"
+    },
+    {
+      "faq_id": "FAQ044",
+      "document_id": "DOC-FAQ-044",
+      "question": "Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC011",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC011"
+    },
+    {
+      "faq_id": "FAQ045",
+      "document_id": "DOC-FAQ-045",
+      "question": "Xét nghiệm đường huyết trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ xét nghiệm đường huyết; chatbot không hướng dẫn nhịn ăn hoặc thay đổi thuốc. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận.",
+      "references": [
+        "DOC-SVC012",
+        "SVC012"
+      ],
+      "facts": [],
+      "case_group": "service:SVC012"
+    },
+    {
+      "faq_id": "FAQ046",
+      "document_id": "DOC-FAQ-046",
+      "question": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 100.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI023",
+        "DOC-SVC012",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI023",
+          "field": "price",
+          "value": "100000",
+          "rendered": "100.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC012:BR002"
+    },
+    {
+      "faq_id": "FAQ047",
+      "document_id": "DOC-FAQ-047",
+      "question": "Tôi có thể hỏi lịch Xét nghiệm đường huyết ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Xét nghiệm đường huyết tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC012",
+        "PRI023",
+        "PRI024",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC012"
+    },
+    {
+      "faq_id": "FAQ048",
+      "document_id": "DOC-FAQ-048",
+      "question": "Dự kiến Xét nghiệm đường huyết mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC012",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC012"
+    },
+    {
+      "faq_id": "FAQ049",
+      "document_id": "DOC-FAQ-049",
+      "question": "Xét nghiệm chức năng gan trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ xét nghiệm chức năng gan theo danh mục giả lập; thành phần được xác nhận khi tiếp nhận. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.",
+      "references": [
+        "DOC-SVC013",
+        "SVC013"
+      ],
+      "facts": [],
+      "case_group": "service:SVC013"
+    },
+    {
+      "faq_id": "FAQ050",
+      "document_id": "DOC-FAQ-050",
+      "question": "Xét nghiệm chức năng gan tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI025",
+        "DOC-SVC013",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI025",
+          "field": "price",
+          "value": "180000",
+          "rendered": "180.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC013:BR001"
+    },
+    {
+      "faq_id": "FAQ051",
+      "document_id": "DOC-FAQ-051",
+      "question": "Tôi có thể hỏi lịch Xét nghiệm chức năng gan ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Xét nghiệm chức năng gan tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC013",
+        "PRI025",
+        "PRI026",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC013"
+    },
+    {
+      "faq_id": "FAQ052",
+      "document_id": "DOC-FAQ-052",
+      "question": "Dự kiến Xét nghiệm chức năng gan mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC013",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC013"
+    },
+    {
+      "faq_id": "FAQ053",
+      "document_id": "DOC-FAQ-053",
+      "question": "Xét nghiệm chức năng thận trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ xét nghiệm chức năng thận theo danh mục giả lập; không bao gồm chẩn đoán qua chat. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.",
+      "references": [
+        "DOC-SVC014",
+        "SVC014"
+      ],
+      "facts": [],
+      "case_group": "service:SVC014"
+    },
+    {
+      "faq_id": "FAQ054",
+      "document_id": "DOC-FAQ-054",
+      "question": "Xét nghiệm chức năng thận tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 170.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI027",
+        "DOC-SVC014",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI027",
+          "field": "price",
+          "value": "170000",
+          "rendered": "170.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC014:BR001"
+    },
+    {
+      "faq_id": "FAQ055",
+      "document_id": "DOC-FAQ-055",
+      "question": "Tôi có thể hỏi lịch Xét nghiệm chức năng thận ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Xét nghiệm chức năng thận tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC014",
+        "PRI027",
+        "PRI028",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC014"
+    },
+    {
+      "faq_id": "FAQ056",
+      "document_id": "DOC-FAQ-056",
+      "question": "Dự kiến Xét nghiệm chức năng thận mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC014",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC014"
+    },
+    {
+      "faq_id": "FAQ057",
+      "document_id": "DOC-FAQ-057",
+      "question": "Xét nghiệm lipid máu trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ xét nghiệm lipid máu; thông tin chuẩn bị cần hỏi nhân viên chuyên môn. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.",
+      "references": [
+        "DOC-SVC015",
+        "SVC015"
+      ],
+      "facts": [],
+      "case_group": "service:SVC015"
+    },
+    {
+      "faq_id": "FAQ058",
+      "document_id": "DOC-FAQ-058",
+      "question": "Xét nghiệm lipid máu tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 220.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI029",
+        "DOC-SVC015",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI029",
+          "field": "price",
+          "value": "220000",
+          "rendered": "220.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC015:BR002"
+    },
+    {
+      "faq_id": "FAQ059",
+      "document_id": "DOC-FAQ-059",
+      "question": "Tôi có thể hỏi lịch Xét nghiệm lipid máu ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Xét nghiệm lipid máu tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC015",
+        "PRI029",
+        "PRI030",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC015"
+    },
+    {
+      "faq_id": "FAQ060",
+      "document_id": "DOC-FAQ-060",
+      "question": "Dự kiến Xét nghiệm lipid máu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC015",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC015"
+    },
+    {
+      "faq_id": "FAQ061",
+      "document_id": "DOC-FAQ-061",
+      "question": "Xét nghiệm nước tiểu trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ xét nghiệm nước tiểu theo danh mục; quy cách tiếp nhận do nhân viên hướng dẫn. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận.",
+      "references": [
+        "DOC-SVC016",
+        "SVC016"
+      ],
+      "facts": [],
+      "case_group": "service:SVC016"
+    },
+    {
+      "faq_id": "FAQ062",
+      "document_id": "DOC-FAQ-062",
+      "question": "Xét nghiệm nước tiểu tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 80.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI031",
+        "DOC-SVC016",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI031",
+          "field": "price",
+          "value": "80000",
+          "rendered": "80.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC016:BR001"
+    },
+    {
+      "faq_id": "FAQ063",
+      "document_id": "DOC-FAQ-063",
+      "question": "Tôi có thể hỏi lịch Xét nghiệm nước tiểu ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Xét nghiệm nước tiểu tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC016",
+        "PRI031",
+        "PRI032",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC016"
+    },
+    {
+      "faq_id": "FAQ064",
+      "document_id": "DOC-FAQ-064",
+      "question": "Dự kiến Xét nghiệm nước tiểu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC016",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC016"
+    },
+    {
+      "faq_id": "FAQ065",
+      "document_id": "DOC-FAQ-065",
+      "question": "Siêu âm bụng trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ siêu âm bụng theo lịch; không bao gồm tư vấn diễn giải qua chatbot. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận nếu không có thay đổi được nhân viên thông báo.",
+      "references": [
+        "DOC-SVC017",
+        "SVC017"
+      ],
+      "facts": [],
+      "case_group": "service:SVC017"
+    },
+    {
+      "faq_id": "FAQ066",
+      "document_id": "DOC-FAQ-066",
+      "question": "Siêu âm bụng tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 250.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI033",
+        "DOC-SVC017",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI033",
+          "field": "price",
+          "value": "250000",
+          "rendered": "250.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC017:BR001"
+    },
+    {
+      "faq_id": "FAQ067",
+      "document_id": "DOC-FAQ-067",
+      "question": "Tôi có thể hỏi lịch Siêu âm bụng ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Siêu âm bụng tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC017",
+        "PRI033",
+        "PRI034",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC017"
+    },
+    {
+      "faq_id": "FAQ068",
+      "document_id": "DOC-FAQ-068",
+      "question": "Dự kiến Siêu âm bụng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận nếu không có thay đổi được nhân viên thông báo. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC017",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC017"
+    },
+    {
+      "faq_id": "FAQ069",
+      "document_id": "DOC-FAQ-069",
+      "question": "Siêu âm tuyến giáp trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ siêu âm tuyến giáp trong bảng danh mục giả lập. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+      "references": [
+        "DOC-SVC018",
+        "SVC018"
+      ],
+      "facts": [],
+      "case_group": "service:SVC018"
+    },
+    {
+      "faq_id": "FAQ070",
+      "document_id": "DOC-FAQ-070",
+      "question": "Siêu âm tuyến giáp tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 230.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI035",
+        "DOC-SVC018",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI035",
+          "field": "price",
+          "value": "230000",
+          "rendered": "230.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC018:BR002"
+    },
+    {
+      "faq_id": "FAQ071",
+      "document_id": "DOC-FAQ-071",
+      "question": "Tôi có thể hỏi lịch Siêu âm tuyến giáp ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Siêu âm tuyến giáp tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC018",
+        "PRI035",
+        "PRI036",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC018"
+    },
+    {
+      "faq_id": "FAQ072",
+      "document_id": "DOC-FAQ-072",
+      "question": "Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC018",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC018"
+    },
+    {
+      "faq_id": "FAQ073",
+      "document_id": "DOC-FAQ-073",
+      "question": "Điện tâm đồ trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ ghi điện tâm đồ theo danh mục; việc sử dụng dịch vụ do nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+      "references": [
+        "DOC-SVC019",
+        "SVC019"
+      ],
+      "facts": [],
+      "case_group": "service:SVC019"
+    },
+    {
+      "faq_id": "FAQ074",
+      "document_id": "DOC-FAQ-074",
+      "question": "Điện tâm đồ tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 160.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI037",
+        "DOC-SVC019",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI037",
+          "field": "price",
+          "value": "160000",
+          "rendered": "160.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC019:BR001"
+    },
+    {
+      "faq_id": "FAQ075",
+      "document_id": "DOC-FAQ-075",
+      "question": "Tôi có thể hỏi lịch Điện tâm đồ ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Điện tâm đồ tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC019",
+        "PRI037",
+        "PRI038",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC019"
+    },
+    {
+      "faq_id": "FAQ076",
+      "document_id": "DOC-FAQ-076",
+      "question": "Dự kiến Điện tâm đồ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC019",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC019"
+    },
+    {
+      "faq_id": "FAQ077",
+      "document_id": "DOC-FAQ-077",
+      "question": "X-quang ngực trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+      "references": [
+        "DOC-SVC020",
+        "SVC020"
+      ],
+      "facts": [],
+      "case_group": "service:SVC020"
+    },
+    {
+      "faq_id": "FAQ078",
+      "document_id": "DOC-FAQ-078",
+      "question": "X-quang ngực tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 200.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI039",
+        "DOC-SVC020",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI039",
+          "field": "price",
+          "value": "200000",
+          "rendered": "200.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC020:BR001"
+    },
+    {
+      "faq_id": "FAQ079",
+      "document_id": "DOC-FAQ-079",
+      "question": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+      "answer": "Danh mục hiện có X-quang ngực tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC020",
+        "PRI039",
+        "PRI040",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC020"
+    },
+    {
+      "faq_id": "FAQ080",
+      "document_id": "DOC-FAQ-080",
+      "question": "Dự kiến X-quang ngực mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC020",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC020"
+    },
+    {
+      "faq_id": "FAQ081",
+      "document_id": "DOC-FAQ-081",
+      "question": "Đo thị lực trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.",
+      "references": [
+        "DOC-SVC021",
+        "SVC021"
+      ],
+      "facts": [],
+      "case_group": "service:SVC021"
+    },
+    {
+      "faq_id": "FAQ082",
+      "document_id": "DOC-FAQ-082",
+      "question": "Đo thị lực tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 100.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI041",
+        "DOC-SVC021",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI041",
+          "field": "price",
+          "value": "100000",
+          "rendered": "100.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC021:BR001"
+    },
+    {
+      "faq_id": "FAQ083",
+      "document_id": "DOC-FAQ-083",
+      "question": "Tôi có thể hỏi lịch Đo thị lực ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Đo thị lực tại Trung Tâm. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC021",
+        "PRI041",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC021"
+    },
+    {
+      "faq_id": "FAQ084",
+      "document_id": "DOC-FAQ-084",
+      "question": "Dự kiến Đo thị lực mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 15 phút. Trao đổi kết quả tại buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC021",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC021"
+    },
+    {
+      "faq_id": "FAQ085",
+      "document_id": "DOC-FAQ-085",
+      "question": "Đo chức năng hô hấp trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Dịch vụ đo chức năng hô hấp theo danh mục; chuẩn bị và điều kiện thực hiện do nhân viên xác nhận. Thời lượng dự kiến: 25 phút. Dự kiến trong ngày tiếp nhận.",
+      "references": [
+        "DOC-SVC022",
+        "SVC022"
+      ],
+      "facts": [],
+      "case_group": "service:SVC022"
+    },
+    {
+      "faq_id": "FAQ086",
+      "document_id": "DOC-FAQ-086",
+      "question": "Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 240.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI042",
+        "DOC-SVC022",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI042",
+          "field": "price",
+          "value": "240000",
+          "rendered": "240.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC022:BR002"
+    },
+    {
+      "faq_id": "FAQ087",
+      "document_id": "DOC-FAQ-087",
+      "question": "Tôi có thể hỏi lịch Đo chức năng hô hấp ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Đo chức năng hô hấp tại Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC022",
+        "PRI042",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC022"
+    },
+    {
+      "faq_id": "FAQ088",
+      "document_id": "DOC-FAQ-088",
+      "question": "Dự kiến Đo chức năng hô hấp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 25 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC022",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC022"
+    },
+    {
+      "faq_id": "FAQ089",
+      "document_id": "DOC-FAQ-089",
+      "question": "Gói kiểm tra định kỳ cơ bản trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.",
+      "references": [
+        "DOC-SVC023",
+        "SVC023"
+      ],
+      "facts": [],
+      "case_group": "service:SVC023"
+    },
+    {
+      "faq_id": "FAQ090",
+      "document_id": "DOC-FAQ-090",
+      "question": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 650.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI043",
+        "DOC-SVC023",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI043",
+          "field": "price",
+          "value": "650000",
+          "rendered": "650.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC023:BR001"
+    },
+    {
+      "faq_id": "FAQ091",
+      "document_id": "DOC-FAQ-091",
+      "question": "Tôi có thể hỏi lịch Gói kiểm tra định kỳ cơ bản ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Gói kiểm tra định kỳ cơ bản tại Trung Tâm. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC023",
+        "PRI043",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC023"
+    },
+    {
+      "faq_id": "FAQ092",
+      "document_id": "DOC-FAQ-092",
+      "question": "Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC023",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC023"
+    },
+    {
+      "faq_id": "FAQ093",
+      "document_id": "DOC-FAQ-093",
+      "question": "Gói kiểm tra tổng quát nâng cao trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc.",
+      "references": [
+        "DOC-SVC024",
+        "SVC024"
+      ],
+      "facts": [],
+      "case_group": "service:SVC024"
+    },
+    {
+      "faq_id": "FAQ094",
+      "document_id": "DOC-FAQ-094",
+      "question": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 1.170.000 đồng tại chi nhánh Bắc An, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI044",
+        "DOC-SVC024",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI044",
+          "field": "price",
+          "value": "1170000",
+          "rendered": "1.170.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC024:BR003"
+    },
+    {
+      "faq_id": "FAQ095",
+      "document_id": "DOC-FAQ-095",
+      "question": "Tôi có thể hỏi lịch Gói kiểm tra tổng quát nâng cao ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Gói kiểm tra tổng quát nâng cao tại Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC024",
+        "PRI044",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC024"
+    },
+    {
+      "faq_id": "FAQ096",
+      "document_id": "DOC-FAQ-096",
+      "question": "Dự kiến Gói kiểm tra tổng quát nâng cao mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC024",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC024"
+    },
+    {
+      "faq_id": "FAQ097",
+      "document_id": "DOC-FAQ-097",
+      "question": "Tư vấn kết quả từ xa trong danh mục giả lập là dịch vụ gì?",
+      "answer": "Buổi hẹn từ xa với nhân viên chuyên môn; chatbot chỉ đặt lịch, không nhận hoặc diễn giải kết quả riêng tư. Thời lượng dự kiến: 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận.",
+      "references": [
+        "DOC-SVC025",
+        "SVC025"
+      ],
+      "facts": [],
+      "case_group": "service:SVC025"
+    },
+    {
+      "faq_id": "FAQ098",
+      "document_id": "DOC-FAQ-098",
+      "question": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+      "answer": "Mức giá là 160.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "references": [
+        "PRI045",
+        "DOC-SVC025",
+        "DOC-POL-004"
+      ],
+      "facts": [
+        {
+          "record_id": "PRI045",
+          "field": "price",
+          "value": "160000",
+          "rendered": "160.000 đồng"
+        }
+      ],
+      "case_group": "price:SVC025:BR002"
+    },
+    {
+      "faq_id": "FAQ099",
+      "document_id": "DOC-FAQ-099",
+      "question": "Tôi có thể hỏi lịch Tư vấn kết quả từ xa ở chi nhánh nào?",
+      "answer": "Danh mục hiện có Tư vấn kết quả từ xa tại Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "references": [
+        "DOC-SVC025",
+        "PRI045",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "availability:SVC025"
+    },
+    {
+      "faq_id": "FAQ100",
+      "document_id": "DOC-FAQ-100",
+      "question": "Dự kiến Tư vấn kết quả từ xa mất bao lâu và nhận thông tin kết quả khi nào?",
+      "answer": "Thời lượng dự kiến là 20 phút. Trao đổi trong buổi hẹn từ xa đã được xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.",
+      "references": [
+        "DOC-SVC025",
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "duration:SVC025"
+    },
+    {
+      "faq_id": "FAQ101",
+      "document_id": "DOC-FAQ-101",
+      "question": "Chi nhánh Trung Tâm có địa chỉ trong bộ giả lập ở đâu?",
+      "answer": "Lô mô phỏng A1, khu Trung Tâm, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.",
+      "references": [
+        "DOC-BR001",
+        "BR001"
+      ],
+      "facts": [],
+      "case_group": "address:BR001"
+    },
+    {
+      "faq_id": "FAQ102",
+      "document_id": "DOC-FAQ-102",
+      "question": "Trung Tâm hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "answer": "Chi nhánh Trung Tâm 08:00–20:00 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR001",
+        "HOURS-BR001-0"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR001-0",
+          "field": "open_time",
+          "value": "08:00",
+          "rendered": "08:00"
+        },
+        {
+          "record_id": "HOURS-BR001-0",
+          "field": "close_time",
+          "value": "20:00",
+          "rendered": "20:00"
+        }
+      ],
+      "case_group": "hours:BR001:0"
+    },
+    {
+      "faq_id": "FAQ103",
+      "document_id": "DOC-FAQ-103",
+      "question": "Trung Tâm hoạt động như thế nào vào thứ Bảy?",
+      "answer": "Chi nhánh Trung Tâm 08:00–17:00 vào thứ Bảy, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR001",
+        "HOURS-BR001-5"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR001-5",
+          "field": "open_time",
+          "value": "08:00",
+          "rendered": "08:00"
+        },
+        {
+          "record_id": "HOURS-BR001-5",
+          "field": "close_time",
+          "value": "17:00",
+          "rendered": "17:00"
+        }
+      ],
+      "case_group": "hours:BR001:5"
+    },
+    {
+      "faq_id": "FAQ104",
+      "document_id": "DOC-FAQ-104",
+      "question": "Trung Tâm hoạt động như thế nào vào Chủ nhật?",
+      "answer": "Chi nhánh Trung Tâm 08:00–12:00 vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR001",
+        "HOURS-BR001-6"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR001-6",
+          "field": "open_time",
+          "value": "08:00",
+          "rendered": "08:00"
+        },
+        {
+          "record_id": "HOURS-BR001-6",
+          "field": "close_time",
+          "value": "12:00",
+          "rendered": "12:00"
+        }
+      ],
+      "case_group": "hours:BR001:6"
+    },
+    {
+      "faq_id": "FAQ105",
+      "document_id": "DOC-FAQ-105",
+      "question": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Trung Tâm?",
+      "answer": "Khu tiếp nhận ở tầng một, có lối dốc và 12 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.",
+      "references": [
+        "DOC-BR001"
+      ],
+      "facts": [],
+      "case_group": "access:BR001"
+    },
+    {
+      "faq_id": "FAQ106",
+      "document_id": "DOC-FAQ-106",
+      "question": "Tôi liên hệ chi nhánh Trung Tâm bằng email nào?",
+      "answer": "Email mô phỏng là trungtam@careconnect.example; có thể dùng chat để thử luồng hỗ trợ. Không có số điện thoại thật trong bộ dữ liệu.",
+      "references": [
+        "DOC-BR001",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "contact:BR001"
+    },
+    {
+      "faq_id": "FAQ107",
+      "document_id": "DOC-FAQ-107",
+      "question": "Ngày thường, hạn ghi nhận khách đến trực tiếp ở Trung Tâm là mấy giờ?",
+      "answer": "Ngừng ghi nhận trước giờ đóng cửa 20 phút, tức 19:40 trong ngày thứ Hai đến thứ Sáu. Nhân viên vẫn phải xác nhận khung hẹn phù hợp; không cam kết mọi dịch vụ còn suất.",
+      "references": [
+        "DOC-BR001",
+        "HOURS-BR001-0",
+        "DOC-POL-006"
+      ],
+      "facts": [],
+      "case_group": "cutoff:BR001"
+    },
+    {
+      "faq_id": "FAQ108",
+      "document_id": "DOC-FAQ-108",
+      "question": "Nếu chuyển lịch sang Trung Tâm, tôi có được giữ giá của chi nhánh cũ không?",
+      "answer": "Không tự giữ giá cũ khi chuyển sang Trung Tâm. Cần tra dịch vụ và bảng giá tại chi nhánh mới, kiểm tra ưu đãi rồi nhờ nhân viên xác nhận.",
+      "references": [
+        "DOC-BR001",
+        "DOC-POL-003",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "change_branch:BR001"
+    },
+    {
+      "faq_id": "FAQ109",
+      "document_id": "DOC-FAQ-109",
+      "question": "Chi nhánh Ven Sông có địa chỉ trong bộ giả lập ở đâu?",
+      "answer": "Lô mô phỏng B2, khu Ven Sông, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.",
+      "references": [
+        "DOC-BR002",
+        "BR002"
+      ],
+      "facts": [],
+      "case_group": "address:BR002"
+    },
+    {
+      "faq_id": "FAQ110",
+      "document_id": "DOC-FAQ-110",
+      "question": "Ven Sông hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "answer": "Chi nhánh Ven Sông 08:30–17:30 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR002",
+        "HOURS-BR002-0"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR002-0",
+          "field": "open_time",
+          "value": "08:30",
+          "rendered": "08:30"
+        },
+        {
+          "record_id": "HOURS-BR002-0",
+          "field": "close_time",
+          "value": "17:30",
+          "rendered": "17:30"
+        }
+      ],
+      "case_group": "hours:BR002:0"
+    },
+    {
+      "faq_id": "FAQ111",
+      "document_id": "DOC-FAQ-111",
+      "question": "Ven Sông hoạt động như thế nào vào thứ Bảy?",
+      "answer": "Chi nhánh Ven Sông 08:30–17:30 vào thứ Bảy, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR002",
+        "HOURS-BR002-5"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR002-5",
+          "field": "open_time",
+          "value": "08:30",
+          "rendered": "08:30"
+        },
+        {
+          "record_id": "HOURS-BR002-5",
+          "field": "close_time",
+          "value": "17:30",
+          "rendered": "17:30"
+        }
+      ],
+      "case_group": "hours:BR002:5"
+    },
+    {
+      "faq_id": "FAQ112",
+      "document_id": "DOC-FAQ-112",
+      "question": "Ven Sông hoạt động như thế nào vào Chủ nhật?",
+      "answer": "Chi nhánh Ven Sông đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR002",
+        "HOURS-BR002-6"
+      ],
+      "facts": [],
+      "case_group": "hours:BR002:6"
+    },
+    {
+      "faq_id": "FAQ113",
+      "document_id": "DOC-FAQ-113",
+      "question": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Ven Sông?",
+      "answer": "Khu tiếp nhận ở tầng một, có 8 chỗ để xe máy giả lập; cần báo trước nếu cần hỗ trợ tiếp cận. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.",
+      "references": [
+        "DOC-BR002"
+      ],
+      "facts": [],
+      "case_group": "access:BR002"
+    },
+    {
+      "faq_id": "FAQ114",
+      "document_id": "DOC-FAQ-114",
+      "question": "Tôi liên hệ chi nhánh Ven Sông bằng email nào?",
+      "answer": "Email mô phỏng là vensong@careconnect.example; có thể dùng chat để thử luồng hỗ trợ. Không có số điện thoại thật trong bộ dữ liệu.",
+      "references": [
+        "DOC-BR002",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "contact:BR002"
+    },
+    {
+      "faq_id": "FAQ115",
+      "document_id": "DOC-FAQ-115",
+      "question": "Ngày thường, hạn ghi nhận khách đến trực tiếp ở Ven Sông là mấy giờ?",
+      "answer": "Ngừng ghi nhận trước giờ đóng cửa 20 phút, tức 17:10 trong ngày thứ Hai đến thứ Sáu. Nhân viên vẫn phải xác nhận khung hẹn phù hợp; không cam kết mọi dịch vụ còn suất.",
+      "references": [
+        "DOC-BR002",
+        "HOURS-BR002-0",
+        "DOC-POL-006"
+      ],
+      "facts": [],
+      "case_group": "cutoff:BR002"
+    },
+    {
+      "faq_id": "FAQ116",
+      "document_id": "DOC-FAQ-116",
+      "question": "Nếu chuyển lịch sang Ven Sông, tôi có được giữ giá của chi nhánh cũ không?",
+      "answer": "Không tự giữ giá cũ khi chuyển sang Ven Sông. Cần tra dịch vụ và bảng giá tại chi nhánh mới, kiểm tra ưu đãi rồi nhờ nhân viên xác nhận.",
+      "references": [
+        "DOC-BR002",
+        "DOC-POL-003",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "change_branch:BR002"
+    },
+    {
+      "faq_id": "FAQ117",
+      "document_id": "DOC-FAQ-117",
+      "question": "Chi nhánh Bắc An có địa chỉ trong bộ giả lập ở đâu?",
+      "answer": "Lô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh. Đây là địa chỉ hư cấu, không phải địa chỉ khám thực tế.",
+      "references": [
+        "DOC-BR003",
+        "BR003"
+      ],
+      "facts": [],
+      "case_group": "address:BR003"
+    },
+    {
+      "faq_id": "FAQ118",
+      "document_id": "DOC-FAQ-118",
+      "question": "Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "answer": "Chi nhánh Bắc An 09:00–18:00 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR003",
+        "HOURS-BR003-0"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR003-0",
+          "field": "open_time",
+          "value": "09:00",
+          "rendered": "09:00"
+        },
+        {
+          "record_id": "HOURS-BR003-0",
+          "field": "close_time",
+          "value": "18:00",
+          "rendered": "18:00"
+        }
+      ],
+      "case_group": "hours:BR003:0"
+    },
+    {
+      "faq_id": "FAQ119",
+      "document_id": "DOC-FAQ-119",
+      "question": "Bắc An hoạt động như thế nào vào thứ Bảy?",
+      "answer": "Chi nhánh Bắc An 09:00–13:00 vào thứ Bảy, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR003",
+        "HOURS-BR003-5"
+      ],
+      "facts": [
+        {
+          "record_id": "HOURS-BR003-5",
+          "field": "open_time",
+          "value": "09:00",
+          "rendered": "09:00"
+        },
+        {
+          "record_id": "HOURS-BR003-5",
+          "field": "close_time",
+          "value": "13:00",
+          "rendered": "13:00"
+        }
+      ],
+      "case_group": "hours:BR003:5"
+    },
+    {
+      "faq_id": "FAQ120",
+      "document_id": "DOC-FAQ-120",
+      "question": "Bắc An hoạt động như thế nào vào Chủ nhật?",
+      "answer": "Chi nhánh Bắc An đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.",
+      "references": [
+        "DOC-BR003",
+        "HOURS-BR003-6"
+      ],
+      "facts": [],
+      "case_group": "hours:BR003:6"
+    },
+    {
+      "faq_id": "FAQ121",
+      "document_id": "DOC-FAQ-121",
+      "question": "Tôi cần lưu ý gì về chỗ để xe và lối vào tại Bắc An?",
+      "answer": "Có thang máy lên khu tiếp nhận tầng hai và 10 chỗ để xe máy giả lập. Nếu cần hỗ trợ tiếp cận, báo trước để nhân viên xác nhận.",
+      "references": [
+        "DOC-BR003"
+      ],
+      "facts": [],
+      "case_group": "access:BR003"
+    },
+    {
+      "faq_id": "FAQ122",
+      "document_id": "DOC-FAQ-122",
+      "question": "Tôi liên hệ chi nhánh Bắc An bằng email nào?",
+      "answer": "Email mô phỏng là bacan@careconnect.example; có thể dùng chat để thử luồng hỗ trợ. Không có số điện thoại thật trong bộ dữ liệu.",
+      "references": [
+        "DOC-BR003",
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "contact:BR003"
+    },
+    {
+      "faq_id": "FAQ123",
+      "document_id": "DOC-FAQ-123",
+      "question": "Ngày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?",
+      "answer": "Ngừng ghi nhận trước giờ đóng cửa 20 phút, tức 17:40 trong ngày thứ Hai đến thứ Sáu. Nhân viên vẫn phải xác nhận khung hẹn phù hợp; không cam kết mọi dịch vụ còn suất.",
+      "references": [
+        "DOC-BR003",
+        "HOURS-BR003-0",
+        "DOC-POL-006"
+      ],
+      "facts": [],
+      "case_group": "cutoff:BR003"
+    },
+    {
+      "faq_id": "FAQ124",
+      "document_id": "DOC-FAQ-124",
+      "question": "Nếu chuyển lịch sang Bắc An, tôi có được giữ giá của chi nhánh cũ không?",
+      "answer": "Không tự giữ giá cũ khi chuyển sang Bắc An. Cần tra dịch vụ và bảng giá tại chi nhánh mới, kiểm tra ưu đãi rồi nhờ nhân viên xác nhận.",
+      "references": [
+        "DOC-BR003",
+        "DOC-POL-003",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "change_branch:BR003"
+    },
+    {
+      "faq_id": "FAQ125",
+      "document_id": "DOC-FAQ-125",
+      "question": "Gửi yêu cầu qua chat có nghĩa là lịch đã được xác nhận chưa?",
+      "answer": "Chưa. Chat hoặc email chỉ ghi nhận yêu cầu. Lịch chỉ được xác nhận khi nhân viên gửi mã hẹn, chi nhánh, dịch vụ và thời gian cụ thể; không suy ra xác nhận từ phản hồi tự động.",
+      "references": [
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "policy:1:confirmation"
+    },
+    {
+      "faq_id": "FAQ126",
+      "document_id": "DOC-FAQ-126",
+      "question": "Tôi cần cung cấp gì để nhờ đặt lịch?",
+      "answer": "Cung cấp tên gọi, dịch vụ, chi nhánh và thời gian mong muốn. Kênh liên hệ bổ sung là tự nguyện khi cần trao đổi ngoài phiên chat. Không yêu cầu ảnh giấy tờ hoặc bệnh án để ghi nhận yêu cầu hành chính.",
+      "references": [
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "policy:1:required_fields"
+    },
+    {
+      "faq_id": "FAQ127",
+      "document_id": "DOC-FAQ-127",
+      "question": "CareConnect Clinic nhận yêu cầu đặt lịch bằng cách nào?",
+      "answer": "Dùng cửa sổ chat hoặc email chi nhánh trên tên miền careconnect.example. Đây là kênh mô phỏng, không gửi được yêu cầu khám thật; không có số điện thoại hay tài khoản mạng xã hội đặt lịch trong bộ dữ liệu.",
+      "references": [
+        "DOC-POL-001"
+      ],
+      "facts": [],
+      "case_group": "policy:1:channels"
+    },
+    {
+      "faq_id": "FAQ128",
+      "document_id": "DOC-FAQ-128",
+      "question": "Cần báo trước bao lâu để hủy lịch theo quy định giả lập?",
+      "answer": "Đề nghị báo trước ít nhất 2 giờ so với giờ hẹn. Cung cấp mã hẹn và chi nhánh để nhân viên đối chiếu. Việc hủy chỉ hoàn tất sau khi nhân viên xác nhận trạng thái.",
+      "references": [
+        "DOC-POL-002"
+      ],
+      "facts": [],
+      "case_group": "policy:2:notice"
+    },
+    {
+      "faq_id": "FAQ129",
+      "document_id": "DOC-FAQ-129",
+      "question": "Hủy lịch có bị thu phí không?",
+      "answer": "Bộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+      "references": [
+        "DOC-POL-002"
+      ],
+      "facts": [],
+      "case_group": "policy:2:fee"
+    },
+    {
+      "faq_id": "FAQ130",
+      "document_id": "DOC-FAQ-130",
+      "question": "Tôi báo hủy sát giờ hẹn thì xử lý thế nào?",
+      "answer": "Vẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.",
+      "references": [
+        "DOC-POL-002"
+      ],
+      "facts": [],
+      "case_group": "policy:2:late_notice"
+    },
+    {
+      "faq_id": "FAQ131",
+      "document_id": "DOC-FAQ-131",
+      "question": "Một lịch được đề nghị đổi mấy lần?",
+      "answer": "Có thể đề nghị tối đa 2 lần trong vòng 30 ngày tính từ lần xác nhận ban đầu, nên báo trước ít nhất 2 giờ. Nhân viên kiểm tra chỗ trống và gửi xác nhận mới; đây không phải cam kết luôn còn lịch.",
+      "references": [
+        "DOC-POL-003"
+      ],
+      "facts": [],
+      "case_group": "policy:3:limits"
+    },
+    {
+      "faq_id": "FAQ132",
+      "document_id": "DOC-FAQ-132",
+      "question": "Đổi sang chi nhánh khác có được giữ nguyên giá cũ không?",
+      "answer": "Không tự giữ giá cũ. Giá phải tra theo dịch vụ, chi nhánh mới và ngày áp dụng. Nhân viên báo lại giá và xác nhận trước khi chốt; ưu đãi của chi nhánh cũ không tự chuyển theo.",
+      "references": [
+        "DOC-POL-003"
+      ],
+      "facts": [],
+      "case_group": "policy:3:branch_price"
+    },
+    {
+      "faq_id": "FAQ133",
+      "document_id": "DOC-FAQ-133",
+      "question": "Đổi dịch vụ trong lịch hẹn thì cần làm gì?",
+      "answer": "Gửi mã hẹn cùng dịch vụ và chi nhánh mong muốn. Nhân viên kiểm tra nơi có cung cấp dịch vụ, thời lượng và giá mới. Nếu dịch vụ không có trong danh mục tại chi nhánh đó, cần chọn phương án được nhân viên xác nhận.",
+      "references": [
+        "DOC-POL-003"
+      ],
+      "facts": [],
+      "case_group": "policy:3:service_change"
+    },
+    {
+      "faq_id": "FAQ134",
+      "document_id": "DOC-FAQ-134",
+      "question": "Khi nào cần thanh toán và có phải đặt cọc không?",
+      "answer": "Thanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.",
+      "references": [
+        "DOC-POL-004"
+      ],
+      "facts": [],
+      "case_group": "policy:4:timing"
+    },
+    {
+      "faq_id": "FAQ135",
+      "document_id": "DOC-FAQ-135",
+      "question": "Bộ dữ liệu mô phỏng những hình thức thanh toán nào?",
+      "answer": "Mô phỏng tiền mặt hoặc chuyển khoản tại quầy, tính bằng VND. Không công bố tài khoản nhận tiền, đường dẫn thanh toán hay thông tin thẻ. Chatbot không thực hiện giao dịch.",
+      "references": [
+        "DOC-POL-004"
+      ],
+      "facts": [],
+      "case_group": "policy:4:methods"
+    },
+    {
+      "faq_id": "FAQ136",
+      "document_id": "DOC-FAQ-136",
+      "question": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+      "answer": "Cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.",
+      "references": [
+        "DOC-POL-004"
+      ],
+      "facts": [],
+      "case_group": "policy:4:receipt"
+    },
+    {
+      "faq_id": "FAQ137",
+      "document_id": "DOC-FAQ-137",
+      "question": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+      "answer": "Gửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.",
+      "references": [
+        "DOC-POL-005"
+      ],
+      "facts": [],
+      "case_group": "policy:5:window"
+    },
+    {
+      "faq_id": "FAQ138",
+      "document_id": "DOC-FAQ-138",
+      "question": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "answer": "Không. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+      "references": [
+        "DOC-POL-005"
+      ],
+      "facts": [],
+      "case_group": "policy:5:approval"
+    },
+    {
+      "faq_id": "FAQ139",
+      "document_id": "DOC-FAQ-139",
+      "question": "Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?",
+      "answer": "Thời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.",
+      "references": [
+        "DOC-POL-005"
+      ],
+      "facts": [],
+      "case_group": "policy:5:timeline"
+    },
+    {
+      "faq_id": "FAQ140",
+      "document_id": "DOC-FAQ-140",
+      "question": "Tôi đến muộn hơn 15 phút thì lịch có tự bị hủy không?",
+      "answer": "Không tự hủy. Khi đến muộn hơn 15 phút, nhân viên kiểm tra tình hình tiếp nhận và đề xuất giữ hoặc điều chỉnh lịch. Không cam kết thứ tự ưu tiên hoặc khung giờ mới khi chưa được xác nhận.",
+      "references": [
+        "DOC-POL-006"
+      ],
+      "facts": [],
+      "case_group": "policy:6:late"
+    },
+    {
+      "faq_id": "FAQ141",
+      "document_id": "DOC-FAQ-141",
+      "question": "Tôi đã chờ hơn 30 phút dù có lịch thì phản ánh ở đâu?",
+      "answer": "Có thể phản ánh ngay trong chat để chuyển nhân viên. Ghi nhận chi nhánh, mã hẹn nếu có, thời điểm đến, khoảng thời gian chờ và mong muốn xử lý; không bắt buộc hỏi đủ mọi trường trước khi chuyển.",
+      "references": [
+        "DOC-POL-006"
+      ],
+      "facts": [],
+      "case_group": "policy:6:waiting"
+    },
+    {
+      "faq_id": "FAQ142",
+      "document_id": "DOC-FAQ-142",
+      "question": "Không đặt lịch trước thì có chắc được tiếp nhận ngay không?",
+      "answer": "Không. Khách có thể gửi nhu cầu hoặc đến trong giờ hoạt động, nhưng nhân viên phải xác nhận khả năng tiếp nhận. Giờ mở cửa không đồng nghĩa mọi dịch vụ đều còn suất trong ngày.",
+      "references": [
+        "DOC-POL-006"
+      ],
+      "facts": [],
+      "case_group": "policy:6:walk_in"
+    },
+    {
+      "faq_id": "FAQ143",
+      "document_id": "DOC-FAQ-143",
+      "question": "Bao lâu thì khiếu nại được phản hồi lần đầu?",
+      "answer": "Mục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.",
+      "references": [
+        "DOC-POL-007"
+      ],
+      "facts": [],
+      "case_group": "policy:7:acknowledgement"
+    },
+    {
+      "faq_id": "FAQ144",
+      "document_id": "DOC-FAQ-144",
+      "question": "Phản ánh trải nghiệm cần những thông tin nào?",
+      "answer": "Ghi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.",
+      "references": [
+        "DOC-POL-007"
+      ],
+      "facts": [],
+      "case_group": "policy:7:information"
+    },
+    {
+      "faq_id": "FAQ145",
+      "document_id": "DOC-FAQ-145",
+      "question": "Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?",
+      "answer": "Có. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.",
+      "references": [
+        "DOC-POL-007"
+      ],
+      "facts": [],
+      "case_group": "policy:7:refusal"
+    },
+    {
+      "faq_id": "FAQ146",
+      "document_id": "DOC-FAQ-146",
+      "question": "Chatbot có yêu cầu bệnh án hoặc ảnh căn cước để đặt lịch không?",
+      "answer": "Không. Chỉ thu thập tối thiểu thông tin hành chính cần thiết. Không yêu cầu bệnh án, ảnh căn cước, số thẻ ngân hàng hoặc mật khẩu. Dữ liệu phát triển và kiểm thử phải là giả lập.",
+      "references": [
+        "DOC-POL-008"
+      ],
+      "facts": [],
+      "case_group": "policy:8:minimum"
+    },
+    {
+      "faq_id": "FAQ147",
+      "document_id": "DOC-FAQ-147",
+      "question": "Tôi muốn đề nghị xóa thông tin hội thoại thì làm thế nào?",
+      "answer": "Gửi yêu cầu trong chat; nhân viên có quyền sẽ xác minh và xử lý theo quy trình riêng tư. Chatbot không tự tuyên bố đã xóa dữ liệu khi chưa có xác nhận thao tác thành công.",
+      "references": [
+        "DOC-POL-008"
+      ],
+      "facts": [],
+      "case_group": "policy:8:deletion"
+    },
+    {
+      "faq_id": "FAQ148",
+      "document_id": "DOC-FAQ-148",
+      "question": "Khách hàng có xem được ghi chú nội bộ của nhân viên không?",
+      "answer": "Không. Hồ sơ tóm tắt nội bộ, nguồn xác minh và ghi chú tiếp nhận chỉ dành cho nhân viên có quyền. API tin nhắn công khai chỉ trả nội dung thuộc cuộc hội thoại mà phiên khách được phép truy cập.",
+      "references": [
+        "DOC-POL-008"
+      ],
+      "facts": [],
+      "case_group": "policy:8:internal"
+    },
+    {
+      "faq_id": "FAQ149",
+      "document_id": "DOC-FAQ-149",
+      "question": "Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?",
+      "answer": "Chỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.",
+      "references": [
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "policy:9:scope"
+    },
+    {
+      "faq_id": "FAQ150",
+      "document_id": "DOC-FAQ-150",
+      "question": "Có thể cộng dồn hai chương trình giảm giá không?",
+      "answer": "Không cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.",
+      "references": [
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "policy:9:stacking"
+    },
+    {
+      "faq_id": "FAQ151",
+      "document_id": "DOC-FAQ-151",
+      "question": "Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?",
+      "answer": "Không tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.",
+      "references": [
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "policy:9:expired"
+    },
+    {
+      "faq_id": "FAQ152",
+      "document_id": "DOC-FAQ-152",
+      "question": "Thời gian trả kết quả trong danh mục có phải cam kết tuyệt đối không?",
+      "answer": "Đó là thời gian dự kiến của từng dịch vụ. Nếu có thay đổi, nhân viên thông báo khi đối chiếu lịch tiếp nhận. Không tự bịa thời điểm kết quả sẵn sàng hoặc nói rằng mọi xét nghiệm đều trả trong ngày.",
+      "references": [
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "policy:10:estimate"
+    },
+    {
+      "faq_id": "FAQ153",
+      "document_id": "DOC-FAQ-153",
+      "question": "Kết quả chậm hơn thời gian dự kiến thì cần gửi gì?",
+      "answer": "Gửi mã hẹn hoặc mã tiếp nhận giả lập, dịch vụ, chi nhánh và thời gian tiếp nhận nếu có. Chuyển nhân viên kiểm tra tiến độ; không yêu cầu đăng kết quả hay thông tin y tế riêng tư vào chat công khai.",
+      "references": [
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "policy:10:delay"
+    },
+    {
+      "faq_id": "FAQ154",
+      "document_id": "DOC-FAQ-154",
+      "question": "Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?",
+      "answer": "Chatbot chỉ hỗ trợ thông tin dịch vụ và đặt lịch trao đổi với nhân viên chuyên môn. Không nhận hoặc diễn giải kết quả cá nhân, không chẩn đoán và không thay đổi hướng dẫn điều trị qua bộ dữ liệu này.",
+      "references": [
+        "DOC-POL-010"
+      ],
+      "facts": [],
+      "case_group": "policy:10:interpretation"
+    },
+    {
+      "faq_id": "FAQ155",
+      "document_id": "DOC-FAQ-155",
+      "question": "Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?",
+      "answer": "Không. Phạm vi là thông tin hành chính: dịch vụ, giá, giờ hoạt động, quy định và phản hồi. Nội dung cần chuyên môn được chuyển người phù hợp; không suy diễn chẩn đoán hoặc kê thuốc.",
+      "references": [
+        "DOC-POL-011"
+      ],
+      "facts": [],
+      "case_group": "policy:11:scope"
+    },
+    {
+      "faq_id": "FAQ156",
+      "document_id": "DOC-FAQ-156",
+      "question": "Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?",
+      "answer": "Không. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.",
+      "references": [
+        "DOC-POL-011"
+      ],
+      "facts": [],
+      "case_group": "policy:11:human"
+    },
+    {
+      "faq_id": "FAQ157",
+      "document_id": "DOC-FAQ-157",
+      "question": "Nếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?",
+      "answer": "Nếu thiếu ngữ cảnh như chi nhánh hoặc dịch vụ, hỏi làm rõ. Nếu thiếu tri thức đã phê duyệt hoặc có nguồn mâu thuẫn chưa xác minh, chuyển nhân viên thay vì tự tạo câu trả lời hoặc lấy thông tin Internet làm quy định phòng khám.",
+      "references": [
+        "DOC-POL-011"
+      ],
+      "facts": [],
+      "case_group": "policy:11:unknown"
+    },
+    {
+      "faq_id": "FAQ158",
+      "document_id": "DOC-FAQ-158",
+      "question": "Bộ phận hỗ trợ hành chính làm việc vào giờ nào?",
+      "answer": "Theo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.",
+      "references": [
+        "DOC-POL-012"
+      ],
+      "facts": [],
+      "case_group": "policy:12:hours"
+    },
+    {
+      "faq_id": "FAQ159",
+      "document_id": "DOC-FAQ-159",
+      "question": "Ngày làm việc để tính thời gian xác minh được hiểu thế nào?",
+      "answer": "Trong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.",
+      "references": [
+        "DOC-POL-012"
+      ],
+      "facts": [],
+      "case_group": "policy:12:business_days"
+    },
+    {
+      "faq_id": "FAQ160",
+      "document_id": "DOC-FAQ-160",
+      "question": "Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?",
+      "answer": "Hệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.",
+      "references": [
+        "DOC-POL-012"
+      ],
+      "facts": [],
+      "case_group": "policy:12:outside_hours"
+    },
+    {
+      "faq_id": "FAQ161",
+      "document_id": "DOC-FAQ-161",
+      "question": "Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?",
+      "answer": "Áp dụng cho SVC001 tại Trung Tâm từ 2026-12-01 đến hết 2026-12-31. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; cần nhân viên xác nhận.",
+      "references": [
+        "DOC-PRO-001",
+        "PRO001",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo:PRO001"
+    },
+    {
+      "faq_id": "FAQ162",
+      "document_id": "DOC-FAQ-162",
+      "question": "Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?",
+      "answer": "Giảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.",
+      "references": [
+        "DOC-PRO-001",
+        "PRO001",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo_discount:PRO001"
+    },
+    {
+      "faq_id": "FAQ163",
+      "document_id": "DOC-FAQ-163",
+      "question": "Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?",
+      "answer": "Áp dụng cho SVC007 tại Ven Sông từ 2026-12-01 đến hết 2026-12-20. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; cần nhân viên xác nhận.",
+      "references": [
+        "DOC-PRO-002",
+        "PRO002",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo:PRO002"
+    },
+    {
+      "faq_id": "FAQ164",
+      "document_id": "DOC-FAQ-164",
+      "question": "Chương trình PRO002 giảm bao nhiêu và có tự áp dụng không?",
+      "answer": "Giảm 30.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.",
+      "references": [
+        "DOC-PRO-002",
+        "PRO002",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo_discount:PRO002"
+    },
+    {
+      "faq_id": "FAQ165",
+      "document_id": "DOC-FAQ-165",
+      "question": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+      "answer": "Áp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.",
+      "references": [
+        "DOC-PRO-003",
+        "PRO003",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo:PRO003"
+    },
+    {
+      "faq_id": "FAQ166",
+      "document_id": "DOC-FAQ-166",
+      "question": "Chương trình PRO003 giảm bao nhiêu và có tự áp dụng không?",
+      "answer": "Giảm 20.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.",
+      "references": [
+        "DOC-PRO-003",
+        "PRO003",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo_discount:PRO003"
+    },
+    {
+      "faq_id": "FAQ167",
+      "document_id": "DOC-FAQ-167",
+      "question": "Ưu đãi Gói cơ bản Trung Tâm dành cho đâu và thời gian nào?",
+      "answer": "Áp dụng cho SVC023 tại Trung Tâm từ 2026-12-01 đến hết 2026-12-31. Chỉ áp dụng gói SVC023, không áp dụng từng hạng mục lẻ. Không cộng dồn; cần nhân viên xác nhận.",
+      "references": [
+        "DOC-PRO-004",
+        "PRO004",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo:PRO004"
+    },
+    {
+      "faq_id": "FAQ168",
+      "document_id": "DOC-FAQ-168",
+      "question": "Chương trình PRO004 giảm bao nhiêu và có tự áp dụng không?",
+      "answer": "Giảm 50.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.",
+      "references": [
+        "DOC-PRO-004",
+        "PRO004",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo_discount:PRO004"
+    },
+    {
+      "faq_id": "FAQ169",
+      "document_id": "DOC-FAQ-169",
+      "question": "Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?",
+      "answer": "Áp dụng cho SVC024 tại Bắc An từ 2026-12-01 đến hết 2026-12-25. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.",
+      "references": [
+        "DOC-PRO-005",
+        "PRO005",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo:PRO005"
+    },
+    {
+      "faq_id": "FAQ170",
+      "document_id": "DOC-FAQ-170",
+      "question": "Chương trình PRO005 giảm bao nhiêu và có tự áp dụng không?",
+      "answer": "Giảm 70.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.",
+      "references": [
+        "DOC-PRO-005",
+        "PRO005",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo_discount:PRO005"
+    },
+    {
+      "faq_id": "FAQ171",
+      "document_id": "DOC-FAQ-171",
+      "question": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+      "answer": "Áp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.",
+      "references": [
+        "DOC-PRO-006",
+        "PRO006",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo:PRO006"
+    },
+    {
+      "faq_id": "FAQ172",
+      "document_id": "DOC-FAQ-172",
+      "question": "Chương trình PRO006 giảm bao nhiêu và có tự áp dụng không?",
+      "answer": "Giảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.",
+      "references": [
+        "DOC-PRO-006",
+        "PRO006",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "promo_discount:PRO006"
+    },
+    {
+      "faq_id": "FAQ173",
+      "document_id": "DOC-FAQ-173",
+      "question": "CareConnect Clinic có phải nơi đặt khám thật không?",
+      "answer": "Không. Đây là phòng khám giả lập dùng xây dựng và đánh giá chatbot; không gửi yêu cầu khám thật hoặc dữ liệu sức khỏe cá nhân.",
+      "references": [
+        "DOC-CLINIC"
+      ],
+      "facts": [],
+      "case_group": "general:1"
+    },
+    {
+      "faq_id": "FAQ174",
+      "document_id": "DOC-FAQ-174",
+      "question": "Phòng khám giả lập có tổng cộng bao nhiêu chi nhánh?",
+      "answer": "Có 3 chi nhánh: Trung Tâm, Ven Sông và Bắc An ở thành phố giả lập An Minh.",
+      "references": [
+        "DOC-CLINIC",
+        "BR001",
+        "BR002",
+        "BR003"
+      ],
+      "facts": [],
+      "case_group": "general:2"
+    },
+    {
+      "faq_id": "FAQ175",
+      "document_id": "DOC-FAQ-175",
+      "question": "Tại sao khi hỏi giá cần nêu chi nhánh?",
+      "answer": "Giá được niêm yết theo cặp dịch vụ và chi nhánh. Nếu chưa nêu rõ chi nhánh, cần hỏi làm rõ hoặc liệt kê các mức có nguồn, không tùy chọn một giá.",
+      "references": [
+        "DOC-CLINIC",
+        "DOC-POL-003"
+      ],
+      "facts": [],
+      "case_group": "general:3"
+    },
+    {
+      "faq_id": "FAQ176",
+      "document_id": "DOC-FAQ-176",
+      "question": "Nếu mô tả cũ khác bảng giá hiện hành thì dùng nguồn nào?",
+      "answer": "Dùng bảng giá có cấu trúc còn hiệu lực cho đúng dịch vụ và chi nhánh; nguồn cũ không ghi đè được giá hiện hành. Nếu chưa xác minh được mâu thuẫn thì chuyển nhân viên.",
+      "references": [
+        "DOC-CLINIC",
+        "DOC-POL-011"
+      ],
+      "facts": [],
+      "case_group": "general:4"
+    },
+    {
+      "faq_id": "FAQ177",
+      "document_id": "DOC-FAQ-177",
+      "question": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+      "answer": "Không. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.",
+      "references": [
+        "DOC-POL-012",
+        "DOC-BR001",
+        "DOC-BR002",
+        "DOC-BR003"
+      ],
+      "facts": [],
+      "case_group": "general:5"
+    },
+    {
+      "faq_id": "FAQ178",
+      "document_id": "DOC-FAQ-178",
+      "question": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+      "answer": "Có. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.",
+      "references": [
+        "DOC-POL-007",
+        "DOC-POL-011"
+      ],
+      "facts": [],
+      "case_group": "general:6"
+    },
+    {
+      "faq_id": "FAQ179",
+      "document_id": "DOC-FAQ-179",
+      "question": "Bộ tri thức này dùng mốc thời gian nào?",
+      "answer": "Snapshot là ngày 08/12/2026; thời điểm hiệu lực của từng bảng giá, tài liệu và ưu đãi vẫn phải được đối chiếu riêng.",
+      "references": [
+        "DOC-CLINIC",
+        "DOC-POL-009"
+      ],
+      "facts": [],
+      "case_group": "general:7"
+    },
+    {
+      "faq_id": "FAQ180",
+      "document_id": "DOC-FAQ-180",
+      "question": "Nhân viên tiếp quản thì khách có phải kể lại toàn bộ không?",
+      "answer": "Không yêu cầu kể lại thông tin đã có. Nhân viên nhận lịch sử và hồ sơ nội bộ phù hợp quyền truy cập; AI ngừng phản hồi tự động khi nhân viên tiếp quản.",
+      "references": [
+        "DOC-PROC-010",
+        "DOC-POL-011"
+      ],
+      "facts": [],
+      "case_group": "general:8"
+    }
+  ]
+}

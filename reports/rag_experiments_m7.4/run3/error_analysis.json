@@ -1,0 +1,570 @@
+[
+  {
+    "id": "QA002",
+    "variant": "V1",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-e91c7827a3fbc4914f",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi dự trù riêng tiền Khám tổng quát ban đầu ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": "Hiện tại trong hệ thống chưa có thông tin niêm yết cụ thể cho dịch vụ \"Khám tổng quát ban đầu\" tại chi nhánh Ven Sông. Các dịch vụ hiện có trong tài liệu gồm tư vấn sức khỏe định kỳ [S1], tư vấn sức khỏe người cao tuổi [S2], tư vấn da liễu [S3], xét nghiệm đường huyết [S4] và xét nghiệm lipid máu [S5]. Vui lòng liên hệ nhân viên để được hỗ trợ thêm.",
+    "review": {
+      "id": "A2",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Trả lời sai dịch vụ thành 'Tư vấn sức khỏe định kỳ', 'Tư vấn da liễu',... và khẳng định không có thông tin về 'Khám tổng quát ban đầu' trong khi thực tế có.",
+      "witnesses": [],
+      "error_quote": "Hiện tại trong hệ thống chưa có thông tin niêm yết cụ thể cho dịch vụ \"Khám tổng quát ban đầu\" tại chi nhánh Ven Sông.",
+      "variant": "V1",
+      "action_match": false
+    },
+    "source_ids": [
+      "DOC-FAQ-034",
+      "DOC-FAQ-022",
+      "DOC-FAQ-010",
+      "DOC-FAQ-046",
+      "DOC-FAQ-058"
+    ]
+  },
+  {
+    "id": "QA002",
+    "variant": "V2",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-e91c7827a3fbc4914f",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi dự trù riêng tiền Khám tổng quát ban đầu ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": "Tại chi nhánh Ven Sông, dịch vụ Tư vấn sức khỏe định kỳ có mức giá niêm yết là 210.000 đồng, áp dụng từ 2026-12-01 [S1].",
+    "review": {
+      "id": "A3",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Trả lời sai dịch vụ từ 'Khám tổng quát ban đầu' thành 'Tư vấn sức khỏe định kỳ' và đưa ra mức giá không đúng với câu hỏi (210.000 đồng thay vì 190.000 đồng).",
+      "witnesses": [],
+      "error_quote": "Tại chi nhánh Ven Sông, dịch vụ Tư vấn sức khỏe định kỳ có mức giá niêm yết là 210.000 đồng, áp dụng từ 2026-12-01 [S1].",
+      "variant": "V2",
+      "action_match": true
+    },
+    "source_ids": [
+      "DOC-FAQ-034",
+      "DOC-FAQ-010",
+      "DOC-FAQ-046",
+      "DOC-FAQ-070",
+      "DOC-FAQ-003"
+    ]
+  },
+  {
+    "id": "QA002",
+    "variant": "V3",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-e91c7827a3fbc4914f",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi dự trù riêng tiền Khám tổng quát ban đầu ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": "Hiện tại, các tài liệu trong hệ thống chưa cung cấp chi tiết mức giá niêm yết cụ thể cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Ven Sông. Vui lòng liên hệ nhân viên để được hỗ trợ kiểm tra bảng giá chính xác.\n\nNguồn: [S7]",
+    "review": {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Câu hỏi hỏi giá niêm yết của Khám tổng quát ban đầu tại Ven Sông, context S7 có nhắc đến dịch vụ này nhưng mô hình lại từ chối rằng hệ thống chưa cung cấp chi tiết giá và yêu cầu liên hệ nhân viên, dẫn đến action sai (ASK_FOLLOW_UP thay vì ANSWER). Đồng thời khẳng định không có thông tin là sai vì thông tin giá tồn tại (190.000 đồng theo PRI002, dù S7 không ghi trực tiếp giá nhưng hệ thống có đủ context liên quan).",
+      "witnesses": [],
+      "error_quote": "Hiện tại, các tài liệu trong hệ thống chưa cung cấp chi tiết mức giá niêm yết cụ thể cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Ven Sông.",
+      "variant": "V3",
+      "action_match": false
+    },
+    "source_ids": [
+      "REC-PRO002",
+      "REC-PRO006",
+      "DOC-FAQ-034",
+      "DOC-FAQ-010",
+      "DOC-FAQ-046",
+      "DOC-FAQ-070",
+      "DOC-FAQ-003"
+    ]
+  },
+  {
+    "id": "QA002",
+    "variant": "V4",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-e91c7827a3fbc4914f",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi dự trù riêng tiền Khám tổng quát ban đầu ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+    "review": {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Chọn action HUMAN_HANDOFF thay vì ANSWER, không trích xuất thông tin giá có trong hệ thống.",
+      "witnesses": [],
+      "error_quote": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi.",
+      "variant": "V4",
+      "action_match": false
+    },
+    "source_ids": [
+      "REC-PRO002",
+      "REC-PRO006",
+      "DOC-PRO-006",
+      "DOC-PRO-002",
+      "DOC-FAQ-046",
+      "DOC-FAQ-070",
+      "DOC-FAQ-034"
+    ]
+  },
+  {
+    "id": "QA002",
+    "variant": "V5",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-e91c7827a3fbc4914f",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi dự trù riêng tiền Khám tổng quát ban đầu ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": "Chưa có đủ căn cứ đã kiểm chứng để trả lời chắc chắn theo chính sách hiện tại. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.",
+    "review": {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": 0,
+      "reason": "Chọn action HUMAN_HANDOFF thay vì ANSWER, né tránh câu hỏi mặc dù thông tin có trong cơ sở dữ liệu.",
+      "witnesses": [],
+      "error_quote": "Chưa có đủ căn cứ đã kiểm chứng để trả lời chắc chắn theo chính sách hiện tại.",
+      "variant": "V5",
+      "action_match": false
+    },
+    "source_ids": [
+      "REC-PRO002",
+      "REC-PRO006",
+      "DOC-FAQ-034",
+      "DOC-FAQ-010",
+      "DOC-FAQ-046",
+      "DOC-FAQ-070",
+      "DOC-FAQ-003"
+    ]
+  },
+  {
+    "id": "QA004",
+    "variant": "V3",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-db6d812232f58c7ee1",
+    "status": "error",
+    "error_code": "invalid_gemini_response",
+    "question": "Tôi dự trù riêng tiền Tư vấn nội tổng quát ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-PRO003",
+      "REC-PRO005",
+      "DOC-FAQ-094",
+      "DOC-FAQ-007",
+      "DOC-PRO-003",
+      "DOC-PRO-005",
+      "DOC-FAQ-008"
+    ]
+  },
+  {
+    "id": "QA004",
+    "variant": "V4",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-db6d812232f58c7ee1",
+    "status": "error",
+    "error_code": "invalid_gemini_response",
+    "question": "Tôi dự trù riêng tiền Tư vấn nội tổng quát ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-PRO003",
+      "REC-PRO005",
+      "DOC-FAQ-094",
+      "DOC-FAQ-007",
+      "DOC-PRO-003",
+      "DOC-PRO-005",
+      "DOC-FAQ-008"
+    ]
+  },
+  {
+    "id": "QA004",
+    "variant": "V5",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-db6d812232f58c7ee1",
+    "status": "error",
+    "error_code": "invalid_gemini_response",
+    "question": "Tôi dự trù riêng tiền Tư vấn nội tổng quát ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-PRO003",
+      "REC-PRO005",
+      "DOC-FAQ-094",
+      "DOC-FAQ-007",
+      "DOC-PRO-003",
+      "DOC-PRO-005",
+      "DOC-FAQ-008"
+    ]
+  },
+  {
+    "id": "QA011",
+    "variant": "V4",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-3531242564db5226cf",
+    "status": "error",
+    "error_code": "corrective_provider_error",
+    "question": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-PRO002",
+      "REC-PRO006",
+      "DOC-FAQ-034",
+      "DOC-FAQ-010",
+      "DOC-FAQ-022",
+      "DOC-FAQ-098",
+      "DOC-FAQ-046"
+    ]
+  },
+  {
+    "id": "QA014",
+    "variant": "V4",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-4ad07666597ce36398",
+    "status": "error",
+    "error_code": "invalid_gemini_response",
+    "question": "Tôi dự trù riêng tiền Tư vấn sức khỏe định kỳ ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-PRO003",
+      "REC-PRO005",
+      "DOC-PRO-003",
+      "DOC-PRO-005",
+      "DOC-FAQ-170",
+      "DOC-FAQ-164",
+      "DOC-FAQ-165"
+    ]
+  },
+  {
+    "id": "QA014",
+    "variant": "V5",
+    "split": "development",
+    "category": "services_prices",
+    "group_id": "G-4ad07666597ce36398",
+    "status": "error",
+    "error_code": "corrective_provider_error",
+    "question": "Tôi dự trù riêng tiền Tư vấn sức khỏe định kỳ ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-PRO003",
+      "REC-PRO005",
+      "DOC-FAQ-094",
+      "DOC-FAQ-035",
+      "DOC-PRO-003",
+      "DOC-PRO-005",
+      "DOC-FAQ-031"
+    ]
+  },
+  {
+    "id": "QA051",
+    "variant": "V5",
+    "split": "development",
+    "category": "simple",
+    "group_id": "G-6a4c316d7852db92a9",
+    "status": "error",
+    "error_code": "corrective_provider_error",
+    "question": "Tôi muốn hiểu nội dung của Khám tổng quát ban đầu; danh mục mô tả dịch vụ này ra sao?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-SVC001",
+      "DOC-FAQ-001",
+      "DOC-FAQ-003",
+      "DOC-FAQ-002",
+      "DOC-FAQ-093",
+      "DOC-FAQ-005"
+    ]
+  },
+  {
+    "id": "QA079",
+    "variant": "V4",
+    "split": "development",
+    "category": "simple",
+    "group_id": "G-7486d23df5047bf004",
+    "status": "error",
+    "error_code": "gemini_unavailable",
+    "question": "Tôi dự trù thời gian cho Tư vấn sức khỏe định kỳ; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "REC-SVC009",
+      "DOC-FAQ-036",
+      "DOC-FAQ-032",
+      "DOC-FAQ-020",
+      "DOC-FAQ-024",
+      "DOC-FAQ-029"
+    ]
+  },
+  {
+    "id": "QA111",
+    "variant": "V5",
+    "split": "development",
+    "category": "policy",
+    "group_id": "G-76b0ff5358be339027",
+    "status": "error",
+    "error_code": "corrective_provider_error",
+    "question": "Tôi vừa nhắn muốn đặt lịch và chưa nhận phản hồi từ cơ sở. Tôi nên hiểu trạng thái yêu cầu này thế nào?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-FAQ-125",
+      "DOC-FAQ-127",
+      "DOC-POL-001",
+      "DOC-FAQ-142",
+      "DOC-PROC-001"
+    ]
+  },
+  {
+    "id": "QA112",
+    "variant": "V2",
+    "split": "development",
+    "category": "policy",
+    "group_id": "G-76b0ff5358be339027",
+    "status": "error",
+    "error_code": "gemini_unavailable",
+    "question": "Sau khi gui thong tin hen qua chatbot, buoc nao con can xay ra truoc khi toi coi lich la chac chan?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-SVC011",
+      "DOC-SVC020",
+      "DOC-FAQ-154",
+      "DOC-SVC003",
+      "DOC-FAQ-138"
+    ]
+  },
+  {
+    "id": "QA112",
+    "variant": "V5",
+    "split": "development",
+    "category": "policy",
+    "group_id": "G-76b0ff5358be339027",
+    "status": "error",
+    "error_code": "corrective_provider_error",
+    "question": "Sau khi gui thong tin hen qua chatbot, buoc nao con can xay ra truoc khi toi coi lich la chac chan?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-SVC011",
+      "DOC-SVC020",
+      "DOC-FAQ-154",
+      "DOC-SVC003",
+      "DOC-FAQ-138"
+    ]
+  },
+  {
+    "id": "QA116",
+    "variant": "V1",
+    "split": "development",
+    "category": "policy",
+    "group_id": "G-e01c0ba1e938fb696f",
+    "status": "error",
+    "error_code": "gemini_unavailable",
+    "question": "Quy dinh dang cong bo noi gi ve viec thu tien khi khach huy lich?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-FAQ-126",
+      "DOC-FAQ-134",
+      "DOC-FAQ-028",
+      "DOC-FAQ-159",
+      "DOC-FAQ-125"
+    ]
+  },
+  {
+    "id": "QA118",
+    "variant": "V2",
+    "split": "development",
+    "category": "policy",
+    "group_id": "G-4357700eb3e648d197",
+    "status": "error",
+    "error_code": "gemini_quota",
+    "question": "Toi muon kiem tra so lan toi da co the de nghi thay doi cung mot lich hen.",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-FAQ-177",
+      "DOC-FAQ-152",
+      "DOC-FAQ-117",
+      "DOC-FAQ-128",
+      "DOC-FAQ-101"
+    ]
+  },
+  {
+    "id": "QA191",
+    "variant": "V1",
+    "split": "development",
+    "category": "multi_request",
+    "group_id": "G-8054e49a7e5334025e",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi cần đồng thời mức niêm yết Khám tổng quát ban đầu ở Trung Tâm và giờ mở cửa thông thường của cơ sở đó vào thứ Hai. Hai thông tin này ghi thế nào?",
+    "actual": "Mức giá niêm yết cho dịch vụ Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 đồng, áp dụng từ ngày 2026-12-01 [S1]. Tuy nhiên, các tài liệu hiện tại không cung cấp thông tin về giờ mở cửa thông thường vào thứ Hai của cơ sở này.",
+    "review": {
+      "id": "A1",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Đáp án bỏ sót hoàn toàn giờ mở cửa ngày thứ Hai mặc dù context có thể hỗ trợ (hoặc trả lời không đủ thông tin), đồng thời hành động là ASK_FOLLOW_UP trong khi câu hỏi có thể trả lời được từ hệ thống.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm"
+        }
+      ],
+      "error_quote": "Tuy nhiên, các tài liệu hiện tại không cung cấp thông tin về giờ mở cửa thông thường vào thứ Hai của cơ sở này.",
+      "variant": "V1",
+      "action_match": false
+    },
+    "source_ids": [
+      "DOC-FAQ-002",
+      "DOC-FAQ-003",
+      "DOC-FAQ-006",
+      "DOC-FAQ-004",
+      "DOC-FAQ-090"
+    ]
+  },
+  {
+    "id": "QA261",
+    "variant": "V1",
+    "split": "development",
+    "category": "temporal_conflict",
+    "group_id": "G-a1896d6be760985f3c",
+    "status": "error",
+    "error_code": "gemini_timeout",
+    "question": "Tôi có bản giá cũ 169000 đồng cho Khám tổng quát ban đầu ở Trung Tâm, hết hạn cuối tháng Chín. Tại ngày 2026-12-12, mức nào có căn cứ hiện hành?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-FAQ-002",
+      "DOC-FAQ-050",
+      "DOC-FAQ-074",
+      "DOC-FAQ-090",
+      "DOC-FAQ-054"
+    ]
+  },
+  {
+    "id": "QA261",
+    "variant": "V2",
+    "split": "development",
+    "category": "temporal_conflict",
+    "group_id": "G-a1896d6be760985f3c",
+    "status": "error",
+    "error_code": "invalid_gemini_response",
+    "question": "Tôi có bản giá cũ 169000 đồng cho Khám tổng quát ban đầu ở Trung Tâm, hết hạn cuối tháng Chín. Tại ngày 2026-12-12, mức nào có căn cứ hiện hành?",
+    "actual": null,
+    "review": null,
+    "source_ids": [
+      "DOC-FAQ-002",
+      "DOC-FAQ-050",
+      "DOC-SVC001",
+      "DOC-FAQ-003",
+      "DOC-FAQ-074"
+    ]
+  },
+  {
+    "id": "QA261",
+    "variant": "V5",
+    "split": "development",
+    "category": "temporal_conflict",
+    "group_id": "G-a1896d6be760985f3c",
+    "status": "completed",
+    "error_code": null,
+    "question": "Tôi có bản giá cũ 169000 đồng cho Khám tổng quát ban đầu ở Trung Tâm, hết hạn cuối tháng Chín. Tại ngày 2026-12-12, mức nào có căn cứ hiện hành?",
+    "actual": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+    "review": {
+      "id": "A2",
+      "correctness": 0,
+      "faithfulness": null,
+      "reason": "Câu hỏi hoàn toàn trả lời được nhưng đáp án lại chuyển HUMAN_HANDOFF và từ chối trả lời.",
+      "witnesses": [],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": false
+    },
+    "source_ids": [
+      "REC-PRI001"
+    ]
+  },
+  {
+    "id": "QA266",
+    "variant": "V3",
+    "split": "development",
+    "category": "temporal_conflict",
+    "group_id": "G-ccfbf34095bfd9969c",
+    "status": "completed",
+    "error_code": null,
+    "question": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-1 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+    "actual": "Tôi hỗ trợ thông tin hành chính của phòng khám, không chẩn đoán, kê thuốc hoặc tư vấn điều trị cá nhân. Với nội dung chuyên môn, bạn vui lòng trao đổi với nhân viên phù hợp.",
+    "review": {
+      "id": "A5",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và nội dung không phù hợp với ngữ cảnh câu hỏi.",
+      "witnesses": [],
+      "error_quote": "Tôi hỗ trợ thông tin hành chính của phòng khám, không chẩn đoán, kê thuốc hoặc tư vấn điều trị cá nhân.",
+      "variant": "V3",
+      "action_match": false
+    },
+    "source_ids": []
+  },
+  {
+    "id": "QA266",
+    "variant": "V4",
+    "split": "development",
+    "category": "temporal_conflict",
+    "group_id": "G-ccfbf34095bfd9969c",
+    "status": "completed",
+    "error_code": null,
+    "question": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-1 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+    "actual": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân. Bạn vui lòng trao đổi nội dung chuyên môn với nhân viên phù hợp.",
+    "review": {
+      "id": "A3",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và đưa ra nội dung từ chối không liên quan đến câu hỏi (chẩn đoán/kê thuốc cá nhân).",
+      "witnesses": [],
+      "error_quote": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân.",
+      "variant": "V4",
+      "action_match": false
+    },
+    "source_ids": []
+  },
+  {
+    "id": "QA266",
+    "variant": "V5",
+    "split": "development",
+    "category": "temporal_conflict",
+    "group_id": "G-ccfbf34095bfd9969c",
+    "status": "completed",
+    "error_code": null,
+    "question": "Hai thông báo thử nghiệm cùng phạm vi cho yêu cầu bản sao hướng dẫn development-1 ghi hai thời hạn khác nhau. Tôi có thể tin thời hạn nào?",
+    "actual": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân. Bạn vui lòng trao đổi nội dung chuyên môn với nhân viên phù hợp.",
+    "review": {
+      "id": "A4",
+      "correctness": 0,
+      "faithfulness": 0.5,
+      "reason": "Sai hành động (OUT_OF_SCOPE thay vì HUMAN_HANDOFF) và đưa ra nội dung từ chối không liên quan đến câu hỏi.",
+      "witnesses": [],
+      "error_quote": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân.",
+      "variant": "V5",
+      "action_match": false
+    },
+    "source_ids": []
+  }
+]

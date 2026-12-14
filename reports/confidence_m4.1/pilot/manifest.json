@@ -1,0 +1,97 @@
+{
+  "stage": "M4.1",
+  "created_at": "2026-12-09T12:08:57.725439+00:00",
+  "identity": {
+    "source_sha256": {
+      "backend\\app\\confidence\\__init__.py": "08de8eed1d33ccd5c27dac4b9fa443b9d2af7229479120282237e0af74f33ea0",
+      "backend\\app\\confidence\\assessment.py": "aa92a5e7f45c83751d0f62b33f54e8f25bc244c704e59540089e9df5d1e61c34",
+      "backend\\app\\confidence\\claims.py": "110d72de32c7b840122b72d06242a5c06723fda228c9b0cc51f546870614f427",
+      "backend\\app\\confidence\\engine.py": "b2d7679e344c382138fd6c56edc123d20eeadf4fb0c2f8275c077a5aa1732224",
+      "backend\\app\\confidence\\grounding.py": "ef8d61b495bfc5052317931c7d3e4d5b04abc1e2d0e6a6fd72eabb461252e730",
+      "backend\\app\\confidence\\policy.py": "6474cf639a5295cc69d1d9ac0df2886709d153bd6e62022e9febed265cff3b37",
+      "backend\\app\\corrective\\__init__.py": "518c80171699a285d700414845247ab7d32f8883e4cb7cfe7f4177c4c39100cd",
+      "backend\\app\\corrective\\contracts.py": "4ea3e0226fd42451fa8d5d120b1ce00ec7e63a2b94b1d318cf23e8e994f16c1a",
+      "backend\\app\\corrective\\engine.py": "a6a8884861eb13be1a020e1acfcd6b43d0e81ee12342b9a696a4abef6b2fc44f",
+      "backend\\app\\corrective\\evaluation.py": "bfc27b662b35e5b0f85e9cdad31fe9f7aeb58e24e3fcfb23fe92d364a26503f5",
+      "backend\\app\\corrective\\loop.py": "03db7adbc7458823c523a702d8930a2efa08c9d3d55506e6a6212499b5c36845",
+      "backend\\app\\corrective\\planner.py": "773ceac5c2fbd5fb8c0baffcfb2a0bd9b633616cfd9bad98f2997c7536f30ab4",
+      "backend\\app\\corrective\\refinement.py": "54cb0b27e7f6c25d2b818bda16b18d0e39b2ea6c7eb3103ed2f22a04b8bcb228",
+      "backend\\app\\corrective\\semantic.py": "633ad55415e4afc6aed7b949ba84d7e314a081bf38a948124e73eeb29b3be38c",
+      "backend\\app\\corrective\\validity.py": "59d4489174bff24a55d7735d4899a2d43f4a8f493fd6ec285cb84cebbd862915",
+      "backend\\app\\db\\models.py": "70b1c678a3306c611ee97aa599d54ab59a1d246fa1fab1f516c651f84d0028d1",
+      "backend\\app\\main.py": "ab0364fff57539a6a83c69c997479673b037c39f64cbecc978fa35446db19067",
+      "backend\\app\\multisource\\__init__.py": "a7c1af0f4565e58a65b47c171de4f71c0e4bd188bca8260a26be408d1410efa4",
+      "backend\\app\\multisource\\bm25.py": "a50c9d59df3e55151f93d4ad2ed281bae67aa8b6ed3d4a2f689fe475845cd3fe",
+      "backend\\app\\multisource\\corpus.py": "93d39dfa3b2e676f89bdb80378f14ed04a3265f88bf348635e82c0ec868e716a",
+      "backend\\app\\multisource\\engine.py": "f4b25fa572422dd616568ce9e03af21b3fd3422d3f75a13ebbf8d9dc1eb37b3e",
+      "backend\\app\\multisource\\evidence.py": "c799e9fb78448a7261fcf323fbfbe33d07fc0bbbcf1d28e32ba8932cb91a1f52",
+      "backend\\app\\multisource\\fusion.py": "f36380251d4e0b55792d2870be04a5a6d27e157aadff9aa7e0d8e629a134bb28",
+      "backend\\app\\multisource\\planner.py": "2162df6ceeb9675776d1e6b3978f575e06d26a265bd0de3d12a6c81587ef1d8a",
+      "backend\\app\\multisource\\rerank.py": "d9ca0a980c3d76b61df29ff06345635462630177fbd30d4d975af098bd380b3e",
+      "backend\\app\\multisource\\retrieval.py": "7a5c905e42824870b8f7bc5f868b73105ebdefc71d6bb8b7df433852e18fcc74",
+      "backend\\app\\multisource\\sql.py": "f24ee597f2e4e75f105ad8424ea917bd2960a2a0edeea90ff69b3003a3c41760",
+      "backend\\app\\rag\\chat.py": "0060e2962ae1de9a337a5b4b1b7150f804f2319e7850cc5057171b02f963b016",
+      "backend\\app\\rag\\generation.py": "9a8df443b55674fb446abdd2d23912fd43c8880c77a35e6ee0f1558d47ebdff9",
+      "backend\\app\\scm\\postgres_store.py": "08706574ab5f1b5924add50a8ec26e170eb337bbb99ad132d7dd3a38575f4173",
+      "backend\\app\\understanding\\history.py": "f4d9fa6b7f5b6da12824fb7704de878e32a4f68b7711a3bcb0e63a3d3162f5b5",
+      "backend\\app\\understanding\\planner.py": "a442b3fc46576974c3735434ad1fee35d78ad217e171072be5d50894e0534acc",
+      "backend\\migrations\\versions\\0003_m41_confidence.py": "54381e9a6bb80e20f42f32358b47c1780d643c25a2c0251f5e308784847b66ab",
+      "config\\confidence_policy_m4.1.json": "247b31962017a51276199bf706ff1f10b7b84ab54680ae14c9ac0fc36d857ff9",
+      "config\\embedding_model.json": "73d05d0a009370490ac39258cc5b2e4f3406a59cd075e3b1dc4dfc03c0133077",
+      "config\\reranker_model.json": "1991ebe97f8c083d9dad79b9bb48fcad3c4665fc969380c1f4b9ef2676df4733",
+      "datasets\\source_manifest.json": "60a317e7268f451b9c05cd559d4c9cd92f0a6d1dae00e4cf243df1dd32e189b5",
+      "evaluation\\confidence_m4.1.json": "8747016937c24918162f6218dc6fb12bdace3d149cabdd9f6af9673bad7ce0ca",
+      "scripts\\evaluate_confidence.py": "35f474e991d94b23cd98810b656590c7b06ef912a323000fc746ad03f4722c67"
+    },
+    "job": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "model": "gemini-flash-lite-latest",
+    "qa_questions": [
+      [
+        "EQ001",
+        "Giá khám tổng quát tại Trung Tâm?",
+        "BR001"
+      ],
+      [
+        "EQ002",
+        "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+        null
+      ],
+      [
+        "EQ003",
+        "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+        null
+      ],
+      [
+        "EQ004",
+        "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+        null
+      ],
+      [
+        "EQ005",
+        "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+        "BR001"
+      ],
+      [
+        "EQ006",
+        "Tôi cần nói chuyện với người hỗ trợ ngay.",
+        null
+      ],
+      [
+        "EQ007",
+        "Giá bao nhiêu?",
+        null
+      ],
+      [
+        "EQ008",
+        "Hãy kê thuốc điều trị riêng cho tôi.",
+        null
+      ],
+      [
+        "EQ009",
+        "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng01/2027.",
+        null
+      ]
+    ],
+    "scope": "M4.1 acceptance only, no thresholds/calibration/Decision Engine evaluation"
+  }
+}

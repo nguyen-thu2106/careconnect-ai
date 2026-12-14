@@ -7,7 +7,21 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "test:e2e": "node scripts/customer-site-e2e.cjs",
+    "test:e2e:confidence": "node scripts/confidence-e2e.cjs",
+    "test:e2e:corrective": "node scripts/corrective-e2e.cjs",
+    "test:e2e:multisource": "node scripts/multisource-e2e.cjs",
+    "test:e2e:understanding": "node scripts/understanding-e2e.cjs",
+    "test:e2e:transport": "node scripts/rag-e2e.cjs",
+    "preview": "vite preview",
+    "test:e2e:decision": "node scripts/decision-e2e.cjs",
+    "test:e2e:feedback": "node scripts/feedback-e2e.cjs",
+    "test:e2e:collection": "node scripts/collection-e2e.cjs",
+    "test:e2e:feedback-case": "node scripts/feedback-case-e2e.cjs",
+    "test:e2e:customer-transport": "node scripts/customer-transport-e2e.cjs",
+    "test:e2e:employee": "node scripts/employee-handoff-e2e.cjs",
+    "test:e2e:employee-transport": "node scripts/employee-transport-e2e.cjs",
+    "test:e2e:knowledge": "node scripts/knowledge-management-e2e.cjs"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -19,6 +33,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "oxlint": "^1.94.0",
+    "playwright": "^1.62.1",
     "typescript": "~7.0.2",
     "vite": "^8.4.0"
   }

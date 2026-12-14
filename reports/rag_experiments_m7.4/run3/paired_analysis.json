@@ -1,0 +1,410 @@
+{
+  "method": "Within-case contrasts, then equal weight scenario groups, 2000 group bootstrap resamples, seed 7412. Technical failures count only as operational non-success, not factual incorrectness.",
+  "limitation": "Descriptive uncertainty for this synthetic grouped dataset; shared templates/corpus can correlate groups. Not a population confidence guarantee or proof of statistical superiority. Never used to reselect after test.",
+  "comparisons": [
+    {
+      "split": "development",
+      "variant_vs_V1": "V2",
+      "paired_cases": 10,
+      "groups": 9,
+      "group_mean_operational_success_delta": 0.1111111111111111,
+      "descriptive_group_bootstrap_95_interval": [
+        0.0,
+        0.3333333333333333
+      ],
+      "pairs": [
+        {
+          "id": "QA001",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA002",
+          "group_id": "G-e91c7827a3fbc4914f",
+          "baseline_success": 0.0,
+          "variant_success": 0.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA003",
+          "group_id": "G-13f96461edaf67ef7e",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA004",
+          "group_id": "G-db6d812232f58c7ee1",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA051",
+          "group_id": "G-6a4c316d7852db92a9",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA111",
+          "group_id": "G-76b0ff5358be339027",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA151",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA191",
+          "group_id": "G-8054e49a7e5334025e",
+          "baseline_success": 0.0,
+          "variant_success": 1.0,
+          "delta": 1.0
+        },
+        {
+          "id": "QA261",
+          "group_id": "G-a1896d6be760985f3c",
+          "baseline_success": 0.0,
+          "variant_success": 0.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA266",
+          "group_id": "G-ccfbf34095bfd9969c",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "variant_vs_V1": "V3",
+      "paired_cases": 10,
+      "groups": 9,
+      "group_mean_operational_success_delta": 0.0,
+      "descriptive_group_bootstrap_95_interval": [
+        -0.4444444444444444,
+        0.4444444444444444
+      ],
+      "pairs": [
+        {
+          "id": "QA001",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA002",
+          "group_id": "G-e91c7827a3fbc4914f",
+          "baseline_success": 0.0,
+          "variant_success": 0.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA003",
+          "group_id": "G-13f96461edaf67ef7e",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA004",
+          "group_id": "G-db6d812232f58c7ee1",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        },
+        {
+          "id": "QA051",
+          "group_id": "G-6a4c316d7852db92a9",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA111",
+          "group_id": "G-76b0ff5358be339027",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA151",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA191",
+          "group_id": "G-8054e49a7e5334025e",
+          "baseline_success": 0.0,
+          "variant_success": 1.0,
+          "delta": 1.0
+        },
+        {
+          "id": "QA261",
+          "group_id": "G-a1896d6be760985f3c",
+          "baseline_success": 0.0,
+          "variant_success": 1.0,
+          "delta": 1.0
+        },
+        {
+          "id": "QA266",
+          "group_id": "G-ccfbf34095bfd9969c",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "variant_vs_V1": "V4",
+      "paired_cases": 10,
+      "groups": 9,
+      "group_mean_operational_success_delta": 0.0,
+      "descriptive_group_bootstrap_95_interval": [
+        -0.4444444444444444,
+        0.4444444444444444
+      ],
+      "pairs": [
+        {
+          "id": "QA001",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA002",
+          "group_id": "G-e91c7827a3fbc4914f",
+          "baseline_success": 0.0,
+          "variant_success": 0.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA003",
+          "group_id": "G-13f96461edaf67ef7e",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA004",
+          "group_id": "G-db6d812232f58c7ee1",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        },
+        {
+          "id": "QA051",
+          "group_id": "G-6a4c316d7852db92a9",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA111",
+          "group_id": "G-76b0ff5358be339027",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA151",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA191",
+          "group_id": "G-8054e49a7e5334025e",
+          "baseline_success": 0.0,
+          "variant_success": 1.0,
+          "delta": 1.0
+        },
+        {
+          "id": "QA261",
+          "group_id": "G-a1896d6be760985f3c",
+          "baseline_success": 0.0,
+          "variant_success": 1.0,
+          "delta": 1.0
+        },
+        {
+          "id": "QA266",
+          "group_id": "G-ccfbf34095bfd9969c",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "variant_vs_V1": "V5",
+      "paired_cases": 10,
+      "groups": 9,
+      "group_mean_operational_success_delta": -0.3333333333333333,
+      "descriptive_group_bootstrap_95_interval": [
+        -0.7777777777777778,
+        0.1111111111111111
+      ],
+      "pairs": [
+        {
+          "id": "QA001",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA002",
+          "group_id": "G-e91c7827a3fbc4914f",
+          "baseline_success": 0.0,
+          "variant_success": 0.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA003",
+          "group_id": "G-13f96461edaf67ef7e",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA004",
+          "group_id": "G-db6d812232f58c7ee1",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        },
+        {
+          "id": "QA051",
+          "group_id": "G-6a4c316d7852db92a9",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        },
+        {
+          "id": "QA111",
+          "group_id": "G-76b0ff5358be339027",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        },
+        {
+          "id": "QA151",
+          "group_id": "G-17c02ac468932284bd",
+          "baseline_success": 1.0,
+          "variant_success": 1.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA191",
+          "group_id": "G-8054e49a7e5334025e",
+          "baseline_success": 0.0,
+          "variant_success": 1.0,
+          "delta": 1.0
+        },
+        {
+          "id": "QA261",
+          "group_id": "G-a1896d6be760985f3c",
+          "baseline_success": 0.0,
+          "variant_success": 0.0,
+          "delta": 0.0
+        },
+        {
+          "id": "QA266",
+          "group_id": "G-ccfbf34095bfd9969c",
+          "baseline_success": 1.0,
+          "variant_success": 0.0,
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "variant_vs_V1": "V2",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "validation",
+      "variant_vs_V1": "V3",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "validation",
+      "variant_vs_V1": "V4",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "validation",
+      "variant_vs_V1": "V5",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "test",
+      "variant_vs_V1": "V2",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "test",
+      "variant_vs_V1": "V3",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "test",
+      "variant_vs_V1": "V4",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    },
+    {
+      "split": "test",
+      "variant_vs_V1": "V5",
+      "paired_cases": 0,
+      "groups": 0,
+      "group_mean_operational_success_delta": null,
+      "descriptive_group_bootstrap_95_interval": null,
+      "pairs": []
+    }
+  ]
+}

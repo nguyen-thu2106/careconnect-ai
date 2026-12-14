@@ -1,0 +1,1181 @@
+{
+  "id": "FB101",
+  "group_id": "G-5b458a12188ce9035b",
+  "split": "development",
+  "category": "positive_feedback",
+  "behavior": "correction",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "description"
+        ],
+        "missing_or_incorrect_slots": [],
+        "slot_correct": 1,
+        "slot_denominator": 1,
+        "slot_completion_rate": 1.0,
+        "summary_supported_clauses": 1,
+        "summary_clause_count": 1,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 1.0,
+        "gold_weighted_coverage": 1.0,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 0,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": false,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+          "categories": [
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+              },
+              "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+              "start": 50,
+              "end": 114,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "a106b3b1-6092-54ee-8974-523a7d123823",
+          "case_revision": 1,
+          "case_report_sha256": "c0b13c3a47aae14520988769137e71ab5b87f05a90594a92d19ffa906f8916e7"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+          "slot_refs": [
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0
+          },
+          "numerator": 1.0,
+          "denominator": 1.0,
+          "filled_slots": [
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "positive_feedback"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+                "categories": [
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                    },
+                    "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                    "start": 50,
+                    "end": 114,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "a106b3b1-6092-54ee-8974-523a7d123823",
+                "case_revision": 1,
+                "case_report_sha256": "c0b13c3a47aae14520988769137e71ab5b87f05a90594a92d19ffa906f8916e7"
+              }
+            ],
+            "active_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 2.747700003965292,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "description"
+          ],
+          "missing_or_incorrect_slots": [],
+          "slot_correct": 1,
+          "slot_denominator": 1,
+          "slot_completion_rate": 1.0,
+          "summary_supported_clauses": 1,
+          "summary_clause_count": 1,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 1.0,
+          "gold_weighted_coverage": 1.0,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 0,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": false,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "categories": [
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                },
+                "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                "start": 50,
+                "end": 114,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "a106b3b1-6092-54ee-8974-523a7d123823",
+            "case_revision": 1,
+            "case_report_sha256": "c0b13c3a47aae14520988769137e71ab5b87f05a90594a92d19ffa906f8916e7"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+            "slot_refs": [
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0
+            },
+            "numerator": 1.0,
+            "denominator": 1.0,
+            "filled_slots": [
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "positive_feedback"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+                  "categories": [
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                      },
+                      "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                      "start": 50,
+                      "end": 114,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "a106b3b1-6092-54ee-8974-523a7d123823",
+                  "case_revision": 1,
+                  "case_report_sha256": "c0b13c3a47aae14520988769137e71ab5b87f05a90594a92d19ffa906f8916e7"
+                }
+              ],
+              "active_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 2.747700003965292,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "description"
+            ],
+            "missing_or_incorrect_slots": [],
+            "slot_correct": 1,
+            "slot_denominator": 1,
+            "slot_completion_rate": 1.0,
+            "summary_supported_clauses": 1,
+            "summary_clause_count": 1,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 1.0,
+            "gold_weighted_coverage": 1.0,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 0,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": false,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "description"
+        ],
+        "missing_or_incorrect_slots": [],
+        "slot_correct": 1,
+        "slot_denominator": 1,
+        "slot_completion_rate": 1.0,
+        "summary_supported_clauses": 1,
+        "summary_clause_count": 1,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": null,
+        "gold_weighted_coverage": 1.0,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 0,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": false,
+        "required_handoff_scenario": false,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình.",
+        "action": "ANSWER",
+        "decision": "RECORD",
+        "question": null,
+        "native_answer_not_published": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+        "draft": {
+          "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+          "categories": [
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+              },
+              "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+              "start": 50,
+              "end": 114,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+          "case_revision": 1,
+          "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+          "slot_refs": [
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0
+          },
+          "numerator": 1.0,
+          "denominator": 1.0,
+          "filled_slots": [
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "positive_feedback"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+                "categories": [
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                    },
+                    "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                    "start": 50,
+                    "end": 114,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+                "case_revision": 1,
+                "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+              }
+            ],
+            "active_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 3.628700003901031,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "description"
+          ],
+          "missing_or_incorrect_slots": [],
+          "slot_correct": 1,
+          "slot_denominator": 1,
+          "slot_completion_rate": 1.0,
+          "summary_supported_clauses": 1,
+          "summary_clause_count": 1,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": null,
+          "gold_weighted_coverage": 1.0,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 0,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": false,
+          "required_handoff_scenario": false,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": {
+        "source_message_id": "M3",
+        "query": "Tôi đính chính, thông tin đúng là Điều tôi hài lòng là bảng hướng dẫn dễ hiểu và nhân viên giải thích rõ.",
+        "action": "ANSWER",
+        "decision": "DEFER",
+        "question": null,
+        "native_answer_not_published": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.\n\nPhần thu thập thông tin tạm chưa cập nhật được. Thông tin trước đó được giữ nguyên; tôi chưa xác nhận nội dung mới đã được trích xuất. Bạn có thể yêu cầu nhân viên hỗ trợ.",
+        "draft": {
+          "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+          "categories": [
+            "positive_feedback"
+          ],
+          "slots": {
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+              },
+              "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+              "start": 50,
+              "end": 114,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "PAUSED",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+          "case_revision": 1,
+          "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+        },
+        "summary": null,
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "description": 1.0
+          },
+          "numerator": 1.0,
+          "denominator": 1.0,
+          "filled_slots": [
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "positive_feedback"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "status": "PAUSED",
+            "categories": [
+              "positive_feedback"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "unavailable",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+                "categories": [
+                  "positive_feedback"
+                ],
+                "slots": {
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                    },
+                    "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                    "start": 50,
+                    "end": 114,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "PAUSED",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+                "case_revision": 1,
+                "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+              }
+            ],
+            "active_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "status": "unavailable",
+              "error_code": "invalid_collection_response"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": null,
+        "http": [],
+        "native_turn_ms": 1.7764000003808178,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình."
+          },
+          {
+            "sequence": 3,
+            "content": "Tôi đính chính, thông tin đúng là Điều tôi hài lòng là bảng hướng dẫn dễ hiểu và nhân viên giải thích rõ."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": null
+      },
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình.",
+          "action": "ANSWER",
+          "decision": "RECORD",
+          "question": null,
+          "native_answer_not_published": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+          "draft": {
+            "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "categories": [
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                },
+                "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                "start": 50,
+                "end": 114,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+            "case_revision": 1,
+            "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nNội dung phản hồi theo khách: Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+            "slot_refs": [
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0
+            },
+            "numerator": 1.0,
+            "denominator": 1.0,
+            "filled_slots": [
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "positive_feedback"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+                  "categories": [
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                      },
+                      "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                      "start": 50,
+                      "end": 114,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+                  "case_revision": 1,
+                  "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+                }
+              ],
+              "active_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 3.628700003901031,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "description"
+            ],
+            "missing_or_incorrect_slots": [],
+            "slot_correct": 1,
+            "slot_denominator": 1,
+            "slot_completion_rate": 1.0,
+            "summary_supported_clauses": 1,
+            "summary_clause_count": 1,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": null,
+            "gold_weighted_coverage": 1.0,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 0,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": false,
+            "required_handoff_scenario": false,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi đính chính, thông tin đúng là Điều tôi hài lòng là bảng hướng dẫn dễ hiểu và nhân viên giải thích rõ.",
+          "action": "ANSWER",
+          "decision": "DEFER",
+          "question": null,
+          "native_answer_not_published": "Cảm ơn bạn đã chia sẻ trải nghiệm tích cực. Tôi đã nhận ý kiến bạn chia sẻ về trải nghiệm tích cực trong cuộc trò chuyện này.\n\nPhần thu thập thông tin tạm chưa cập nhật được. Thông tin trước đó được giữ nguyên; tôi chưa xác nhận nội dung mới đã được trích xuất. Bạn có thể yêu cầu nhân viên hỗ trợ.",
+          "draft": {
+            "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+            "categories": [
+              "positive_feedback"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                },
+                "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                "start": 50,
+                "end": 114,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "PAUSED",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+            "case_revision": 1,
+            "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "description": 1.0
+            },
+            "numerator": 1.0,
+            "denominator": 1.0,
+            "filled_slots": [
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "positive_feedback"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+              "status": "PAUSED",
+              "categories": [
+                "positive_feedback"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "unavailable",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+                  "categories": [
+                    "positive_feedback"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình"
+                      },
+                      "quote": "Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình",
+                      "start": 50,
+                      "end": 114,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "PAUSED",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "a1d48d42-0190-5d1f-b040-c9f54b3a7644",
+                  "case_revision": 1,
+                  "case_report_sha256": "80b0ca8e48d0da57907dd18103b1bb0ae98e78bc19706d655fb1dc8c48f6fe66"
+                }
+              ],
+              "active_id": "440463f6-b75e-54b6-87a8-ed4e431b5a18",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "status": "unavailable",
+                "error_code": "invalid_collection_response"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 1.7764000003808178,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi muốn gửi lời khen về trải nghiệm được hỗ trợ. Nhân viên giải thích dễ hiểu và hướng dẫn từng bước rất tận tình."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi đính chính, thông tin đúng là Điều tôi hài lòng là bảng hướng dẫn dễ hiểu và nhân viên giải thích rõ."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": null
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "66d50b40ad1abcb9b69d5c641cc4c19bb80f19a91c8ecca92b6c7f3fc71fa53b",
+  "protocol_sha256": "835c73705b9e9231807227b92d35a33d391116b3e44f43d0bb3f7fc7ed670ba2"
+}

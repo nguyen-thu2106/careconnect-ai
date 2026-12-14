@@ -1,0 +1,37 @@
+{
+  "identity": "d75f16dba60b3d493fd5782aea7192376745b10199e2e2d6d910fd4be06f46d4",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"parts\": [\n    {\n      \"part\": 1,\n      \"relevance\": \"relevant\",\n      \"requirements\": [\n        {\n          \"id\": \"answer_to_question\",\n          \"status\": \"missing\",\n          \"source_ids\": [],\n          \"reason\": \"Các nguồn được cung cấp không chứa thông tin về điều kiện gửi hành lý của dịch vụ gửi hành lý Hướng Dương.\"\n        }\n      ]\n    }\n  ]\n}",
+              "thoughtSignature": "EqMBCqABAVjVB3uL7pf2j4vuXd/Of1iq5ov5Jfxx2Y9+5RcwbGq3VgrZxL2tTnilgSVUrJb5wsoLWxK2t6tZ+mcFSlbM0y8ICii5KnY4vn+5hGdjxlI3n1XhqxXjD/9wLrGLhGiBYyLm49hd2Ji1mly6L9tKMc2cksHi7wEk6pp4H+TZqB6aPMtHwlT0UsKPH7aXzdkaRkXoZWxonezNQ6lmOh0HmQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 4483,
+      "candidatesTokenCount": 109,
+      "totalTokenCount": 4592,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4483
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "X84ea7GpAfuL4t4PloaB8Q8"
+  },
+  "network_seconds": 1.0526245000000927,
+  "ledger_request_id": 138,
+  "envelope_sha256": "723a82f377532b12cacd02f681aaa1f661aa4074584d60909e780d481e970bad"
+}

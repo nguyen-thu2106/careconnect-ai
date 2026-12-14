@@ -1,0 +1,1164 @@
+{
+  "id": "FB014",
+  "group_id": "G-e854d22cf67a02e3a9",
+  "split": "test",
+  "category": "staff_attitude",
+  "behavior": "complete",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "incident_time"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thái độ nhân viên trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+          "categories": [
+            "staff_attitude"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Ven Song",
+                "catalog_id": "BR002",
+                "name": "Ven Sông"
+              },
+              "quote": "Ven Song",
+              "start": 59,
+              "end": 67,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-08",
+                "date": "2026-12-08"
+              },
+              "quote": "2026-12-08",
+              "start": 69,
+              "end": 79,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+              },
+              "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+              "start": 81,
+              "end": 140,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "edb5da0c-e119-5c8b-9bf8-c4bacf971efc",
+          "case_revision": 1,
+          "case_report_sha256": "4d5bd33c20056a307ce2e4e6959b894e381c43cbc92867c424214c59f716d603"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-08\nNội dung phản hồi theo khách: Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+          "slot_refs": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "incident_time": 1.0,
+            "description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "staff_attitude"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "staff_attitude"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+                "categories": [
+                  "staff_attitude"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Ven Song",
+                      "catalog_id": "BR002",
+                      "name": "Ven Sông"
+                    },
+                    "quote": "Ven Song",
+                    "start": 59,
+                    "end": 67,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-08",
+                      "date": "2026-12-08"
+                    },
+                    "quote": "2026-12-08",
+                    "start": 69,
+                    "end": 79,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                    },
+                    "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                    "start": 81,
+                    "end": 140,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "edb5da0c-e119-5c8b-9bf8-c4bacf971efc",
+                "case_revision": 1,
+                "case_report_sha256": "4d5bd33c20056a307ce2e4e6959b894e381c43cbc92867c424214c59f716d603"
+              }
+            ],
+            "active_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 2.2316000031423755,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "incident_time"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thái độ nhân viên trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+            "categories": [
+              "staff_attitude"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Ven Song",
+                  "catalog_id": "BR002",
+                  "name": "Ven Sông"
+                },
+                "quote": "Ven Song",
+                "start": 59,
+                "end": 67,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-08",
+                  "date": "2026-12-08"
+                },
+                "quote": "2026-12-08",
+                "start": 69,
+                "end": 79,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                },
+                "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                "start": 81,
+                "end": 140,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "edb5da0c-e119-5c8b-9bf8-c4bacf971efc",
+            "case_revision": 1,
+            "case_report_sha256": "4d5bd33c20056a307ce2e4e6959b894e381c43cbc92867c424214c59f716d603"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-08\nNội dung phản hồi theo khách: Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+            "slot_refs": [
+              "branch",
+              "incident_time",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "staff_attitude"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "staff_attitude"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+                  "categories": [
+                    "staff_attitude"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Ven Song",
+                        "catalog_id": "BR002",
+                        "name": "Ven Sông"
+                      },
+                      "quote": "Ven Song",
+                      "start": 59,
+                      "end": 67,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-08",
+                        "date": "2026-12-08"
+                      },
+                      "quote": "2026-12-08",
+                      "start": 69,
+                      "end": 79,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                      },
+                      "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                      "start": 81,
+                      "end": 140,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "edb5da0c-e119-5c8b-9bf8-c4bacf971efc",
+                  "case_revision": 1,
+                  "case_report_sha256": "4d5bd33c20056a307ce2e4e6959b894e381c43cbc92867c424214c59f716d603"
+                }
+              ],
+              "active_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 2.2316000031423755,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "incident_time"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "incident_time"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 2,
+        "slot_denominator": 3,
+        "slot_completion_rate": 0.6666666666666666,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thái độ nhân viên trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+          "categories": [
+            "staff_attitude"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Ven Song",
+                "catalog_id": "BR002",
+                "name": "Ven Sông"
+              },
+              "quote": "Ven Song",
+              "start": 59,
+              "end": 67,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-08",
+                "date": "2026-12-08"
+              },
+              "quote": "2026-12-08",
+              "start": 69,
+              "end": 79,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+              },
+              "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+              "start": 81,
+              "end": 140,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "1edff75a-4fa8-5647-a30f-6c5802de4848",
+          "case_revision": 1,
+          "case_report_sha256": "dc89bcde64971eb8c1f1a1f790c38539a7cc4d6a742aa11f24ac6238d178ddd3"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-08\nNội dung phản hồi theo khách: Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+          "slot_refs": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "incident_time": 1.0,
+            "description": 1.0
+          },
+          "numerator": 3.0,
+          "denominator": 3.0,
+          "filled_slots": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "staff_attitude"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "staff_attitude"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+                "categories": [
+                  "staff_attitude"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Ven Song",
+                      "catalog_id": "BR002",
+                      "name": "Ven Sông"
+                    },
+                    "quote": "Ven Song",
+                    "start": 59,
+                    "end": 67,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-08",
+                      "date": "2026-12-08"
+                    },
+                    "quote": "2026-12-08",
+                    "start": 69,
+                    "end": 79,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                    },
+                    "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                    "start": 81,
+                    "end": 140,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "1edff75a-4fa8-5647-a30f-6c5802de4848",
+                "case_revision": 1,
+                "case_report_sha256": "dc89bcde64971eb8c1f1a1f790c38539a7cc4d6a742aa11f24ac6238d178ddd3"
+              }
+            ],
+            "active_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "unavailable",
+          "sources": [],
+          "reason": "m76_controlled_qa_unavailable",
+          "http_calls": 1
+        },
+        "http": [],
+        "native_turn_ms": 3.5490000009303913,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "incident_time"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 2,
+          "slot_denominator": 3,
+          "slot_completion_rate": 0.6666666666666666,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thái độ nhân viên trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+            "categories": [
+              "staff_attitude"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Ven Song",
+                  "catalog_id": "BR002",
+                  "name": "Ven Sông"
+                },
+                "quote": "Ven Song",
+                "start": 59,
+                "end": 67,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-08",
+                  "date": "2026-12-08"
+                },
+                "quote": "2026-12-08",
+                "start": 69,
+                "end": 79,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                },
+                "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                "start": 81,
+                "end": 140,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "1edff75a-4fa8-5647-a30f-6c5802de4848",
+            "case_revision": 1,
+            "case_report_sha256": "dc89bcde64971eb8c1f1a1f790c38539a7cc4d6a742aa11f24ac6238d178ddd3"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-08\nNội dung phản hồi theo khách: Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+            "slot_refs": [
+              "branch",
+              "incident_time",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 1.0,
+              "description": 1.0
+            },
+            "numerator": 3.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "staff_attitude"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "staff_attitude"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+                  "categories": [
+                    "staff_attitude"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Ven Song",
+                        "catalog_id": "BR002",
+                        "name": "Ven Sông"
+                      },
+                      "quote": "Ven Song",
+                      "start": 59,
+                      "end": 67,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-08",
+                        "date": "2026-12-08"
+                      },
+                      "quote": "2026-12-08",
+                      "start": 69,
+                      "end": 79,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                      },
+                      "quote": "Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                      "start": 81,
+                      "end": 140,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "1edff75a-4fa8-5647-a30f-6c5802de4848",
+                  "case_revision": 1,
+                  "case_report_sha256": "dc89bcde64971eb8c1f1a1f790c38539a7cc4d6a742aa11f24ac6238d178ddd3"
+                }
+              ],
+              "active_id": "fc0f2f08-09bf-5fb4-8d37-d9d89befce49",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "unavailable",
+            "sources": [],
+            "reason": "m76_controlled_qa_unavailable",
+            "http_calls": 1
+          },
+          "http": [],
+          "native_turn_ms": 3.5490000009303913,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-08; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "incident_time"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 2,
+            "slot_denominator": 3,
+            "slot_completion_rate": 0.6666666666666666,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "f64fd4e8ebdbcfeeb31e7d2203b73aa0409599940cf028e3fa8366a00a212ed4",
+  "protocol_sha256": "230221f3d519ba4d07face1a5d5eb77ab058fdc36140c23fd7bb018ad6eb27a2"
+}

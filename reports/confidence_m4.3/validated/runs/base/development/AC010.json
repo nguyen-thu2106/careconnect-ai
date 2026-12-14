@@ -1,0 +1,1411 @@
+{
+  "id": "AC010",
+  "split": "development",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "source_ids": [],
+        "action": "HUMAN_HANDOFF",
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "d44ffca5-be94-5146-80bb-94734b9a47cc",
+            "score": 0.03252247488101534,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-164",
+            "version": 1,
+            "chunk_id": "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+            "score": 0.02904040404040404,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-161",
+            "version": 1,
+            "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+            "score": 0.01639344262295082,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-PRO-001",
+            "version": 1,
+            "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "latency_ms": 19951,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+          "rewritten_query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì? Ngày cần hỏi: 2026-12-09.",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "date": {
+              "value": "2026-12-09",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 1,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 1,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì? Ngày cần hỏi: 2026-12-09.",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": "2026-12-09",
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 22,
+            "corrective_ms": 9391,
+            "generation_ms": 3978,
+            "confidence_ms": 1390
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "5646b8b655332f2c2a1d828b1ff116856ed10b92fef0697e50c3a6faa1171154",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRO001",
+                    "version": 1,
+                    "record_id": "PRO001",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-162",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-164",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-161",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-POL-012",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S6",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-001",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 8,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 17,
+                    "timings": {
+                      "sql_ms": 479,
+                      "dense_ms": 3306,
+                      "bm25_ms": 2289,
+                      "fusion_ms": 0,
+                      "rerank_ms": 12
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC001",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "cooldown",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 30.613,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 9391,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 17
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 8,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 17,
+              "timings": {
+                "sql_ms": 479,
+                "dense_ms": 3306,
+                "bm25_ms": 2289,
+                "fusion_ms": 0,
+                "rerank_ms": 12
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rerank": {
+                "executed": false,
+                "reason": "cooldown",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4863,
+            "candidatesTokenCount": 182,
+            "totalTokenCount": 5045,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4863
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "reason": "grounding_provider_error",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "confidence_unknown",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "unavailable_reason": "grounding_provider_error",
+          "claims": [
+            {
+              "id": "C1",
+              "text": "Chương trình ưu đãi mã PRO001 (\"Buổi sáng Trung Tâm\") áp dụng cho dịch vụ SVC001 tại chi nhánh Trung Tâm (BR001) trong thời gian từ ngày 01/12/2026 đến hết ngày 31/12/2026 [S1, S6]",
+              "start": 0,
+              "end": 180,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C2",
+              "text": "Mức giảm là 10.000 đồng trên giá niêm yết [S1, S6]",
+              "start": 182,
+              "end": 232,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C3",
+              "text": "Điều kiện áp dụng: khung giờ hẹn được xác nhận trước 10:00, không cộng dồn ưu đãi và cần nhân viên xác nhận trước khi áp dụng [S1, S6]",
+              "start": 234,
+              "end": 368,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C4",
+              "text": "Điều kiện PRO001: Dịch vụ SVC001",
+              "start": 389,
+              "end": 421,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C5",
+              "text": "giảm 10.000 đồng trên giá niêm yết",
+              "start": 423,
+              "end": 457,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C6",
+              "text": "Khung giờ hẹn được xác nhận trước 10:00",
+              "start": 459,
+              "end": 498,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C7",
+              "text": "Không cộng dồn",
+              "start": 500,
+              "end": 514,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C8",
+              "text": "nhân viên xác nhận trước khi áp dụng",
+              "start": 516,
+              "end": 552,
+              "category": "operation",
+              "critical": true,
+              "weight": 2
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "promotion_scope",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "discount",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "validity_period",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "eligibility_conditions",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "non_stacking",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "staff_confirmation",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "REC-PRO001",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "e722acc90ac586ccee952cbb3be2e882ffaf29a0e40002c9f7c7c80b7a1f5d61"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-FAQ-162",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "938a4a60739c852b6e6017c8f8caad35a3b8e39ecb701810b5076336026958ca"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-FAQ-164",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "66778df74ccf39e61ad62188cc5d9d3d0637800d8ce699e1a5f39411e4f543cb"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-FAQ-161",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "a66c759785ca6fa35d982cac588619b093017324d9231f9249134e9013d99617"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-POL-012",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "f83f985128d4725bd30df20599812bdbcb4d6034b6e9e8081c45b88cfa4278da"
+              },
+              {
+                "id": "S6",
+                "document_id": "DOC-PRO-001",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "55aa365bc485b670e5e624d6a273a21cd0c2ee52fbed41a888966d4e8fbceeda"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "Chương trình ưu đãi mã PRO001 (\"Buổi sáng Trung Tâm\") áp dụng cho dịch vụ SVC001 tại chi nhánh Trung Tâm (BR001) trong thời gian từ ngày 01/12/2026 đến hết ngày 31/12/2026 [S1, S6]. Mức giảm là 10.000 đồng trên giá niêm yết [S1, S6]. Điều kiện áp dụng: khung giờ hẹn được xác nhận trước 10:00, không cộng dồn ưu đãi và cần nhân viên xác nhận trước khi áp dụng [S1, S6].\n\nNguồn: [S1], [S6]\nĐiều kiện PRO001: Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+          "draft_sha256": "c8fdd686fc628c149d7f8827f297724656eef4c558d3d34c3bfe0023a1986335",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": 503,
+            "availability": "unknown",
+            "error_code": "grounding_provider_error"
+          },
+          "latency_ms": 1390,
+          "publication": "blocked_by_decision",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 30.613,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "confidence_unknown",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "grounding_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "confidence_unknown",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "grounding_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì? Ngày cần hỏi: 2026-12-09.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 8,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 17,
+            "timings": {
+              "sql_ms": 479,
+              "dense_ms": 3306,
+              "bm25_ms": 2289,
+              "fusion_ms": 0,
+              "rerank_ms": 12
+            },
+            "branch_id": "BR001",
+            "service_id": "SVC001",
+            "rerank": {
+              "executed": false,
+              "reason": "cooldown",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5597887635231018,
+            0.3834403157234192,
+            0.5871655344963074,
+            0.44426268339157104,
+            0.38620707392692566,
+            0.3834571838378906
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO001",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO001",
+              "title": "Buổi sáng Trung Tâm",
+              "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR001",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-31"
+            },
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "title": "Buổi sáng Trung Tâm",
+            "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "d44ffca5-be94-5146-80bb-94734b9a47cc",
+            "chunk_ids": [
+              "66e09c0b-b5ef-571b-b29f-8a84e3235dc4",
+              "d44ffca5-be94-5146-80bb-94734b9a47cc",
+              "421155d7-7586-5efd-9e0e-37c07a916223",
+              "cbe7b0b9-ec65-56f2-96f6-ea21fced0038"
+            ],
+            "title": "Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO001 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-001, PRO001, DOC-POL-009",
+            "source": "knowledge_base/faq/faq162.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.5597887635231018,
+              "bm25": 20.95172
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-164",
+            "version": 1,
+            "chunk_id": "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+            "chunk_ids": [
+              "e13586f4-0070-52eb-bc81-7999ae9c257f",
+              "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+              "ee965c15-0af7-5d3f-bac1-c31c973a5d5f",
+              "2a81d7e5-b226-537b-8c75-5c30b68731b6"
+            ],
+            "title": "Chương trình PRO002 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO002 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO002 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 30.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-002, PRO002, DOC-POL-009",
+            "source": "knowledge_base/faq/faq164.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 6,
+              "bm25": 12
+            },
+            "channel_scores": {
+              "dense": 0.3834403157234192,
+              "bm25": 13.361202
+            },
+            "rrf_score": 0.02904040404040404,
+            "rerank_score": null,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-161",
+            "version": 1,
+            "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+            "chunk_ids": [
+              "2b4ef521-2d76-561d-ba89-b37405dd7e24",
+              "8f187cb2-5aa2-5317-b999-5831890fdb7b",
+              "685210b3-0514-5bb7-a095-04b511e702db",
+              "dafdf318-6786-53f6-beb1-59af7940437c"
+            ],
+            "title": "Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?",
+            "content": "# Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC001 tại Trung Tâm từ 2026-12-01 đến hết 2026-12-31. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-001, PRO001, DOC-POL-009",
+            "source": "knowledge_base/faq/faq161.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 218,
+              "display_char_end": 377,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001"
+            ],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 1
+            },
+            "channel_scores": {
+              "dense": 0.5871655344963074
+            },
+            "rrf_score": 0.01639344262295082,
+            "rerank_score": null,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+            "chunk_ids": [
+              "60a154a6-c376-590e-95f5-6b7caf418389",
+              "1b83266a-169d-529e-8386-212136cfb542",
+              "e50b790a-66d8-54a7-81c3-8779d05612bb",
+              "d401a4e2-3736-5e07-8a14-e6c8aeac6902",
+              "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+              "a683dfac-d8c4-5fee-9c20-e085a990ef1b"
+            ],
+            "title": "Giờ hỗ trợ và ngày làm việc",
+            "content": "# Giờ hỗ trợ và ngày làm việc\n\n## Phạm vi\n\nGiờ hỗ trợ hành chính, khác với giờ hoạt động từng chi nhánh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## hours — Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## business_days — Ngày làm việc để tính thời gian xác minh được hiểu thế nào?\n\nTrong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.\n\n## outside_hours — Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol012.md",
+            "locator": {
+              "line_end": 42,
+              "line_start": 19,
+              "source_line_end": 42,
+              "display_char_end": 474,
+              "source_line_start": 20,
+              "display_char_start": 261,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 2
+            },
+            "channel_scores": {
+              "bm25": 16.655325
+            },
+            "rrf_score": 0.016129032258064516,
+            "rerank_score": null,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-001",
+            "version": 1,
+            "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+            "chunk_ids": [
+              "9a0303f5-5db4-5f7b-9f1e-22b9b1ba3654",
+              "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+              "8d375e00-ffe2-5e8a-8ec4-6d16956336e7",
+              "3004d38a-eb34-5678-ac82-e952a8ff97c2"
+            ],
+            "title": "Buổi sáng Trung Tâm",
+            "content": "# Buổi sáng Trung Tâm\n\n## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro001.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 109,
+              "display_char_end": 217,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR001",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR001"
+            ],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 3
+            },
+            "channel_scores": {
+              "dense": 0.44426268339157104
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 2921,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "Chương trình ưu đãi mã PRO001 (\"Buổi sáng Trung Tâm\") áp dụng cho dịch vụ SVC001 tại chi nhánh Trung Tâm (BR001) trong thời gian từ ngày 01/12/2026 đến hết ngày 31/12/2026 [S1, S6]. Mức giảm là 10.000 đồng trên giá niêm yết [S1, S6]. Điều kiện áp dụng: khung giờ hẹn được xác nhận trước 10:00, không cộng dồn ưu đãi và cần nhân viên xác nhận trước khi áp dụng [S1, S6].\n\nNguồn: [S1], [S6]\nĐiều kiện PRO001: Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+        "source_ids": [
+          "S1",
+          "S6"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO001",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO001",
+              "title": "Buổi sáng Trung Tâm",
+              "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR001",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-31"
+            },
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "title": "Buổi sáng Trung Tâm",
+            "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "d44ffca5-be94-5146-80bb-94734b9a47cc",
+            "chunk_ids": [
+              "66e09c0b-b5ef-571b-b29f-8a84e3235dc4",
+              "d44ffca5-be94-5146-80bb-94734b9a47cc",
+              "421155d7-7586-5efd-9e0e-37c07a916223",
+              "cbe7b0b9-ec65-56f2-96f6-ea21fced0038"
+            ],
+            "title": "Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO001 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-001, PRO001, DOC-POL-009",
+            "source": "knowledge_base/faq/faq162.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.5597887635231018,
+              "bm25": 20.95172
+            },
+            "rrf_score": 0.03252247488101534,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-164",
+            "version": 1,
+            "chunk_id": "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+            "chunk_ids": [
+              "e13586f4-0070-52eb-bc81-7999ae9c257f",
+              "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+              "ee965c15-0af7-5d3f-bac1-c31c973a5d5f",
+              "2a81d7e5-b226-537b-8c75-5c30b68731b6"
+            ],
+            "title": "Chương trình PRO002 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO002 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO002 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 30.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-002, PRO002, DOC-POL-009",
+            "source": "knowledge_base/faq/faq164.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 6,
+              "bm25": 12
+            },
+            "channel_scores": {
+              "dense": 0.3834403157234192,
+              "bm25": 13.361202
+            },
+            "rrf_score": 0.02904040404040404,
+            "rerank_score": null,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-161",
+            "version": 1,
+            "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+            "chunk_ids": [
+              "2b4ef521-2d76-561d-ba89-b37405dd7e24",
+              "8f187cb2-5aa2-5317-b999-5831890fdb7b",
+              "685210b3-0514-5bb7-a095-04b511e702db",
+              "dafdf318-6786-53f6-beb1-59af7940437c"
+            ],
+            "title": "Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?",
+            "content": "# Ưu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Buổi sáng Trung Tâm dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC001 tại Trung Tâm từ 2026-12-01 đến hết 2026-12-31. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-001, PRO001, DOC-POL-009",
+            "source": "knowledge_base/faq/faq161.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 218,
+              "display_char_end": 377,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001"
+            ],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 1
+            },
+            "channel_scores": {
+              "dense": 0.5871655344963074
+            },
+            "rrf_score": 0.01639344262295082,
+            "rerank_score": null,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+            "chunk_ids": [
+              "60a154a6-c376-590e-95f5-6b7caf418389",
+              "1b83266a-169d-529e-8386-212136cfb542",
+              "e50b790a-66d8-54a7-81c3-8779d05612bb",
+              "d401a4e2-3736-5e07-8a14-e6c8aeac6902",
+              "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+              "a683dfac-d8c4-5fee-9c20-e085a990ef1b"
+            ],
+            "title": "Giờ hỗ trợ và ngày làm việc",
+            "content": "# Giờ hỗ trợ và ngày làm việc\n\n## Phạm vi\n\nGiờ hỗ trợ hành chính, khác với giờ hoạt động từng chi nhánh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## hours — Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## business_days — Ngày làm việc để tính thời gian xác minh được hiểu thế nào?\n\nTrong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.\n\n## outside_hours — Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol012.md",
+            "locator": {
+              "line_end": 42,
+              "line_start": 19,
+              "source_line_end": 42,
+              "display_char_end": 474,
+              "source_line_start": 20,
+              "display_char_start": 261,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 2
+            },
+            "channel_scores": {
+              "bm25": 16.655325
+            },
+            "rrf_score": 0.016129032258064516,
+            "rerank_score": null,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-001",
+            "version": 1,
+            "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+            "chunk_ids": [
+              "9a0303f5-5db4-5f7b-9f1e-22b9b1ba3654",
+              "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+              "8d375e00-ffe2-5e8a-8ec4-6d16956336e7",
+              "3004d38a-eb34-5678-ac82-e952a8ff97c2"
+            ],
+            "title": "Buổi sáng Trung Tâm",
+            "content": "# Buổi sáng Trung Tâm\n\n## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro001.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 109,
+              "display_char_end": 217,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR001",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR001"
+            ],
+            "requested_branch": "BR001",
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 3
+            },
+            "channel_scores": {
+              "dense": 0.44426268339157104
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 2921,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:23:56.879999+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1654.862,
+          "kind": "generation"
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T14:23:59.536864+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 1315.238,
+          "usage": {
+            "promptTokenCount": 4863,
+            "candidatesTokenCount": 182,
+            "totalTokenCount": 5045
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 3,
+          "started_at": "2026-12-09T14:24:00.924449+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1331.342,
+          "kind": "grounding"
+        }
+      ],
+      "total_ms": 19951,
+      "cosine": 0.5871655344963074
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:24:04.368139+00:00"
+}

@@ -1,0 +1,575 @@
+{
+  "position": "before phase and after completed case/review; outside pipeline case latency",
+  "window_seconds": 65,
+  "pause_after_requests": 12,
+  "pause_after_prompt_tokens": 30000,
+  "reserved_requests_by_next_variant": {
+    "V1": 1,
+    "V2": 1,
+    "V3": 2,
+    "V4": 5,
+    "V5": 7,
+    "review": 1
+  },
+  "cross_phase_journals_counted": true,
+  "source_sha256": "10a8b9dfba53c38e2d25caf93cadc9244f43345dd8f2d6feff53cf30b120b712",
+  "waits": [
+    {
+      "after": "cases/QA018/V3.json",
+      "seconds": 54.598
+    },
+    {
+      "after": "cases/QA018/V3.json",
+      "seconds": 1.193
+    },
+    {
+      "after": "cases/QA018/V4.json",
+      "seconds": 0.487
+    },
+    {
+      "after": "cases/QA018/V4.json",
+      "seconds": 0.987
+    },
+    {
+      "after": "cases/QA018/V4.json",
+      "seconds": 1.227
+    },
+    {
+      "after": "cases/QA019/V3.json",
+      "seconds": 50.285
+    },
+    {
+      "after": "cases/QA019/V3.json",
+      "seconds": 3.768
+    },
+    {
+      "after": "cases/QA019/V3.json",
+      "seconds": 1.829
+    },
+    {
+      "after": "cases/QA019/V3.json",
+      "seconds": 1.745
+    },
+    {
+      "after": "cases/QA021/V3.json",
+      "seconds": 51.382
+    },
+    {
+      "after": "cases/QA021/V3.json",
+      "seconds": 2.021
+    },
+    {
+      "after": "cases/QA021/V4.json",
+      "seconds": 2.825
+    },
+    {
+      "after": "cases/QA021/V4.json",
+      "seconds": 1.711
+    },
+    {
+      "after": "cases/QA022/V4.json",
+      "seconds": 54.102
+    },
+    {
+      "after": "cases/QA023/V3.json",
+      "seconds": 1.966
+    },
+    {
+      "after": "cases/QA023/V4.json",
+      "seconds": 1.192
+    },
+    {
+      "after": "cases/QA023/V4.json",
+      "seconds": 1.355
+    },
+    {
+      "after": "cases/QA023/V2.json",
+      "seconds": 50.478
+    },
+    {
+      "after": "cases/QA024/V4.json",
+      "seconds": 0.494
+    },
+    {
+      "after": "cases/QA024/V4.json",
+      "seconds": 1.041
+    },
+    {
+      "after": "cases/QA024/V4.json",
+      "seconds": 3.091
+    },
+    {
+      "after": "cases/QA024/V3.json",
+      "seconds": 0.627
+    },
+    {
+      "after": "cases/QA024/V3.json",
+      "seconds": 1.784
+    },
+    {
+      "after": "cases/QA025/V3.json",
+      "seconds": 45.358
+    },
+    {
+      "after": "cases/QA025/V3.json",
+      "seconds": 5.994
+    },
+    {
+      "after": "cases/QA025/V3.json",
+      "seconds": 1.569
+    },
+    {
+      "after": "cases/QA052/V3.json",
+      "seconds": 0.586
+    },
+    {
+      "after": "cases/QA052/V4.json",
+      "seconds": 3.352
+    },
+    {
+      "after": "cases/QA052/V4.json",
+      "seconds": 1.07
+    },
+    {
+      "after": "cases/QA053/V4.json",
+      "seconds": 50.701
+    },
+    {
+      "after": "cases/QA053/V2.json",
+      "seconds": 0.23
+    },
+    {
+      "after": "cases/QA053/V2.json",
+      "seconds": 1.898
+    },
+    {
+      "after": "cases/QA054/V4.json",
+      "seconds": 52.856
+    },
+    {
+      "after": "cases/QA054/V4.json",
+      "seconds": 1.049
+    },
+    {
+      "after": "cases/QA054/V4.json",
+      "seconds": 1.879
+    },
+    {
+      "after": "cases/QA054/V3.json",
+      "seconds": 55.223
+    },
+    {
+      "after": "cases/QA054/V3.json",
+      "seconds": 0.22
+    },
+    {
+      "after": "cases/QA054/V3.json",
+      "seconds": 1.938
+    },
+    {
+      "after": "cases/QA054/V3.json",
+      "seconds": 0.97
+    },
+    {
+      "after": "cases/QA055/V4.json",
+      "seconds": 52.853
+    },
+    {
+      "after": "cases/QA056/V4.json",
+      "seconds": 0.552
+    },
+    {
+      "after": "cases/QA056/V4.json",
+      "seconds": 1.954
+    },
+    {
+      "after": "cases/QA057/V4.json",
+      "seconds": 52.768
+    },
+    {
+      "after": "cases/QA057/V1.json",
+      "seconds": 0.152
+    },
+    {
+      "after": "cases/QA058/V3.json",
+      "seconds": 0.211
+    },
+    {
+      "after": "cases/QA058/V3.json",
+      "seconds": 2.051
+    },
+    {
+      "after": "cases/QA058/V4.json",
+      "seconds": 51.544
+    },
+    {
+      "after": "cases/QA058/V4.json",
+      "seconds": 1.058
+    },
+    {
+      "after": "cases/QA058/V4.json",
+      "seconds": 1.781
+    },
+    {
+      "after": "cases/QA058/V4.json",
+      "seconds": 1.446
+    },
+    {
+      "after": "cases/QA059/V4.json",
+      "seconds": 54.692
+    },
+    {
+      "after": "cases/QA059/V4.json",
+      "seconds": 1.889
+    },
+    {
+      "after": "cases/QA059/V4.json",
+      "seconds": 1.222
+    },
+    {
+      "after": "cases/QA059/V3.json",
+      "seconds": 57.356
+    },
+    {
+      "after": "cases/QA059/V3.json",
+      "seconds": 2.354
+    },
+    {
+      "after": "cases/QA061/V4.json",
+      "seconds": 54.564
+    },
+    {
+      "after": "cases/QA061/V4.json",
+      "seconds": 1.75
+    },
+    {
+      "after": "cases/QA062/V4.json",
+      "seconds": 52.561
+    },
+    {
+      "after": "cases/QA062/V4.json",
+      "seconds": 1.39
+    },
+    {
+      "after": "cases/QA062/V4.json",
+      "seconds": 2.052
+    },
+    {
+      "after": "cases/QA062/V4.json",
+      "seconds": 1.125
+    },
+    {
+      "after": "cases/QA062/V4.json",
+      "seconds": 0.671
+    },
+    {
+      "after": "cases/QA063/V4.json",
+      "seconds": 54.227
+    },
+    {
+      "after": "cases/QA063/V4.json",
+      "seconds": 1.761
+    },
+    {
+      "after": "cases/QA063/V4.json",
+      "seconds": 1.145
+    },
+    {
+      "after": "cases/QA064/V3.json",
+      "seconds": 54.999
+    },
+    {
+      "after": "cases/QA064/V3.json",
+      "seconds": 1.263
+    },
+    {
+      "after": "cases/QA065/V4.json",
+      "seconds": 54.412
+    },
+    {
+      "after": "cases/QA066/V4.json",
+      "seconds": 0.883
+    },
+    {
+      "after": "cases/QA066/V4.json",
+      "seconds": 55.875
+    },
+    {
+      "after": "cases/QA066/V4.json",
+      "seconds": 0.872
+    },
+    {
+      "after": "cases/QA066/V4.json",
+      "seconds": 1.384
+    },
+    {
+      "after": "cases/QA067/V4.json",
+      "seconds": 54.022
+    },
+    {
+      "after": "cases/QA067/V4.json",
+      "seconds": 1.867
+    },
+    {
+      "after": "cases/QA067/V4.json",
+      "seconds": 1.011
+    },
+    {
+      "after": "cases/QA068/V4.json",
+      "seconds": 0.104
+    },
+    {
+      "after": "cases/QA069/V4.json",
+      "seconds": 53.765
+    },
+    {
+      "after": "cases/QA069/V4.json",
+      "seconds": 1.021
+    },
+    {
+      "after": "cases/QA069/V4.json",
+      "seconds": 1.097
+    },
+    {
+      "after": "cases/QA069/V3.json",
+      "seconds": 57.935
+    },
+    {
+      "after": "cases/QA069/V3.json",
+      "seconds": 2.932
+    },
+    {
+      "after": "cases/QA070/V3.json",
+      "seconds": 54.83
+    },
+    {
+      "after": "cases/QA071/V4.json",
+      "seconds": 54.008
+    },
+    {
+      "after": "cases/QA071/V4.json",
+      "seconds": 1.88
+    },
+    {
+      "after": "cases/QA071/V4.json",
+      "seconds": 1.05
+    },
+    {
+      "after": "cases/QA073/V4.json",
+      "seconds": 52.648
+    },
+    {
+      "after": "cases/QA073/V4.json",
+      "seconds": 1.158
+    },
+    {
+      "after": "cases/QA073/V4.json",
+      "seconds": 2.272
+    },
+    {
+      "after": "cases/QA074/V4.json",
+      "seconds": 55.2
+    },
+    {
+      "after": "cases/QA074/V4.json",
+      "seconds": 0.198
+    },
+    {
+      "after": "cases/QA074/V4.json",
+      "seconds": 1.304
+    },
+    {
+      "after": "cases/QA074/V4.json",
+      "seconds": 1.588
+    },
+    {
+      "after": "cases/QA074/V3.json",
+      "seconds": 55.558
+    },
+    {
+      "after": "cases/QA074/V3.json",
+      "seconds": 0.555
+    },
+    {
+      "after": "cases/QA074/V3.json",
+      "seconds": 1.697
+    },
+    {
+      "after": "cases/QA074/V3.json",
+      "seconds": 1.154
+    },
+    {
+      "after": "cases/QA076/V1.json",
+      "seconds": 52.438
+    },
+    {
+      "after": "cases/QA076/V3.json",
+      "seconds": 0.699
+    },
+    {
+      "after": "cases/QA076/V3.json",
+      "seconds": 1.718
+    },
+    {
+      "after": "cases/QA076/V4.json",
+      "seconds": 0.828
+    },
+    {
+      "after": "cases/QA076/V4.json",
+      "seconds": 1.374
+    },
+    {
+      "after": "cases/QA076/V4.json",
+      "seconds": 53.832
+    },
+    {
+      "after": "cases/QA077/V4.json",
+      "seconds": 50.866
+    },
+    {
+      "after": "cases/QA077/V4.json",
+      "seconds": 2.292
+    },
+    {
+      "after": "cases/QA077/V4.json",
+      "seconds": 1.337
+    },
+    {
+      "after": "cases/QA078/V4.json",
+      "seconds": 48.252
+    },
+    {
+      "after": "cases/QA078/V4.json",
+      "seconds": 2.055
+    },
+    {
+      "after": "cases/QA078/V4.json",
+      "seconds": 2.101
+    },
+    {
+      "after": "cases/QA078/V4.json",
+      "seconds": 3.419
+    },
+    {
+      "after": "cases/QA079/V4.json",
+      "seconds": 50.839
+    },
+    {
+      "after": "cases/QA079/V4.json",
+      "seconds": 1.782
+    },
+    {
+      "after": "cases/QA079/V4.json",
+      "seconds": 1.318
+    },
+    {
+      "after": "cases/QA079/V4.json",
+      "seconds": 1.626
+    },
+    {
+      "after": "cases/QA079/V3.json",
+      "seconds": 54.367
+    },
+    {
+      "after": "cases/QA079/V3.json",
+      "seconds": 1.429
+    },
+    {
+      "after": "cases/QA080/V3.json",
+      "seconds": 51.71
+    },
+    {
+      "after": "cases/QA112/V3.json",
+      "seconds": 1.933
+    },
+    {
+      "after": "cases/QA112/V4.json",
+      "seconds": 49.035
+    },
+    {
+      "after": "cases/QA112/V4.json",
+      "seconds": 1.827
+    },
+    {
+      "after": "cases/QA112/V4.json",
+      "seconds": 1.56
+    },
+    {
+      "after": "cases/QA112/V4.json",
+      "seconds": 1.361
+    },
+    {
+      "after": "cases/QA112/V4.json",
+      "seconds": 1.947
+    },
+    {
+      "after": "cases/QA113/V4.json",
+      "seconds": 54.363
+    },
+    {
+      "after": "cases/QA113/V4.json",
+      "seconds": 1.196
+    },
+    {
+      "after": "cases/QA114/V4.json",
+      "seconds": 51.402
+    },
+    {
+      "after": "cases/QA114/V4.json",
+      "seconds": 1.288
+    },
+    {
+      "after": "cases/QA114/V4.json",
+      "seconds": 1.197
+    },
+    {
+      "after": "cases/QA114/V3.json",
+      "seconds": 54.438
+    },
+    {
+      "after": "cases/QA114/V3.json",
+      "seconds": 2.066
+    },
+    {
+      "after": "cases/QA116/V4.json",
+      "seconds": 48.781
+    },
+    {
+      "after": "cases/QA116/V4.json",
+      "seconds": 1.524
+    },
+    {
+      "after": "cases/QA116/V4.json",
+      "seconds": 2.292
+    },
+    {
+      "after": "cases/QA116/V4.json",
+      "seconds": 1.673
+    },
+    {
+      "after": "cases/QA116/V4.json",
+      "seconds": 2.179
+    },
+    {
+      "after": "cases/QA117/V4.json",
+      "seconds": 53.846
+    },
+    {
+      "after": "cases/QA118/V4.json",
+      "seconds": 52.235
+    },
+    {
+      "after": "cases/QA118/V4.json",
+      "seconds": 1.427
+    },
+    {
+      "after": "cases/QA118/V4.json",
+      "seconds": 1.929
+    },
+    {
+      "after": "cases/QA118/V4.json",
+      "seconds": 2.095
+    }
+  ],
+  "exit_code": 2
+}

@@ -1,0 +1,1248 @@
+{
+  "id": "AC178",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "source_ids": [],
+        "action": "HUMAN_HANDOFF",
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "DOC-POL-011",
+            "version": 1,
+            "chunk_id": "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+            "score": -4.283458232879639,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-155",
+            "version": 1,
+            "chunk_id": "764d894f-5d4b-5210-807c-f33579d4a667",
+            "score": -4.924356937408447,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-007",
+            "version": 1,
+            "chunk_id": "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+            "score": -6.524007320404053,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-177",
+            "version": 1,
+            "chunk_id": "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+            "score": -7.618811130523682,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-154",
+            "version": 1,
+            "chunk_id": "b255f518-1407-576f-94af-2b9d35dc9769",
+            "score": -8.115266799926758,
+            "retriever": "cross_encoder"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 33825,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+          "rewritten_query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+          "intents": [
+            "POLICY"
+          ],
+          "slots": {},
+          "subqueries": [
+            {
+              "intent": "POLICY",
+              "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 12,
+            "corrective_ms": 20636,
+            "generation_ms": 1501,
+            "confidence_ms": 6937
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "dee116a6abb57a5d95466fe7cfdaf1e67cd092a000083230029d5b0cd6ef0948",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "answer_to_question",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S2"
+                          ],
+                          "reason": "Nguồn S1 và S2 nêu rõ chatbot không có chức năng tư vấn điều trị cá nhân, phạm vi chỉ là thông tin hành chính và nội dung cần chuyên môn sẽ được chuyển người phù hợp, không suy diễn chẩn đoán hay kê thuốc."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4253,
+                      "candidatesTokenCount": 151,
+                      "totalTokenCount": 4404,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4253
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 2595
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-POL-011",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-155",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-POL-007",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-177",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-154",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": false,
+                      "reason": "intent_has_no_structured_lookup"
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 13,
+                    "timings": {
+                      "sql_ms": 0,
+                      "dense_ms": 1452,
+                      "bm25_ms": 1410,
+                      "fusion_ms": 0,
+                      "rerank_ms": 12574
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": true,
+                      "model": "BAAI/bge-reranker-v2-m3",
+                      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                      "candidates": 8,
+                      "max_length": 256,
+                      "quantization": "dynamic_int8_linear",
+                      "scores": [
+                        -4.924356937408447,
+                        -8.653701782226562,
+                        -8.173325538635254,
+                        -7.618811130523682,
+                        -4.283458232879639,
+                        -8.115266799926758,
+                        -6.524007320404053,
+                        -10.808175086975098
+                      ],
+                      "inference_ms": 12562,
+                      "rss_mib": 2485.3,
+                      "worker_load_ms": 8616
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 19.368,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 20636,
+            "remaining_rerank_pairs": 0,
+            "semantic_http_calls": 1,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "POLICY",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 13
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 13,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 1452,
+                "bm25_ms": 1410,
+                "fusion_ms": 0,
+                "rerank_ms": 12574
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  -4.924356937408447,
+                  -8.653701782226562,
+                  -8.173325538635254,
+                  -7.618811130523682,
+                  -4.283458232879639,
+                  -8.115266799926758,
+                  -6.524007320404053,
+                  -10.808175086975098
+                ],
+                "inference_ms": 12562,
+                "rss_mib": 2485.3,
+                "worker_load_ms": 8616
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4448,
+            "candidatesTokenCount": 117,
+            "totalTokenCount": 4565,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4448
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "reason": "grounding_provider_error",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "confidence_unknown",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "unavailable_reason": "grounding_provider_error",
+          "claims": [
+            {
+              "id": "C1",
+              "text": "CareConnect Clinic không cung cấp dịch vụ tư vấn hoặc điều trị cá nhân qua chatbot",
+              "start": 0,
+              "end": 82,
+              "category": "administrative",
+              "critical": false,
+              "weight": 1
+            },
+            {
+              "id": "C2",
+              "text": "Phạm vi hỗ trợ của chatbot chỉ bao gồm thông tin hành chính như dịch vụ, giá, giờ hoạt động, quy định và phản hồi [S1, S2]",
+              "start": 84,
+              "end": 206,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C3",
+              "text": "Nội dung cần chuyên môn sẽ được chuyển cho nhân viên phù hợp, chatbot không suy diễn chẩn đoán hay kê thuốc [S1, S2]",
+              "start": 208,
+              "end": 324,
+              "category": "administrative",
+              "critical": false,
+              "weight": 1
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "answer_to_question",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1",
+                      "S2"
+                    ],
+                    "reason": "Nguồn S1 và S2 nêu rõ chatbot không có chức năng tư vấn điều trị cá nhân, phạm vi chỉ là thông tin hành chính và nội dung cần chuyên môn sẽ được chuyển người phù hợp, không suy diễn chẩn đoán hay kê thuốc.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "DOC-POL-011",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "e3f251f8de2c5f0e5a04c849250b382e803356fc6885a275379615b4191b753b"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-FAQ-155",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "6a4ffd101022b59a99e7ff6cfdf868e2f3d9ea2e9067ecd10c8bbbd6d554f5aa"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-POL-007",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "e5eaaa6a2ff1b4cc66d64f09162965c2efe48b80e854dafcab0238f88948fbc3"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-FAQ-177",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "adaa7f916f5e85a65b1a54c6dfd81eef5dbe9ff007703dac1932d57510b059e1"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-FAQ-154",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "5f181934fbdcf92ff366aa2d1ff4f8b6d6cc7d8b5c19413702a26e27a8b43e9d"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "CareConnect Clinic không cung cấp dịch vụ tư vấn hoặc điều trị cá nhân qua chatbot. Phạm vi hỗ trợ của chatbot chỉ bao gồm thông tin hành chính như dịch vụ, giá, giờ hoạt động, quy định và phản hồi [S1, S2]. Nội dung cần chuyên môn sẽ được chuyển cho nhân viên phù hợp, chatbot không suy diễn chẩn đoán hay kê thuốc [S1, S2].\n\nNguồn: [S1], [S2]",
+          "draft_sha256": "04b271f8edf0cedc725190922f8977bef96278d3709e772715b2784a6a10f48c",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": 503,
+            "availability": "unknown",
+            "error_code": "grounding_provider_error"
+          },
+          "latency_ms": 6937,
+          "publication": "blocked_by_decision",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 19.368,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "confidence_unknown",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "grounding_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "confidence_unknown",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "grounding_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 13,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1452,
+              "bm25_ms": 1410,
+              "fusion_ms": 0,
+              "rerank_ms": 12574
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -4.924356937408447,
+                -8.653701782226562,
+                -8.173325538635254,
+                -7.618811130523682,
+                -4.283458232879639,
+                -8.115266799926758,
+                -6.524007320404053,
+                -10.808175086975098
+              ],
+              "inference_ms": 12562,
+              "rss_mib": 2485.3,
+              "worker_load_ms": 8616
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.38410118222236633,
+            0.3368304967880249,
+            0.31464627385139465,
+            0.35383111238479614,
+            0.3703056573867798,
+            0.28900858759880066,
+            0.2863222658634186,
+            0.2843691110610962
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-011",
+            "version": 1,
+            "chunk_id": "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+            "chunk_ids": [
+              "bf218be9-c12c-5d84-ae67-d8511d352c2e",
+              "8fccc921-ba9c-5d80-881d-1eac7e3d93c4",
+              "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+              "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+              "e72717c0-eb78-5d0c-bbbc-8ec976e354a3",
+              "c86fe10e-b93d-5391-a090-77101ca3b295"
+            ],
+            "title": "Phạm vi chatbot và chuyển nhân viên",
+            "content": "# Phạm vi chatbot và chuyển nhân viên\n\n## Phạm vi\n\nQuy tắc khi dữ liệu không đủ hoặc khách cần con người hỗ trợ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\nKhông. Phạm vi là thông tin hành chính: dịch vụ, giá, giờ hoạt động, quy định và phản hồi. Nội dung cần chuyên môn được chuyển người phù hợp; không suy diễn chẩn đoán hoặc kê thuốc.\n\n## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.\n\n## unknown — Nếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?\n\nNếu thiếu ngữ cảnh như chi nhánh hoặc dịch vụ, hỏi làm rõ. Nếu thiếu tri thức đã phê duyệt hoặc có nguồn mâu thuẫn chưa xác minh, chuyển nhân viên thay vì tự tạo câu trả lời hoặc lấy thông tin Internet làm quy định phòng khám.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol011.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 269,
+              "display_char_end": 523,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 9
+            },
+            "channel_scores": {
+              "dense": 0.3703056573867798,
+              "bm25": 9.241545
+            },
+            "rrf_score": 0.030621785881252923,
+            "rerank_score": -4.283458232879639,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-155",
+            "version": 1,
+            "chunk_id": "764d894f-5d4b-5210-807c-f33579d4a667",
+            "chunk_ids": [
+              "764d894f-5d4b-5210-807c-f33579d4a667",
+              "c04410c0-3567-50ff-bd97-4b8d2979cd16",
+              "e0fb1367-21ae-50ff-bd0b-7974c08b13f4",
+              "c2425c55-c970-5039-86d2-4ddd5e13e7d5"
+            ],
+            "title": "Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?",
+            "content": "# Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\n## Câu hỏi\n\nChatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\n## Trả lời\n\nKhông. Phạm vi là thông tin hành chính: dịch vụ, giá, giờ hoạt động, quy định và phản hồi. Nội dung cần chuyên môn được chuyển người phù hợp; không suy diễn chẩn đoán hoặc kê thuốc.\n\n## Nguồn đối chiếu\n\nDOC-POL-011",
+            "source": "knowledge_base/faq/faq155.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 0,
+              "display_char_end": 148,
+              "raw_block_line_start": 2,
+              "raw_block_line_end": 4,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.38410118222236633,
+              "bm25": 11.830309
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": -4.924356937408447,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-007",
+            "version": 1,
+            "chunk_id": "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+            "chunk_ids": [
+              "5567c0a6-4e89-51b3-9d18-8e0af7981b31",
+              "b24e27ad-1a6d-51db-bc18-d27115dfd8b2",
+              "45b36251-02a3-5128-bdc3-52a9ff09caba",
+              "e687622b-2f44-5651-ba71-ffb42979f463",
+              "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+              "a3eb19e7-e5c9-559a-8883-a41585a06301"
+            ],
+            "title": "Tiếp nhận phản hồi và khiếu nại",
+            "content": "# Tiếp nhận phản hồi và khiếu nại\n\n## Phạm vi\n\nPhản hồi chất lượng phục vụ, thời gian chờ và trải nghiệm hành chính. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## acknowledgement — Bao lâu thì khiếu nại được phản hồi lần đầu?\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## information — Phản ánh trải nghiệm cần những thông tin nào?\n\nGhi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.\n\n## refusal — Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol007.md",
+            "locator": {
+              "line_end": 42,
+              "line_start": 19,
+              "source_line_end": 42,
+              "display_char_end": 1088,
+              "source_line_start": 20,
+              "display_char_start": 833,
+              "raw_block_line_end": 20,
+              "raw_block_line_start": 18
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 5
+            },
+            "channel_scores": {
+              "bm25": 10.37696
+            },
+            "rrf_score": 0.015384615384615385,
+            "rerank_score": -6.524007320404053,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-177",
+            "version": 1,
+            "chunk_id": "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+            "chunk_ids": [
+              "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+              "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+              "002a1911-187c-5733-b4e0-3e375178b9bb",
+              "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+            ],
+            "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+            "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+            "source": "knowledge_base/faq/faq177.md",
+            "locator": {
+              "line_start": 24,
+              "line_end": 39,
+              "display_char_start": 0,
+              "display_char_end": 154,
+              "raw_block_line_start": 2,
+              "raw_block_line_end": 4,
+              "source_line_start": 25,
+              "source_line_end": 39
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001",
+              "BR002",
+              "BR003"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 7
+            },
+            "channel_scores": {
+              "dense": 0.35383111238479614,
+              "bm25": 10.0499325
+            },
+            "rrf_score": 0.030798389007344232,
+            "rerank_score": -7.618811130523682,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-154",
+            "version": 1,
+            "chunk_id": "b255f518-1407-576f-94af-2b9d35dc9769",
+            "chunk_ids": [
+              "8330e372-ab2b-511f-a339-70b609319f23",
+              "9a52ed47-665e-56ef-9667-bc90beb2cdb3",
+              "b255f518-1407-576f-94af-2b9d35dc9769",
+              "914f59b9-8c73-559f-a775-60073f7dfc61"
+            ],
+            "title": "Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?",
+            "content": "# Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?\n\n## Câu hỏi\n\nTôi gửi kết quả xét nghiệm để chatbot giải thích được không?\n\n## Trả lời\n\nChatbot chỉ hỗ trợ thông tin dịch vụ và đặt lịch trao đổi với nhân viên chuyên môn. Không nhận hoặc diễn giải kết quả cá nhân, không chẩn đoán và không thay đổi hướng dẫn điều trị qua bộ dữ liệu này.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+            "source": "knowledge_base/faq/faq154.md",
+            "locator": {
+              "line_end": 36,
+              "line_start": 21,
+              "source_line_end": 36,
+              "display_char_end": 435,
+              "source_line_start": 22,
+              "display_char_start": 224,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 4
+            },
+            "channel_scores": {
+              "bm25": 10.850896
+            },
+            "rrf_score": 0.015625,
+            "rerank_score": -8.115266799926758,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3418,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "CareConnect Clinic không cung cấp dịch vụ tư vấn hoặc điều trị cá nhân qua chatbot. Phạm vi hỗ trợ của chatbot chỉ bao gồm thông tin hành chính như dịch vụ, giá, giờ hoạt động, quy định và phản hồi [S1, S2]. Nội dung cần chuyên môn sẽ được chuyển cho nhân viên phù hợp, chatbot không suy diễn chẩn đoán hay kê thuốc [S1, S2].\n\nNguồn: [S1], [S2]",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-011",
+            "version": 1,
+            "chunk_id": "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+            "chunk_ids": [
+              "bf218be9-c12c-5d84-ae67-d8511d352c2e",
+              "8fccc921-ba9c-5d80-881d-1eac7e3d93c4",
+              "c5d8116c-932e-5f5f-aa27-823d43ef3603",
+              "0d293d1b-23aa-5afa-9ab3-a68c0d69913b",
+              "e72717c0-eb78-5d0c-bbbc-8ec976e354a3",
+              "c86fe10e-b93d-5391-a090-77101ca3b295"
+            ],
+            "title": "Phạm vi chatbot và chuyển nhân viên",
+            "content": "# Phạm vi chatbot và chuyển nhân viên\n\n## Phạm vi\n\nQuy tắc khi dữ liệu không đủ hoặc khách cần con người hỗ trợ. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\nKhông. Phạm vi là thông tin hành chính: dịch vụ, giá, giờ hoạt động, quy định và phản hồi. Nội dung cần chuyên môn được chuyển người phù hợp; không suy diễn chẩn đoán hoặc kê thuốc.\n\n## human — Tôi muốn gặp nhân viên ngay thì có phải trả lời đủ câu hỏi không?\n\nKhông. Yêu cầu gặp nhân viên được ưu tiên chuyển ngay. Lưu phần thông tin đã có và ghi rõ trường còn thiếu; không giữ khách trong vòng thu thập thông tin bắt buộc.\n\n## unknown — Nếu câu hỏi chưa có thông tin được xác nhận thì chatbot làm gì?\n\nNếu thiếu ngữ cảnh như chi nhánh hoặc dịch vụ, hỏi làm rõ. Nếu thiếu tri thức đã phê duyệt hoặc có nguồn mâu thuẫn chưa xác minh, chuyển nhân viên thay vì tự tạo câu trả lời hoặc lấy thông tin Internet làm quy định phòng khám.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol011.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 269,
+              "display_char_end": 523,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 9
+            },
+            "channel_scores": {
+              "dense": 0.3703056573867798,
+              "bm25": 9.241545
+            },
+            "rrf_score": 0.030621785881252923,
+            "rerank_score": -4.283458232879639,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-155",
+            "version": 1,
+            "chunk_id": "764d894f-5d4b-5210-807c-f33579d4a667",
+            "chunk_ids": [
+              "764d894f-5d4b-5210-807c-f33579d4a667",
+              "c04410c0-3567-50ff-bd97-4b8d2979cd16",
+              "e0fb1367-21ae-50ff-bd0b-7974c08b13f4",
+              "c2425c55-c970-5039-86d2-4ddd5e13e7d5"
+            ],
+            "title": "Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?",
+            "content": "# Chatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\n## Câu hỏi\n\nChatbot CareConnect Clinic có tư vấn điều trị cá nhân không?\n\n## Trả lời\n\nKhông. Phạm vi là thông tin hành chính: dịch vụ, giá, giờ hoạt động, quy định và phản hồi. Nội dung cần chuyên môn được chuyển người phù hợp; không suy diễn chẩn đoán hoặc kê thuốc.\n\n## Nguồn đối chiếu\n\nDOC-POL-011",
+            "source": "knowledge_base/faq/faq155.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 0,
+              "display_char_end": 148,
+              "raw_block_line_start": 2,
+              "raw_block_line_end": 4,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.38410118222236633,
+              "bm25": 11.830309
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": -4.924356937408447,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-007",
+            "version": 1,
+            "chunk_id": "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+            "chunk_ids": [
+              "5567c0a6-4e89-51b3-9d18-8e0af7981b31",
+              "b24e27ad-1a6d-51db-bc18-d27115dfd8b2",
+              "45b36251-02a3-5128-bdc3-52a9ff09caba",
+              "e687622b-2f44-5651-ba71-ffb42979f463",
+              "a024b599-b6b0-5a40-9f6a-6c50e204fc61",
+              "a3eb19e7-e5c9-559a-8883-a41585a06301"
+            ],
+            "title": "Tiếp nhận phản hồi và khiếu nại",
+            "content": "# Tiếp nhận phản hồi và khiếu nại\n\n## Phạm vi\n\nPhản hồi chất lượng phục vụ, thời gian chờ và trải nghiệm hành chính. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## acknowledgement — Bao lâu thì khiếu nại được phản hồi lần đầu?\n\nMục tiêu ghi nhận và phản hồi lần đầu là trong 1 ngày làm việc. Thời gian xác minh dự kiến là 3 ngày làm việc khi đủ thông tin; trường hợp phức tạp cần nhân viên cập nhật tiến độ, không tự kết luận lỗi.\n\n## information — Phản ánh trải nghiệm cần những thông tin nào?\n\nGhi nhận nội dung xảy ra, chi nhánh, thời điểm, ảnh hưởng và mong muốn của khách nếu khách sẵn sàng cung cấp. Không hỏi lại thông tin đã có. Thông tin phản ánh mang trạng thái khách cung cấp, chưa phải kết luận đã xác minh.\n\n## refusal — Nếu tôi không muốn trả lời thêm câu hỏi thì có được hỗ trợ không?\n\nCó. Tôn trọng việc từ chối, lưu phần đã có, ghi rõ thông tin còn thiếu và chuyển nhân viên khi cần. Nếu khách yêu cầu gặp nhân viên, chuyển ngay thay vì tiếp tục vòng hỏi đáp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol007.md",
+            "locator": {
+              "line_end": 42,
+              "line_start": 19,
+              "source_line_end": 42,
+              "display_char_end": 1088,
+              "source_line_start": 20,
+              "display_char_start": 833,
+              "raw_block_line_end": 20,
+              "raw_block_line_start": 18
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 5
+            },
+            "channel_scores": {
+              "bm25": 10.37696
+            },
+            "rrf_score": 0.015384615384615385,
+            "rerank_score": -6.524007320404053,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-177",
+            "version": 1,
+            "chunk_id": "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+            "chunk_ids": [
+              "c8aaafa1-2346-50fd-a78a-78ce71a12be4",
+              "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+              "002a1911-187c-5733-b4e0-3e375178b9bb",
+              "9d925d8a-843e-5f5e-ab9a-6306ebc827a9"
+            ],
+            "title": "Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?",
+            "content": "# Có thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Câu hỏi\n\nCó thể dùng giờ hỗ trợ hành chính thay giờ mở cửa chi nhánh không?\n\n## Trả lời\n\nKhông. Giờ hỗ trợ hành chính và giờ hoạt động chi nhánh là hai loại thông tin khác nhau, cần tra đúng nguồn.\n\n## Nguồn đối chiếu\n\nDOC-POL-012, DOC-BR001, DOC-BR002, DOC-BR003",
+            "source": "knowledge_base/faq/faq177.md",
+            "locator": {
+              "line_start": 24,
+              "line_end": 39,
+              "display_char_start": 0,
+              "display_char_end": 154,
+              "raw_block_line_start": 2,
+              "raw_block_line_end": 4,
+              "source_line_start": 25,
+              "source_line_end": 39
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001",
+              "BR002",
+              "BR003"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 3,
+              "bm25": 7
+            },
+            "channel_scores": {
+              "dense": 0.35383111238479614,
+              "bm25": 10.0499325
+            },
+            "rrf_score": 0.030798389007344232,
+            "rerank_score": -7.618811130523682,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-154",
+            "version": 1,
+            "chunk_id": "b255f518-1407-576f-94af-2b9d35dc9769",
+            "chunk_ids": [
+              "8330e372-ab2b-511f-a339-70b609319f23",
+              "9a52ed47-665e-56ef-9667-bc90beb2cdb3",
+              "b255f518-1407-576f-94af-2b9d35dc9769",
+              "914f59b9-8c73-559f-a775-60073f7dfc61"
+            ],
+            "title": "Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?",
+            "content": "# Tôi gửi kết quả xét nghiệm để chatbot giải thích được không?\n\n## Câu hỏi\n\nTôi gửi kết quả xét nghiệm để chatbot giải thích được không?\n\n## Trả lời\n\nChatbot chỉ hỗ trợ thông tin dịch vụ và đặt lịch trao đổi với nhân viên chuyên môn. Không nhận hoặc diễn giải kết quả cá nhân, không chẩn đoán và không thay đổi hướng dẫn điều trị qua bộ dữ liệu này.\n\n## Nguồn đối chiếu\n\nDOC-POL-010",
+            "source": "knowledge_base/faq/faq154.md",
+            "locator": {
+              "line_end": 36,
+              "line_start": 21,
+              "source_line_end": 36,
+              "display_char_end": 435,
+              "source_line_start": 22,
+              "display_char_start": 224,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 4
+            },
+            "channel_scores": {
+              "bm25": 10.850896
+            },
+            "rrf_score": 0.015625,
+            "rerank_score": -8.115266799926758,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3418,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:26:51.595822+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 2594.656,
+          "usage": {
+            "promptTokenCount": 4253,
+            "candidatesTokenCount": 151,
+            "totalTokenCount": 4404
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:26:56.497514+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 1493.931,
+          "usage": {
+            "promptTokenCount": 4448,
+            "candidatesTokenCount": 117,
+            "totalTokenCount": 4565
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 3,
+          "started_at": "2026-12-09T15:26:58.045996+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 6898.066,
+          "kind": "grounding"
+        }
+      ],
+      "total_ms": 33826,
+      "cosine": 0.38410118222236633
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:27:07.123863+00:00"
+}

@@ -1,0 +1,1031 @@
+{
+  "id": "QA121",
+  "variant": "V4",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-b2a69661e0003da85d",
+  "identity": "4be99684d2edfaa664ec2f3e34692f84c53310210ac54da8b8dcd1446f87152e",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Yêu cầu cấp lại chứng từ thanh toán cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu [S1, S2]. Lưu ý không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat [S1, S2].\n\nNguồn: [S1], [S2]",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "chunk_ids": [
+          "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+          "524f3e8c-ca07-5982-aac5-807b768742b0",
+          "34398271-f10f-5215-a303-8223b988202b",
+          "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+        ],
+        "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+        "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq136.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.9184162616729736,
+          "bm25": 26.574677465002807
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-004",
+        "version": 1,
+        "chunk_id": "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+        "chunk_ids": [
+          "d7bcc90d-7017-5a59-aa0a-07d6256f2ec1",
+          "49a23056-be08-5d9c-b266-bf13ca1692d6",
+          "22cdcaf6-7883-5834-9a92-6cbd48d5eeef",
+          "587ff135-8f50-5f79-a2a4-2bc101de8f75",
+          "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+          "12faa78b-6cde-5dd2-89be-5ecf215c9ef9"
+        ],
+        "title": "Thanh toán và chứng từ",
+        "content": "# Thanh toán và chứng từ\n\n## Phạm vi\n\nThanh toán cho dịch vụ đã được xác nhận trong môi trường giả lập. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## timing — Khi nào cần thanh toán và có phải đặt cọc không?\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## methods — Bộ dữ liệu mô phỏng những hình thức thanh toán nào?\n\nMô phỏng tiền mặt hoặc chuyển khoản tại quầy, tính bằng VND. Không công bố tài khoản nhận tiền, đường dẫn thanh toán hay thông tin thẻ. Chatbot không thực hiện giao dịch.\n\n## receipt — Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol004.md",
+        "locator": {
+          "line_end": 42,
+          "line_start": 19,
+          "source_line_end": 42,
+          "display_char_end": 970,
+          "source_line_start": 20,
+          "display_char_start": 709,
+          "raw_block_line_end": 20,
+          "raw_block_line_start": 18
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.7936802506446838,
+          "bm25": 17.46330413422096
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "score": 0.03278688524590164,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-POL-004",
+        "version": 1,
+        "chunk_id": "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+        "score": 0.03200204813108039,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-005",
+        "version": 1,
+        "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+        "score": 0.031754032258064516,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-137",
+        "version": 1,
+        "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+        "score": 0.03076923076923077,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-134",
+        "version": 1,
+        "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "score": 0.029857397504456328,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 2733,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?",
+      "rewritten_query": "Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 6,
+        "corrective_ms": 1569,
+        "generation_ms": 994
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "59dec3747928fec7809fe5bb91f88327369863a326e05cc5401609929e4175a0",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "answer_to_question",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2"
+                      ],
+                      "reason": "Nguồn nêu rõ yêu cầu cấp lại chứng từ thanh toán cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4083,
+                  "candidatesTokenCount": 135,
+                  "totalTokenCount": 4218,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4083
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1128
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "document",
+                "document_id": "DOC-FAQ-136",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-POL-004",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-PROC-005",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-137",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-134",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": false,
+                  "reason": "intent_has_no_structured_lookup"
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 13,
+                "timings": {
+                  "sql_ms": 0,
+                  "dense_ms": 390,
+                  "bm25_ms": 28,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 1569,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 13
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 13,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 390,
+            "bm25_ms": 28,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4258,
+        "candidatesTokenCount": 104,
+        "totalTokenCount": 4362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4258
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 2733.119,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4083,
+        "candidatesTokenCount": 135,
+        "totalTokenCount": 4218,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4083
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1118.566,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4258,
+        "candidatesTokenCount": 104,
+        "totalTokenCount": 4362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4258
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 979.974,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 13,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 390,
+        "bm25_ms": 28,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?\", \"interpreted_questions\": [{\"intent\": \"POLICY\", \"query\": \"Tôi cần một bản chứng từ cho khoản đã thanh toán; yêu cầu cấp lại cần kèm thông tin gì?\", \"branch_id\": null, \"service_id\": null, \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}], \"evidence_requirements\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"answer_to_question\", \"status\": \"supported\", \"source_ids\": [\"S1\", \"S2\"], \"reason\": \"Nguồn nêu rõ yêu cầu cấp lại chứng từ thanh toán cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu.\"}]}], \"answer_contract\": \"Trả đủ các yêu cầu supported, giữ đầy đủ điều kiện ưu đãi. Không tự thêm quy tắc ngày lễ hoặc công nhận thao tác hoàn tất.\"}",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "chunk_ids": [
+          "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+          "524f3e8c-ca07-5982-aac5-807b768742b0",
+          "34398271-f10f-5215-a303-8223b988202b",
+          "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+        ],
+        "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+        "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq136.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.9184162616729736,
+          "bm25": 26.574677465002807
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-004",
+        "version": 1,
+        "chunk_id": "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+        "chunk_ids": [
+          "d7bcc90d-7017-5a59-aa0a-07d6256f2ec1",
+          "49a23056-be08-5d9c-b266-bf13ca1692d6",
+          "22cdcaf6-7883-5834-9a92-6cbd48d5eeef",
+          "587ff135-8f50-5f79-a2a4-2bc101de8f75",
+          "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+          "12faa78b-6cde-5dd2-89be-5ecf215c9ef9"
+        ],
+        "title": "Thanh toán và chứng từ",
+        "content": "# Thanh toán và chứng từ\n\n## Phạm vi\n\nThanh toán cho dịch vụ đã được xác nhận trong môi trường giả lập. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## timing — Khi nào cần thanh toán và có phải đặt cọc không?\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## methods — Bộ dữ liệu mô phỏng những hình thức thanh toán nào?\n\nMô phỏng tiền mặt hoặc chuyển khoản tại quầy, tính bằng VND. Không công bố tài khoản nhận tiền, đường dẫn thanh toán hay thông tin thẻ. Chatbot không thực hiện giao dịch.\n\n## receipt — Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol004.md",
+        "locator": {
+          "line_end": 42,
+          "line_start": 19,
+          "source_line_end": 42,
+          "display_char_end": 970,
+          "source_line_start": 20,
+          "display_char_start": 709,
+          "raw_block_line_end": 20,
+          "raw_block_line_start": 18
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.7936802506446838,
+          "bm25": 17.46330413422096
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-005",
+        "version": 1,
+        "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+        "chunk_ids": [
+          "621aaf09-8301-54d0-8686-44ef058ad041",
+          "8562d2b6-7dd6-5278-ad76-894a224f87b1",
+          "d3d79f42-690a-50eb-a482-84ca347d1589",
+          "6619d370-0bd1-51e4-a309-989cbfe2a6ef",
+          "5ce07c33-6d9a-53f2-a724-1856e4041004"
+        ],
+        "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+        "content": "# Đối chiếu khoản thu và cấp lại chứng từ\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-004, DOC-POL-005",
+        "source": "knowledge_base/procedures/proc005.md",
+        "locator": {
+          "line_end": 44,
+          "line_start": 22,
+          "source_line_end": 44,
+          "display_char_end": 639,
+          "source_line_start": 23,
+          "display_char_start": 268,
+          "raw_block_line_end": 15,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.678838312625885,
+          "bm25": 25.205832942129653
+        },
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-137",
+        "version": 1,
+        "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+        "chunk_ids": [
+          "76ad92a3-442f-543f-bca2-3e5d1fbdc9f0",
+          "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+          "7f3a5c4b-f20e-5665-a2c7-1c53b921f86f",
+          "c6927b69-f522-5c90-964a-59a53e08596e"
+        ],
+        "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+        "content": "# Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Câu hỏi\n\nTôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Trả lời\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq137.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 216,
+          "source_line_start": 22,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.6695178747177124,
+          "bm25": 13.074177372905346
+        },
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-134",
+        "version": 1,
+        "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "chunk_ids": [
+          "29a6fdc5-0f30-5b2b-a003-2e32c9a0d61c",
+          "7dda50b7-5347-59d4-bbfb-157da552316e",
+          "27f319c3-3f7b-5d69-adbe-d0f57eb7aae1",
+          "a717ef83-a62a-55c9-82a3-9fdb83cdf642"
+        ],
+        "title": "Khi nào cần thanh toán và có phải đặt cọc không?",
+        "content": "# Khi nào cần thanh toán và có phải đặt cọc không?\n\n## Câu hỏi\n\nKhi nào cần thanh toán và có phải đặt cọc không?\n\n## Trả lời\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq134.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 8,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.6474012136459351,
+          "bm25": 12.520667610375957
+        },
+        "rrf_score": 0.029857397504456328,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Yêu cầu cấp lại chứng từ thanh toán cần cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu [S1, S2]. Lưu ý không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat [S1, S2].\n\nNguồn: [S1], [S2]",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4258,
+        "candidatesTokenCount": 104,
+        "totalTokenCount": 4362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4258
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-136",
+      "version": 1,
+      "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+      "chunk_ids": [
+        "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+        "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "34398271-f10f-5215-a303-8223b988202b",
+        "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+      ],
+      "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+      "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq136.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.9184162616729736,
+        "bm25": 26.574677465002807
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-POL-004",
+      "version": 1,
+      "chunk_id": "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+      "chunk_ids": [
+        "d7bcc90d-7017-5a59-aa0a-07d6256f2ec1",
+        "49a23056-be08-5d9c-b266-bf13ca1692d6",
+        "22cdcaf6-7883-5834-9a92-6cbd48d5eeef",
+        "587ff135-8f50-5f79-a2a4-2bc101de8f75",
+        "0b7d2041-d16e-542b-a32d-a07ad8ed09c7",
+        "12faa78b-6cde-5dd2-89be-5ecf215c9ef9"
+      ],
+      "title": "Thanh toán và chứng từ",
+      "content": "# Thanh toán và chứng từ\n\n## Phạm vi\n\nThanh toán cho dịch vụ đã được xác nhận trong môi trường giả lập. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## timing — Khi nào cần thanh toán và có phải đặt cọc không?\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## methods — Bộ dữ liệu mô phỏng những hình thức thanh toán nào?\n\nMô phỏng tiền mặt hoặc chuyển khoản tại quầy, tính bằng VND. Không công bố tài khoản nhận tiền, đường dẫn thanh toán hay thông tin thẻ. Chatbot không thực hiện giao dịch.\n\n## receipt — Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+      "source": "knowledge_base/policies/pol004.md",
+      "locator": {
+        "line_end": 42,
+        "line_start": 19,
+        "source_line_end": 42,
+        "display_char_end": 970,
+        "source_line_start": 20,
+        "display_char_start": 709,
+        "raw_block_line_end": 20,
+        "raw_block_line_start": 18
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7936802506446838,
+        "bm25": 17.46330413422096
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PROC-005",
+      "version": 1,
+      "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+      "chunk_ids": [
+        "621aaf09-8301-54d0-8686-44ef058ad041",
+        "8562d2b6-7dd6-5278-ad76-894a224f87b1",
+        "d3d79f42-690a-50eb-a482-84ca347d1589",
+        "6619d370-0bd1-51e4-a309-989cbfe2a6ef",
+        "5ce07c33-6d9a-53f2-a724-1856e4041004"
+      ],
+      "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+      "content": "# Đối chiếu khoản thu và cấp lại chứng từ\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-004, DOC-POL-005",
+      "source": "knowledge_base/procedures/proc005.md",
+      "locator": {
+        "line_end": 44,
+        "line_start": 22,
+        "source_line_end": 44,
+        "display_char_end": 639,
+        "source_line_start": 23,
+        "display_char_start": 268,
+        "raw_block_line_end": 15,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.678838312625885,
+        "bm25": 25.205832942129653
+      },
+      "rrf_score": 0.031754032258064516,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-137",
+      "version": 1,
+      "chunk_id": "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+      "chunk_ids": [
+        "76ad92a3-442f-543f-bca2-3e5d1fbdc9f0",
+        "a31723b1-bacd-5dd0-a4bc-62f89c70e161",
+        "7f3a5c4b-f20e-5665-a2c7-1c53b921f86f",
+        "c6927b69-f522-5c90-964a-59a53e08596e"
+      ],
+      "title": "Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?",
+      "content": "# Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Câu hỏi\n\nTôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\n## Trả lời\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+      "source": "knowledge_base/faq/faq137.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 216,
+        "source_line_start": 22,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 5
+      },
+      "channel_scores": {
+        "dense": 0.6695178747177124,
+        "bm25": 13.074177372905346
+      },
+      "rrf_score": 0.03076923076923077,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-134",
+      "version": 1,
+      "chunk_id": "7dda50b7-5347-59d4-bbfb-157da552316e",
+      "chunk_ids": [
+        "29a6fdc5-0f30-5b2b-a003-2e32c9a0d61c",
+        "7dda50b7-5347-59d4-bbfb-157da552316e",
+        "27f319c3-3f7b-5d69-adbe-d0f57eb7aae1",
+        "a717ef83-a62a-55c9-82a3-9fdb83cdf642"
+      ],
+      "title": "Khi nào cần thanh toán và có phải đặt cọc không?",
+      "content": "# Khi nào cần thanh toán và có phải đặt cọc không?\n\n## Câu hỏi\n\nKhi nào cần thanh toán và có phải đặt cọc không?\n\n## Trả lời\n\nThanh toán sau khi dịch vụ được tiếp nhận và xác nhận khoản thu; không yêu cầu đặt cọc trong bộ dữ liệu. Không gửi tiền thật để thử nghiệm website.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq134.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 8,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.6474012136459351,
+        "bm25": 12.520667610375957
+      },
+      "rrf_score": 0.029857397504456328,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-136",
+    "DOC-POL-004",
+    "DOC-PROC-005",
+    "DOC-FAQ-137",
+    "DOC-FAQ-134"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

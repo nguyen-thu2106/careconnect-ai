@@ -1,0 +1,1244 @@
+{
+  "id": "AC038",
+  "split": "development",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "DOC-FAQ-139",
+            "version": 1,
+            "chunk_id": "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+            "score": 0.01639344262295082,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-138",
+            "version": 1,
+            "chunk_id": "7a465311-13c7-59b7-b536-e998e4729999",
+            "score": 0.01639344262295082,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-POL-005",
+            "version": 1,
+            "chunk_id": "1d305561-6ef3-5535-96ac-c9ee401c0041",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-094",
+            "version": 1,
+            "chunk_id": "84125176-6aca-5961-bcbb-c6fd478fecab",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "66e09c0b-b5ef-571b-b29f-8a84e3235dc4",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": "MISSING_KNOWLEDGE",
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 22167,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "rewritten_query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "intents": [
+            "POLICY"
+          ],
+          "slots": {},
+          "subqueries": [
+            {
+              "intent": "POLICY",
+              "query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "gemini_intents",
+          "analyzer_metadata": {
+            "model": "gemini-flash-lite-latest",
+            "model_version": "gemini-3.5-flash-lite",
+            "usage": {
+              "promptTokenCount": 238,
+              "candidatesTokenCount": 18,
+              "totalTokenCount": 256,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 238
+                }
+              ],
+              "serviceTier": "standard"
+            },
+            "latency_ms": 1111,
+            "http_attempts": 1,
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 1,
+          "timings": {
+            "understanding_ms": 1125,
+            "corrective_ms": 20857,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "d7467fbd3e57701bb1bd564bb34a241c2054fbcd5fb24d324a82cbfd50cfb9c1",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "answer_to_question",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Các nguồn được cung cấp chỉ quy định chung về quy trình, chính sách hoàn tiền và thời gian xử lý yêu cầu, không chứa dữ liệu cụ thể về kết quả xử lý của hồ sơ DS-M43-00 hay số tiền nhân viên đã duyệt hoàn cho khách."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "answer_to_question",
+                      "reason": "Các nguồn được cung cấp chỉ quy định chung về quy trình, chính sách hoàn tiền và thời gian xử lý yêu cầu, không chứa dữ liệu cụ thể về kết quả xử lý của hồ sơ DS-M43-00 hay số tiền nhân viên đã duyệt hoàn cho khách."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4245,
+                      "candidatesTokenCount": 142,
+                      "totalTokenCount": 4387,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4245
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 1530
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-PROC-008",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-POL-005",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-138",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-139",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-004",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": false,
+                      "reason": "intent_has_no_structured_lookup"
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 20,
+                    "timings": {
+                      "sql_ms": 0,
+                      "dense_ms": 1318,
+                      "bm25_ms": 1546,
+                      "fusion_ms": 0,
+                      "rerank_ms": 11094
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": true,
+                      "model": "BAAI/bge-reranker-v2-m3",
+                      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                      "candidates": 8,
+                      "max_length": 256,
+                      "quantization": "dynamic_int8_linear",
+                      "scores": [
+                        -3.2785592079162598,
+                        -2.596120834350586,
+                        -3.9449257850646973,
+                        -10.348756790161133,
+                        -6.316522598266602,
+                        -2.2359628677368164,
+                        -10.820389747619629,
+                        -5.120711803436279
+                      ],
+                      "inference_ms": 11084,
+                      "rss_mib": 2505.4,
+                      "worker_load_ms": 9069
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "RETRIEVE_AGAIN",
+                  "reason": "evidence_incomplete",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 22.737,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 0.7,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              },
+              {
+                "round": 2,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "043f108b77bcc693f9c15672eec82aba1857aa1e9330c511ed6eab43c440836e",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "answer_to_question",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Các nguồn cung cấp quy định chung về thời gian kiểm tra và chính sách hoàn tiền nhưng không có dữ liệu cụ thể về kết quả xử lý hồ sơ hoàn tiền của mã hồ sơ DS-M43-00 hay số tiền nhân viên đã duyệt hoàn."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "answer_to_question",
+                      "reason": "Các nguồn cung cấp quy định chung về thời gian kiểm tra và chính sách hoàn tiền nhưng không có dữ liệu cụ thể về kết quả xử lý hồ sơ hoàn tiền của mã hồ sơ DS-M43-00 hay số tiền nhân viên đã duyệt hoàn."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 3853,
+                      "candidatesTokenCount": 138,
+                      "totalTokenCount": 3991,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 3853
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 1532
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-139",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-138",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-POL-005",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-094",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-162",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": false,
+                      "reason": "intent_has_no_structured_lookup"
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 20,
+                    "timings": {
+                      "sql_ms": 0,
+                      "dense_ms": 973,
+                      "bm25_ms": 1049,
+                      "fusion_ms": 0,
+                      "rerank_ms": 5
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 2,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "HUMAN_HANDOFF",
+                  "reason": "retrieval_round_limit",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 2,
+                  "remaining_retrieval_rounds": 0,
+                  "remaining_seconds": 19.146,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 0.7,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "round_limit",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 20857,
+            "remaining_rerank_pairs": 0,
+            "semantic_http_calls": 2,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "POLICY",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 32
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 20,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 1318,
+                "bm25_ms": 1546,
+                "fusion_ms": 0,
+                "rerank_ms": 11094
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  -3.2785592079162598,
+                  -2.596120834350586,
+                  -3.9449257850646973,
+                  -10.348756790161133,
+                  -6.316522598266602,
+                  -2.2359628677368164,
+                  -10.820389747619629,
+                  -5.120711803436279
+                ],
+                "inference_ms": 11084,
+                "rss_mib": 2505.4,
+                "worker_load_ms": 9069
+              },
+              "round": 1,
+              "part": 1
+            },
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 20,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 973,
+                "bm25_ms": 1049,
+                "fusion_ms": 0,
+                "rerank_ms": 5
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 2,
+              "part": 1
+            }
+          ]
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 0.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "reason": "round_limit",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "retrieval_round_limit",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 0.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "no_answer_draft",
+          "reason": "round_limit",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 0.0,
+                "requirements": [
+                  {
+                    "id": "answer_to_question",
+                    "status": "missing",
+                    "source_ids": [],
+                    "reason": "Các nguồn cung cấp quy định chung về thời gian kiểm tra và chính sách hoàn tiền nhưng không có dữ liệu cụ thể về kết quả xử lý hồ sơ hoàn tiền của mã hồ sơ DS-M43-00 hay số tiền nhân viên đã duyệt hoàn.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "DOC-FAQ-139",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "68c17cc1df44ddfd2286ca9852bd52bddb7a17ebc0e9a0431bb520565a2f70a3"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-FAQ-138",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "8b7bfbcd8c88d8a3fee8ebb700db09b1b8cee7684f7e9c7c9828cf162546fc50"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-POL-005",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "ef16ed1aab7eb84f6246f85a8eeae4578f1e3c78b3154d7261124e1c01f771e3"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-FAQ-094",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "01bf9fd086c1c2626e68fd7fe7a2f6532925a7d9748184d41d580c25a6e8fa44"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-FAQ-162",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "938a4a60739c852b6e6017c8f8caad35a3b8e39ecb701810b5076336026958ca"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "grounding": {
+            "http_attempts": 0
+          },
+          "claims": [],
+          "answer_threshold": null,
+          "score_interpretation": "heuristic_not_probability",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "RETRIEVE_AGAIN",
+                "reason": "evidence_incomplete",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 22.737,
+                "target_parts": [
+                  1
+                ],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 0.7,
+                "measured_confidence": null,
+                "gates": [
+                  "missing_mandatory_requirement"
+                ],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "retrieval_round_limit",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "round": 2,
+                "remaining_retrieval_rounds": 0,
+                "remaining_seconds": 19.146,
+                "target_parts": [
+                  1
+                ],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 0.7,
+                "measured_confidence": null,
+                "gates": [
+                  "missing_mandatory_requirement"
+                ],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "retrieval_round_limit",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "missing_mandatory_requirement"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1318,
+              "bm25_ms": 1546,
+              "fusion_ms": 0,
+              "rerank_ms": 11094
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -3.2785592079162598,
+                -2.596120834350586,
+                -3.9449257850646973,
+                -10.348756790161133,
+                -6.316522598266602,
+                -2.2359628677368164,
+                -10.820389747619629,
+                -5.120711803436279
+              ],
+              "inference_ms": 11084,
+              "rss_mib": 2505.4,
+              "worker_load_ms": 9069
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.31801941990852356,
+            0.327070027589798,
+            0.33753132820129395,
+            0.39940541982650757,
+            0.3487820029258728,
+            0.31608566641807556,
+            0.30796006321907043,
+            0.3029383420944214,
+            0.2901177704334259,
+            0.287969172000885
+          ]
+        },
+        {
+          "strategy": "HYBRID",
+          "query": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?\nThông tin cần tìm bổ sung: Đủ các phần của câu hỏi hành chính cụ thể; mọi mốc/giới hạn/điều kiện chính phải có nguồn.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 973,
+              "bm25_ms": 1049,
+              "fusion_ms": 0,
+              "rerank_ms": 5
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 2,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5709428191184998,
+            0.5450060963630676,
+            0.5264574289321899,
+            0.5125300288200378,
+            0.5107341408729553,
+            0.5078344345092773,
+            0.5014821887016296,
+            0.5007179379463196,
+            0.4995407462120056
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-139",
+            "version": 1,
+            "chunk_id": "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+            "chunk_ids": [
+              "644dbe59-7fc3-5b2b-bbe6-ca681e5b7d23",
+              "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+              "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+              "2e413f89-5316-53b6-b00d-70e630401983"
+            ],
+            "title": "Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?",
+            "content": "# Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Câu hỏi\n\nMất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Trả lời\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+            "source": "knowledge_base/faq/faq139.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 142,
+              "display_char_end": 206,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 1
+            },
+            "channel_scores": {
+              "dense": 0.5709428191184998
+            },
+            "rrf_score": 0.01639344262295082,
+            "rerank_score": null,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-138",
+            "version": 1,
+            "chunk_id": "7a465311-13c7-59b7-b536-e998e4729999",
+            "chunk_ids": [
+              "fc53b747-d226-5930-8447-7060585c4a33",
+              "b4af5871-2757-5747-87fd-9dbced25d2b7",
+              "7a465311-13c7-59b7-b536-e998e4729999",
+              "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+            ],
+            "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+            "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+            "source": "knowledge_base/faq/faq138.md",
+            "locator": {
+              "line_end": 36,
+              "line_start": 21,
+              "source_line_end": 36,
+              "display_char_end": 433,
+              "source_line_start": 22,
+              "display_char_start": 222,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 1
+            },
+            "channel_scores": {
+              "bm25": 27.162413
+            },
+            "rrf_score": 0.01639344262295082,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-005",
+            "version": 1,
+            "chunk_id": "1d305561-6ef3-5535-96ac-c9ee401c0041",
+            "chunk_ids": [
+              "6d2ed940-2b58-52d9-9e32-74ef5cdf9b85",
+              "c67bb371-56df-5fbc-9f18-f8dba12cd7fd",
+              "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+              "1d305561-6ef3-5535-96ac-c9ee401c0041",
+              "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+              "a8bc56f3-3222-5588-bbd5-2b6af3ecc84b"
+            ],
+            "title": "Đối soát và hoàn tiền",
+            "content": "# Đối soát và hoàn tiền\n\n## Phạm vi\n\nSai lệch khoản thu hoặc yêu cầu hoàn khoản thanh toán đã phát sinh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol005.md",
+            "locator": {
+              "line_end": 42,
+              "line_start": 19,
+              "source_line_end": 42,
+              "display_char_end": 814,
+              "source_line_start": 20,
+              "display_char_start": 540,
+              "raw_block_line_end": 16,
+              "raw_block_line_start": 14
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 2
+            },
+            "channel_scores": {
+              "bm25": 26.302732
+            },
+            "rrf_score": 0.016129032258064516,
+            "rerank_score": null,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-094",
+            "version": 1,
+            "chunk_id": "84125176-6aca-5961-bcbb-c6fd478fecab",
+            "chunk_ids": [
+              "84125176-6aca-5961-bcbb-c6fd478fecab",
+              "4a552fed-615e-52d1-8d37-0689104e16b6",
+              "b88a1b82-a5a4-5f84-bfc7-2e4503a4754c",
+              "4d0d3953-dbac-54cc-b546-62e28054301c"
+            ],
+            "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+            "content": "# Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 1.170.000 đồng tại chi nhánh Bắc An, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI044, DOC-SVC024, DOC-POL-004",
+            "source": "knowledge_base/faq/faq094.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 0,
+              "display_char_end": 155,
+              "raw_block_line_start": 2,
+              "raw_block_line_end": 4,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR003"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 2
+            },
+            "channel_scores": {
+              "dense": 0.5450060963630676
+            },
+            "rrf_score": 0.016129032258064516,
+            "rerank_score": null,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "66e09c0b-b5ef-571b-b29f-8a84e3235dc4",
+            "chunk_ids": [
+              "66e09c0b-b5ef-571b-b29f-8a84e3235dc4",
+              "d44ffca5-be94-5146-80bb-94734b9a47cc",
+              "421155d7-7586-5efd-9e0e-37c07a916223",
+              "cbe7b0b9-ec65-56f2-96f6-ea21fced0038"
+            ],
+            "title": "Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO001 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO001 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-001, PRO001, DOC-POL-009",
+            "source": "knowledge_base/faq/faq162.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 0,
+              "display_char_end": 146,
+              "raw_block_line_start": 2,
+              "raw_block_line_end": 4,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 3
+            },
+            "channel_scores": {
+              "dense": 0.5264574289321899
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 2690,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:34:52.842667+00:00",
+          "http_status": 200,
+          "kind": "classification",
+          "latency_ms": 1110.784,
+          "usage": {
+            "promptTokenCount": 238,
+            "candidatesTokenCount": 18,
+            "totalTokenCount": 256
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T14:35:09.693972+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 1529.616,
+          "usage": {
+            "promptTokenCount": 4245,
+            "candidatesTokenCount": 142,
+            "totalTokenCount": 4387
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 3,
+          "started_at": "2026-12-09T14:35:13.284456+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 1531.839,
+          "usage": {
+            "promptTokenCount": 3853,
+            "candidatesTokenCount": 138,
+            "totalTokenCount": 3991
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        }
+      ],
+      "total_ms": 22167,
+      "cosine": 0.5709428191184998
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:35:14.833668+00:00"
+}

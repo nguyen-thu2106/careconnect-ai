@@ -1,0 +1,37 @@
+{
+  "identity": "c63e2cf87f4097c30b654117d2fa2405edc9b18b3b0f8ad6580a7cbec6579658",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"parts\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"answer_to_question\", \"status\": \"supported\", \"source_ids\": [\"S1\", \"S2\"], \"reason\": \"Nguồn S1 và S2 nêu rõ quy trình xin lại chứng từ thanh toán khi không còn chứng từ ban đầu yêu cầu cung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu.\"}]}]}",
+              "thoughtSignature": "EqMBCqABAVjVB3vRDGOQM1rRGIgkG8MworVDVQ4R8TTkdFOAthoC5AUZnW9ufcqibGAD8PLNBHAP9NS43U2eJ20PvfV9fxjNPMDFpXGlL4X+WINVp/fCzYjqpbaI5BDnINgZ2g/aVHS6LmixBFBVMXlrugINyc0XuTzJ6nO/bRlYldAQf9RJ9T1mMLNfUmtZes/iztDFlXeUOt6L5I5Ycl9O2cKsOg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3885,
+      "candidatesTokenCount": 103,
+      "totalTokenCount": 3988,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3885
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "K8sea5nWPP-jqfkPhIHBuAg"
+  },
+  "network_seconds": 1.0684968999994453,
+  "ledger_request_id": 85,
+  "envelope_sha256": "7c7a6d4c3c805feef5c88a5225312860b7feb9827e9affc0d25c43af438b1db4"
+}

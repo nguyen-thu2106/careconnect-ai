@@ -1,0 +1,12 @@
+# Corpus checksums are computed on canonical UTF-8/LF bytes across platforms.
+datasets/** text eol=lf
+# This generated report is included in the frozen byte-level evidence manifest.
+datasets/quality_report.json -text
+
+# Frozen experiment manifests hash the original bytes. Keep these paths byte-for-byte
+# on checkout, including Windows clones with core.autocrlf enabled.
+backend/** -text
+scripts/** -text
+config/** -text
+evaluation/** -text
+reports/** -text

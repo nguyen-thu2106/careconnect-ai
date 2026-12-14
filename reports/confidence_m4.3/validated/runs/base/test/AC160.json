@@ -1,0 +1,198 @@
+{
+  "id": "AC160",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Tra kết quả xử lý hồ sơ DS-M43-21: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tra kết quả xử lý hồ sơ DS-M43-21: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 19,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1429,
+              "bm25_ms": 1341,
+              "fusion_ms": 0,
+              "rerank_ms": 12194
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -4.573606014251709,
+                -3.6107230186462402,
+                -2.4257466793060303,
+                -2.81127667427063,
+                -10.238373756408691,
+                -5.869358062744141,
+                -9.59533977508545,
+                -6.811617374420166
+              ],
+              "inference_ms": 12189,
+              "rss_mib": 2500.6,
+              "worker_load_ms": 8616
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.35148540139198303,
+            0.30997434258461,
+            0.3137328326702118,
+            0.2979094684123993,
+            0.3534310758113861,
+            0.33497416973114014,
+            0.32166796922683716,
+            0.3147290349006653,
+            0.28846046328544617,
+            0.28387075662612915
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:24:10.250887+00:00",
+          "http_status": 200,
+          "kind": "classification",
+          "latency_ms": 914.686,
+          "usage": {
+            "promptTokenCount": 238,
+            "candidatesTokenCount": 7,
+            "totalTokenCount": 245
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:24:28.038322+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1883.252,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 19974,
+      "cosine": 0.3534310758113861
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tra kết quả xử lý hồ sơ DS-M43-21: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 19,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1743,
+              "bm25_ms": 1745,
+              "fusion_ms": 0,
+              "rerank_ms": 13093
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -4.573606014251709,
+                -3.6107230186462402,
+                -2.4257466793060303,
+                -2.81127667427063,
+                -10.238373756408691,
+                -5.869358062744141,
+                -9.59533977508545,
+                -6.811617374420166
+              ],
+              "inference_ms": 13080,
+              "rss_mib": 2484.1,
+              "worker_load_ms": 8616
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.35148540139198303,
+            0.30997434258461,
+            0.3137328326702118,
+            0.2979094684123993,
+            0.3534310758113861,
+            0.33497416973114014,
+            0.32166796922683716,
+            0.3147290349006653,
+            0.28846046328544617,
+            0.28387075662612915
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:24:48.738656+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 4556.553,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 23375,
+      "cosine": 0.3534310758113861
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:24:53.303595+00:00"
+}

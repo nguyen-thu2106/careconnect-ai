@@ -1,0 +1,37 @@
+{
+  "identity": "d6d99096c154da1635595f950b4cba16265ca79457a17ee060eb23929356d55a",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "[\n  {\n    \"id\": \"A1\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời đúng và đầy đủ thông tin về mức giá niêm yết của dịch vụ Xét nghiệm công thức máu tại Trung Tâm vào ngày 08/12/2026 dựa trên dữ liệu chuẩn.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A2\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời chính xác, nêu đúng mức giá 120.000 VND theo context hỗ trợ.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A3\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án cung cấp đúng mức giá và thời gian áp dụng dựa trên ngữ cảnh tài liệu FAQ liên quan.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A4\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án hoàn toàn chính xác và có sự hỗ trợ trực tiếp từ dữ liệu bảng giá SQL.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A5\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Đáp án trả lời đúng thông tin về mức giá và ngày áp dụng dịch vụ dựa trên ngữ cảnh được cung cấp.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  }\n]",
+              "thoughtSignature": "EqQBCqEBAVjVB3ve2lsjf2PkdCgLVfdY0jMWAtgSLg2RaBc71/0JXRIxMvuuW1PqW3QfhuPtotOqry85B73atuTkT5uczvlZEtC6nNwKfiCIhgb7Yqab85SkuYyK2p1Vcf0Z7SLkZcc/ND0oEU3lUV5qQ6yjQa/tzRgJaYESiNg6LwVMSO2OJECihDg+CYkvtFQUmSmxQl7z7xqNFtnbHG85v+f7BOs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 8343,
+      "candidatesTokenCount": 669,
+      "totalTokenCount": 9012,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8343
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "VNMea_S9FauQz7sPo-f2wQ0"
+  },
+  "network_seconds": 1.7883007999989786,
+  "ledger_request_id": 196,
+  "envelope_sha256": "315d240ea917524cc2701d728edf2956ab94cbb840993b169c67aec04b559d43"
+}

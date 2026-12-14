@@ -1,0 +1,1477 @@
+{
+  "id": "AC131",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Bản trả lời dự thảo chưa được kiểm chứng đầy đủ với nguồn hiện hành. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "source_ids": [],
+        "action": "HUMAN_HANDOFF",
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "REC-PRO006",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "DOC-PRO-006",
+            "version": 1,
+            "chunk_id": "cf76d2ec-37f7-5ee8-86d2-616f27a3b3e1",
+            "score": 2.5038626194000244,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-FAQ-172",
+            "version": 1,
+            "chunk_id": "b66e55cc-ef98-5567-bfa3-ff619b71fe7f",
+            "score": 0.04598179832100868,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-PRO-002",
+            "version": 1,
+            "chunk_id": "a8e5e78d-db12-575e-beb6-57b8e9c4f76b",
+            "score": -0.9400441646575928,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "score": -1.469810128211975,
+            "retriever": "cross_encoder"
+          },
+          {
+            "document_id": "DOC-PROC-004",
+            "version": 1,
+            "chunk_id": "f5e1dc0c-76ce-5968-8bfb-51c690b19d15",
+            "score": -4.944889068603516,
+            "retriever": "cross_encoder"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR002",
+        "as_of": "2026-12-09",
+        "latency_ms": 28830,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026.",
+          "rewritten_query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "date": {
+              "value": "2026-12-09",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR002",
+              "source_message_id": 1,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC025",
+              "source_message_id": 1,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+              "branch_id": "BR002",
+              "service_id": "SVC025",
+              "requested_date": "2026-12-09",
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 7,
+            "corrective_ms": 18383,
+            "generation_ms": 1769,
+            "confidence_ms": 5453
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "d0cceb28363fb938dfd31b746990258d7eb38e54ba3e4338575ad52ad2f69419",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRO006",
+                    "version": 1,
+                    "record_id": "PRO006",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-006",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-172",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-002",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-POL-009",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S6",
+                    "kind": "document",
+                    "document_id": "DOC-PROC-004",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 18,
+                    "timings": {
+                      "sql_ms": 272,
+                      "dense_ms": 1666,
+                      "bm25_ms": 1276,
+                      "fusion_ms": 0,
+                      "rerank_ms": 13873
+                    },
+                    "branch_id": "BR002",
+                    "service_id": "SVC025",
+                    "rerank": {
+                      "executed": true,
+                      "model": "BAAI/bge-reranker-v2-m3",
+                      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                      "candidates": 8,
+                      "max_length": 256,
+                      "quantization": "dynamic_int8_linear",
+                      "scores": [
+                        2.5038626194000244,
+                        0.04598179832100868,
+                        -0.9400441646575928,
+                        -1.469810128211975,
+                        -5.101707935333252,
+                        -4.944889068603516,
+                        -5.796705722808838,
+                        -5.446826457977295
+                      ],
+                      "inference_ms": 13866,
+                      "rss_mib": 2496.1,
+                      "worker_load_ms": 6694
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 21.621,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 18383,
+            "remaining_rerank_pairs": 0,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 18
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 18,
+              "timings": {
+                "sql_ms": 272,
+                "dense_ms": 1666,
+                "bm25_ms": 1276,
+                "fusion_ms": 0,
+                "rerank_ms": 13873
+              },
+              "branch_id": "BR002",
+              "service_id": "SVC025",
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  2.5038626194000244,
+                  0.04598179832100868,
+                  -0.9400441646575928,
+                  -1.469810128211975,
+                  -5.101707935333252,
+                  -4.944889068603516,
+                  -5.796705722808838,
+                  -5.446826457977295
+                ],
+                "inference_ms": 13866,
+                "rss_mib": 2496.1,
+                "worker_load_ms": 6694
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 5173,
+            "candidatesTokenCount": 218,
+            "totalTokenCount": 5391,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 5173
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "reason": "grounding_provider_error",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "confidence_unknown",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "post_draft",
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "score_interpretation": "heuristic_not_probability",
+          "answer_threshold": null,
+          "gates": [
+            "grounding_unavailable"
+          ],
+          "unavailable_reason": "grounding_provider_error",
+          "claims": [
+            {
+              "id": "C1",
+              "text": "Chương trình ưu đãi PRO006 có các thông tin chi tiết vào ngày 09/12/2026 như sau: Chi nhánh áp dụng là chi nhánh Ven Sông (BR002) cho dịch vụ Tư vấn kết quả từ xa (SVC025) [S1, S2]",
+              "start": 0,
+              "end": 180,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C2",
+              "text": "Mức giảm là 10.000 đồng trên giá niêm yết [S1, S2]",
+              "start": 182,
+              "end": 232,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C3",
+              "text": "Thời hạn áp dụng từ ngày 2026-12-01 đến hết ngày 2026-12-15 [S1, S2]",
+              "start": 234,
+              "end": 302,
+              "category": "time",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C4",
+              "text": "Điều kiện áp dụng: Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông, không cộng dồn ưu đãi và nhân viên cần xác nhận trước khi áp dụng [S1, S2]",
+              "start": 304,
+              "end": 460,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C5",
+              "text": "Điều kiện PRO006: Dịch vụ SVC025",
+              "start": 481,
+              "end": 513,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C6",
+              "text": "giảm 10.000 đồng trên giá niêm yết",
+              "start": 515,
+              "end": 549,
+              "category": "money",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C7",
+              "text": "Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông",
+              "start": 551,
+              "end": 612,
+              "category": "operation",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C8",
+              "text": "Không cộng dồn",
+              "start": 614,
+              "end": 628,
+              "category": "promotion",
+              "critical": true,
+              "weight": 2
+            },
+            {
+              "id": "C9",
+              "text": "nhân viên xác nhận trước khi áp dụng",
+              "start": 630,
+              "end": 666,
+              "category": "operation",
+              "critical": true,
+              "weight": 2
+            }
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 1.0,
+                "requirements": [
+                  {
+                    "id": "promotion_scope",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "discount",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "validity_period",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "eligibility_conditions",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "non_stacking",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "staff_confirmation",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Exact approved current SQL lookup for the requested entity/scope.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "REC-PRO006",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "29aef2500a035dafe0ab1959637a32b5028d3be4d699cab1efb7177e0aee8ec7"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-PRO-006",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "e60f2ba97628b759a7ee6ea7ba5148a4cdb0bfbbce1993a380fd99874c43bfa4"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-FAQ-172",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "f54b6e39bc6ae2917f05b1b4cbca188865e15b4f582084b56731c3ff819a8936"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-PRO-002",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "6ef671f3ec8b338b9f1f71b55a34c7c1765f48425e92c0481a39d52175cbf414"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-POL-009",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "c05194098f39d224a286e36103b78e8881f6d5d792f38dbefb930783704602f5"
+              },
+              {
+                "id": "S6",
+                "document_id": "DOC-PROC-004",
+                "version": 1,
+                "as_of": "2026-12-09",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "e168ee6038a6f4a889247bc67ecc5cdbcb51277d50bba673a42e0cbe5d8c80e7"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "draft_text": "Chương trình ưu đãi PRO006 có các thông tin chi tiết vào ngày 09/12/2026 như sau: Chi nhánh áp dụng là chi nhánh Ven Sông (BR002) cho dịch vụ Tư vấn kết quả từ xa (SVC025) [S1, S2]. Mức giảm là 10.000 đồng trên giá niêm yết [S1, S2]. Thời hạn áp dụng từ ngày 2026-12-01 đến hết ngày 2026-12-15 [S1, S2]. Điều kiện áp dụng: Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông, không cộng dồn ưu đãi và nhân viên cần xác nhận trước khi áp dụng [S1, S2].\n\nNguồn: [S1], [S2]\nĐiều kiện PRO006: Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+          "draft_sha256": "5dc18811cf06a8bf933a1740c9218a311766435157ec3a215305d68613eea6d6",
+          "grounding": {
+            "http_attempts": 1,
+            "http_status": 503,
+            "availability": "unknown",
+            "error_code": "grounding_provider_error"
+          },
+          "latency_ms": 5453,
+          "publication": "blocked_by_decision",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "ANSWER",
+                "reason": "evidence_ready_for_verification",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": true,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 21.621,
+                "target_parts": [],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 1.0,
+                "measured_confidence": null,
+                "gates": [],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "confidence_unknown",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "grounding_unavailable"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "confidence_unknown",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "grounding_unavailable"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026. Ngày cần hỏi: 2026-12-09.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 18,
+            "timings": {
+              "sql_ms": 272,
+              "dense_ms": 1666,
+              "bm25_ms": 1276,
+              "fusion_ms": 0,
+              "rerank_ms": 13873
+            },
+            "branch_id": "BR002",
+            "service_id": "SVC025",
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                2.5038626194000244,
+                0.04598179832100868,
+                -0.9400441646575928,
+                -1.469810128211975,
+                -5.101707935333252,
+                -4.944889068603516,
+                -5.796705722808838,
+                -5.446826457977295
+              ],
+              "inference_ms": 13866,
+              "rss_mib": 2496.1,
+              "worker_load_ms": 6694
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.38241687417030334,
+            0.4133031964302063,
+            0.3639104962348938,
+            0.41613277792930603,
+            0.4231376647949219,
+            0.414529025554657,
+            0.3675277531147003,
+            0.36382460594177246,
+            0.3570556938648224
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO006",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO006",
+              "title": "Hẹn từ xa Ven Sông",
+              "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR002",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-15"
+            },
+            "document_id": "REC-PRO006",
+            "version": 1,
+            "title": "Hẹn từ xa Ven Sông",
+            "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 6,
+              "physical_line_end": 7
+            },
+            "branch_id": "BR002",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-006",
+            "version": 1,
+            "chunk_id": "cf76d2ec-37f7-5ee8-86d2-616f27a3b3e1",
+            "chunk_ids": [
+              "90d44aeb-c4c5-540b-ab0c-26705f6c027a",
+              "7598f69b-1985-5e65-8128-f8c6654eb184",
+              "cf76d2ec-37f7-5ee8-86d2-616f27a3b3e1",
+              "a4310bc1-86b5-55d8-907a-d59f18e71f25"
+            ],
+            "title": "Hẹn từ xa Ven Sông",
+            "content": "# Hẹn từ xa Ven Sông\n\n## Phạm vi áp dụng\n\nChương trình PRO006 cho Tư vấn kết quả từ xa (SVC025) tại chi nhánh Ven Sông (BR002).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-15, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 160.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 150.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro006.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 215,
+              "display_char_end": 318,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR002",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR002"
+            ],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.38241687417030334,
+              "bm25": 16.312778
+            },
+            "rrf_score": 0.03125763125763126,
+            "rerank_score": 2.5038626194000244,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-172",
+            "version": 1,
+            "chunk_id": "b66e55cc-ef98-5567-bfa3-ff619b71fe7f",
+            "chunk_ids": [
+              "fa6a9bd7-8a1b-539f-b532-7547f98d658f",
+              "b66e55cc-ef98-5567-bfa3-ff619b71fe7f",
+              "deb3a05b-ba9c-541e-b64e-0a7c1c791ba1",
+              "7960351f-5e8b-5dcb-8944-702c3ef7cd32"
+            ],
+            "title": "Chương trình PRO006 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO006 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO006 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-006, PRO006, DOC-POL-009",
+            "source": "knowledge_base/faq/faq172.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.4133031964302063,
+              "bm25": 14.817061
+            },
+            "rrf_score": 0.03125,
+            "rerank_score": 0.04598179832100868,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-002",
+            "version": 1,
+            "chunk_id": "a8e5e78d-db12-575e-beb6-57b8e9c4f76b",
+            "chunk_ids": [
+              "8add940a-8bf4-524a-9f9c-f0b332a805ae",
+              "a1285c12-e1ab-5b41-8760-65bee9e8dc78",
+              "a8e5e78d-db12-575e-beb6-57b8e9c4f76b",
+              "484bfef9-af25-5f43-8823-55dc26db075a"
+            ],
+            "title": "Dinh dưỡng Ven Sông",
+            "content": "# Dinh dưỡng Ven Sông\n\n## Phạm vi áp dụng\n\nChương trình PRO002 cho Tư vấn dinh dưỡng (SVC007) tại chi nhánh Ven Sông (BR002).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-20, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 290.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 260.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro002.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 213,
+              "display_char_end": 316,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR002",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR002"
+            ],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 7,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.3639104962348938,
+              "bm25": 16.773495
+            },
+            "rrf_score": 0.031054405392392875,
+            "rerank_score": -0.9400441646575928,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "chunk_ids": [
+              "a1cd8a14-c7e3-54f5-baff-43cbf9dbde31",
+              "80612573-eb2f-561c-9c78-0d23f1136334",
+              "f5dbda3f-64ba-5a66-919a-9b5cf4284ad6",
+              "fbd66616-7279-5858-8c57-2359c92d261b",
+              "a77c55d9-ff05-51cf-945c-971471c3e2e4",
+              "25798121-5104-587f-905d-40e0817871e1"
+            ],
+            "title": "Áp dụng ưu đãi",
+            "content": "# Áp dụng ưu đãi\n\n## Phạm vi\n\nĐiều kiện giảm giá trong bảng promotions có cấu trúc. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## stacking — Có thể cộng dồn hai chương trình giảm giá không?\n\nKhông cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.\n\n## expired — Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol009.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 104,
+              "display_char_end": 238,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 9
+            },
+            "channel_scores": {
+              "dense": 0.41613277792930603,
+              "bm25": 11.601584
+            },
+            "rrf_score": 0.030621785881252923,
+            "rerank_score": -1.469810128211975,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PROC-004",
+            "version": 1,
+            "chunk_id": "f5e1dc0c-76ce-5968-8bfb-51c690b19d15",
+            "chunk_ids": [
+              "58b3fda7-f3ef-5eeb-9124-9ebdbe2d7202",
+              "87d7b439-1333-5412-9de4-c17ae40ea1c9",
+              "c9f1751c-afe2-5ba9-8186-e93dcbc6ce71",
+              "da254df4-5c12-533d-af7f-38f46eb64d8f",
+              "f5e1dc0c-76ce-5968-8bfb-51c690b19d15"
+            ],
+            "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+            "content": "# Tiếp nhận khách đến muộn hoặc chờ lâu\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận khách có lịch hay đến trực tiếp, chi nhánh và thời điểm đến nếu khách cung cấp.\n2. Đến muộn hơn 15 phút không tự hủy; nhờ nhân viên xác nhận phương án tiếp nhận.\n3. Nếu phản ánh chờ hơn 30 phút, ghi khoảng thời gian chờ và mong muốn xử lý, không tranh luận đúng sai.\n4. Khách yêu cầu nhân viên thì chuyển ngay, kèm dữ liệu đã có và phần chưa xác minh.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-006, DOC-POL-007",
+            "source": "knowledge_base/procedures/proc004.md",
+            "locator": {
+              "line_start": 22,
+              "line_end": 44,
+              "display_char_start": 826,
+              "display_char_end": 875,
+              "raw_block_line_start": 21,
+              "raw_block_line_end": 23,
+              "source_line_start": 23,
+              "source_line_end": 44
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 1
+            },
+            "channel_scores": {
+              "dense": 0.4231376647949219
+            },
+            "rrf_score": 0.01639344262295082,
+            "rerank_score": -4.944889068603516,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3672,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "draft": {
+        "answer": "Chương trình ưu đãi PRO006 có các thông tin chi tiết vào ngày 09/12/2026 như sau: Chi nhánh áp dụng là chi nhánh Ven Sông (BR002) cho dịch vụ Tư vấn kết quả từ xa (SVC025) [S1, S2]. Mức giảm là 10.000 đồng trên giá niêm yết [S1, S2]. Thời hạn áp dụng từ ngày 2026-12-01 đến hết ngày 2026-12-15 [S1, S2]. Điều kiện áp dụng: Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông, không cộng dồn ưu đãi và nhân viên cần xác nhận trước khi áp dụng [S1, S2].\n\nNguồn: [S1], [S2]\nĐiều kiện PRO006: Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER"
+      },
+      "context": {
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO006",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO006",
+              "title": "Hẹn từ xa Ven Sông",
+              "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR002",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-15"
+            },
+            "document_id": "REC-PRO006",
+            "version": 1,
+            "title": "Hẹn từ xa Ven Sông",
+            "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 6,
+              "physical_line_end": 7
+            },
+            "branch_id": "BR002",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-006",
+            "version": 1,
+            "chunk_id": "cf76d2ec-37f7-5ee8-86d2-616f27a3b3e1",
+            "chunk_ids": [
+              "90d44aeb-c4c5-540b-ab0c-26705f6c027a",
+              "7598f69b-1985-5e65-8128-f8c6654eb184",
+              "cf76d2ec-37f7-5ee8-86d2-616f27a3b3e1",
+              "a4310bc1-86b5-55d8-907a-d59f18e71f25"
+            ],
+            "title": "Hẹn từ xa Ven Sông",
+            "content": "# Hẹn từ xa Ven Sông\n\n## Phạm vi áp dụng\n\nChương trình PRO006 cho Tư vấn kết quả từ xa (SVC025) tại chi nhánh Ven Sông (BR002).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-15, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 160.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 150.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro006.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 215,
+              "display_char_end": 318,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR002",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR002"
+            ],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 5,
+              "bm25": 3
+            },
+            "channel_scores": {
+              "dense": 0.38241687417030334,
+              "bm25": 16.312778
+            },
+            "rrf_score": 0.03125763125763126,
+            "rerank_score": 2.5038626194000244,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-172",
+            "version": 1,
+            "chunk_id": "b66e55cc-ef98-5567-bfa3-ff619b71fe7f",
+            "chunk_ids": [
+              "fa6a9bd7-8a1b-539f-b532-7547f98d658f",
+              "b66e55cc-ef98-5567-bfa3-ff619b71fe7f",
+              "deb3a05b-ba9c-541e-b64e-0a7c1c791ba1",
+              "7960351f-5e8b-5dcb-8944-702c3ef7cd32"
+            ],
+            "title": "Chương trình PRO006 giảm bao nhiêu và có tự áp dụng không?",
+            "content": "# Chương trình PRO006 giảm bao nhiêu và có tự áp dụng không?\n\n## Câu hỏi\n\nChương trình PRO006 giảm bao nhiêu và có tự áp dụng không?\n\n## Trả lời\n\nGiảm 10.000 đồng khi đáp ứng đúng điều kiện của chương trình; không tự áp dụng hoặc cộng dồn. Nhân viên xác nhận trước khi chốt.\n\n## Nguồn đối chiếu\n\nDOC-PRO-006, PRO006, DOC-POL-009",
+            "source": "knowledge_base/faq/faq172.md",
+            "locator": {
+              "line_start": 23,
+              "line_end": 38,
+              "display_char_start": 148,
+              "display_char_end": 218,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 24,
+              "source_line_end": 38
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 4,
+              "bm25": 4
+            },
+            "channel_scores": {
+              "dense": 0.4133031964302063,
+              "bm25": 14.817061
+            },
+            "rrf_score": 0.03125,
+            "rerank_score": 0.04598179832100868,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PRO-002",
+            "version": 1,
+            "chunk_id": "a8e5e78d-db12-575e-beb6-57b8e9c4f76b",
+            "chunk_ids": [
+              "8add940a-8bf4-524a-9f9c-f0b332a805ae",
+              "a1285c12-e1ab-5b41-8760-65bee9e8dc78",
+              "a8e5e78d-db12-575e-beb6-57b8e9c4f76b",
+              "484bfef9-af25-5f43-8823-55dc26db075a"
+            ],
+            "title": "Dinh dưỡng Ven Sông",
+            "content": "# Dinh dưỡng Ven Sông\n\n## Phạm vi áp dụng\n\nChương trình PRO002 cho Tư vấn dinh dưỡng (SVC007) tại chi nhánh Ven Sông (BR002).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-20, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 290.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 260.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+            "source": "knowledge_base/promotions/pro002.md",
+            "locator": {
+              "line_start": 33,
+              "line_end": 50,
+              "display_char_start": 213,
+              "display_char_end": 316,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 34,
+              "source_line_end": 50
+            },
+            "as_of": "2026-12-09",
+            "branch_id": "BR002",
+            "branch_scope": "declared",
+            "inferred_branch_ids": [
+              "BR002"
+            ],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 7,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.3639104962348938,
+              "bm25": 16.773495
+            },
+            "rrf_score": 0.031054405392392875,
+            "rerank_score": -0.9400441646575928,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "chunk_ids": [
+              "a1cd8a14-c7e3-54f5-baff-43cbf9dbde31",
+              "80612573-eb2f-561c-9c78-0d23f1136334",
+              "f5dbda3f-64ba-5a66-919a-9b5cf4284ad6",
+              "fbd66616-7279-5858-8c57-2359c92d261b",
+              "a77c55d9-ff05-51cf-945c-971471c3e2e4",
+              "25798121-5104-587f-905d-40e0817871e1"
+            ],
+            "title": "Áp dụng ưu đãi",
+            "content": "# Áp dụng ưu đãi\n\n## Phạm vi\n\nĐiều kiện giảm giá trong bảng promotions có cấu trúc. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## stacking — Có thể cộng dồn hai chương trình giảm giá không?\n\nKhông cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.\n\n## expired — Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol009.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 104,
+              "display_char_end": 238,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 9
+            },
+            "channel_scores": {
+              "dense": 0.41613277792930603,
+              "bm25": 11.601584
+            },
+            "rrf_score": 0.030621785881252923,
+            "rerank_score": -1.469810128211975,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PROC-004",
+            "version": 1,
+            "chunk_id": "f5e1dc0c-76ce-5968-8bfb-51c690b19d15",
+            "chunk_ids": [
+              "58b3fda7-f3ef-5eeb-9124-9ebdbe2d7202",
+              "87d7b439-1333-5412-9de4-c17ae40ea1c9",
+              "c9f1751c-afe2-5ba9-8186-e93dcbc6ce71",
+              "da254df4-5c12-533d-af7f-38f46eb64d8f",
+              "f5e1dc0c-76ce-5968-8bfb-51c690b19d15"
+            ],
+            "title": "Tiếp nhận khách đến muộn hoặc chờ lâu",
+            "content": "# Tiếp nhận khách đến muộn hoặc chờ lâu\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận khách có lịch hay đến trực tiếp, chi nhánh và thời điểm đến nếu khách cung cấp.\n2. Đến muộn hơn 15 phút không tự hủy; nhờ nhân viên xác nhận phương án tiếp nhận.\n3. Nếu phản ánh chờ hơn 30 phút, ghi khoảng thời gian chờ và mong muốn xử lý, không tranh luận đúng sai.\n4. Khách yêu cầu nhân viên thì chuyển ngay, kèm dữ liệu đã có và phần chưa xác minh.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-006, DOC-POL-007",
+            "source": "knowledge_base/procedures/proc004.md",
+            "locator": {
+              "line_start": 22,
+              "line_end": 44,
+              "display_char_start": 826,
+              "display_char_end": 875,
+              "raw_block_line_start": 21,
+              "raw_block_line_end": 23,
+              "source_line_start": 23,
+              "source_line_end": 44
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": "BR002",
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 1
+            },
+            "channel_scores": {
+              "dense": 0.4231376647949219
+            },
+            "rrf_score": 0.01639344262295082,
+            "rerank_score": -4.944889068603516,
+            "id": "S6",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3672,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:14:10.930948+00:00",
+          "http_status": 200,
+          "kind": "generation",
+          "latency_ms": 1764.544,
+          "usage": {
+            "promptTokenCount": 5173,
+            "candidatesTokenCount": 218,
+            "totalTokenCount": 5391
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:14:12.776524+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 5411.634,
+          "kind": "grounding"
+        }
+      ],
+      "total_ms": 28830,
+      "cosine": 0.4231376647949219
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:14:19.466042+00:00"
+}

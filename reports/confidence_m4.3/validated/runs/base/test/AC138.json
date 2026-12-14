@@ -1,0 +1,150 @@
+{
+  "id": "AC138",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Theo quy định chatbot, khi nào hỏi rõ và khi nào cần chuyển nhân viên vì chưa có nguồn xác nhận?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Theo quy định chatbot, khi nào hỏi rõ và khi nào cần chuyển nhân viên vì chưa có nguồn xác nhận?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 19,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1426,
+              "bm25_ms": 1507,
+              "fusion_ms": 0,
+              "rerank_ms": 32
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "warming",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.4491652548313141,
+            0.3708364963531494,
+            0.4673847258090973,
+            0.4017792046070099,
+            0.3981734812259674,
+            0.39671850204467773,
+            0.39393576979637146,
+            0.3897585868835449,
+            0.3792126476764679,
+            0.375581830739975
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:18:58.591038+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1862.649,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 7892,
+      "cosine": 0.4673847258090973
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Theo quy định chatbot, khi nào hỏi rõ và khi nào cần chuyển nhân viên vì chưa có nguồn xác nhận?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 19,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1844,
+              "bm25_ms": 1581,
+              "fusion_ms": 0,
+              "rerank_ms": 12
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "warming",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.4491652548313141,
+            0.3708364963531494,
+            0.4673847258090973,
+            0.4017792046070099,
+            0.3981734812259674,
+            0.39671850204467773,
+            0.39393576979637146,
+            0.3897585868835449,
+            0.3792126476764679,
+            0.375581830739975
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:19:06.297034+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 2642.567,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 8488,
+      "cosine": 0.4673847258090973
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:19:08.954433+00:00"
+}

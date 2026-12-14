@@ -1,0 +1,142 @@
+{
+  "id": "MS003",
+  "split": "dev",
+  "dataset": "new",
+  "query": "Giờ mở cửa Chủ nhật tại Ven Sông là gì?",
+  "as_of": "2026-12-09",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Giờ mở cửa Chủ nhật tại Ven Sông là gì?",
+    "rewritten_query": "Giờ mở cửa Chủ nhật ở chi nhánh Ven Sông là gì?",
+    "intents": [
+      "HOURS"
+    ],
+    "slots": {
+      "branch": {
+        "value": "BR002",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "HOURS",
+        "query": "Giờ mở cửa Chủ nhật ở chi nhánh Ven Sông là gì?",
+        "branch_id": "BR002",
+        "service_id": null,
+        "requested_date": null,
+        "weekday": 6,
+        "strategy": "SQL"
+      }
+    ],
+    "strategy": "SQL",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-09",
+    "topic_query": "Giờ mở cửa Chủ nhật tại Ven Sông là gì?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-6",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 6,
+          "closed": true,
+          "open_time": null,
+          "close_time": null
+        },
+        "document_id": "REC-HOURS-BR002-6",
+        "version": 1,
+        "title": "Giờ hoạt động Ven Sông, Chủ nhật",
+        "content": "Giờ hoạt động Ven Sông, Chủ nhật: nghỉ.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 544,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "working_hours",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 289,
+        "fusion_ms": 0,
+        "rerank_ms": 6
+      },
+      "branch_id": "BR002",
+      "service_id": null,
+      "rrf_documents": [],
+      "rerank": {
+        "executed": false,
+        "reason": "no_candidates_or_budget",
+        "fallback": "rrf"
+      },
+      "ranked_documents": []
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "parts": [
+      {
+        "part": 1,
+        "intent": "HOURS",
+        "sql_records_found": 1,
+        "sql_records_in_context": 1,
+        "text_candidates": 0
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1516,
+    "aggregation_ms": 5
+  },
+  "status": "succeeded",
+  "total_ms": 2045,
+  "ranked_documents": [],
+  "rrf_documents": [],
+  "document_metrics": null,
+  "rrf_document_metrics": null,
+  "sql_context_coverage": 1.0
+}

@@ -1,0 +1,91 @@
+{
+  "stage": "M6.2",
+  "status": "passed",
+  "checks": [
+    "public_catalog_matches_verified_corpus_and_date",
+    "greeting_and_same_id_replay_no_model",
+    "human_intent_does_not_fabricate_queue_or_takeover",
+    "receipt_public_internal_report_retained_in_database",
+    "after_id_pages_cursor_and_customer_only_projection",
+    "cross_session_access_forbidden"
+  ],
+  "public_counts": {
+    "services": 25,
+    "branches": 3,
+    "prices": 45,
+    "faq": 6
+  },
+  "as_of": "2026-12-11",
+  "replies": [
+    {
+      "engine": "feedback_decision_v1",
+      "conversation_id": "31e86041-645c-4e27-ac63-257dea7406bb",
+      "client_message_id": "991e838f-3bdf-4231-91a4-c627df934781",
+      "message_id": 1,
+      "reply_id": 2,
+      "duplicate": false,
+      "run_id": "7edd2f7b-0e31-4843-99bd-98bd05205520",
+      "answer": "Chào bạn! Tôi có thể hỗ trợ thông tin hành chính và tiếp nhận ý kiến bạn chia sẻ về CareConnect Clinic giả lập.",
+      "action": "ANSWER",
+      "sources": [],
+      "source_ids": [],
+      "as_of": "2026-12-11",
+      "state": "AI_HANDLING",
+      "delivery": "answered",
+      "feedback_case": null
+    },
+    {
+      "engine": "feedback_decision_v1",
+      "conversation_id": "31e86041-645c-4e27-ac63-257dea7406bb",
+      "client_message_id": "fe9b13ee-e1a6-49f1-b2ae-e3372b775b75",
+      "message_id": 3,
+      "reply_id": 4,
+      "duplicate": false,
+      "run_id": "5d1b45c5-7c15-4625-b77f-037a4de903d5",
+      "answer": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Tôi đã nhận nội dung bạn gửi trong cuộc trò chuyện; bạn không cần trả lời thêm để yêu cầu gặp nhân viên. Tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.",
+      "action": "HUMAN_HANDOFF",
+      "sources": [],
+      "source_ids": [],
+      "as_of": "2026-12-11",
+      "state": "AI_HANDLING",
+      "delivery": "answered",
+      "feedback_case": null
+    },
+    {
+      "engine": "feedback_decision_v1",
+      "conversation_id": "31e86041-645c-4e27-ac63-257dea7406bb",
+      "client_message_id": "4337cd3c-6a97-4fa9-a13a-5b61437e22f4",
+      "message_id": 5,
+      "reply_id": 6,
+      "duplicate": false,
+      "run_id": "fc545e6a-b884-4059-9880-5c82e62a7242",
+      "answer": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Tôi đã nhận nội dung bạn gửi trong cuộc trò chuyện; bạn không cần trả lời thêm để yêu cầu gặp nhân viên. Tôi chưa xác nhận có người tiếp quản hoặc thao tác hoàn tất.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+      "action": "HUMAN_HANDOFF",
+      "sources": [],
+      "source_ids": [],
+      "as_of": "2026-12-11",
+      "state": "AI_HANDLING",
+      "delivery": "answered",
+      "feedback_case": {
+        "case_id": "40d1299c-0864-5620-be91-257e4720f6c3",
+        "revision": 1,
+        "saved": true,
+        "status": "received"
+      }
+    }
+  ],
+  "receipt": {
+    "case_id": "40d1299c-0864-5620-be91-257e4720f6c3",
+    "conversation_id": "31e86041-645c-4e27-ac63-257dea7406bb",
+    "status": "received",
+    "revision": 1,
+    "receipt": "Ý kiến của bạn đã được ghi nhận. Chưa xác nhận có nhân viên tiếp quản hoặc kết quả xử lý.",
+    "submitted_information": [],
+    "original_message": "Tôi chờ quá lâu. Tôi muốn gặp nhân viên ngay",
+    "updated_at": "2026-12-11T21:02:42.838497+07:00"
+  },
+  "live_qa": {
+    "status": "not_run",
+    "reason": "M6.2 transport acceptance uses existing deterministic fast paths; no model accuracy evaluation."
+  }
+}

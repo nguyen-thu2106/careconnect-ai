@@ -1,0 +1,603 @@
+{
+  "id": "QA005",
+  "split": "test",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:26:03.099503+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe trẻ em tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Tư vấn sức khỏe trẻ em tại Trung Tâm (BR001) là 230.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI009",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI009",
+          "service_id": "SVC005",
+          "branch_id": "BR001",
+          "price": "230000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI009",
+        "title": "Giá Tư vấn sức khỏe trẻ em — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "content": "Giá Tư vấn sức khỏe trẻ em — Trung Tâm: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 12964,
+    "retrieval": [
+      {
+        "chunk_id": "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+        "document_id": "DOC-FAQ-018",
+        "version": 1,
+        "score": 0.668263852596283
+      },
+      {
+        "chunk_id": "a533df17-6c51-599e-94e9-59a907628af3",
+        "document_id": "DOC-FAQ-019",
+        "version": 1,
+        "score": 0.6003843545913696
+      },
+      {
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "score": 0.5252084136009216
+      },
+      {
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "document_id": "DOC-FAQ-014",
+        "version": 1,
+        "score": 0.5211232900619507
+      },
+      {
+        "chunk_id": "ecf408fc-5465-5d11-8be4-8cd3c3250320",
+        "document_id": "DOC-FAQ-038",
+        "version": 1,
+        "score": 0.5100234150886536
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7348,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3430,
+        "candidatesTokenCount": 85,
+        "totalTokenCount": 3515,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3430
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+      "document_id": "DOC-FAQ-018",
+      "version": 1,
+      "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq018.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.668263852596283,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq018.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI009",
+          "DOC-SVC005",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-018",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a533df17-6c51-599e-94e9-59a907628af3",
+      "document_id": "DOC-FAQ-019",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe trẻ em tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq019.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 222,
+        "display_char_end": 395,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 33,
+        "source_line_end": 35
+      },
+      "score": 0.6003843545913696,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq019.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC005",
+          "PRI009",
+          "PRI010",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-019",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+      "document_id": "DOC-FAQ-017",
+      "version": 1,
+      "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq017.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 150,
+        "display_char_end": 222,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5252084136009216,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq017.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC005",
+          "SVC005"
+        ],
+        "document_id": "DOC-FAQ-017",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+      "document_id": "DOC-FAQ-014",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq014.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 148,
+        "display_char_end": 218,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.5211232900619507,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq014.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI007",
+          "DOC-SVC004",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-014",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ecf408fc-5465-5d11-8be4-8cd3c3250320",
+      "document_id": "DOC-FAQ-038",
+      "version": 1,
+      "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nTư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq038.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 149,
+        "display_char_end": 220,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.5100234150886536,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq038.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI019",
+          "DOC-SVC010",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-038",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI009",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI009",
+          "service_id": "SVC005",
+          "branch_id": "BR001",
+          "price": "230000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI009",
+        "title": "Giá Tư vấn sức khỏe trẻ em — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "content": "Giá Tư vấn sức khỏe trẻ em — Trung Tâm: 230.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC005",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC005",
+          "name": "Tư vấn sức khỏe trẻ em",
+          "description": "Buổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC005",
+        "title": "Tư vấn sức khỏe trẻ em",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "content": "Tư vấn sức khỏe trẻ em: Buổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-018",
+        "chunk_id": "70b07831-2f4c-50a9-bb38-3200ba1dfc1a",
+        "version": 1,
+        "title": "Tư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq018.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn sức khỏe trẻ em tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.668263852596283,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-019",
+        "chunk_id": "a533df17-6c51-599e-94e9-59a907628af3",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq019.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 222,
+          "display_char_end": 395,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 33,
+          "source_line_end": 35
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe trẻ em tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.6003843545913696,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-017",
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "version": 1,
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq017.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.5252084136009216,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI007",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI007",
+          "service_id": "SVC004",
+          "branch_id": "BR001",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI007",
+        "title": "Giá Tư vấn tai mũi họng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Giá Tư vấn tai mũi họng — Trung Tâm: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC004",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC004",
+          "name": "Tư vấn tai mũi họng",
+          "description": "Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC004",
+        "title": "Tư vấn tai mũi họng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Tư vấn tai mũi họng: Buổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-014",
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "version": 1,
+        "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq014.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 148,
+          "display_char_end": 218,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.5211232900619507,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI019",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI019",
+          "service_id": "SVC010",
+          "branch_id": "BR001",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI019",
+        "title": "Giá Tư vấn cơ xương khớp — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 19,
+          "physical_line_end": 20
+        },
+        "content": "Giá Tư vấn cơ xương khớp — Trung Tâm: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC010",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC010",
+          "name": "Tư vấn cơ xương khớp",
+          "description": "Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC010",
+        "title": "Tư vấn cơ xương khớp",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 10,
+          "physical_line_end": 11
+        },
+        "content": "Tư vấn cơ xương khớp: Buổi tư vấn cơ xương khớp theo lịch; không bao gồm hình ảnh hoặc thủ thuật. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-038",
+        "chunk_id": "ecf408fc-5465-5d11-8be4-8cd3c3250320",
+        "version": 1,
+        "title": "Tư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq038.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nTư vấn cơ xương khớp tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.5100234150886536,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      }
+    ],
+    "rejected": [],
+    "characters": 7348,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 132.251,
+    "retrieval_total_ms": 1345.446,
+    "retrieval_without_embedding_ms": 1213.195,
+    "context_ms": 1631.925,
+    "generation_ms": 9980.827,
+    "total_ms": 12964.207
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:26:06.077471+00:00",
+      "http_status": 200,
+      "latency_ms": 9977.443,
+      "usage": {
+        "promptTokenCount": 3430,
+        "candidatesTokenCount": 85,
+        "totalTokenCount": 3515
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:26:16.064522+00:00"
+}

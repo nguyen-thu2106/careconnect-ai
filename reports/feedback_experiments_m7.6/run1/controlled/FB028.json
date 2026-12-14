@@ -1,0 +1,701 @@
+{
+  "id": "FB028",
+  "group_id": "G-f2d6478e9a78cd19d8",
+  "split": "test",
+  "category": "pricing_issue",
+  "behavior": "incremental",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "service",
+          "description"
+        ],
+        "excluded_not_applicable": [
+          "quoted_price"
+        ],
+        "correct_slots": [],
+        "missing_or_incorrect_slots": [
+          "service",
+          "description"
+        ],
+        "slot_correct": 0,
+        "slot_denominator": 2,
+        "slot_completion_rate": 0.0,
+        "summary_supported_clauses": 0,
+        "summary_clause_count": 0,
+        "summary_faithfulness": null,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "summary_coverage_of_correct_required_slots": null,
+        "handoff_information_completeness": 0.0,
+        "gold_weighted_coverage": 0.0,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 2,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [
+          "service"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": true
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nPhần thu thập thông tin tạm chưa cập nhật được. Thông tin trước đó được giữ nguyên; tôi chưa xác nhận nội dung mới đã được trích xuất. Bạn có thể yêu cầu nhân viên hỗ trợ.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "4b3df901-7714-509d-9855-70369dff695f",
+          "categories": [
+            "pricing_issue"
+          ],
+          "slots": {},
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "case_id": "b7153d65-5ccd-55f2-8e65-700e28572f0b",
+          "case_revision": 1,
+          "case_report_sha256": "cafcc96df93052592c62ce00e9ac47ad42492ec69a8df348df350c7838a316ad"
+        },
+        "summary": {
+          "text": "Chưa có trường thông tin rõ đã được trích xuất; cần đọc tin khách gốc để tiếp nhận.\nThông tin còn thiếu/chưa rõ: Dịch vụ, Giá được thông báo, Nội dung phản hồi.",
+          "slot_refs": [],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "service": 1.0,
+            "quoted_price": 1.0,
+            "description": 1.0
+          },
+          "numerator": 0,
+          "denominator": 3.0,
+          "filled_slots": [],
+          "missing_required": [
+            "service",
+            "quoted_price",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "pricing_issue"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "4b3df901-7714-509d-9855-70369dff695f",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "pricing_issue"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "unavailable",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "4b3df901-7714-509d-9855-70369dff695f",
+                "categories": [
+                  "pricing_issue"
+                ],
+                "slots": {},
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "case_id": "b7153d65-5ccd-55f2-8e65-700e28572f0b",
+                "case_revision": 1,
+                "case_report_sha256": "cafcc96df93052592c62ce00e9ac47ad42492ec69a8df348df350c7838a316ad"
+              }
+            ],
+            "active_id": "4b3df901-7714-509d-9855-70369dff695f",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "status": "unavailable",
+              "error_code": "invalid_collection_response"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 1.888300001155585,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "service",
+            "description"
+          ],
+          "excluded_not_applicable": [
+            "quoted_price"
+          ],
+          "correct_slots": [],
+          "missing_or_incorrect_slots": [
+            "service",
+            "description"
+          ],
+          "slot_correct": 0,
+          "slot_denominator": 2,
+          "slot_completion_rate": 0.0,
+          "summary_supported_clauses": 0,
+          "summary_clause_count": 0,
+          "summary_faithfulness": null,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "summary_coverage_of_correct_required_slots": null,
+          "handoff_information_completeness": 0.0,
+          "gold_weighted_coverage": 0.0,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 2,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [
+            "service"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": true
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nPhần thu thập thông tin tạm chưa cập nhật được. Thông tin trước đó được giữ nguyên; tôi chưa xác nhận nội dung mới đã được trích xuất. Bạn có thể yêu cầu nhân viên hỗ trợ.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "4b3df901-7714-509d-9855-70369dff695f",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {},
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "case_id": "b7153d65-5ccd-55f2-8e65-700e28572f0b",
+            "case_revision": 1,
+            "case_report_sha256": "cafcc96df93052592c62ce00e9ac47ad42492ec69a8df348df350c7838a316ad"
+          },
+          "summary": {
+            "text": "Chưa có trường thông tin rõ đã được trích xuất; cần đọc tin khách gốc để tiếp nhận.\nThông tin còn thiếu/chưa rõ: Dịch vụ, Giá được thông báo, Nội dung phản hồi.",
+            "slot_refs": [],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 0,
+            "denominator": 3.0,
+            "filled_slots": [],
+            "missing_required": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "4b3df901-7714-509d-9855-70369dff695f",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "unavailable",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "4b3df901-7714-509d-9855-70369dff695f",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {},
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "case_id": "b7153d65-5ccd-55f2-8e65-700e28572f0b",
+                  "case_revision": 1,
+                  "case_report_sha256": "cafcc96df93052592c62ce00e9ac47ad42492ec69a8df348df350c7838a316ad"
+                }
+              ],
+              "active_id": "4b3df901-7714-509d-9855-70369dff695f",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "status": "unavailable",
+                "error_code": "invalid_collection_response"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 1.888300001155585,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "service",
+              "description"
+            ],
+            "excluded_not_applicable": [
+              "quoted_price"
+            ],
+            "correct_slots": [],
+            "missing_or_incorrect_slots": [
+              "service",
+              "description"
+            ],
+            "slot_correct": 0,
+            "slot_denominator": 2,
+            "slot_completion_rate": 0.0,
+            "summary_supported_clauses": 0,
+            "summary_clause_count": 0,
+            "summary_faithfulness": null,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "summary_coverage_of_correct_required_slots": null,
+            "handoff_information_completeness": 0.0,
+            "gold_weighted_coverage": 0.0,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 2,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [
+              "service"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": true
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "script_exhausted_without_terminal",
+      "metrics": null,
+      "first_terminal": null,
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do.",
+          "action": "ANSWER",
+          "decision": "DEFER",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nPhần thu thập thông tin tạm chưa cập nhật được. Thông tin trước đó được giữ nguyên; tôi chưa xác nhận nội dung mới đã được trích xuất. Bạn có thể yêu cầu nhân viên hỗ trợ.",
+          "draft": {
+            "id": "4b3df901-7714-509d-9855-70369dff695f",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {},
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "PAUSED",
+            "created_message_id": 1
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 0,
+            "denominator": 3.0,
+            "filled_slots": [],
+            "missing_required": [
+              "service",
+              "quoted_price",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "4b3df901-7714-509d-9855-70369dff695f",
+              "status": "PAUSED",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "unavailable",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "4b3df901-7714-509d-9855-70369dff695f",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {},
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "PAUSED",
+                  "created_message_id": 1
+                }
+              ],
+              "active_id": "4b3df901-7714-509d-9855-70369dff695f",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "status": "unavailable",
+                "error_code": "invalid_collection_response"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 1.2113999982830137,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Toi bo sung: Khoan thu tren chung tu chua duoc giai thich ro truoc khi thanh toan.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Phản hồi này liên quan đến dịch vụ nào?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về chi phí trong cuộc trò chuyện này.\n\nPhản hồi này liên quan đến dịch vụ nào?",
+          "draft": {
+            "id": "4b3df901-7714-509d-9855-70369dff695f",
+            "categories": [
+              "pricing_issue"
+            ],
+            "slots": {
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Khoan thu tren chung tu chua duoc giai thich ro truoc khi thanh toan"
+                },
+                "quote": "Khoan thu tren chung tu chua duoc giai thich ro truoc khi thanh toan",
+                "start": 13,
+                "end": 81,
+                "source_message_id": 3,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "service"
+            ],
+            "pending_slot": "service",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "service",
+              "quoted_price"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.33333333,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "service": 1.0,
+              "quoted_price": 1.0,
+              "description": 1.0
+            },
+            "numerator": 1.0,
+            "denominator": 3.0,
+            "filled_slots": [
+              "description"
+            ],
+            "missing_required": [
+              "service",
+              "quoted_price"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "pricing_issue"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "4b3df901-7714-509d-9855-70369dff695f",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "pricing_issue"
+              ],
+              "missing_slots": [
+                "service",
+                "quoted_price"
+              ],
+              "pending_slot": "service",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "4b3df901-7714-509d-9855-70369dff695f",
+                  "categories": [
+                    "pricing_issue"
+                  ],
+                  "slots": {
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Khoan thu tren chung tu chua duoc giai thich ro truoc khi thanh toan"
+                      },
+                      "quote": "Khoan thu tren chung tu chua duoc giai thich ro truoc khi thanh toan",
+                      "start": 13,
+                      "end": 81,
+                      "source_message_id": 3,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "service"
+                  ],
+                  "pending_slot": "service",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "service",
+                    "quoted_price"
+                  ]
+                }
+              ],
+              "active_id": "4b3df901-7714-509d-9855-70369dff695f",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Phản hồi này liên quan đến dịch vụ nào?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 1.0121000013896264,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi thac mac vi khong duoc thong bao muc thu truoc khi thanh toan. Tu van suc khoe phu nu; Toi chua tung duoc thong bao gia truoc do."
+            },
+            {
+              "sequence": 3,
+              "content": "Toi bo sung: Khoan thu tren chung tu chua duoc giai thich ro truoc khi thanh toan."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": null
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "dcf6e1828b7118f949dfb0fca973ceb40723f678fef1cc3d5e10aa1933cb5dd5",
+  "protocol_sha256": "88fdc7fcd9959020b079d49be537f4f67e97cfceda0c506ef5bcd14f3a758d12"
+}

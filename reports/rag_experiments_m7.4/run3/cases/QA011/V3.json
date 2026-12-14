@@ -1,0 +1,975 @@
+{
+  "id": "QA011",
+  "variant": "V3",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-3531242564db5226cf",
+  "identity": "2e4cf74c2659940c067b345485924707a79045e97c3ed6161071e12694835c87",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Theo hệ thống, chưa có thông tin mức giá niêm yết cụ thể cho dịch vụ Tư vấn dinh dưỡng tại chi nhánh Ven Sông [S1]. Vui lòng liên hệ nhân viên để được hỗ trợ thêm.",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ASK_FOLLOW_UP",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRO002",
+        "record_table": "promotions",
+        "record": {
+          "title": "Dinh dưỡng Ven Sông",
+          "end_date": "2026-12-20",
+          "branch_id": "BR002",
+          "conditions": "Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "start_date": "2026-12-01",
+          "promotion_id": "PRO002"
+        },
+        "document_id": "REC-PRO002",
+        "version": 1,
+        "title": "Dinh dưỡng Ven Sông",
+        "content": "Dinh dưỡng Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-20.",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": "BR002",
+    "latency_ms": 2030,
+    "retrieval": [
+      {
+        "document_id": "REC-PRO002",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "REC-PRO006",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-FAQ-034",
+        "version": 1,
+        "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "score": 0.03252247488101534,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-010",
+        "version": 1,
+        "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "score": 0.032266458495966696,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-022",
+        "version": 1,
+        "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "score": 0.03200204813108039,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-098",
+        "version": 1,
+        "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "score": 0.03125,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-046",
+        "version": 1,
+        "chunk_id": "9f76207a-0026-5d74-8c05-7e993352e3f4",
+        "score": 0.030536130536130537,
+        "retriever": "rrf"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+      "rewritten_query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+      "intents": [
+        "PROMOTION"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC007",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR002",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PROMOTION",
+          "query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+          "branch_id": "BR002",
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 2,
+        "generation_ms": 1290
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "promotions",
+            "matched": 2,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 11,
+          "timings": {
+            "sql_ms": 165,
+            "dense_ms": 373,
+            "bm25_ms": 14,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR002",
+          "service_id": null,
+          "rrf_documents": [
+            "DOC-FAQ-034",
+            "DOC-FAQ-010",
+            "DOC-FAQ-022",
+            "DOC-FAQ-098",
+            "DOC-FAQ-046",
+            "DOC-FAQ-070",
+            "DOC-FAQ-058",
+            "DOC-FAQ-086",
+            "DOC-FAQ-027",
+            "DOC-FAQ-163",
+            "DOC-PRO-006"
+          ],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": [
+            "DOC-FAQ-034",
+            "DOC-FAQ-010",
+            "DOC-FAQ-022",
+            "DOC-FAQ-098",
+            "DOC-FAQ-046",
+            "DOC-FAQ-070",
+            "DOC-FAQ-058",
+            "DOC-FAQ-086",
+            "DOC-FAQ-027",
+            "DOC-FAQ-163",
+            "DOC-PRO-006"
+          ]
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PROMOTION",
+            "sql_records_found": 2,
+            "sql_records_in_context": 2,
+            "text_candidates": 11
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4685,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 4763,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4685
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 2030.415,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4685,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 4763,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4685
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1284.775
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "promotions",
+        "matched": 2,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 11,
+      "timings": {
+        "sql_ms": 165,
+        "dense_ms": 373,
+        "bm25_ms": 14,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR002",
+      "service_id": null
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?\", \"interpreted_questions\": [{\"intent\": \"PROMOTION\", \"query\": \"Tôi dự trù riêng tiền Tư vấn dinh dưỡng ở Ven Sông; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?\", \"branch_id\": \"BR002\", \"service_id\": null, \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}]}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "PRO002",
+        "record_table": "promotions",
+        "record": {
+          "title": "Dinh dưỡng Ven Sông",
+          "end_date": "2026-12-20",
+          "branch_id": "BR002",
+          "conditions": "Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "start_date": "2026-12-01",
+          "promotion_id": "PRO002"
+        },
+        "document_id": "REC-PRO002",
+        "version": 1,
+        "title": "Dinh dưỡng Ven Sông",
+        "content": "Dinh dưỡng Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-20.",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO006",
+        "record_table": "promotions",
+        "record": {
+          "title": "Hẹn từ xa Ven Sông",
+          "end_date": "2026-12-15",
+          "branch_id": "BR002",
+          "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "start_date": "2026-12-01",
+          "promotion_id": "PRO006"
+        },
+        "document_id": "REC-PRO006",
+        "version": 1,
+        "title": "Hẹn từ xa Ven Sông",
+        "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-034",
+        "version": 1,
+        "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "chunk_ids": [
+          "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+          "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+          "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+          "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+        "source": "knowledge_base/faq/faq034.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 224,
+          "source_line_start": 24,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.79448401927948,
+          "bm25": 20.372101762343704
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-010",
+        "version": 1,
+        "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "chunk_ids": [
+          "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+          "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+          "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+          "b091e9d2-8d06-5fed-80c0-af301c000211"
+        ],
+        "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+        "source": "knowledge_base/faq/faq010.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 206,
+          "source_line_start": 24,
+          "display_char_start": 142,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7702378034591675,
+          "bm25": 20.642184175527195
+        },
+        "rrf_score": 0.032266458495966696,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-022",
+        "version": 1,
+        "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "chunk_ids": [
+          "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+          "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+          "13fd269b-94a7-55bc-a521-19e41a085f24",
+          "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+        "source": "knowledge_base/faq/faq022.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 238,
+          "source_line_start": 24,
+          "display_char_start": 158,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.7815044522285461,
+          "bm25": 20.10910231918025
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-098",
+        "version": 1,
+        "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "chunk_ids": [
+          "f1fe4842-ce36-506a-b2f6-ebca7ad97113",
+          "f7d3750a-588e-58a3-8795-e670c06eca48",
+          "4def1b0c-6f56-5955-b481-91fe4295e857",
+          "bcdcde09-408e-5a7d-b5d9-7994a344b737"
+        ],
+        "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI045, DOC-SVC025, DOC-POL-004",
+        "source": "knowledge_base/faq/faq098.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 218,
+          "source_line_start": 24,
+          "display_char_start": 148,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.7560523748397827,
+          "bm25": 20.10910231918025
+        },
+        "rrf_score": 0.03125,
+        "rerank_score": null,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-046",
+        "version": 1,
+        "chunk_id": "9f76207a-0026-5d74-8c05-7e993352e3f4",
+        "chunk_ids": [
+          "40abbaf2-9d35-5ec7-a71b-09e61db3e5f4",
+          "9f76207a-0026-5d74-8c05-7e993352e3f4",
+          "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+          "6add5e71-7f81-52a1-8471-1318b5dc5627"
+        ],
+        "title": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+        "content": "# Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI023, DOC-SVC012, DOC-POL-004",
+        "source": "knowledge_base/faq/faq046.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 222,
+          "source_line_start": 24,
+          "display_char_start": 150,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": "BR002",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.7263171076774597,
+          "bm25": 19.33575151361111
+        },
+        "rrf_score": 0.030536130536130537,
+        "rerank_score": null,
+        "id": "S7",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Theo hệ thống, chưa có thông tin mức giá niêm yết cụ thể cho dịch vụ Tư vấn dinh dưỡng tại chi nhánh Ven Sông [S1]. Vui lòng liên hệ nhân viên để được hỗ trợ thêm.",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ASK_FOLLOW_UP"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4685,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 4763,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4685
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRO002",
+      "record_table": "promotions",
+      "record": {
+        "title": "Dinh dưỡng Ven Sông",
+        "end_date": "2026-12-20",
+        "branch_id": "BR002",
+        "conditions": "Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "start_date": "2026-12-01",
+        "promotion_id": "PRO002"
+      },
+      "document_id": "REC-PRO002",
+      "version": 1,
+      "title": "Dinh dưỡng Ven Sông",
+      "content": "Dinh dưỡng Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC007; giảm 30.000 đồng trên giá niêm yết. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-20.",
+      "source": "structured_data/promotions.csv",
+      "locator": {
+        "record_number": 2,
+        "physical_line_end": 3
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "sql",
+      "record_id": "PRO006",
+      "record_table": "promotions",
+      "record": {
+        "title": "Hẹn từ xa Ven Sông",
+        "end_date": "2026-12-15",
+        "branch_id": "BR002",
+        "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "start_date": "2026-12-01",
+        "promotion_id": "PRO006"
+      },
+      "document_id": "REC-PRO006",
+      "version": 1,
+      "title": "Hẹn từ xa Ven Sông",
+      "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+      "source": "structured_data/promotions.csv",
+      "locator": {
+        "record_number": 6,
+        "physical_line_end": 7
+      },
+      "branch_id": "BR002",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-034",
+      "version": 1,
+      "chunk_id": "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+      "chunk_ids": [
+        "ae9c7b96-4870-5a8f-a058-aac3d55efd12",
+        "719acc4e-3cff-5326-b1e8-a32d65506a3c",
+        "aeb4fadd-39e9-5102-87d3-ade12526f3c1",
+        "a5d2c512-61fd-5902-9c9d-066a4ad51d87"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 210.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI017, DOC-SVC009, DOC-POL-004",
+      "source": "knowledge_base/faq/faq034.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.79448401927948,
+        "bm25": 20.372101762343704
+      },
+      "rrf_score": 0.03252247488101534,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-010",
+      "version": 1,
+      "chunk_id": "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+      "chunk_ids": [
+        "57123e82-e50e-5d9b-99a6-33fe0ba372df",
+        "f4f739f6-f9f2-565e-addc-d199cd68cc5f",
+        "57103fb9-b38d-51e8-b06d-38ddeb152cc2",
+        "b091e9d2-8d06-5fed-80c0-af301c000211"
+      ],
+      "title": "Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn da liễu tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI005, DOC-SVC003, DOC-POL-004",
+      "source": "knowledge_base/faq/faq010.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 206,
+        "source_line_start": 24,
+        "display_char_start": 142,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7702378034591675,
+        "bm25": 20.642184175527195
+      },
+      "rrf_score": 0.032266458495966696,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-022",
+      "version": 1,
+      "chunk_id": "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+      "chunk_ids": [
+        "fdbf2c69-db9a-5651-91b1-c531ff9cf316",
+        "870667d2-e2dd-526e-bd8e-22d8f49bb153",
+        "13fd269b-94a7-55bc-a521-19e41a085f24",
+        "4feeecb0-2f35-59df-93f2-ffcf462b11d0"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI011, DOC-SVC006, DOC-POL-004",
+      "source": "knowledge_base/faq/faq022.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 238,
+        "source_line_start": 24,
+        "display_char_start": 158,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7815044522285461,
+        "bm25": 20.10910231918025
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-098",
+      "version": 1,
+      "chunk_id": "f7d3750a-588e-58a3-8795-e670c06eca48",
+      "chunk_ids": [
+        "f1fe4842-ce36-506a-b2f6-ebca7ad97113",
+        "f7d3750a-588e-58a3-8795-e670c06eca48",
+        "4def1b0c-6f56-5955-b481-91fe4295e857",
+        "bcdcde09-408e-5a7d-b5d9-7994a344b737"
+      ],
+      "title": "Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Tư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn kết quả từ xa tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 160.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI045, DOC-SVC025, DOC-POL-004",
+      "source": "knowledge_base/faq/faq098.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 218,
+        "source_line_start": 24,
+        "display_char_start": 148,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.7560523748397827,
+        "bm25": 20.10910231918025
+      },
+      "rrf_score": 0.03125,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-046",
+      "version": 1,
+      "chunk_id": "9f76207a-0026-5d74-8c05-7e993352e3f4",
+      "chunk_ids": [
+        "40abbaf2-9d35-5ec7-a71b-09e61db3e5f4",
+        "9f76207a-0026-5d74-8c05-7e993352e3f4",
+        "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+        "6add5e71-7f81-52a1-8471-1318b5dc5627"
+      ],
+      "title": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "# Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nXét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI023, DOC-SVC012, DOC-POL-004",
+      "source": "knowledge_base/faq/faq046.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 222,
+        "source_line_start": 24,
+        "display_char_start": 150,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": "BR002",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.7263171076774597,
+        "bm25": 19.33575151361111
+      },
+      "rrf_score": 0.030536130536130537,
+      "rerank_score": null,
+      "id": "S7",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRO002",
+    "PRO006",
+    "DOC-FAQ-034",
+    "DOC-FAQ-010",
+    "DOC-FAQ-022"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

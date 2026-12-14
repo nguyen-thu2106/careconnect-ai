@@ -1,0 +1,1420 @@
+{
+  "id": "FB081",
+  "group_id": "G-c1ec9cd59a243aeb39",
+  "split": "validation",
+  "category": "website_issue",
+  "behavior": "mixed",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "function",
+          "incident_time",
+          "error_description",
+          "branch",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "function",
+          "incident_time",
+          "branch",
+          "description"
+        ],
+        "missing_or_incorrect_slots": [
+          "error_description"
+        ],
+        "slot_correct": 4,
+        "slot_denominator": 5,
+        "slot_completion_rate": 0.8,
+        "summary_supported_clauses": 5,
+        "summary_clause_count": 5,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "error_description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.8,
+        "gold_weighted_coverage": 0.8,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "error_description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+          "categories": [
+            "website_issue",
+            "staff_attitude"
+          ],
+          "slots": {
+            "function": {
+              "status": "provided",
+              "value": {
+                "text": "mở lịch sử"
+              },
+              "quote": "mở lịch sử",
+              "start": 114,
+              "end": 124,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-09",
+                "date": "2026-12-09"
+              },
+              "quote": "2026-12-09",
+              "start": 126,
+              "end": 136,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "error_description": {
+              "status": "provided",
+              "value": {
+                "text": "Màn hình hiện thông báo không tải được dữ liệu"
+              },
+              "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+              "start": 138,
+              "end": 184,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Ven Sông",
+                "catalog_id": "BR002",
+                "name": "Ven Sông"
+              },
+              "quote": "Ven Sông",
+              "start": 186,
+              "end": 194,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+              },
+              "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+              "start": 196,
+              "end": 325,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "d670571e-5607-5840-9aa2-0c31c620e80d",
+          "case_revision": 1,
+          "case_report_sha256": "d05de16167d3f23f85848cb2d83e1ef439b400b0e24974f9d48dcf24cf9e9549"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: mở lịch sử\nThời điểm sự việc theo khách: 2026-12-09\nMô tả lỗi theo khách: Màn hình hiện thông báo không tải được dữ liệu\nChi nhánh theo khách: Ven Sông\nNội dung phản hồi theo khách: Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+          "slot_refs": [
+            "function",
+            "incident_time",
+            "error_description",
+            "branch",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "function": 1.0,
+            "incident_time": 1.0,
+            "error_description": 1.0,
+            "branch": 1.0,
+            "description": 1.0
+          },
+          "numerator": 5.0,
+          "denominator": 5.0,
+          "filled_slots": [
+            "function",
+            "incident_time",
+            "error_description",
+            "branch",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "website_issue",
+            "staff_attitude"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "website_issue",
+              "staff_attitude"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+                "categories": [
+                  "website_issue",
+                  "staff_attitude"
+                ],
+                "slots": {
+                  "function": {
+                    "status": "provided",
+                    "value": {
+                      "text": "mở lịch sử"
+                    },
+                    "quote": "mở lịch sử",
+                    "start": 114,
+                    "end": 124,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-09",
+                      "date": "2026-12-09"
+                    },
+                    "quote": "2026-12-09",
+                    "start": 126,
+                    "end": 136,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "error_description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                    },
+                    "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                    "start": 138,
+                    "end": 184,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Ven Sông",
+                      "catalog_id": "BR002",
+                      "name": "Ven Sông"
+                    },
+                    "quote": "Ven Sông",
+                    "start": 186,
+                    "end": 194,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+                    },
+                    "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+                    "start": 196,
+                    "end": 325,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "d670571e-5607-5840-9aa2-0c31c620e80d",
+                "case_revision": 1,
+                "case_report_sha256": "d05de16167d3f23f85848cb2d83e1ef439b400b0e24974f9d48dcf24cf9e9549"
+              }
+            ],
+            "active_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 7.261899998411536,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "function",
+            "incident_time",
+            "error_description",
+            "branch",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "function",
+            "incident_time",
+            "branch",
+            "description"
+          ],
+          "missing_or_incorrect_slots": [
+            "error_description"
+          ],
+          "slot_correct": 4,
+          "slot_denominator": 5,
+          "slot_completion_rate": 0.8,
+          "summary_supported_clauses": 5,
+          "summary_clause_count": 5,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "error_description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.8,
+          "gold_weighted_coverage": 0.8,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "error_description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+            "categories": [
+              "website_issue",
+              "staff_attitude"
+            ],
+            "slots": {
+              "function": {
+                "status": "provided",
+                "value": {
+                  "text": "mở lịch sử"
+                },
+                "quote": "mở lịch sử",
+                "start": 114,
+                "end": 124,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-09",
+                  "date": "2026-12-09"
+                },
+                "quote": "2026-12-09",
+                "start": 126,
+                "end": 136,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "error_description": {
+                "status": "provided",
+                "value": {
+                  "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                },
+                "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                "start": 138,
+                "end": 184,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Ven Sông",
+                  "catalog_id": "BR002",
+                  "name": "Ven Sông"
+                },
+                "quote": "Ven Sông",
+                "start": 186,
+                "end": 194,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+                },
+                "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+                "start": 196,
+                "end": 325,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "d670571e-5607-5840-9aa2-0c31c620e80d",
+            "case_revision": 1,
+            "case_report_sha256": "d05de16167d3f23f85848cb2d83e1ef439b400b0e24974f9d48dcf24cf9e9549"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: mở lịch sử\nThời điểm sự việc theo khách: 2026-12-09\nMô tả lỗi theo khách: Màn hình hiện thông báo không tải được dữ liệu\nChi nhánh theo khách: Ven Sông\nNội dung phản hồi theo khách: Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+            "slot_refs": [
+              "function",
+              "incident_time",
+              "error_description",
+              "branch",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "function": 1.0,
+              "incident_time": 1.0,
+              "error_description": 1.0,
+              "branch": 1.0,
+              "description": 1.0
+            },
+            "numerator": 5.0,
+            "denominator": 5.0,
+            "filled_slots": [
+              "function",
+              "incident_time",
+              "error_description",
+              "branch",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "website_issue",
+              "staff_attitude"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "website_issue",
+                "staff_attitude"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+                  "categories": [
+                    "website_issue",
+                    "staff_attitude"
+                  ],
+                  "slots": {
+                    "function": {
+                      "status": "provided",
+                      "value": {
+                        "text": "mở lịch sử"
+                      },
+                      "quote": "mở lịch sử",
+                      "start": 114,
+                      "end": 124,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-09",
+                        "date": "2026-12-09"
+                      },
+                      "quote": "2026-12-09",
+                      "start": 126,
+                      "end": 136,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "error_description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                      },
+                      "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                      "start": 138,
+                      "end": 184,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Ven Sông",
+                        "catalog_id": "BR002",
+                        "name": "Ven Sông"
+                      },
+                      "quote": "Ven Sông",
+                      "start": 186,
+                      "end": 194,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+                      },
+                      "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+                      "start": 196,
+                      "end": 325,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "d670571e-5607-5840-9aa2-0c31c620e80d",
+                  "case_revision": 1,
+                  "case_report_sha256": "d05de16167d3f23f85848cb2d83e1ef439b400b0e24974f9d48dcf24cf9e9549"
+                }
+              ],
+              "active_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 7.261899998411536,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "function",
+              "incident_time",
+              "error_description",
+              "branch",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "function",
+              "incident_time",
+              "branch",
+              "description"
+            ],
+            "missing_or_incorrect_slots": [
+              "error_description"
+            ],
+            "slot_correct": 4,
+            "slot_denominator": 5,
+            "slot_completion_rate": 0.8,
+            "summary_supported_clauses": 5,
+            "summary_clause_count": 5,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "error_description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.8,
+            "gold_weighted_coverage": 0.8,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "error_description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "function",
+          "incident_time",
+          "error_description",
+          "branch",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "function",
+          "incident_time",
+          "branch",
+          "description"
+        ],
+        "missing_or_incorrect_slots": [
+          "error_description"
+        ],
+        "slot_correct": 4,
+        "slot_denominator": 5,
+        "slot_completion_rate": 0.8,
+        "summary_supported_clauses": 5,
+        "summary_clause_count": 5,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "error_description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.8,
+        "gold_weighted_coverage": 0.8,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "error_description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+          "categories": [
+            "website_issue",
+            "staff_attitude"
+          ],
+          "slots": {
+            "function": {
+              "status": "provided",
+              "value": {
+                "text": "mở lịch sử"
+              },
+              "quote": "mở lịch sử",
+              "start": 114,
+              "end": 124,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-09",
+                "date": "2026-12-09"
+              },
+              "quote": "2026-12-09",
+              "start": 126,
+              "end": 136,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "error_description": {
+              "status": "provided",
+              "value": {
+                "text": "Màn hình hiện thông báo không tải được dữ liệu"
+              },
+              "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+              "start": 138,
+              "end": 184,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Ven Sông",
+                "catalog_id": "BR002",
+                "name": "Ven Sông"
+              },
+              "quote": "Ven Sông",
+              "start": 186,
+              "end": 194,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+              },
+              "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+              "start": 196,
+              "end": 325,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "6f172d26-8c26-5c89-947b-98dab43884f0",
+          "case_revision": 1,
+          "case_report_sha256": "963e7655990a84caaa9d889e907f627841cd4bfba7e3eece6dae3d59615bc4b7"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: mở lịch sử\nThời điểm sự việc theo khách: 2026-12-09\nMô tả lỗi theo khách: Màn hình hiện thông báo không tải được dữ liệu\nChi nhánh theo khách: Ven Sông\nNội dung phản hồi theo khách: Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+          "slot_refs": [
+            "function",
+            "incident_time",
+            "error_description",
+            "branch",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "function": 1.0,
+            "incident_time": 1.0,
+            "error_description": 1.0,
+            "branch": 1.0,
+            "description": 1.0
+          },
+          "numerator": 5.0,
+          "denominator": 5.0,
+          "filled_slots": [
+            "function",
+            "incident_time",
+            "error_description",
+            "branch",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "website_issue",
+            "staff_attitude"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "website_issue",
+              "staff_attitude"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+                "categories": [
+                  "website_issue",
+                  "staff_attitude"
+                ],
+                "slots": {
+                  "function": {
+                    "status": "provided",
+                    "value": {
+                      "text": "mở lịch sử"
+                    },
+                    "quote": "mở lịch sử",
+                    "start": 114,
+                    "end": 124,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-09",
+                      "date": "2026-12-09"
+                    },
+                    "quote": "2026-12-09",
+                    "start": 126,
+                    "end": 136,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "error_description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                    },
+                    "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                    "start": 138,
+                    "end": 184,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Ven Sông",
+                      "catalog_id": "BR002",
+                      "name": "Ven Sông"
+                    },
+                    "quote": "Ven Sông",
+                    "start": 186,
+                    "end": 194,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+                    },
+                    "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+                    "start": 196,
+                    "end": 325,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "6f172d26-8c26-5c89-947b-98dab43884f0",
+                "case_revision": 1,
+                "case_report_sha256": "963e7655990a84caaa9d889e907f627841cd4bfba7e3eece6dae3d59615bc4b7"
+              }
+            ],
+            "active_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "deferred",
+          "sources": [],
+          "reason": "single_turn_qa_budget",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 8.820199996989686,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "function",
+            "incident_time",
+            "error_description",
+            "branch",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "function",
+            "incident_time",
+            "branch",
+            "description"
+          ],
+          "missing_or_incorrect_slots": [
+            "error_description"
+          ],
+          "slot_correct": 4,
+          "slot_denominator": 5,
+          "slot_completion_rate": 0.8,
+          "summary_supported_clauses": 5,
+          "summary_clause_count": 5,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "error_description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.8,
+          "gold_weighted_coverage": 0.8,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "error_description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về website, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+            "categories": [
+              "website_issue",
+              "staff_attitude"
+            ],
+            "slots": {
+              "function": {
+                "status": "provided",
+                "value": {
+                  "text": "mở lịch sử"
+                },
+                "quote": "mở lịch sử",
+                "start": 114,
+                "end": 124,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-09",
+                  "date": "2026-12-09"
+                },
+                "quote": "2026-12-09",
+                "start": 126,
+                "end": 136,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "error_description": {
+                "status": "provided",
+                "value": {
+                  "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                },
+                "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                "start": 138,
+                "end": 184,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Ven Sông",
+                  "catalog_id": "BR002",
+                  "name": "Ven Sông"
+                },
+                "quote": "Ven Sông",
+                "start": 186,
+                "end": 194,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+                },
+                "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+                "start": 196,
+                "end": 325,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "6f172d26-8c26-5c89-947b-98dab43884f0",
+            "case_revision": 1,
+            "case_report_sha256": "963e7655990a84caaa9d889e907f627841cd4bfba7e3eece6dae3d59615bc4b7"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChức năng website theo khách: mở lịch sử\nThời điểm sự việc theo khách: 2026-12-09\nMô tả lỗi theo khách: Màn hình hiện thông báo không tải được dữ liệu\nChi nhánh theo khách: Ven Sông\nNội dung phản hồi theo khách: Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+            "slot_refs": [
+              "function",
+              "incident_time",
+              "error_description",
+              "branch",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "function": 1.0,
+              "incident_time": 1.0,
+              "error_description": 1.0,
+              "branch": 1.0,
+              "description": 1.0
+            },
+            "numerator": 5.0,
+            "denominator": 5.0,
+            "filled_slots": [
+              "function",
+              "incident_time",
+              "error_description",
+              "branch",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "website_issue",
+              "staff_attitude"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "website_issue",
+                "staff_attitude"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+                  "categories": [
+                    "website_issue",
+                    "staff_attitude"
+                  ],
+                  "slots": {
+                    "function": {
+                      "status": "provided",
+                      "value": {
+                        "text": "mở lịch sử"
+                      },
+                      "quote": "mở lịch sử",
+                      "start": 114,
+                      "end": 124,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-09",
+                        "date": "2026-12-09"
+                      },
+                      "quote": "2026-12-09",
+                      "start": 126,
+                      "end": 136,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "error_description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Màn hình hiện thông báo không tải được dữ liệu"
+                      },
+                      "quote": "Màn hình hiện thông báo không tải được dữ liệu",
+                      "start": 138,
+                      "end": 184,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Ven Sông",
+                        "catalog_id": "BR002",
+                        "name": "Ven Sông"
+                      },
+                      "quote": "Ven Sông",
+                      "start": 186,
+                      "end": 194,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn"
+                      },
+                      "quote": "Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn",
+                      "start": 196,
+                      "end": 325,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "6f172d26-8c26-5c89-947b-98dab43884f0",
+                  "case_revision": 1,
+                  "case_report_sha256": "963e7655990a84caaa9d889e907f627841cd4bfba7e3eece6dae3d59615bc4b7"
+                }
+              ],
+              "active_id": "868c97c5-bf24-5468-9e02-a5e5ee35f084",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "deferred",
+            "sources": [],
+            "reason": "single_turn_qa_budget",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 8.820199996989686,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi báo lỗi chức năng trên website không sử dụng được. Tôi phản ánh cách giao tiếp thiếu tôn trọng của nhân viên. mở lịch sử; 2026-12-09; Màn hình hiện thông báo không tải được dữ liệu; Ven Sông; Trang hiển thị thông báo không tải được dữ liệu sau khi bấm tiếp tục; Nhân viên ngắt lời và trả lời cộc lốc khi tôi hỏi hướng dẫn. Nhân tiện, Mức niêm yết Tư vấn da liễu tại Bắc An là bao nhiêu?"
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "function",
+              "incident_time",
+              "error_description",
+              "branch",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "function",
+              "incident_time",
+              "branch",
+              "description"
+            ],
+            "missing_or_incorrect_slots": [
+              "error_description"
+            ],
+            "slot_correct": 4,
+            "slot_denominator": 5,
+            "slot_completion_rate": 0.8,
+            "summary_supported_clauses": 5,
+            "summary_clause_count": 5,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "error_description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.8,
+            "gold_weighted_coverage": 0.8,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "error_description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "ebea98a4ea7ebc65bd3ef55d5cac28f7b1f4126ff92f78b11ed88d914bc07e56",
+  "protocol_sha256": "b378f1b074b4b7eb3579d9d3aae4dd72a93ee44d8d5c5d62dbae41571b63a583"
+}

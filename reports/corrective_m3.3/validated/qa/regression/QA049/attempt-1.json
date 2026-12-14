@@ -1,0 +1,442 @@
+{
+  "id": "QA049",
+  "split": "dev",
+  "query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+  "group": "regression",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:14:56.771485+00:00",
+  "result": {
+    "answer": "Giờ hoạt động được công bố tại cơ sở Ven Sông vào thứ Hai là từ 08:30 đến 17:30 [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-0",
+        "version": 1,
+        "title": "Giờ hoạt động Ven Sông, thứ Hai",
+        "content": "Giờ hoạt động Ven Sông, thứ Hai: 08:30–17:30.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-HOURS-BR002-0",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR002",
+    "as_of": "2026-12-08",
+    "latency_ms": 3751,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "rewritten_query": "Giờ mở cửa thứ Hai ở chi nhánh Ven Sông là gì?",
+      "intents": [
+        "HOURS"
+      ],
+      "slots": {
+        "branch": {
+          "value": "BR002",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "HOURS",
+          "query": "Giờ mở cửa thứ Hai ở chi nhánh Ven Sông là gì?",
+          "branch_id": "BR002",
+          "service_id": null,
+          "requested_date": null,
+          "weekday": 0,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corrective_ms": 1355,
+        "generation_ms": 822
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "7cf8a06a83a2c555a331fa27228546ad945fb1c27764867a77c9eb4fe5d22e7e",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "branch_opening_hours",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1"
+                      ],
+                      "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "http_attempts": 0
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-HOURS-BR002-0",
+                "version": 1,
+                "record_id": "HOURS-BR002-0",
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "SQL",
+                "executed_channels": [
+                  "SQL"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "working_hours",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {},
+                "fusion": null,
+                "candidate_count": 0,
+                "timings": {
+                  "sql_ms": 232,
+                  "fusion_ms": 0,
+                  "rerank_ms": 10
+                },
+                "branch_id": "BR002",
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "no_candidates_or_budget",
+                  "fallback": "rrf"
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 1355,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 0,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "HOURS",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "working_hours",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 232,
+            "fusion_ms": 0,
+            "rerank_ms": 10
+          },
+          "branch_id": "BR002",
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "no_candidates_or_budget",
+            "fallback": "rrf"
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 875,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 945,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 875
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-0",
+        "version": 1,
+        "title": "Giờ hoạt động Ven Sông, thứ Hai",
+        "content": "Giờ hoạt động Ven Sông, thứ Hai: 08:30–17:30.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 45,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "review": {
+    "status": "sufficient",
+    "parts": [
+      {
+        "part": 1,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "branch_opening_hours",
+            "status": "supported",
+            "source_ids": [
+              "S1"
+            ],
+            "reason": "Exact approved current SQL lookup for the requested entity/scope."
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "conflicts": [],
+    "irrelevant_parts": [],
+    "rejected_sources": [],
+    "context_budget_ok": true,
+    "semantic": {
+      "http_attempts": 0
+    }
+  },
+  "trace": {
+    "policy": "corrective-loop-v1",
+    "max_rounds": 2,
+    "rounds": [
+      {
+        "round": 1,
+        "target_parts": [
+          1
+        ],
+        "fingerprint": "7cf8a06a83a2c555a331fa27228546ad945fb1c27764867a77c9eb4fe5d22e7e",
+        "review": {
+          "status": "sufficient",
+          "parts": [
+            {
+              "part": 1,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "branch_opening_hours",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1"
+                  ],
+                  "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "conflicts": [],
+          "irrelevant_parts": [],
+          "rejected_sources": [],
+          "context_budget_ok": true,
+          "semantic": {
+            "http_attempts": 0
+          }
+        },
+        "evidence": [
+          {
+            "id": "S1",
+            "kind": "sql",
+            "document_id": "REC-HOURS-BR002-0",
+            "version": 1,
+            "record_id": "HOURS-BR002-0",
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "executions": [
+          {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "working_hours",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 232,
+              "fusion_ms": 0,
+              "rerank_ms": 10
+            },
+            "branch_id": "BR002",
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          }
+        ]
+      }
+    ],
+    "stop_reason": "sufficient",
+    "retrieval_budget_seconds": 40,
+    "elapsed_ms": 1355,
+    "remaining_rerank_pairs": 8,
+    "semantic_http_calls": 0,
+    "technical_degradation": false,
+    "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T02:14:59.695581+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 817.964,
+      "usage": {
+        "promptTokenCount": 875,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 945
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 3770,
+  "finished_at": "2026-12-09T02:15:00.536102+00:00"
+}

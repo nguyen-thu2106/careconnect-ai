@@ -1,0 +1,4 @@
+# Local BKAI tokenizer only; no embedding weights are loaded by chunking.
+-r requirements-normalization.txt
+transformers==4.57.6
+huggingface-hub==0.36.0

@@ -1,0 +1,840 @@
+{
+  "id": "QA114",
+  "variant": "V3",
+  "split": "development",
+  "category": "policy",
+  "group_id": "G-e09d29a1b841d2d829",
+  "identity": "5a72ac0fc58901988caad144825a24ecdc9c405dee8a10b4c1535d175741343f",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Theo chính sách hiện tại, bộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc [S2]. Tuy nhiên, các tài liệu hiện có không đề cập cụ thể về mốc thời gian báo hủy cần tuân thủ trước giờ hẹn.",
+    "source_ids": [
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-129",
+        "version": 1,
+        "chunk_id": "97fd6158-d08a-5f61-b371-184abb30ca82",
+        "chunk_ids": [
+          "152bd60c-6ac2-5e70-9d02-870528dd0a6c",
+          "97fd6158-d08a-5f61-b371-184abb30ca82",
+          "3dd2dc49-9ecb-5d40-a513-2982b2fcb28d",
+          "3bef004f-96af-5971-a614-2b373c54a0c7"
+        ],
+        "title": "Hủy lịch có bị thu phí không?",
+        "content": "# Hủy lịch có bị thu phí không?\n\n## Câu hỏi\n\nHủy lịch có bị thu phí không?\n\n## Trả lời\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+        "source": "knowledge_base/faq/faq129.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 160,
+          "source_line_start": 22,
+          "display_char_start": 119,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 7.095257071005189
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": null,
+    "latency_ms": 3227,
+    "retrieval": [
+      {
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "score": 0.03278688524590164,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-129",
+        "version": 1,
+        "chunk_id": "97fd6158-d08a-5f61-b371-184abb30ca82",
+        "score": 0.016129032258064516,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-138",
+        "version": 1,
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "score": 0.016129032258064516,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-072",
+        "version": 1,
+        "chunk_id": "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+        "score": 0.015873015873015872,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PROC-005",
+        "version": 1,
+        "chunk_id": "621aaf09-8301-54d0-8686-44ef058ad041",
+        "score": 0.015873015873015872,
+        "retriever": "rrf"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.",
+      "rewritten_query": "Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "gemini_intents",
+      "analyzer_metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 233,
+          "candidatesTokenCount": 7,
+          "totalTokenCount": 240,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 233
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 683,
+        "http_attempts": 1,
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 1,
+      "timings": {
+        "understanding_ms": 698,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 5,
+        "generation_ms": 1622
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 17,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 560,
+            "bm25_ms": 31,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rrf_documents": [
+            "DOC-FAQ-136",
+            "DOC-FAQ-129",
+            "DOC-FAQ-138",
+            "DOC-FAQ-072",
+            "DOC-PROC-005",
+            "DOC-FAQ-117",
+            "DOC-POL-002",
+            "DOC-FAQ-128",
+            "DOC-FAQ-178",
+            "DOC-FAQ-071",
+            "DOC-POL-005",
+            "DOC-POL-004",
+            "DOC-FAQ-153",
+            "DOC-FAQ-134",
+            "DOC-FAQ-064",
+            "DOC-FAQ-063",
+            "DOC-FAQ-023"
+          ],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": [
+            "DOC-FAQ-136",
+            "DOC-FAQ-129",
+            "DOC-FAQ-138",
+            "DOC-FAQ-072",
+            "DOC-PROC-005",
+            "DOC-FAQ-117",
+            "DOC-POL-002",
+            "DOC-FAQ-128",
+            "DOC-FAQ-178",
+            "DOC-FAQ-071",
+            "DOC-POL-005",
+            "DOC-POL-004",
+            "DOC-FAQ-153",
+            "DOC-FAQ-134",
+            "DOC-FAQ-064",
+            "DOC-FAQ-063",
+            "DOC-FAQ-023"
+          ]
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 17
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3749,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3838,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3749
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 3227.211,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 233,
+        "candidatesTokenCount": 7,
+        "totalTokenCount": 240,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 233
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 681.07
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3749,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3838,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3749
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1614.809
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": false,
+        "reason": "intent_has_no_structured_lookup"
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 17,
+      "timings": {
+        "sql_ms": 0,
+        "dense_ms": 560,
+        "bm25_ms": 31,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": null
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.\", \"interpreted_questions\": [{\"intent\": \"POLICY\", \"query\": \"Xin giai thich moc thoi gian bao huy can tuan thu de toi so voi gio hen cua minh.\", \"branch_id\": null, \"service_id\": null, \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}]}",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-136",
+        "version": 1,
+        "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "chunk_ids": [
+          "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+          "524f3e8c-ca07-5982-aac5-807b768742b0",
+          "34398271-f10f-5215-a303-8223b988202b",
+          "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+        ],
+        "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+        "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+        "source": "knowledge_base/faq/faq136.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 198,
+          "source_line_start": 22,
+          "display_char_start": 138,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.4695032238960266,
+          "bm25": 8.291684941838238
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-129",
+        "version": 1,
+        "chunk_id": "97fd6158-d08a-5f61-b371-184abb30ca82",
+        "chunk_ids": [
+          "152bd60c-6ac2-5e70-9d02-870528dd0a6c",
+          "97fd6158-d08a-5f61-b371-184abb30ca82",
+          "3dd2dc49-9ecb-5d40-a513-2982b2fcb28d",
+          "3bef004f-96af-5971-a614-2b373c54a0c7"
+        ],
+        "title": "Hủy lịch có bị thu phí không?",
+        "content": "# Hủy lịch có bị thu phí không?\n\n## Câu hỏi\n\nHủy lịch có bị thu phí không?\n\n## Trả lời\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+        "source": "knowledge_base/faq/faq129.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 160,
+          "source_line_start": 22,
+          "display_char_start": 119,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 7.095257071005189
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "version": 1,
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "chunk_ids": [
+          "fc53b747-d226-5930-8447-7060585c4a33",
+          "b4af5871-2757-5747-87fd-9dbced25d2b7",
+          "7a465311-13c7-59b7-b536-e998e4729999",
+          "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+        ],
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_end": 36,
+          "line_start": 21,
+          "source_line_end": 36,
+          "display_char_end": 220,
+          "source_line_start": 22,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.46897706389427185
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-072",
+        "version": 1,
+        "chunk_id": "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+        "chunk_ids": [
+          "27bb8661-2edd-5dc6-8a00-bbf7c614d7c2",
+          "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+          "d6393a9a-17bc-5547-9fa4-fcbe56d7fefd",
+          "dc60391b-b0a2-53fb-bde3-d932b0fe206b"
+        ],
+        "title": "Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC018, DOC-POL-010",
+        "source": "knowledge_base/faq/faq072.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 248,
+          "source_line_start": 23,
+          "display_char_start": 163,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 3
+        },
+        "channel_scores": {
+          "dense": 0.46463441848754883
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-005",
+        "version": 1,
+        "chunk_id": "621aaf09-8301-54d0-8686-44ef058ad041",
+        "chunk_ids": [
+          "621aaf09-8301-54d0-8686-44ef058ad041",
+          "8562d2b6-7dd6-5278-ad76-894a224f87b1",
+          "d3d79f42-690a-50eb-a482-84ca347d1589",
+          "6619d370-0bd1-51e4-a309-989cbfe2a6ef",
+          "5ce07c33-6d9a-53f2-a724-1856e4041004"
+        ],
+        "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+        "content": "# Đối chiếu khoản thu và cấp lại chứng từ\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-004, DOC-POL-005",
+        "source": "knowledge_base/procedures/proc005.md",
+        "locator": {
+          "line_end": 44,
+          "line_start": 22,
+          "source_line_end": 44,
+          "display_char_end": 127,
+          "source_line_start": 23,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 3
+        },
+        "channel_scores": {
+          "bm25": 6.003585627421553
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Theo chính sách hiện tại, bộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc [S2]. Tuy nhiên, các tài liệu hiện có không đề cập cụ thể về mốc thời gian báo hủy cần tuân thủ trước giờ hẹn.",
+      "source_ids": [
+        "S2"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3749,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3838,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3749
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-136",
+      "version": 1,
+      "chunk_id": "524f3e8c-ca07-5982-aac5-807b768742b0",
+      "chunk_ids": [
+        "4c88aa22-0760-5fb0-abc8-5ab316aa0049",
+        "524f3e8c-ca07-5982-aac5-807b768742b0",
+        "34398271-f10f-5215-a303-8223b988202b",
+        "21a9ff1c-ff42-5960-a5da-13f84c5fe1ad"
+      ],
+      "title": "Tôi muốn xin lại chứng từ thanh toán thì cần gì?",
+      "content": "# Tôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Câu hỏi\n\nTôi muốn xin lại chứng từ thanh toán thì cần gì?\n\n## Trả lời\n\nCung cấp mã hẹn hoặc mã chứng từ giả lập, ngày thanh toán và số tiền để nhân viên đối chiếu. Không gửi số thẻ, mã OTP hoặc ảnh giấy tờ cá nhân qua chat. Nhân viên xác nhận cách gửi chứng từ phù hợp.\n\n## Nguồn đối chiếu\n\nDOC-POL-004",
+      "source": "knowledge_base/faq/faq136.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 198,
+        "source_line_start": 22,
+        "display_char_start": 138,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.4695032238960266,
+        "bm25": 8.291684941838238
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-129",
+      "version": 1,
+      "chunk_id": "97fd6158-d08a-5f61-b371-184abb30ca82",
+      "chunk_ids": [
+        "152bd60c-6ac2-5e70-9d02-870528dd0a6c",
+        "97fd6158-d08a-5f61-b371-184abb30ca82",
+        "3dd2dc49-9ecb-5d40-a513-2982b2fcb28d",
+        "3bef004f-96af-5971-a614-2b373c54a0c7"
+      ],
+      "title": "Hủy lịch có bị thu phí không?",
+      "content": "# Hủy lịch có bị thu phí không?\n\n## Câu hỏi\n\nHủy lịch có bị thu phí không?\n\n## Trả lời\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.\n\n## Nguồn đối chiếu\n\nDOC-POL-002",
+      "source": "knowledge_base/faq/faq129.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 160,
+        "source_line_start": 22,
+        "display_char_start": 119,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 7.095257071005189
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-138",
+      "version": 1,
+      "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+      "chunk_ids": [
+        "fc53b747-d226-5930-8447-7060585c4a33",
+        "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "7a465311-13c7-59b7-b536-e998e4729999",
+        "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+      ],
+      "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+      "source": "knowledge_base/faq/faq138.md",
+      "locator": {
+        "line_end": 36,
+        "line_start": 21,
+        "source_line_end": 36,
+        "display_char_end": 220,
+        "source_line_start": 22,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.46897706389427185
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-072",
+      "version": 1,
+      "chunk_id": "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+      "chunk_ids": [
+        "27bb8661-2edd-5dc6-8a00-bbf7c614d7c2",
+        "5a1b9086-80d4-57f0-8ef9-76f73170922c",
+        "d6393a9a-17bc-5547-9fa4-fcbe56d7fefd",
+        "dc60391b-b0a2-53fb-bde3-d932b0fe206b"
+      ],
+      "title": "Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Siêu âm tuyến giáp mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 20 phút. Dự kiến trong ngày tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC018, DOC-POL-010",
+      "source": "knowledge_base/faq/faq072.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 248,
+        "source_line_start": 23,
+        "display_char_start": 163,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 3
+      },
+      "channel_scores": {
+        "dense": 0.46463441848754883
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PROC-005",
+      "version": 1,
+      "chunk_id": "621aaf09-8301-54d0-8686-44ef058ad041",
+      "chunk_ids": [
+        "621aaf09-8301-54d0-8686-44ef058ad041",
+        "8562d2b6-7dd6-5278-ad76-894a224f87b1",
+        "d3d79f42-690a-50eb-a482-84ca347d1589",
+        "6619d370-0bd1-51e4-a309-989cbfe2a6ef",
+        "5ce07c33-6d9a-53f2-a724-1856e4041004"
+      ],
+      "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+      "content": "# Đối chiếu khoản thu và cấp lại chứng từ\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-004, DOC-POL-005",
+      "source": "knowledge_base/procedures/proc005.md",
+      "locator": {
+        "line_end": 44,
+        "line_start": 22,
+        "source_line_end": 44,
+        "display_char_end": 127,
+        "source_line_start": 23,
+        "display_char_start": 0,
+        "raw_block_line_end": 4,
+        "raw_block_line_start": 2
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 3
+      },
+      "channel_scores": {
+        "bm25": 6.003585627421553
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-136",
+    "DOC-FAQ-129",
+    "DOC-FAQ-138",
+    "DOC-FAQ-072",
+    "DOC-PROC-005"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

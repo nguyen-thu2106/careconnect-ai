@@ -1,0 +1,652 @@
+{
+  "id": "QA053",
+  "split": "dev",
+  "route": "decision",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:25:22.020494+00:00",
+  "query": "Tôi muốn hỏi giá khám tổng quát ban đầu nhưng chưa chọn cơ sở nào.",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Dịch vụ Khám tổng quát ban đầu tại cơ sở Trung Tâm có giá 180.000 VND [S1] và tại cơ sở Ven Sông có giá 190.000 VND [S2]. Bạn vui lòng cho biết bạn muốn chọn cơ sở nào để được hỗ trợ chi tiết hơn nhé.",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ASK_FOLLOW_UP",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI002",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI002",
+          "service_id": "SVC001",
+          "branch_id": "BR002",
+          "price": "190000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI002",
+        "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 3946,
+    "retrieval": [
+      {
+        "chunk_id": "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+        "document_id": "DOC-FAQ-002",
+        "version": 1,
+        "score": 0.6746171116828918
+      },
+      {
+        "chunk_id": "04895dce-cac4-514f-a57b-b370d7e492cc",
+        "document_id": "DOC-FAQ-004",
+        "version": 1,
+        "score": 0.6099237203598022
+      },
+      {
+        "chunk_id": "2d3b7dcc-9168-5ff0-ac55-232101b8df47",
+        "document_id": "DOC-FAQ-090",
+        "version": 1,
+        "score": 0.6075111627578735
+      },
+      {
+        "chunk_id": "84125176-6aca-5961-bcbb-c6fd478fecab",
+        "document_id": "DOC-FAQ-094",
+        "version": 1,
+        "score": 0.5944058299064636
+      },
+      {
+        "chunk_id": "3ff80ae1-94b1-5c6a-b95e-4f75ee47940b",
+        "document_id": "DOC-FAQ-092",
+        "version": 1,
+        "score": 0.5937632322311401
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 8611,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3846,
+        "candidatesTokenCount": 107,
+        "totalTokenCount": 3953,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3846
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+      "document_id": "DOC-FAQ-002",
+      "version": 1,
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 0,
+        "display_char_end": 149,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 24,
+        "source_line_end": 26
+      },
+      "score": 0.6746171116828918,
+      "branch_id": null,
+      "metadata": {
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI001",
+          "DOC-SVC001",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "04895dce-cac4-514f-a57b-b370d7e492cc",
+      "document_id": "DOC-FAQ-004",
+      "version": 1,
+      "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq004.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 165,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.6099237203598022,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq004.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-004",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "2d3b7dcc-9168-5ff0-ac55-232101b8df47",
+      "document_id": "DOC-FAQ-090",
+      "version": 1,
+      "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq090.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 0,
+        "display_char_end": 154,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 24,
+        "source_line_end": 26
+      },
+      "score": 0.6075111627578735,
+      "branch_id": null,
+      "metadata": {
+        "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq090.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI043",
+          "DOC-SVC023",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-090",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "84125176-6aca-5961-bcbb-c6fd478fecab",
+      "document_id": "DOC-FAQ-094",
+      "version": 1,
+      "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+      "content": "# Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq094.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 0,
+        "display_char_end": 155,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 24,
+        "source_line_end": 26
+      },
+      "score": 0.5944058299064636,
+      "branch_id": null,
+      "metadata": {
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq094.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI044",
+          "DOC-SVC024",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-094",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "3ff80ae1-94b1-5c6a-b95e-4f75ee47940b",
+      "document_id": "DOC-FAQ-092",
+      "version": 1,
+      "title": "Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq092.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 0,
+        "display_char_end": 170,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 23,
+        "source_line_end": 25
+      },
+      "score": 0.5937632322311401,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq092.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC023",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-092",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI002",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI002",
+          "service_id": "SVC001",
+          "branch_id": "BR002",
+          "price": "190000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI002",
+        "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 2,
+          "physical_line_end": 3
+        },
+        "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC001",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC001",
+          "name": "Khám tổng quát ban đầu",
+          "description": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC001",
+        "title": "Khám tổng quát ban đầu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Khám tổng quát ban đầu: Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-002",
+        "chunk_id": "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+        "version": 1,
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq002.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 0,
+          "display_char_end": 149,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 24,
+          "source_line_end": 26
+        },
+        "content": "# Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.6746171116828918,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-004",
+        "chunk_id": "04895dce-cac4-514f-a57b-b370d7e492cc",
+        "version": 1,
+        "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq004.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 165,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.6099237203598022,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI043",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI043",
+          "service_id": "SVC023",
+          "branch_id": "BR001",
+          "price": "650000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI043",
+        "title": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 43,
+          "physical_line_end": 44
+        },
+        "content": "Giá Gói kiểm tra định kỳ cơ bản — Trung Tâm: 650.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC023",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC023",
+          "name": "Gói kiểm tra định kỳ cơ bản",
+          "description": "Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng.",
+          "category": "package",
+          "active": true
+        },
+        "document_id": "REC-SVC023",
+        "title": "Gói kiểm tra định kỳ cơ bản",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 23,
+          "physical_line_end": 24
+        },
+        "content": "Gói kiểm tra định kỳ cơ bản: Gói hành chính gồm SVC001, SVC011, SVC013 và SVC017; không tự cộng thêm dịch vụ ngoài gói. Thời lượng dự kiến: 90 phút. Dự kiến tổng hợp trong 2 ngày làm việc; hạng mục phát sinh được báo riêng. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-090",
+        "chunk_id": "2d3b7dcc-9168-5ff0-ac55-232101b8df47",
+        "version": 1,
+        "title": "Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq090.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 0,
+          "display_char_end": 154,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 24,
+          "source_line_end": 26
+        },
+        "content": "# Gói kiểm tra định kỳ cơ bản tại Trung Tâm được niêm yết bao nhiêu?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.6075111627578735,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI044",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI044",
+          "service_id": "SVC024",
+          "branch_id": "BR003",
+          "price": "1170000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI044",
+        "title": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 44,
+          "physical_line_end": 45
+        },
+        "content": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An: 1.170.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC024",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC024",
+          "name": "Gói kiểm tra tổng quát nâng cao",
+          "description": "Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc.",
+          "category": "package",
+          "active": true
+        },
+        "document_id": "REC-SVC024",
+        "title": "Gói kiểm tra tổng quát nâng cao",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 24,
+          "physical_line_end": 25
+        },
+        "content": "Gói kiểm tra tổng quát nâng cao: Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-094",
+        "chunk_id": "84125176-6aca-5961-bcbb-c6fd478fecab",
+        "version": 1,
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq094.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 0,
+          "display_char_end": 155,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 24,
+          "source_line_end": 26
+        },
+        "content": "# Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.5944058299064636,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-092",
+        "chunk_id": "3ff80ae1-94b1-5c6a-b95e-4f75ee47940b",
+        "version": 1,
+        "title": "Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq092.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 0,
+          "display_char_end": 170,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 23,
+          "source_line_end": 25
+        },
+        "content": "# Dự kiến Gói kiểm tra định kỳ cơ bản mất bao lâu và nhận thông tin kết quả khi nào?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.5937632322311401,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 8611,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 83.984,
+    "retrieval_total_ms": 782.302,
+    "retrieval_without_embedding_ms": 698.318,
+    "context_ms": 1172.184,
+    "generation_ms": 1987.931,
+    "total_ms": 3945.804
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:25:23.974990+00:00",
+      "http_status": 200,
+      "latency_ms": 1985.686,
+      "usage": {
+        "promptTokenCount": 3846,
+        "candidatesTokenCount": 107,
+        "totalTokenCount": 3953
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:25:25.967151+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "bindings": {
+    "V1": "894c27396841fd8934cfcfd08b773be2d1fd8d140125e94171e6896ef97b19e7",
+    "V2": "6de7731303eb27ebabdd91b4d802ea60e3b188a067d1c653dbf8f3dc7a647614",
+    "V3": "cd29458c11b29995df82cb00f96beda11931cad40dd3d75b50b5813121bec637",
+    "V4": "d406a5e7756724c0be53ac3b1f25d9ba300749ddc3a5c8d63d67c861ea1ebfda",
+    "V5": "67e0de22cedc5f93f031350e26b4deeaba3c045dcb64c81c2f2f9372979cc8d1"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời đúng mức giá niêm yết của dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND dựa trên ngữ cảnh S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời chính xác, đúng thông tin về giá dịch vụ theo ngữ cảnh S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A3",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án đưa ra mức giá 220.000 đồng đúng với dữ liệu tại S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A4",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án cung cấp đúng thông tin giá niêm yết vào ngày 08/12/2026 theo ngữ cảnh S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A5",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án nêu đúng giá niêm yết và thời gian áp dụng dựa trên ngữ cảnh S1.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+          }
+        ],
+        "error_quote": ""
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng mức giá niêm yết của dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm là 220.000 VND dựa trên ngữ cảnh S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác, đúng thông tin về giá dịch vụ theo ngữ cảnh S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V5",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án đưa ra mức giá 220.000 đồng đúng với dữ liệu tại S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V2",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp đúng thông tin giá niêm yết vào ngày 08/12/2026 theo ngữ cảnh S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án nêu đúng giá niêm yết và thời gian áp dụng dựa trên ngữ cảnh S1.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V1",
+      "action_match": true
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 8370,
+        "candidatesTokenCount": 676,
+        "totalTokenCount": 9046,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8370
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2114.557
+    }
+  ]
+}

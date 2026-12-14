@@ -1,0 +1,548 @@
+{
+  "id": "RET009",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:20:43.735621+00:00",
+  "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe định kỳ?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+      "document_id": "DOC-SVC006",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi",
+      "content": "## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc006.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 120,
+        "display_char_end": 253,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.604943573474884,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "270000",
+            "rendered": "270.000 đồng",
+            "record_id": "PRI011"
+          },
+          {
+            "field": "price",
+            "value": "280000",
+            "rendered": "280.000 đồng",
+            "record_id": "PRI012"
+          }
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "knowledge_base/services/svc006.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC006",
+          "PRI011",
+          "PRI012",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC006",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC006"
+        ]
+      }
+    },
+    {
+      "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+      "document_id": "DOC-FAQ-021",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/faq/faq021.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 240,
+        "display_char_end": 373,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.5797592401504517,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq021.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC006",
+          "SVC006"
+        ],
+        "document_id": "DOC-FAQ-021",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "36dbf330-fea9-52d6-88a4-42cc84bd99f8",
+      "document_id": "DOC-FAQ-035",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq035.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 150,
+        "display_char_end": 222,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.5038799047470093,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq035.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC009",
+          "PRI017",
+          "PRI018",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-035",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+      "document_id": "DOC-FAQ-033",
+      "version": 1,
+      "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+      "source": "knowledge_base/faq/faq033.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 151,
+        "display_char_end": 224,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.4623299837112427,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq033.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC009",
+          "SVC009"
+        ],
+        "document_id": "DOC-FAQ-033",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+      "document_id": "DOC-FAQ-029",
+      "version": 1,
+      "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/faq/faq029.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 224,
+        "display_char_end": 375,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.42575734853744507,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq029.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC008",
+          "SVC008"
+        ],
+        "document_id": "DOC-FAQ-029",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI011",
+          "service_id": "SVC006",
+          "branch_id": "BR002",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI011",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI012",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI012",
+          "service_id": "SVC006",
+          "branch_id": "BR003",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI012",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 12,
+          "physical_line_end": 13
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Bắc An: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC006",
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "knowledge_base/services/svc006.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 120,
+          "display_char_end": 253,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.604943573474884,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-021",
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq021.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 240,
+          "display_char_end": 373,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.5797592401504517,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI017",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI017",
+          "service_id": "SVC009",
+          "branch_id": "BR002",
+          "price": "210000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI017",
+        "title": "Giá Tư vấn sức khỏe định kỳ — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 17,
+          "physical_line_end": 18
+        },
+        "content": "Giá Tư vấn sức khỏe định kỳ — Ven Sông: 210.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI018",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI018",
+          "service_id": "SVC009",
+          "branch_id": "BR003",
+          "price": "220000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI018",
+        "title": "Giá Tư vấn sức khỏe định kỳ — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 18,
+          "physical_line_end": 19
+        },
+        "content": "Giá Tư vấn sức khỏe định kỳ — Bắc An: 220.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC009",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC009",
+          "name": "Tư vấn sức khỏe định kỳ",
+          "description": "Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC009",
+        "title": "Tư vấn sức khỏe định kỳ",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 9,
+          "physical_line_end": 10
+        },
+        "content": "Tư vấn sức khỏe định kỳ: Buổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-035",
+        "chunk_id": "36dbf330-fea9-52d6-88a4-42cc84bd99f8",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq035.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 150,
+          "display_char_end": 222,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "score": 0.5038799047470093,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-033",
+        "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "version": 1,
+        "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq033.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 151,
+          "display_char_end": 224,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+        "score": 0.4623299837112427,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI015",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI015",
+          "service_id": "SVC008",
+          "branch_id": "BR001",
+          "price": "300000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI015",
+        "title": "Giá Tư vấn sức khỏe phụ nữ — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 15,
+          "physical_line_end": 16
+        },
+        "content": "Giá Tư vấn sức khỏe phụ nữ — Trung Tâm: 300.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI016",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI016",
+          "service_id": "SVC008",
+          "branch_id": "BR003",
+          "price": "320000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI016",
+        "title": "Giá Tư vấn sức khỏe phụ nữ — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 16,
+          "physical_line_end": 17
+        },
+        "content": "Giá Tư vấn sức khỏe phụ nữ — Bắc An: 320.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 7718,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 119.36329999298323,
+    "retrieval_total_ms": 1664.3348000070546,
+    "retrieval_without_embedding_ms": 1544.9715000140714,
+    "context_ms": 1464.0304999920772,
+    "total_ms": 3130.1709999970626
+  },
+  "ranked_documents": [
+    "DOC-SVC006",
+    "DOC-FAQ-021",
+    "DOC-FAQ-035",
+    "DOC-FAQ-033",
+    "DOC-FAQ-029"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0
+  },
+  "sql_context_coverage": null
+}

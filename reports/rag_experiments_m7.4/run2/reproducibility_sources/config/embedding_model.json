@@ -1,0 +1,21 @@
+{
+  "provider": "sentence_transformers",
+  "model_id": "bkai-foundation-models/vietnamese-bi-encoder",
+  "revision": "84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0",
+  "source": "https://huggingface.co/bkai-foundation-models/vietnamese-bi-encoder",
+  "weights_sha256": "e681accadaec87e79901db0c3f68e33d996cba334633b6dd0b2483dba4f398e0",
+  "weights_size_bytes": 540015464,
+  "dimension": 768,
+  "max_sequence_length_including_special_tokens": 256,
+  "pooling": "mean",
+  "word_segmentation": "pyvi",
+  "normalize_embeddings": true,
+  "distance": "Cosine",
+  "model_card_license": "apache-2.0",
+  "backbone": "vinai/phobert-base-v2",
+  "backbone_license_metadata": "agpl-3.0",
+  "backbone_source": "https://huggingface.co/vinai/phobert-base-v2",
+  "license_note": "Upstream metadata differs. Record both; this is not a determination of redistribution or commercial-use rights.",
+  "selection_basis": "Explicit user choice; no claim of winning a multi-model benchmark.",
+  "verified_date": "2026-12-08"
+}

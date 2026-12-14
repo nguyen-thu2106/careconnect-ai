@@ -1,0 +1,143 @@
+{
+  "id": "MS004",
+  "split": "dev",
+  "dataset": "new",
+  "query": "Giờ hoạt động thứ Hai tại Trung Tâm?",
+  "as_of": "2026-12-09",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Giờ hoạt động thứ Hai tại Trung Tâm?",
+    "rewritten_query": "Giờ mở cửa thứ Hai ở chi nhánh Trung Tâm là gì?",
+    "intents": [
+      "HOURS"
+    ],
+    "slots": {
+      "branch": {
+        "value": "BR001",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "HOURS",
+        "query": "Giờ mở cửa thứ Hai ở chi nhánh Trung Tâm là gì?",
+        "branch_id": "BR001",
+        "service_id": null,
+        "requested_date": null,
+        "weekday": 0,
+        "strategy": "SQL"
+      }
+    ],
+    "strategy": "SQL",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "multisource-router-v1"
+    },
+    "anchor_date": "2026-12-09",
+    "topic_query": "Giờ hoạt động thứ Hai tại Trung Tâm?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR001-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR001",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:00:00",
+          "close_time": "20:00:00"
+        },
+        "document_id": "REC-HOURS-BR001-0",
+        "version": 1,
+        "title": "Giờ hoạt động Trung Tâm, thứ Hai",
+        "content": "Giờ hoạt động Trung Tâm, thứ Hai: 08:00–20:00.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 562,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "working_hours",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 215,
+        "fusion_ms": 0,
+        "rerank_ms": 11
+      },
+      "branch_id": "BR001",
+      "service_id": null,
+      "rrf_documents": [],
+      "rerank": {
+        "executed": false,
+        "reason": "no_candidates_or_budget",
+        "fallback": "rrf"
+      },
+      "ranked_documents": []
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "missing_required_lookup": [],
+    "parts": [
+      {
+        "part": 1,
+        "intent": "HOURS",
+        "sql_records_found": 1,
+        "sql_records_in_context": 1,
+        "text_candidates": 0
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1608,
+    "aggregation_ms": 10
+  },
+  "status": "succeeded",
+  "total_ms": 2077,
+  "ranked_documents": [],
+  "rrf_documents": [],
+  "document_metrics": null,
+  "rrf_document_metrics": null,
+  "sql_context_coverage": 1.0
+}

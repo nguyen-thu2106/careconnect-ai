@@ -1,0 +1,526 @@
+{
+  "id": "QA020",
+  "split": "dev",
+  "route": "sql",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:22:42.559340+00:00",
+  "query": "Ngày 08/12/2026, nếu chọn X-quang ngực tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR001",
+  "result": {
+    "answer": "Vào ngày 08/12/2026, dịch vụ X-quang ngực tại Trung Tâm (BR001) có mức giá niêm yết là 200.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI039",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI039",
+          "service_id": "SVC020",
+          "branch_id": "BR001",
+          "price": "200000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI039",
+        "title": "Giá X-quang ngực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 39,
+          "physical_line_end": 40
+        },
+        "content": "Giá X-quang ngực — Trung Tâm: 200.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR001",
+    "latency_ms": 11275,
+    "retrieval": [
+      {
+        "chunk_id": "3ac61cf6-8c02-58cc-a481-0f1bab50c501",
+        "document_id": "DOC-FAQ-078",
+        "version": 1,
+        "score": 0.6486876606941223
+      },
+      {
+        "chunk_id": "4ddc2654-6343-55b3-af35-e7ff2bae9bda",
+        "document_id": "DOC-FAQ-079",
+        "version": 1,
+        "score": 0.5675973892211914
+      },
+      {
+        "chunk_id": "6fe2135a-ae9d-50ba-aecf-91f1d05294d1",
+        "document_id": "DOC-FAQ-079",
+        "version": 1,
+        "score": 0.45501700043678284
+      },
+      {
+        "chunk_id": "9933df4f-7dbc-557d-a6c6-802c72c0ee31",
+        "document_id": "DOC-SVC020",
+        "version": 1,
+        "score": 0.44608423113822937
+      },
+      {
+        "chunk_id": "5a605c2d-791d-552a-af5d-e585581fcb7c",
+        "document_id": "DOC-FAQ-077",
+        "version": 1,
+        "score": 0.4438052177429199
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 4665,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 2456,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 2538,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2456
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "3ac61cf6-8c02-58cc-a481-0f1bab50c501",
+      "document_id": "DOC-FAQ-078",
+      "version": 1,
+      "title": "X-quang ngực tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nX-quang ngực tại Trung Tâm được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq078.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 141,
+        "display_char_end": 204,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.6486876606941223,
+      "branch_id": null,
+      "metadata": {
+        "title": "X-quang ngực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq078.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI039",
+          "DOC-SVC020",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-078",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "4ddc2654-6343-55b3-af35-e7ff2bae9bda",
+      "document_id": "DOC-FAQ-079",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có X-quang ngực tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq079.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 202,
+        "display_char_end": 365,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 33,
+        "source_line_end": 35
+      },
+      "score": 0.5675973892211914,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq079.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC020",
+          "PRI039",
+          "PRI040",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-079",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "6fe2135a-ae9d-50ba-aecf-91f1d05294d1",
+      "document_id": "DOC-FAQ-079",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+      "content": "## Câu hỏi\n\nTôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+      "source": "knowledge_base/faq/faq079.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 139,
+        "display_char_end": 200,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 29,
+        "source_line_end": 31
+      },
+      "score": 0.45501700043678284,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq079.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC020",
+          "PRI039",
+          "PRI040",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-079",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "9933df4f-7dbc-557d-a6c6-802c72c0ee31",
+      "document_id": "DOC-SVC020",
+      "version": 1,
+      "title": "X-quang ngực",
+      "content": "## Dịch vụ\n\nDịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+      "source": "knowledge_base/services/svc020.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 102,
+        "display_char_end": 263,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.44608423113822937,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "200000",
+            "rendered": "200.000 đồng",
+            "record_id": "PRI039"
+          },
+          {
+            "field": "price",
+            "value": "220000",
+            "rendered": "220.000 đồng",
+            "record_id": "PRI040"
+          }
+        ],
+        "title": "X-quang ngực",
+        "source": "knowledge_base/services/svc020.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC020",
+          "PRI039",
+          "PRI040",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC020",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC020"
+        ]
+      }
+    },
+    {
+      "chunk_id": "5a605c2d-791d-552a-af5d-e585581fcb7c",
+      "document_id": "DOC-FAQ-077",
+      "version": 1,
+      "title": "X-quang ngực trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nDịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+      "source": "knowledge_base/faq/faq077.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 204,
+        "display_char_end": 365,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.4438052177429199,
+      "branch_id": null,
+      "metadata": {
+        "title": "X-quang ngực trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq077.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC020",
+          "SVC020"
+        ],
+        "document_id": "DOC-FAQ-077",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR001",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI039",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI039",
+          "service_id": "SVC020",
+          "branch_id": "BR001",
+          "price": "200000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI039",
+        "title": "Giá X-quang ngực — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 39,
+          "physical_line_end": 40
+        },
+        "content": "Giá X-quang ngực — Trung Tâm: 200.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC020",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC020",
+          "name": "X-quang ngực",
+          "description": "Dịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC020",
+        "title": "X-quang ngực",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 20,
+          "physical_line_end": 21
+        },
+        "content": "X-quang ngực: Dịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-078",
+        "chunk_id": "3ac61cf6-8c02-58cc-a481-0f1bab50c501",
+        "version": 1,
+        "title": "X-quang ngực tại Trung Tâm được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq078.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 141,
+          "display_char_end": 204,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nX-quang ngực tại Trung Tâm được niêm yết bao nhiêu?",
+        "score": 0.6486876606941223,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-079",
+        "chunk_id": "4ddc2654-6343-55b3-af35-e7ff2bae9bda",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq079.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 202,
+          "display_char_end": 365,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 33,
+          "source_line_end": 35
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có X-quang ngực tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.5675973892211914,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-079",
+        "chunk_id": "6fe2135a-ae9d-50ba-aecf-91f1d05294d1",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq079.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 139,
+          "display_char_end": 200,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 29,
+          "source_line_end": 31
+        },
+        "content": "## Câu hỏi\n\nTôi có thể hỏi lịch X-quang ngực ở chi nhánh nào?",
+        "score": 0.45501700043678284,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC020",
+        "chunk_id": "9933df4f-7dbc-557d-a6c6-802c72c0ee31",
+        "version": 1,
+        "title": "X-quang ngực",
+        "source": "knowledge_base/services/svc020.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 102,
+          "display_char_end": 263,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nDịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+        "score": 0.44608423113822937,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-077",
+        "chunk_id": "5a605c2d-791d-552a-af5d-e585581fcb7c",
+        "version": 1,
+        "title": "X-quang ngực trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq077.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 204,
+          "display_char_end": 365,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nDịch vụ X-quang ngực theo danh mục; điều kiện thực hiện cần nhân viên chuyên môn xác nhận. Thời lượng dự kiến: 20 phút. Dự kiến trong ngày tiếp nhận.",
+        "score": 0.4438052177429199,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      }
+    ],
+    "rejected": [],
+    "characters": 4665,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001"
+  },
+  "timings_ms": {
+    "embedding_ms": 103.936,
+    "retrieval_total_ms": 845.336,
+    "retrieval_without_embedding_ms": 741.401,
+    "context_ms": 1366.802,
+    "generation_ms": 9058.211,
+    "total_ms": 11274.83
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:22:44.775139+00:00",
+      "http_status": 200,
+      "latency_ms": 9055.266,
+      "usage": {
+        "promptTokenCount": 2456,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 2538
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:22:53.834944+00:00"
+}

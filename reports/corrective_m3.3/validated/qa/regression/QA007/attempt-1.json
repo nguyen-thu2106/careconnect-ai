@@ -1,0 +1,456 @@
+{
+  "id": "QA007",
+  "split": "test",
+  "query": "Ngày 08/12/2026, nếu chọn Tư vấn dinh dưỡng tại Trung Tâm thì mức niêm yết nào được dùng?",
+  "group": "regression",
+  "attempt": 1,
+  "started_at": "2026-12-09T02:17:05.067968+00:00",
+  "result": {
+    "answer": "Ngày 08/12/2026, mức giá niêm yết cho dịch vụ Tư vấn dinh dưỡng tại chi nhánh Trung Tâm là 280.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI013",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI013",
+          "service_id": "SVC007",
+          "branch_id": "BR001",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI013",
+        "version": 1,
+        "title": "Giá Tư vấn dinh dưỡng — Trung Tâm",
+        "content": "Giá Tư vấn dinh dưỡng — Trung Tâm: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 13,
+          "physical_line_end": 14
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-PRI013",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001",
+    "as_of": "2026-12-08",
+    "latency_ms": 3632,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Ngày 08/12/2026, nếu chọn Tư vấn dinh dưỡng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "rewritten_query": "Giá Tư vấn dinh dưỡng ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC007",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "date": {
+          "value": "2026-12-08",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Tư vấn dinh dưỡng ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+          "branch_id": "BR001",
+          "service_id": "SVC007",
+          "requested_date": "2026-12-08",
+          "weekday": null,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Ngày 08/12/2026, nếu chọn Tư vấn dinh dưỡng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 6,
+        "corrective_ms": 1403,
+        "generation_ms": 665
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "f8459803e98ceb3f2bd90e2f2927a24d54bba1b2ce7667b29daa45e3ec556b7a",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "current_listed_price",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1"
+                      ],
+                      "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "http_attempts": 0
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-PRI013",
+                "version": 1,
+                "record_id": "PRI013",
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "SQL",
+                "executed_channels": [
+                  "SQL"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "service_prices",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {},
+                "fusion": null,
+                "candidate_count": 0,
+                "timings": {
+                  "sql_ms": 270,
+                  "fusion_ms": 0,
+                  "rerank_ms": 8
+                },
+                "branch_id": "BR001",
+                "service_id": "SVC007",
+                "rerank": {
+                  "executed": false,
+                  "reason": "no_candidates_or_budget",
+                  "fallback": "rrf"
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 1403,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 0,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 270,
+            "fusion_ms": 0,
+            "rerank_ms": 8
+          },
+          "branch_id": "BR001",
+          "service_id": "SVC007",
+          "rerank": {
+            "executed": false,
+            "reason": "no_candidates_or_budget",
+            "fallback": "rrf"
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 937,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 1017,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 937
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI013",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI013",
+          "service_id": "SVC007",
+          "branch_id": "BR001",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI013",
+        "version": 1,
+        "title": "Giá Tư vấn dinh dưỡng — Trung Tâm",
+        "content": "Giá Tư vấn dinh dưỡng — Trung Tâm: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 13,
+          "physical_line_end": 14
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 88,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "review": {
+    "status": "sufficient",
+    "parts": [
+      {
+        "part": 1,
+        "relevance": "relevant",
+        "requirements": [
+          {
+            "id": "current_listed_price",
+            "status": "supported",
+            "source_ids": [
+              "S1"
+            ],
+            "reason": "Exact approved current SQL lookup for the requested entity/scope."
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "conflicts": [],
+    "irrelevant_parts": [],
+    "rejected_sources": [],
+    "context_budget_ok": true,
+    "semantic": {
+      "http_attempts": 0
+    }
+  },
+  "trace": {
+    "policy": "corrective-loop-v1",
+    "max_rounds": 2,
+    "rounds": [
+      {
+        "round": 1,
+        "target_parts": [
+          1
+        ],
+        "fingerprint": "f8459803e98ceb3f2bd90e2f2927a24d54bba1b2ce7667b29daa45e3ec556b7a",
+        "review": {
+          "status": "sufficient",
+          "parts": [
+            {
+              "part": 1,
+              "relevance": "relevant",
+              "requirements": [
+                {
+                  "id": "current_listed_price",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1"
+                  ],
+                  "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "conflicts": [],
+          "irrelevant_parts": [],
+          "rejected_sources": [],
+          "context_budget_ok": true,
+          "semantic": {
+            "http_attempts": 0
+          }
+        },
+        "evidence": [
+          {
+            "id": "S1",
+            "kind": "sql",
+            "document_id": "REC-PRI013",
+            "version": 1,
+            "record_id": "PRI013",
+            "as_of": "2026-12-08",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "executions": [
+          {
+            "requested_strategy": "SQL",
+            "executed_channels": [
+              "SQL"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "service_prices",
+              "matched": 1,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {},
+            "fusion": null,
+            "candidate_count": 0,
+            "timings": {
+              "sql_ms": 270,
+              "fusion_ms": 0,
+              "rerank_ms": 8
+            },
+            "branch_id": "BR001",
+            "service_id": "SVC007",
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          }
+        ]
+      }
+    ],
+    "stop_reason": "sufficient",
+    "retrieval_budget_seconds": 40,
+    "elapsed_ms": 1403,
+    "remaining_rerank_pairs": 8,
+    "semantic_http_calls": 0,
+    "technical_degradation": false,
+    "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-09T02:17:08.029599+00:00",
+      "http_status": 200,
+      "kind": "generation",
+      "latency_ms": 661.651,
+      "usage": {
+        "promptTokenCount": 937,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 1017
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 3669,
+  "finished_at": "2026-12-09T02:17:08.734246+00:00"
+}

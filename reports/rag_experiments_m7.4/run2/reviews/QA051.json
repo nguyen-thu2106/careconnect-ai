@@ -1,0 +1,177 @@
+{
+  "bindings": {
+    "V1": "447818a20a5daf6993e07478fe0c0130102eb5de223c2eeea05c1f9c65d075b5",
+    "V2": "e74a3ba9bbd697acbc8026db0b0509e8433187a38c97009d53cf89f13c1f2bdf",
+    "V3": "c0e9a5363f22b0e95b1f8d42f0fb6b3b8641d4261fae642274e78bf3b5b94bd3",
+    "V4": "c0ff3b2e741e4a9adbed72fe59a8d8100732002a22a9573b585948cf9e7133a4",
+    "V5": "ec212710ba62ce8e26eb9ec1e68505ac8f8fdb11fd9cc6dfdb23ef4c0c792f85"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời đúng, đầy đủ thông tin từ context, không có thông tin sai lệch.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời đầy đủ và bổ sung thêm chi nhánh chính xác từ context S2.",
+        "witnesses": [
+          {
+            "source_id": "S2",
+            "quote": "Danh mục hiện có Khám tổng quát ban đầu tại Trung Tâm, Ven Sông."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A3",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Trả lời đầy đủ thông tin, trích dẫn chính xác mã dịch vụ và nội dung từ context.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A4",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án chính xác, đầy đủ và bám sát ngữ cảnh được cung cấp.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A5",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Trả lời đúng nội dung yêu cầu, thông tin hoàn toàn được hỗ trợ bởi context.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+          }
+        ],
+        "error_quote": ""
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng, đầy đủ thông tin từ context, không có thông tin sai lệch.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đầy đủ và bổ sung thêm chi nhánh chính xác từ context S2.",
+      "witnesses": [
+        {
+          "source_id": "S2",
+          "quote": "Danh mục hiện có Khám tổng quát ban đầu tại Trung Tâm, Ven Sông."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V2",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đầy đủ thông tin, trích dẫn chính xác mã dịch vụ và nội dung từ context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án chính xác, đầy đủ và bám sát ngữ cảnh được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Trả lời đúng nội dung yêu cầu, thông tin hoàn toàn được hỗ trợ bởi context.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Buổi tiếp nhận nhu cầu và trao đổi thông tin sức khỏe tổng quát theo lịch hẹn. Thời lượng dự kiến: 30 phút."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V5",
+      "action_match": true
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 18956,
+        "candidatesTokenCount": 641,
+        "totalTokenCount": 19597,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18956
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1923.51
+    }
+  ]
+}

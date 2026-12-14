@@ -1,0 +1,37 @@
+{
+  "identity": "a36773da873086128d9198bd2dc8b5650619231d37b408d5eec316e977480cb7",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"answer\": \"Dịch vụ Tư vấn sức khỏe phụ nữ có thời lượng dự kiến là 30 phút, thông tin kết quả được trao đổi trực tiếp trong buổi hẹn [S1, S2, S3]. Thời gian này là dự kiến và nếu có thay đổi cần nhân viên xác nhận [S1].\",\n  \"source_ids\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ],\n  \"action\": \"ANSWER\"\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3tQLY63z2KkhJofhoAVkfYfQI3GQaO67zQeK7BI8kqJwb/bExzJr206Y+6/f4xWw67+z+1n/PiBoAtaaRV3DhKlII/XkdHyrowjJ5X2XIVMld2W9Mbq1UOD+sTMjNlNE7EUlousbHi4jiH7lFdXcVO0AEUEmim3Lrq+pFdlrDevY9HzmcIYSAvWrjEBHNlTVfY0AX80+Lz16+flwkU="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3711,
+      "candidatesTokenCount": 109,
+      "totalTokenCount": 3820,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3711
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "2skea66WL6X8juMPq5rcyA4"
+  },
+  "network_seconds": 0.891365900002711,
+  "ledger_request_id": 59,
+  "envelope_sha256": "8ec7043492ab6304e79f4942b618ff7fb1cd5d951f572ec624dd65406e5761ee"
+}

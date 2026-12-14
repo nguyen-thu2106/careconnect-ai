@@ -1,0 +1,235 @@
+{
+  "id": "QA049",
+  "split": "dev",
+  "attempt": 1,
+  "query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+  "started_at": "2026-12-08T20:12:53.143171+00:00",
+  "result": {
+    "answer": "Giờ hoạt động được công bố tại cơ sở Ven Sông vào thứ Hai là từ 08:30 đến 17:30 [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-0",
+        "version": 1,
+        "title": "Giờ hoạt động Ven Sông, thứ Hai",
+        "content": "Giờ hoạt động Ven Sông, thứ Hai: 08:30–17:30.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR002",
+    "latency_ms": 4731,
+    "retrieval": [
+      {
+        "document_id": "REC-HOURS-BR002-0",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "rewritten_query": "Giờ mở cửa thứ Hai ở chi nhánh Ven Sông là gì?",
+      "intents": [
+        "HOURS"
+      ],
+      "slots": {
+        "branch": {
+          "value": "BR002",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "HOURS",
+          "query": "Giờ mở cửa thứ Hai ở chi nhánh Ven Sông là gì?",
+          "branch_id": "BR002",
+          "service_id": null,
+          "requested_date": null,
+          "weekday": 0,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 5,
+        "corpus_validation_ms": 1324,
+        "aggregation_ms": 6,
+        "generation_ms": 2929
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "working_hours",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 294,
+            "fusion_ms": 0,
+            "rerank_ms": 7
+          },
+          "branch_id": "BR002",
+          "service_id": null,
+          "rrf_documents": [],
+          "rerank": {
+            "executed": false,
+            "reason": "no_candidates_or_budget",
+            "fallback": "rrf"
+          },
+          "ranked_documents": []
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "parts": [
+          {
+            "part": 1,
+            "intent": "HOURS",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 767,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 837,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 767
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR002-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR002",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "08:30:00",
+          "close_time": "17:30:00"
+        },
+        "document_id": "REC-HOURS-BR002-0",
+        "version": 1,
+        "title": "Giờ hoạt động Ven Sông, thứ Hai",
+        "content": "Giờ hoạt động Ven Sông, thứ Hai: 08:30–17:30.",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 560,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T20:12:54.947549+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 904.084
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T20:12:56.854191+00:00",
+      "http_status": 200,
+      "latency_ms": 1017.147,
+      "usage": {
+        "promptTokenCount": 767,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 837
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 4742,
+  "finished_at": "2026-12-08T20:12:57.885345+00:00"
+}

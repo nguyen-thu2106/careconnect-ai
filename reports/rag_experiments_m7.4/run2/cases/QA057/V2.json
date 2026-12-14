@@ -1,0 +1,592 @@
+{
+  "id": "QA057",
+  "variant": "V2",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-220442cf2feabc9b12",
+  "identity": "426f3f3fa049d7e518cc2db0fcb2f5a0f5876cb736bc137977409810a4daa198",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Dịch vụ Tư vấn nội tổng quát có thời lượng dự kiến là 30 phút, trao đổi trong buổi hẹn và không bao gồm xét nghiệm phát sinh [S1, S2, S3]. Thời gian này là dự kiến và thông tin được trao đổi trực tiếp trong buổi hẹn [S1].\n\nNguồn: [S2], [S3]",
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1608.812,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3918,
+        "candidatesTokenCount": 110,
+        "totalTokenCount": 4028,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3918
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1065.599
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi dự trù thời gian cho Tư vấn nội tổng quát; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-008",
+        "version": 1,
+        "chunk_id": "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+        "chunk_ids": [
+          "6d0c815f-7fa2-5001-bebe-2765f4b48fbc",
+          "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+          "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+          "62aaa13b-61fb-552a-a907-14518a42842a"
+        ],
+        "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, DOC-POL-010",
+        "source": "knowledge_base/faq/faq008.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 252,
+          "source_line_start": 23,
+          "display_char_start": 165,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.8415632247924805,
+          "bm25": 20.692015360491364
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-005",
+        "version": 1,
+        "chunk_id": "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+        "chunk_ids": [
+          "0e2a023b-54cc-5f99-bab6-9c147443179e",
+          "0caa52f6-a48f-5dfe-adb8-b6765cb4d119",
+          "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+          "cc7bb354-c904-5214-af8d-06f7e20b7d2b"
+        ],
+        "title": "Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, SVC002",
+        "source": "knowledge_base/faq/faq005.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 382,
+          "source_line_start": 23,
+          "display_char_start": 220,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.8120858073234558,
+          "bm25": 17.251748241356385
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC002",
+        "version": 1,
+        "chunk_id": "ace8ea84-a406-5198-94c1-cd58432ce2b1",
+        "chunk_ids": [
+          "564a9000-0c9d-5b15-9f39-e2d9d1cdc4a1",
+          "ace8ea84-a406-5198-94c1-cd58432ce2b1",
+          "db330c30-12f7-51f3-872d-17deff06a232",
+          "8f9af351-daba-5b33-be5e-d5b2e75a9474",
+          "2ed2c108-0dd3-563e-94ff-c93b4df00df4"
+        ],
+        "title": "Tư vấn nội tổng quát",
+        "content": "# Tư vấn nội tổng quát\n\n## Dịch vụ\n\nBuổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI003 | Trung Tâm | 220.000 đồng |\n| PRI004 | Bắc An | 240.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc002.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 272,
+          "source_line_start": 42,
+          "display_char_start": 110,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.8014510869979858,
+          "bm25": 17.911697233097033
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-004",
+        "version": 1,
+        "chunk_id": "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+        "chunk_ids": [
+          "04895dce-cac4-514f-a57b-b370d7e492cc",
+          "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+          "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+          "1c867deb-4a7e-548e-a6b1-59ec2e7e3542"
+        ],
+        "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, DOC-POL-010",
+        "source": "knowledge_base/faq/faq004.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 256,
+          "source_line_start": 23,
+          "display_char_start": 167,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.7387924194335938,
+          "bm25": 13.335723508628865
+        },
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-007",
+        "version": 1,
+        "chunk_id": "89b506a6-b43f-5a99-b526-ff8db397b4ba",
+        "chunk_ids": [
+          "4cbf6030-31ba-52be-b8f2-2472a49a689d",
+          "89b506a6-b43f-5a99-b526-ff8db397b4ba",
+          "ac85480d-b287-584f-bb4e-eee59b723586",
+          "a095379d-c120-5176-8b72-0f2d346afa0e"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn nội tổng quát tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, PRI003, PRI004, DOC-POL-001",
+        "source": "knowledge_base/faq/faq007.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 216,
+          "source_line_start": 25,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 9,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.7213324308395386,
+          "bm25": 14.693076161968184
+        },
+        "rrf_score": 0.030117753623188408,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Dịch vụ Tư vấn nội tổng quát có thời lượng dự kiến là 30 phút, trao đổi trong buổi hẹn và không bao gồm xét nghiệm phát sinh [S1, S2, S3]. Thời gian này là dự kiến và thông tin được trao đổi trực tiếp trong buổi hẹn [S1].\n\nNguồn: [S2], [S3]",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3918,
+        "candidatesTokenCount": 110,
+        "totalTokenCount": 4028,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3918
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-008",
+      "version": 1,
+      "chunk_id": "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+      "chunk_ids": [
+        "6d0c815f-7fa2-5001-bebe-2765f4b48fbc",
+        "02acf4d9-8742-5c3e-b7ca-df10ccf791f4",
+        "acdf19d6-5577-5798-97b1-3bc5fd943e5d",
+        "62aaa13b-61fb-552a-a907-14518a42842a"
+      ],
+      "title": "Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn nội tổng quát mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, DOC-POL-010",
+      "source": "knowledge_base/faq/faq008.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 252,
+        "source_line_start": 23,
+        "display_char_start": 165,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.8415632247924805,
+        "bm25": 20.692015360491364
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-005",
+      "version": 1,
+      "chunk_id": "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+      "chunk_ids": [
+        "0e2a023b-54cc-5f99-bab6-9c147443179e",
+        "0caa52f6-a48f-5dfe-adb8-b6765cb4d119",
+        "5aa63cd1-cf56-52f8-b10b-a34391eeb77e",
+        "cc7bb354-c904-5214-af8d-06f7e20b7d2b"
+      ],
+      "title": "Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn nội tổng quát trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, SVC002",
+      "source": "knowledge_base/faq/faq005.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 382,
+        "source_line_start": 23,
+        "display_char_start": 220,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.8120858073234558,
+        "bm25": 17.251748241356385
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC002",
+      "version": 1,
+      "chunk_id": "ace8ea84-a406-5198-94c1-cd58432ce2b1",
+      "chunk_ids": [
+        "564a9000-0c9d-5b15-9f39-e2d9d1cdc4a1",
+        "ace8ea84-a406-5198-94c1-cd58432ce2b1",
+        "db330c30-12f7-51f3-872d-17deff06a232",
+        "8f9af351-daba-5b33-be5e-d5b2e75a9474",
+        "2ed2c108-0dd3-563e-94ff-c93b4df00df4"
+      ],
+      "title": "Tư vấn nội tổng quát",
+      "content": "# Tư vấn nội tổng quát\n\n## Dịch vụ\n\nBuổi tư vấn chuyên môn nội tổng quát trong danh mục giả lập. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; không bao gồm xét nghiệm phát sinh.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI003 | Trung Tâm | 220.000 đồng |\n| PRI004 | Bắc An | 240.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc002.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 272,
+        "source_line_start": 42,
+        "display_char_start": 110,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.8014510869979858,
+        "bm25": 17.911697233097033
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-004",
+      "version": 1,
+      "chunk_id": "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+      "chunk_ids": [
+        "04895dce-cac4-514f-a57b-b370d7e492cc",
+        "e48afeea-cc7c-531b-8230-7a7aa05c2b02",
+        "f5364cdc-14cf-5bf1-be78-41d5bd0292da",
+        "1c867deb-4a7e-548e-a6b1-59ec2e7e3542"
+      ],
+      "title": "Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Khám tổng quát ban đầu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; thông tin phát sinh được nhân viên xác nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, DOC-POL-010",
+      "source": "knowledge_base/faq/faq004.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 256,
+        "source_line_start": 23,
+        "display_char_start": 167,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.7387924194335938,
+        "bm25": 13.335723508628865
+      },
+      "rrf_score": 0.030776515151515152,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-007",
+      "version": 1,
+      "chunk_id": "89b506a6-b43f-5a99-b526-ff8db397b4ba",
+      "chunk_ids": [
+        "4cbf6030-31ba-52be-b8f2-2472a49a689d",
+        "89b506a6-b43f-5a99-b526-ff8db397b4ba",
+        "ac85480d-b287-584f-bb4e-eee59b723586",
+        "a095379d-c120-5176-8b72-0f2d346afa0e"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn nội tổng quát ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn nội tổng quát tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC002, PRI003, PRI004, DOC-POL-001",
+      "source": "knowledge_base/faq/faq007.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 216,
+        "source_line_start": 25,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 9,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.7213324308395386,
+        "bm25": 14.693076161968184
+      },
+      "rrf_score": 0.030117753623188408,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-008",
+    "DOC-FAQ-005",
+    "DOC-SVC002",
+    "DOC-FAQ-004",
+    "DOC-FAQ-007"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

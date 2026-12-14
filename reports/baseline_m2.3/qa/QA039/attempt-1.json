@@ -1,0 +1,562 @@
+{
+  "id": "QA039",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:24:04.282447+00:00",
+  "query": "Mã giảm chỉ ghi Bắc An, tôi dùng cùng dịch vụ tại Trung Tâm được chứ?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "status": "failed",
+  "error_code": "gemini_unavailable",
+  "http_status": 502,
+  "retrieved": [
+    {
+      "chunk_id": "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+      "document_id": "DOC-FAQ-165",
+      "version": 1,
+      "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+      "content": "## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq165.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 222,
+        "display_char_end": 381,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4417025148868561,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq165.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-PRO-003",
+          "PRO003",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-FAQ-165",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+      "document_id": "DOC-PRO-003",
+      "version": 1,
+      "title": "Tư vấn nội tại Bắc An",
+      "content": "## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro003.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 321,
+        "display_char_end": 714,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 18,
+        "source_line_start": 46,
+        "source_line_end": 50
+      },
+      "score": 0.4196118116378784,
+      "branch_id": "BR003",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "240000",
+            "rendered": "240.000 đồng",
+            "record_id": "PRI004"
+          }
+        ],
+        "title": "Tư vấn nội tại Bắc An",
+        "source": "knowledge_base/promotions/pro003.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR003",
+        "references": [
+          "PRO003",
+          "PRI004",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-003",
+        "effective_to": "2026-12-31",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-05",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC002"
+        ]
+      }
+    },
+    {
+      "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+      "document_id": "DOC-PRO-001",
+      "version": 1,
+      "title": "Buổi sáng Trung Tâm",
+      "content": "## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).",
+      "source": "knowledge_base/promotions/pro001.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 109,
+        "display_char_end": 217,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 38,
+        "source_line_end": 40
+      },
+      "score": 0.41762271523475647,
+      "branch_id": "BR001",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "180000",
+            "rendered": "180.000 đồng",
+            "record_id": "PRI001"
+          }
+        ],
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR001",
+        "references": [
+          "PRO001",
+          "PRI001",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-001",
+        "effective_to": "2026-12-31",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC001"
+        ]
+      }
+    },
+    {
+      "chunk_id": "1dc83dbf-3ab8-5a19-897f-7b4c989cbae6",
+      "document_id": "DOC-FAQ-043",
+      "version": 1,
+      "title": "Tôi có thể hỏi lịch Xét nghiệm công thức máu ở chi nhánh nào?",
+      "content": "## Trả lời\n\nDanh mục hiện có Xét nghiệm công thức máu tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq043.md",
+      "locator": {
+        "line_start": 24,
+        "line_end": 39,
+        "display_char_start": 226,
+        "display_char_end": 401,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 33,
+        "source_line_end": 35
+      },
+      "score": 0.4159547984600067,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi có thể hỏi lịch Xét nghiệm công thức máu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq043.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC011",
+          "PRI021",
+          "PRI022",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-043",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "26fcac60-733e-59a6-b512-b07362a7f2c4",
+      "document_id": "DOC-FAQ-169",
+      "version": 1,
+      "title": "Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?",
+      "content": "## Trả lời\n\nÁp dụng cho SVC024 tại Bắc An từ 2026-12-01 đến hết 2026-12-25. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq169.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 218,
+        "display_char_end": 368,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.41276201605796814,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ưu đãi Gói nâng cao Bắc An dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq169.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-PRO-005",
+          "PRO005",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-FAQ-169",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI004",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI004",
+          "service_id": "SVC002",
+          "branch_id": "BR003",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI004",
+        "title": "Giá Tư vấn nội tổng quát — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Giá Tư vấn nội tổng quát — Bắc An: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO003",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO003",
+          "title": "Tư vấn nội tại Bắc An",
+          "conditions": "Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR003",
+          "start_date": "2026-12-05",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO003",
+        "title": "Tư vấn nội tại Bắc An",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Tư vấn nội tại Bắc An; chi nhánh Bắc An. Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-05 đến 2026-12-31.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-165",
+        "chunk_id": "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+        "version": 1,
+        "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq165.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 222,
+          "display_char_end": 381,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.",
+        "score": 0.4417025148868561,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-003",
+        "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+        "version": 1,
+        "title": "Tư vấn nội tại Bắc An",
+        "source": "knowledge_base/promotions/pro003.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 321,
+          "display_char_end": 714,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 18,
+          "source_line_start": 46,
+          "source_line_end": 50
+        },
+        "content": "## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "score": 0.4196118116378784,
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI001",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI001",
+          "service_id": "SVC001",
+          "branch_id": "BR001",
+          "price": "180000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI001",
+        "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO001",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO001",
+          "title": "Buổi sáng Trung Tâm",
+          "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR001",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO001",
+        "title": "Buổi sáng Trung Tâm",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 1,
+          "physical_line_end": 2
+        },
+        "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-001",
+        "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+        "version": 1,
+        "title": "Buổi sáng Trung Tâm",
+        "source": "knowledge_base/promotions/pro001.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 109,
+          "display_char_end": 217,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).",
+        "score": 0.41762271523475647,
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI021",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI021",
+          "service_id": "SVC011",
+          "branch_id": "BR001",
+          "price": "120000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI021",
+        "title": "Giá Xét nghiệm công thức máu — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 21,
+          "physical_line_end": 22
+        },
+        "content": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI022",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI022",
+          "service_id": "SVC011",
+          "branch_id": "BR003",
+          "price": "140000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI022",
+        "title": "Giá Xét nghiệm công thức máu — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 22,
+          "physical_line_end": 23
+        },
+        "content": "Giá Xét nghiệm công thức máu — Bắc An: 140.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC011",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC011",
+          "name": "Xét nghiệm công thức máu",
+          "description": "Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC011",
+        "title": "Xét nghiệm công thức máu",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Xét nghiệm công thức máu: Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-043",
+        "chunk_id": "1dc83dbf-3ab8-5a19-897f-7b4c989cbae6",
+        "version": 1,
+        "title": "Tôi có thể hỏi lịch Xét nghiệm công thức máu ở chi nhánh nào?",
+        "source": "knowledge_base/faq/faq043.md",
+        "locator": {
+          "line_start": 24,
+          "line_end": 39,
+          "display_char_start": 226,
+          "display_char_end": 401,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 33,
+          "source_line_end": 35
+        },
+        "content": "## Trả lời\n\nDanh mục hiện có Xét nghiệm công thức máu tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.",
+        "score": 0.4159547984600067,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI044",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI044",
+          "service_id": "SVC024",
+          "branch_id": "BR003",
+          "price": "1170000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI044",
+        "title": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 44,
+          "physical_line_end": 45
+        },
+        "content": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An: 1.170.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 8579,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 67.129,
+    "retrieval_total_ms": 767.927,
+    "retrieval_without_embedding_ms": 700.798,
+    "context_ms": 1156.062,
+    "generation_ms": 11162.035,
+    "total_ms": 13086.4
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:24:06.208612+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 1138.154
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T18:24:08.348493+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 9019.806
+    }
+  ],
+  "finished_at": "2026-12-08T18:24:17.370790+00:00"
+}

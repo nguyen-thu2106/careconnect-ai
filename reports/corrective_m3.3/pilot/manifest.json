@@ -1,0 +1,55 @@
+{
+  "stage": "M3.3",
+  "created_at": "2026-12-09T02:00:52.314331+00:00",
+  "identity": {
+    "source_sha256": {
+      "backend\\app\\corrective\\__init__.py": "518c80171699a285d700414845247ab7d32f8883e4cb7cfe7f4177c4c39100cd",
+      "backend\\app\\corrective\\contracts.py": "4ea3e0226fd42451fa8d5d120b1ce00ec7e63a2b94b1d318cf23e8e994f16c1a",
+      "backend\\app\\corrective\\engine.py": "ac9b4f371f4327b2aa555a8b8984df05d04ab24b2ea1217e0554e78434b89c11",
+      "backend\\app\\corrective\\evaluation.py": "9e5370582ee05e25a99bc41c85bd68e2d0a332b8cd0878a24d05e29cc00ca6e7",
+      "backend\\app\\corrective\\loop.py": "ff81247fbe59a0c975cb70bbae2864135d8d1fc6804d56c9e1a0b41179366d9c",
+      "backend\\app\\corrective\\planner.py": "c5b5bcbbbb43258a3155a456e92d1694012b2947f665c0197065c549d947af05",
+      "backend\\app\\corrective\\refinement.py": "54cb0b27e7f6c25d2b818bda16b18d0e39b2ea6c7eb3103ed2f22a04b8bcb228",
+      "backend\\app\\corrective\\semantic.py": "633ad55415e4afc6aed7b949ba84d7e314a081bf38a948124e73eeb29b3be38c",
+      "backend\\app\\corrective\\validity.py": "59d4489174bff24a55d7735d4899a2d43f4a8f493fd6ec285cb84cebbd862915",
+      "backend\\app\\multisource\\__init__.py": "a7c1af0f4565e58a65b47c171de4f71c0e4bd188bca8260a26be408d1410efa4",
+      "backend\\app\\multisource\\bm25.py": "a50c9d59df3e55151f93d4ad2ed281bae67aa8b6ed3d4a2f689fe475845cd3fe",
+      "backend\\app\\multisource\\corpus.py": "93d39dfa3b2e676f89bdb80378f14ed04a3265f88bf348635e82c0ec868e716a",
+      "backend\\app\\multisource\\engine.py": "f4b25fa572422dd616568ce9e03af21b3fd3422d3f75a13ebbf8d9dc1eb37b3e",
+      "backend\\app\\multisource\\evidence.py": "c799e9fb78448a7261fcf323fbfbe33d07fc0bbbcf1d28e32ba8932cb91a1f52",
+      "backend\\app\\multisource\\fusion.py": "f36380251d4e0b55792d2870be04a5a6d27e157aadff9aa7e0d8e629a134bb28",
+      "backend\\app\\multisource\\planner.py": "2162df6ceeb9675776d1e6b3978f575e06d26a265bd0de3d12a6c81587ef1d8a",
+      "backend\\app\\multisource\\rerank.py": "d9ca0a980c3d76b61df29ff06345635462630177fbd30d4d975af098bd380b3e",
+      "backend\\app\\multisource\\retrieval.py": "7a5c905e42824870b8f7bc5f868b73105ebdefc71d6bb8b7df433852e18fcc74",
+      "backend\\app\\multisource\\sql.py": "f24ee597f2e4e75f105ad8424ea917bd2960a2a0edeea90ff69b3003a3c41760",
+      "backend\\app\\rag\\generation.py": "9a8df443b55674fb446abdd2d23912fd43c8880c77a35e6ee0f1558d47ebdff9",
+      "backend\\app\\understanding\\models.py": "358d4f7e17a8303e3378193ca228f19d6bb259ea05ed92506e186d6b6baeb53c",
+      "backend\\app\\understanding\\planner.py": "a442b3fc46576974c3735434ad1fee35d78ad217e171072be5d50894e0534acc",
+      "config\\embedding_model.json": "73d05d0a009370490ac39258cc5b2e4f3406a59cd075e3b1dc4dfc03c0133077",
+      "config\\reranker_model.json": "1991ebe97f8c083d9dad79b9bb48fcad3c4665fc969380c1f4b9ef2676df4733",
+      "datasets\\evaluation\\qa_dataset.json": "630b5e0ac1aeff33a3fe81def434610a247e3e2522bcdba6332471a0360da649",
+      "datasets\\evaluation\\retrieval_dataset.json": "59631b720c621fd7c4c0a93736fe93c8617bafc121e06b844c67b976501b09eb",
+      "datasets\\source_manifest.json": "60a317e7268f451b9c05cd559d4c9cd92f0a6d1dae00e4cf243df1dd32e189b5",
+      "evaluation\\corrective_m3.3.json": "3bacae0c9853b7ac1003bba05e79a6a98952e18c5a45ac65678e42dff762eed9",
+      "evaluation\\multisource_m3.2.json": "c3c768ff9dcf9745ec79aded4791965790321459cd71e71f93ba5d91223b81b1",
+      "scripts\\evaluate_corrective.py": "e6ab3d24badfadeaf15a937e32ab9d06cb7a9921dcb729f1fe8005092cce98a5"
+    },
+    "job": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "model": "gemini-flash-lite-latest",
+    "settings": {
+      "RERANK_ENABLED": "true",
+      "MULTISOURCE_TEXT_MODE": "hybrid",
+      "RAG_TOP_K": "5",
+      "RAG_CONTEXT_MAX_CHARS": "12000"
+    },
+    "limits": {
+      "rounds": 2,
+      "retrieval_seconds": 40,
+      "evaluator_timeout": 8,
+      "evaluator_calls": 2,
+      "rerank_pairs": 8,
+      "rerank_seconds": 20
+    },
+    "policy": "Sequential direct engine, warmed models, initial attempts primary, technical recovery separate; no label inputs."
+  }
+}

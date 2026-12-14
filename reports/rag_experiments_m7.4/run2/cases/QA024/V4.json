@@ -1,0 +1,430 @@
+{
+  "id": "QA024",
+  "variant": "V4",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-761515821123a204d3",
+  "identity": "088fe7974c3dbb4bdd25c847cedc641ffd6c2ca5a827942cc93f96085064bdad",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Điện tâm đồ tại chi nhánh Trung Tâm là 160.000 VND [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI037",
+        "record_table": "service_prices",
+        "record": {
+          "price": "160000",
+          "currency": "VND",
+          "price_id": "PRI037",
+          "branch_id": "BR001",
+          "service_id": "SVC019",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI037",
+        "version": 1,
+        "title": "Giá Điện tâm đồ — Trung Tâm",
+        "content": "Giá Điện tâm đồ — Trung Tâm: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 37,
+          "physical_line_end": 38
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-PRI037",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR001",
+    "as_of": "2026-12-08",
+    "latency_ms": 1166,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "rewritten_query": "Giá Điện tâm đồ ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC019",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR001",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "date": {
+          "value": "2026-12-08",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PRICE",
+          "query": "Giá Điện tâm đồ ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.",
+          "branch_id": "BR001",
+          "service_id": "SVC019",
+          "requested_date": "2026-12-08",
+          "weekday": null,
+          "strategy": "SQL"
+        }
+      ],
+      "strategy": "SQL",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 15,
+        "corrective_ms": 218,
+        "generation_ms": 703
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "079bf6f44d4ea9f7f76bfb882def343f839ba607f66b7f75e5a373b327602fc5",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "current_listed_price",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1"
+                      ],
+                      "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "http_attempts": 0
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-PRI037",
+                "version": 1,
+                "record_id": "PRI037",
+                "as_of": "2026-12-08",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "SQL",
+                "executed_channels": [
+                  "SQL"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "service_prices",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {},
+                "fusion": null,
+                "candidate_count": 0,
+                "timings": {
+                  "sql_ms": 209,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": "BR001",
+                "service_id": "SVC019",
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ]
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 218,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 0,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PRICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 0
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "SQL",
+          "executed_channels": [
+            "SQL"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "service_prices",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {},
+          "fusion": null,
+          "candidate_count": 0,
+          "timings": {
+            "sql_ms": 209,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR001",
+          "service_id": "SVC019",
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 933,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 1011,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 933
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 1166.088,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 933,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 1011,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 933
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 699.311
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "SQL",
+      "executed_channels": [
+        "SQL"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "service_prices",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {},
+      "fusion": null,
+      "candidate_count": 0,
+      "timings": {
+        "sql_ms": 209,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR001",
+      "service_id": "SVC019"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?\", \"interpreted_questions\": [{\"intent\": \"PRICE\", \"query\": \"Giá Điện tâm đồ ở chi nhánh Trung Tâm là bao nhiêu? Ngày cần hỏi: 2026-12-08.\", \"branch_id\": \"BR001\", \"service_id\": \"SVC019\", \"requested_date\": \"2026-12-08\", \"weekday\": null, \"strategy\": \"SQL\"}], \"evidence_requirements\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"current_listed_price\", \"status\": \"supported\", \"source_ids\": [\"S1\"], \"reason\": \"Exact approved current SQL lookup for the requested entity/scope.\"}]}], \"answer_contract\": \"Trả đủ các yêu cầu supported, giữ đầy đủ điều kiện ưu đãi. Không tự thêm quy tắc ngày lễ hoặc công nhận thao tác hoàn tất.\"}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "PRI037",
+        "record_table": "service_prices",
+        "record": {
+          "price": "160000",
+          "currency": "VND",
+          "price_id": "PRI037",
+          "branch_id": "BR001",
+          "service_id": "SVC019",
+          "effective_to": null,
+          "effective_from": "2026-12-01"
+        },
+        "document_id": "REC-PRI037",
+        "version": 1,
+        "title": "Giá Điện tâm đồ — Trung Tâm",
+        "content": "Giá Điện tâm đồ — Trung Tâm: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 37,
+          "physical_line_end": 38
+        },
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Ngày 08/12/2026, mức niêm yết cho dịch vụ Điện tâm đồ tại chi nhánh Trung Tâm là 160.000 VND [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 933,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 1011,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 933
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRI037",
+      "record_table": "service_prices",
+      "record": {
+        "price": "160000",
+        "currency": "VND",
+        "price_id": "PRI037",
+        "branch_id": "BR001",
+        "service_id": "SVC019",
+        "effective_to": null,
+        "effective_from": "2026-12-01"
+      },
+      "document_id": "REC-PRI037",
+      "version": 1,
+      "title": "Giá Điện tâm đồ — Trung Tâm",
+      "content": "Giá Điện tâm đồ — Trung Tâm: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+      "source": "structured_data/service_prices.csv",
+      "locator": {
+        "record_number": 37,
+        "physical_line_end": 38
+      },
+      "branch_id": "BR001",
+      "as_of": "2026-12-08",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRI037"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

@@ -1,0 +1,661 @@
+{
+  "id": "QA027",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:23:15.715948+00:00",
+  "query": "Một buổi Tư vấn dinh dưỡng trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Một buổi Tư vấn dinh dưỡng có thời lượng dự kiến là 30 phút và các thông tin được trao đổi trong buổi hẹn [S3].",
+    "source_ids": [
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC007",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC007",
+          "name": "Tư vấn dinh dưỡng",
+          "description": "Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC007",
+        "title": "Tư vấn dinh dưỡng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Tư vấn dinh dưỡng: Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 4693,
+    "retrieval": [
+      {
+        "chunk_id": "8de12019-731d-5031-be47-58e38d504d32",
+        "document_id": "DOC-FAQ-028",
+        "version": 1,
+        "score": 0.5001044273376465
+      },
+      {
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "score": 0.4896196722984314
+      },
+      {
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "document_id": "DOC-SVC006",
+        "version": 1,
+        "score": 0.480612188577652
+      },
+      {
+        "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+        "document_id": "DOC-FAQ-029",
+        "version": 1,
+        "score": 0.4787507951259613
+      },
+      {
+        "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+        "document_id": "DOC-SVC004",
+        "version": 1,
+        "score": 0.47250986099243164
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7908,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3595,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 3660,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3595
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "8de12019-731d-5031-be47-58e38d504d32",
+      "document_id": "DOC-FAQ-028",
+      "version": 1,
+      "title": "Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "## Câu hỏi\n\nDự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "source": "knowledge_base/faq/faq028.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 162,
+        "display_char_end": 246,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.5001044273376465,
+      "branch_id": null,
+      "metadata": {
+        "title": "Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq028.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC007",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-FAQ-028",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+      "document_id": "DOC-FAQ-021",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/faq/faq021.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 240,
+        "display_char_end": 373,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.4896196722984314,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq021.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC006",
+          "SVC006"
+        ],
+        "document_id": "DOC-FAQ-021",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+      "document_id": "DOC-SVC006",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi",
+      "content": "## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc006.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 120,
+        "display_char_end": 253,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.480612188577652,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "270000",
+            "rendered": "270.000 đồng",
+            "record_id": "PRI011"
+          },
+          {
+            "field": "price",
+            "value": "280000",
+            "rendered": "280.000 đồng",
+            "record_id": "PRI012"
+          }
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "knowledge_base/services/svc006.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC006",
+          "PRI011",
+          "PRI012",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC006",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC006"
+        ]
+      }
+    },
+    {
+      "chunk_id": "811df0bb-522c-5762-bb1b-cf7da14823be",
+      "document_id": "DOC-FAQ-029",
+      "version": 1,
+      "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+      "content": "## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/faq/faq029.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 224,
+        "display_char_end": 375,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 31,
+        "source_line_end": 33
+      },
+      "score": 0.4787507951259613,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq029.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-SVC008",
+          "SVC008"
+        ],
+        "document_id": "DOC-FAQ-029",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "12309b0a-62d6-50e5-8ec7-c21d1a468aa1",
+      "document_id": "DOC-SVC004",
+      "version": 1,
+      "title": "Tư vấn tai mũi họng",
+      "content": "## Dịch vụ\n\nBuổi tư vấn chuyên khoa tai mũi họng; dịch vụ phát sinh phải được báo giá riêng. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn.",
+      "source": "knowledge_base/services/svc004.md",
+      "locator": {
+        "line_start": 41,
+        "line_end": 65,
+        "display_char_start": 109,
+        "display_char_end": 255,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 46,
+        "source_line_end": 48
+      },
+      "score": 0.47250986099243164,
+      "branch_id": null,
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "240000",
+            "rendered": "240.000 đồng",
+            "record_id": "PRI007"
+          },
+          {
+            "field": "price",
+            "value": "250000",
+            "rendered": "250.000 đồng",
+            "record_id": "PRI008"
+          }
+        ],
+        "title": "Tư vấn tai mũi họng",
+        "source": "knowledge_base/services/svc004.md",
+        "version": 1,
+        "category": "service",
+        "branch_id": null,
+        "references": [
+          "SVC004",
+          "PRI007",
+          "PRI008",
+          "DOC-POL-001",
+          "DOC-POL-010"
+        ],
+        "document_id": "DOC-SVC004",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC004"
+        ]
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI013",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI013",
+          "service_id": "SVC007",
+          "branch_id": "BR001",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI013",
+        "title": "Giá Tư vấn dinh dưỡng — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 13,
+          "physical_line_end": 14
+        },
+        "content": "Giá Tư vấn dinh dưỡng — Trung Tâm: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI014",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI014",
+          "service_id": "SVC007",
+          "branch_id": "BR002",
+          "price": "290000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI014",
+        "title": "Giá Tư vấn dinh dưỡng — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 14,
+          "physical_line_end": 15
+        },
+        "content": "Giá Tư vấn dinh dưỡng — Ven Sông: 290.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC007",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC007",
+          "name": "Tư vấn dinh dưỡng",
+          "description": "Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC007",
+        "title": "Tư vấn dinh dưỡng",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 7,
+          "physical_line_end": 8
+        },
+        "content": "Tư vấn dinh dưỡng: Buổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-028",
+        "chunk_id": "8de12019-731d-5031-be47-58e38d504d32",
+        "version": 1,
+        "title": "Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "source": "knowledge_base/faq/faq028.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 162,
+          "display_char_end": 246,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 27,
+          "source_line_end": 29
+        },
+        "content": "## Câu hỏi\n\nDự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "score": 0.5001044273376465,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI011",
+          "service_id": "SVC006",
+          "branch_id": "BR002",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI011",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI012",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI012",
+          "service_id": "SVC006",
+          "branch_id": "BR003",
+          "price": "280000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI012",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 12,
+          "physical_line_end": 13
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Bắc An: 280.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-021",
+        "chunk_id": "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "source": "knowledge_base/faq/faq021.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 240,
+          "display_char_end": 373,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 31,
+          "source_line_end": 33
+        },
+        "content": "## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.4896196722984314,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC006",
+        "chunk_id": "c3b7e405-3ef5-53fa-b7b1-282793d328f6",
+        "version": 1,
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "knowledge_base/services/svc006.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 120,
+          "display_char_end": 253,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 46,
+          "source_line_end": 48
+        },
+        "content": "## Dịch vụ\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+        "score": 0.480612188577652,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI015",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI015",
+          "service_id": "SVC008",
+          "branch_id": "BR001",
+          "price": "300000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI015",
+        "title": "Giá Tư vấn sức khỏe phụ nữ — Trung Tâm",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 15,
+          "physical_line_end": 16
+        },
+        "content": "Giá Tư vấn sức khỏe phụ nữ — Trung Tâm: 300.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR001",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI016",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI016",
+          "service_id": "SVC008",
+          "branch_id": "BR003",
+          "price": "320000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI016",
+        "title": "Giá Tư vấn sức khỏe phụ nữ — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 16,
+          "physical_line_end": 17
+        },
+        "content": "Giá Tư vấn sức khỏe phụ nữ — Bắc An: 320.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC008",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC008",
+          "name": "Tư vấn sức khỏe phụ nữ",
+          "description": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC008",
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "content": "Tư vấn sức khỏe phụ nữ: Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 7908,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 257.344,
+    "retrieval_total_ms": 1786.137,
+    "retrieval_without_embedding_ms": 1528.793,
+    "context_ms": 1657.969,
+    "generation_ms": 1245.578,
+    "total_ms": 4692.69
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:23:19.166912+00:00",
+      "http_status": 200,
+      "latency_ms": 1239.345,
+      "usage": {
+        "promptTokenCount": 3595,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 3660
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:23:20.409506+00:00"
+}

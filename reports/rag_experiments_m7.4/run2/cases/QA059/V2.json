@@ -1,0 +1,596 @@
+{
+  "id": "QA059",
+  "variant": "V2",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-9ce9f8d95f75ec7e94",
+  "identity": "212d46673888cf8e829bbb7d9a59d5495f5fdc6a944a3b4a0ef990e36e78dbf9",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Dịch vụ Tư vấn da liễu là buổi tư vấn theo lịch, không bao gồm thủ thuật hoặc sản phẩm [S1]. Thời lượng dự kiến là 25 phút, các nội dung được trao đổi trong buổi hẹn và dịch vụ không cam kết kết quả điều trị [S1]. Dịch vụ này hiện có tại chi nhánh Ven Sông (giá 260.000 đồng, mã giá PRI005) và Bắc An (giá 270.000 đồng, mã giá PRI006) [S2, S3].\n\nNguồn: [S2], [S3]",
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1706.885,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4082,
+        "candidatesTokenCount": 170,
+        "totalTokenCount": 4252,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4082
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1129.509
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi muốn hiểu nội dung của Tư vấn da liễu; danh mục mô tả dịch vụ này ra sao?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-009",
+        "version": 1,
+        "chunk_id": "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+        "chunk_ids": [
+          "639f45b3-ed67-5b5c-ae62-e99e993e2458",
+          "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+          "c19a4088-c2be-5511-a178-4235e7a23ac6",
+          "f17fcf8e-d47f-5ff4-8d69-a63f8c156f2f"
+        ],
+        "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, SVC003",
+        "source": "knowledge_base/faq/faq009.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 206,
+          "source_line_start": 23,
+          "display_char_start": 142,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7849254012107849,
+          "bm25": 13.26838029014749
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-011",
+        "version": 1,
+        "chunk_id": "89a33c99-26ec-5f3c-ab8e-4998370eefe7",
+        "chunk_ids": [
+          "8faddde0-f471-545c-a589-86a2495b15b3",
+          "89a33c99-26ec-5f3c-ab8e-4998370eefe7",
+          "aca18ef2-144a-579e-96c8-bbb5cfac1458",
+          "d0e25806-4442-5bf3-bcd2-d9260ea15a52"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn da liễu tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, PRI005, PRI006, DOC-POL-001",
+        "source": "knowledge_base/faq/faq011.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 204,
+          "source_line_start": 25,
+          "display_char_start": 141,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.7142327427864075,
+          "bm25": 11.054737540662499
+        },
+        "rrf_score": 0.03225806451612903,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC003",
+        "version": 1,
+        "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "chunk_ids": [
+          "c252cacf-f0f2-5e5a-b807-09341c44ae01",
+          "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+          "70dc033e-27e4-537f-a87e-bc1b9921197c",
+          "4478f898-ce29-5e45-8389-510d738be708",
+          "1b85d525-569d-5c0f-befc-7eeea95b6c6b"
+        ],
+        "title": "Tư vấn da liễu",
+        "content": "# Tư vấn da liễu\n\n## Dịch vụ\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI005 | Ven Sông | 260.000 đồng |\n| PRI006 | Bắc An | 270.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc003.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 271,
+          "source_line_start": 42,
+          "display_char_start": 104,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.6972358226776123,
+          "bm25": 10.312846627743298
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-012",
+        "version": 1,
+        "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+        "chunk_ids": [
+          "9d7dc2bb-302a-5de8-938e-23329e553b95",
+          "8de85557-1830-5d57-9d87-a063b1636605",
+          "486de564-2749-53d6-b8aa-aa5914035ad9",
+          "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+        ],
+        "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+        "source": "knowledge_base/faq/faq012.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 240,
+          "source_line_start": 23,
+          "display_char_start": 159,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 9
+        },
+        "channel_scores": {
+          "dense": 0.6956400871276855,
+          "bm25": 8.190222329921063
+        },
+        "rrf_score": 0.030117753623188408,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-CLINIC",
+        "version": 1,
+        "chunk_id": "45953746-415d-5441-99a7-db18dc54080f",
+        "chunk_ids": [
+          "f8ebc38b-d482-5392-a190-fe03c18c9247",
+          "f8e17752-6b93-5986-9c12-11e2d7da4ef4",
+          "35bcefc0-8d90-52b6-b180-c9ce04a0aaed",
+          "45953746-415d-5441-99a7-db18dc54080f",
+          "7c110106-7758-5bd7-b367-097b994e32e3"
+        ],
+        "title": "Giới thiệu CareConnect Clinic",
+        "content": "# Giới thiệu CareConnect Clinic\n\n## Phòng khám giả lập\n\nCareConnect Clinic là tổ chức hư cấu ở thành phố giả lập An Minh. Ba chi nhánh Trung Tâm, Ven Sông và Bắc An dùng dữ liệu phục vụ phát triển chatbot CSKH tiếng Việt; không phải cơ sở tiếp nhận khám thực tế.\n\n## Kênh hỗ trợ\n\nDùng chat trên website hoặc các email chi nhánh ở tên miền careconnect.example. Tên miền .example chỉ để minh họa, không dùng gửi thông tin thật. Không công bố số điện thoại hoặc tài khoản thanh toán.\n\n## Nguồn thông tin chính thức trong bộ giả lập\n\nBảng CSV là nguồn chuẩn cho giá, giờ hoạt động, chi nhánh và ưu đãi. Markdown mô tả dịch vụ, chính sách và quy trình. Khi nội dung mâu thuẫn, không dùng mô tả cũ thay bảng giá có hiệu lực; cần xác minh trước khi trả lời.\n\n## Giới hạn\n\nChỉ hỗ trợ hành chính; không xử lý bệnh án, chẩn đoán hay kê thuốc. Các dữ liệu, giá và chương trình ở đây hoàn toàn giả lập, snapshot ngày 08/12/2026.",
+        "source": "knowledge_base/clinic_information/overview.md",
+        "locator": {
+          "line_end": 45,
+          "line_start": 26,
+          "source_line_end": 45,
+          "display_char_end": 836,
+          "source_line_start": 27,
+          "display_char_start": 568,
+          "raw_block_line_end": 16,
+          "raw_block_line_start": 14
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 10.176162852355713
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Dịch vụ Tư vấn da liễu là buổi tư vấn theo lịch, không bao gồm thủ thuật hoặc sản phẩm [S1]. Thời lượng dự kiến là 25 phút, các nội dung được trao đổi trong buổi hẹn và dịch vụ không cam kết kết quả điều trị [S1]. Dịch vụ này hiện có tại chi nhánh Ven Sông (giá 260.000 đồng, mã giá PRI005) và Bắc An (giá 270.000 đồng, mã giá PRI006) [S2, S3].\n\nNguồn: [S2], [S3]",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4082,
+        "candidatesTokenCount": 170,
+        "totalTokenCount": 4252,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4082
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-009",
+      "version": 1,
+      "chunk_id": "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+      "chunk_ids": [
+        "639f45b3-ed67-5b5c-ae62-e99e993e2458",
+        "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+        "c19a4088-c2be-5511-a178-4235e7a23ac6",
+        "f17fcf8e-d47f-5ff4-8d69-a63f8c156f2f"
+      ],
+      "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, SVC003",
+      "source": "knowledge_base/faq/faq009.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 206,
+        "source_line_start": 23,
+        "display_char_start": 142,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7849254012107849,
+        "bm25": 13.26838029014749
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-011",
+      "version": 1,
+      "chunk_id": "89a33c99-26ec-5f3c-ab8e-4998370eefe7",
+      "chunk_ids": [
+        "8faddde0-f471-545c-a589-86a2495b15b3",
+        "89a33c99-26ec-5f3c-ab8e-4998370eefe7",
+        "aca18ef2-144a-579e-96c8-bbb5cfac1458",
+        "d0e25806-4442-5bf3-bcd2-d9260ea15a52"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn da liễu ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn da liễu tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, PRI005, PRI006, DOC-POL-001",
+      "source": "knowledge_base/faq/faq011.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 204,
+        "source_line_start": 25,
+        "display_char_start": 141,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.7142327427864075,
+        "bm25": 11.054737540662499
+      },
+      "rrf_score": 0.03225806451612903,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC003",
+      "version": 1,
+      "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+      "chunk_ids": [
+        "c252cacf-f0f2-5e5a-b807-09341c44ae01",
+        "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "70dc033e-27e4-537f-a87e-bc1b9921197c",
+        "4478f898-ce29-5e45-8389-510d738be708",
+        "1b85d525-569d-5c0f-befc-7eeea95b6c6b"
+      ],
+      "title": "Tư vấn da liễu",
+      "content": "# Tư vấn da liễu\n\n## Dịch vụ\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI005 | Ven Sông | 260.000 đồng |\n| PRI006 | Bắc An | 270.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc003.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 271,
+        "source_line_start": 42,
+        "display_char_start": 104,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.6972358226776123,
+        "bm25": 10.312846627743298
+      },
+      "rrf_score": 0.031746031746031744,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-012",
+      "version": 1,
+      "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+      "chunk_ids": [
+        "9d7dc2bb-302a-5de8-938e-23329e553b95",
+        "8de85557-1830-5d57-9d87-a063b1636605",
+        "486de564-2749-53d6-b8aa-aa5914035ad9",
+        "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+      ],
+      "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+      "source": "knowledge_base/faq/faq012.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 240,
+        "source_line_start": 23,
+        "display_char_start": 159,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 9
+      },
+      "channel_scores": {
+        "dense": 0.6956400871276855,
+        "bm25": 8.190222329921063
+      },
+      "rrf_score": 0.030117753623188408,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-CLINIC",
+      "version": 1,
+      "chunk_id": "45953746-415d-5441-99a7-db18dc54080f",
+      "chunk_ids": [
+        "f8ebc38b-d482-5392-a190-fe03c18c9247",
+        "f8e17752-6b93-5986-9c12-11e2d7da4ef4",
+        "35bcefc0-8d90-52b6-b180-c9ce04a0aaed",
+        "45953746-415d-5441-99a7-db18dc54080f",
+        "7c110106-7758-5bd7-b367-097b994e32e3"
+      ],
+      "title": "Giới thiệu CareConnect Clinic",
+      "content": "# Giới thiệu CareConnect Clinic\n\n## Phòng khám giả lập\n\nCareConnect Clinic là tổ chức hư cấu ở thành phố giả lập An Minh. Ba chi nhánh Trung Tâm, Ven Sông và Bắc An dùng dữ liệu phục vụ phát triển chatbot CSKH tiếng Việt; không phải cơ sở tiếp nhận khám thực tế.\n\n## Kênh hỗ trợ\n\nDùng chat trên website hoặc các email chi nhánh ở tên miền careconnect.example. Tên miền .example chỉ để minh họa, không dùng gửi thông tin thật. Không công bố số điện thoại hoặc tài khoản thanh toán.\n\n## Nguồn thông tin chính thức trong bộ giả lập\n\nBảng CSV là nguồn chuẩn cho giá, giờ hoạt động, chi nhánh và ưu đãi. Markdown mô tả dịch vụ, chính sách và quy trình. Khi nội dung mâu thuẫn, không dùng mô tả cũ thay bảng giá có hiệu lực; cần xác minh trước khi trả lời.\n\n## Giới hạn\n\nChỉ hỗ trợ hành chính; không xử lý bệnh án, chẩn đoán hay kê thuốc. Các dữ liệu, giá và chương trình ở đây hoàn toàn giả lập, snapshot ngày 08/12/2026.",
+      "source": "knowledge_base/clinic_information/overview.md",
+      "locator": {
+        "line_end": 45,
+        "line_start": 26,
+        "source_line_end": 45,
+        "display_char_end": 836,
+        "source_line_start": 27,
+        "display_char_start": 568,
+        "raw_block_line_end": 16,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 4
+      },
+      "channel_scores": {
+        "bm25": 10.176162852355713
+      },
+      "rrf_score": 0.015625,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-009",
+    "DOC-FAQ-011",
+    "DOC-SVC003",
+    "DOC-FAQ-012",
+    "DOC-CLINIC"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

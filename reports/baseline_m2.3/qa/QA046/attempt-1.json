@@ -1,0 +1,669 @@
+{
+  "id": "QA046",
+  "split": "test",
+  "route": "hybrid",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:26:54.577265+00:00",
+  "query": "Ở Ven Sông, mã PRO006 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR002",
+  "result": {
+    "answer": "Tại chi nhánh Ven Sông, mã ưu đãi PRO006 áp dụng cho dịch vụ Tư vấn kết quả từ xa (SVC025) với mức giảm 10.000 đồng trên giá niêm yết, thời gian áp dụng từ ngày 2026-12-01 đến ngày 2026-12-15 [S2, S3].\n\nNguồn: [S2], [S3]",
+    "source_ids": [
+      "S2",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRO006",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO006",
+          "title": "Hẹn từ xa Ven Sông",
+          "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR002",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-15"
+        },
+        "document_id": "REC-PRO006",
+        "title": "Hẹn từ xa Ven Sông",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-006",
+        "chunk_id": "7598f69b-1985-5e65-8128-f8c6654eb184",
+        "version": 1,
+        "title": "Hẹn từ xa Ven Sông",
+        "source": "knowledge_base/promotions/pro006.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 108,
+          "display_char_end": 213,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO006 cho Tư vấn kết quả từ xa (SVC025) tại chi nhánh Ven Sông (BR002).",
+        "score": 0.6136646866798401,
+        "branch_id": "BR002",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR002",
+    "latency_ms": 7657,
+    "retrieval": [
+      {
+        "chunk_id": "7598f69b-1985-5e65-8128-f8c6654eb184",
+        "document_id": "DOC-PRO-006",
+        "version": 1,
+        "score": 0.6136646866798401
+      },
+      {
+        "chunk_id": "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+        "document_id": "DOC-FAQ-171",
+        "version": 1,
+        "score": 0.5104036927223206
+      },
+      {
+        "chunk_id": "c87b2c09-57f1-558e-b7a7-2d20989fb4d6",
+        "document_id": "DOC-FAQ-086",
+        "version": 1,
+        "score": 0.4981567859649658
+      },
+      {
+        "chunk_id": "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+        "document_id": "DOC-FAQ-046",
+        "version": 1,
+        "score": 0.4981272518634796
+      },
+      {
+        "chunk_id": "13fd269b-94a7-55bc-a521-19e41a085f24",
+        "document_id": "DOC-FAQ-022",
+        "version": 1,
+        "score": 0.4949782192707062
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 8401,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3855,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 3974,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3855
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "7598f69b-1985-5e65-8128-f8c6654eb184",
+      "document_id": "DOC-PRO-006",
+      "version": 1,
+      "title": "Hẹn từ xa Ven Sông",
+      "content": "## Phạm vi áp dụng\n\nChương trình PRO006 cho Tư vấn kết quả từ xa (SVC025) tại chi nhánh Ven Sông (BR002).",
+      "source": "knowledge_base/promotions/pro006.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 108,
+        "display_char_end": 213,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 38,
+        "source_line_end": 40
+      },
+      "score": 0.6136646866798401,
+      "branch_id": "BR002",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "160000",
+            "rendered": "160.000 đồng",
+            "record_id": "PRI045"
+          }
+        ],
+        "title": "Hẹn từ xa Ven Sông",
+        "source": "knowledge_base/promotions/pro006.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR002",
+        "references": [
+          "PRO006",
+          "PRI045",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-006",
+        "effective_to": "2026-12-15",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC025"
+        ]
+      }
+    },
+    {
+      "chunk_id": "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+      "document_id": "DOC-FAQ-171",
+      "version": 1,
+      "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+      "content": "## Trả lời\n\nÁp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq171.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 216,
+        "display_char_end": 396,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.5104036927223206,
+      "branch_id": null,
+      "metadata": {
+        "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq171.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-PRO-006",
+          "PRO006",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-FAQ-171",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "c87b2c09-57f1-558e-b7a7-2d20989fb4d6",
+      "document_id": "DOC-FAQ-086",
+      "version": 1,
+      "title": "Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq086.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 218,
+        "display_char_end": 384,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4981567859649658,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq086.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI042",
+          "DOC-SVC022",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-086",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+      "document_id": "DOC-FAQ-046",
+      "version": 1,
+      "title": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq046.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 224,
+        "display_char_end": 390,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4981272518634796,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq046.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI023",
+          "DOC-SVC012",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-046",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "13fd269b-94a7-55bc-a521-19e41a085f24",
+      "document_id": "DOC-FAQ-022",
+      "version": 1,
+      "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq022.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 240,
+        "display_char_end": 406,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.4949782192707062,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tư vấn sức khỏe người cao tuổi tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq022.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI011",
+          "DOC-SVC006",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-022",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR002",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI045",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI045",
+          "service_id": "SVC025",
+          "branch_id": "BR002",
+          "price": "160000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI045",
+        "title": "Giá Tư vấn kết quả từ xa — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 45,
+          "physical_line_end": 46
+        },
+        "content": "Giá Tư vấn kết quả từ xa — Ven Sông: 160.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO006",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO006",
+          "title": "Hẹn từ xa Ven Sông",
+          "conditions": "Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR002",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-15"
+        },
+        "document_id": "REC-PRO006",
+        "title": "Hẹn từ xa Ven Sông",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Hẹn từ xa Ven Sông; chi nhánh Ven Sông. Dịch vụ SVC025; giảm 10.000 đồng trên giá niêm yết. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-15.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-006",
+        "chunk_id": "7598f69b-1985-5e65-8128-f8c6654eb184",
+        "version": 1,
+        "title": "Hẹn từ xa Ven Sông",
+        "source": "knowledge_base/promotions/pro006.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 108,
+          "display_char_end": 213,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO006 cho Tư vấn kết quả từ xa (SVC025) tại chi nhánh Ven Sông (BR002).",
+        "score": 0.6136646866798401,
+        "branch_id": "BR002",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-171",
+        "chunk_id": "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+        "version": 1,
+        "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+        "source": "knowledge_base/faq/faq171.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 216,
+          "display_char_end": 396,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nÁp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.",
+        "score": 0.5104036927223206,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI042",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI042",
+          "service_id": "SVC022",
+          "branch_id": "BR002",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI042",
+        "title": "Giá Đo chức năng hô hấp — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 42,
+          "physical_line_end": 43
+        },
+        "content": "Giá Đo chức năng hô hấp — Ven Sông: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC022",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC022",
+          "name": "Đo chức năng hô hấp",
+          "description": "Dịch vụ đo chức năng hô hấp theo danh mục; chuẩn bị và điều kiện thực hiện do nhân viên xác nhận. Thời lượng dự kiến: 25 phút. Dự kiến trong ngày tiếp nhận.",
+          "category": "diagnostic_service",
+          "active": true
+        },
+        "document_id": "REC-SVC022",
+        "title": "Đo chức năng hô hấp",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 22,
+          "physical_line_end": 23
+        },
+        "content": "Đo chức năng hô hấp: Dịch vụ đo chức năng hô hấp theo danh mục; chuẩn bị và điều kiện thực hiện do nhân viên xác nhận. Thời lượng dự kiến: 25 phút. Dự kiến trong ngày tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-086",
+        "chunk_id": "c87b2c09-57f1-558e-b7a7-2d20989fb4d6",
+        "version": 1,
+        "title": "Đo chức năng hô hấp tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq086.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 218,
+          "display_char_end": 384,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.4981567859649658,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI023",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI023",
+          "service_id": "SVC012",
+          "branch_id": "BR002",
+          "price": "100000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI023",
+        "title": "Giá Xét nghiệm đường huyết — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 23,
+          "physical_line_end": 24
+        },
+        "content": "Giá Xét nghiệm đường huyết — Ven Sông: 100.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC012",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC012",
+          "name": "Xét nghiệm đường huyết",
+          "description": "Dịch vụ xét nghiệm đường huyết; chatbot không hướng dẫn nhịn ăn hoặc thay đổi thuốc. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC012",
+        "title": "Xét nghiệm đường huyết",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 12,
+          "physical_line_end": 13
+        },
+        "content": "Xét nghiệm đường huyết: Dịch vụ xét nghiệm đường huyết; chatbot không hướng dẫn nhịn ăn hoặc thay đổi thuốc. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-046",
+        "chunk_id": "592c54d9-b98b-5bd9-94a3-331f527d69ff",
+        "version": 1,
+        "title": "Xét nghiệm đường huyết tại Ven Sông được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq046.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 224,
+          "display_char_end": 390,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 100.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.4981272518634796,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI011",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI011",
+          "service_id": "SVC006",
+          "branch_id": "BR002",
+          "price": "270000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI011",
+        "title": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "content": "Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR002",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC006",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC006",
+          "name": "Tư vấn sức khỏe người cao tuổi",
+          "description": "Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.",
+          "category": "consultation",
+          "active": true
+        },
+        "document_id": "REC-SVC006",
+        "title": "Tư vấn sức khỏe người cao tuổi",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 6,
+          "physical_line_end": 7
+        },
+        "content": "Tư vấn sức khỏe người cao tuổi: Buổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 8401,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR002"
+  },
+  "timings_ms": {
+    "embedding_ms": 83.152,
+    "retrieval_total_ms": 788.212,
+    "retrieval_without_embedding_ms": 705.06,
+    "context_ms": 1471.578,
+    "generation_ms": 5391.936,
+    "total_ms": 7657.557
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:26:56.843448+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 2678.005
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T18:27:00.523039+00:00",
+      "http_status": 200,
+      "latency_ms": 1706.041,
+      "usage": {
+        "promptTokenCount": 3855,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 3974
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:27:02.236050+00:00"
+}

@@ -1,0 +1,667 @@
+{
+  "id": "QA045",
+  "split": "test",
+  "route": "hybrid",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:26:51.377746+00:00",
+  "query": "Ở Bắc An, mã PRO005 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+  "as_of": "2026-12-08",
+  "branch_id": "BR003",
+  "result": {
+    "answer": "Tại chi nhánh Bắc An, mã ưu đãi PRO005 áp dụng cho dịch vụ Gói kiểm tra tổng quát nâng cao (SVC024) [S2, S3]. Mức giảm là 70.000 đồng trên giá niêm yết và thời hạn sử dụng (hiệu lực) đến ngày 2026-12-25 [S2].\n\nNguồn: [S3]",
+    "source_ids": [
+      "S2",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRO005",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO005",
+          "title": "Gói nâng cao Bắc An",
+          "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR003",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-25"
+        },
+        "document_id": "REC-PRO005",
+        "title": "Gói nâng cao Bắc An",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-005",
+        "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+        "version": 1,
+        "title": "Gói nâng cao Bắc An",
+        "source": "knowledge_base/promotions/pro005.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 109,
+          "display_char_end": 223,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).",
+        "score": 0.6131321787834167,
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": "BR003",
+    "latency_ms": 3175,
+    "retrieval": [
+      {
+        "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+        "document_id": "DOC-PRO-005",
+        "version": 1,
+        "score": 0.6131321787834167
+      },
+      {
+        "chunk_id": "cf377235-0f28-542f-b561-d4bc7d438290",
+        "document_id": "DOC-PRO-003",
+        "version": 1,
+        "score": 0.44949284195899963
+      },
+      {
+        "chunk_id": "b88a1b82-a5a4-5f84-bfc7-2e4503a4754c",
+        "document_id": "DOC-FAQ-094",
+        "version": 1,
+        "score": 0.42984193563461304
+      },
+      {
+        "chunk_id": "4a552fed-615e-52d1-8d37-0689104e16b6",
+        "document_id": "DOC-FAQ-094",
+        "version": 1,
+        "score": 0.41874879598617554
+      },
+      {
+        "chunk_id": "c59b14ce-b2b6-5cde-8130-3bbf42ef1882",
+        "document_id": "DOC-FAQ-122",
+        "version": 1,
+        "score": 0.38363030552864075
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 7849,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3792,
+        "candidatesTokenCount": 125,
+        "totalTokenCount": 3917,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3792
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+      "document_id": "DOC-PRO-005",
+      "version": 1,
+      "title": "Gói nâng cao Bắc An",
+      "content": "## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).",
+      "source": "knowledge_base/promotions/pro005.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 109,
+        "display_char_end": 223,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 38,
+        "source_line_end": 40
+      },
+      "score": 0.6131321787834167,
+      "branch_id": "BR003",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "1170000",
+            "rendered": "1.170.000 đồng",
+            "record_id": "PRI044"
+          }
+        ],
+        "title": "Gói nâng cao Bắc An",
+        "source": "knowledge_base/promotions/pro005.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR003",
+        "references": [
+          "PRO005",
+          "PRI044",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-005",
+        "effective_to": "2026-12-25",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC024"
+        ]
+      }
+    },
+    {
+      "chunk_id": "cf377235-0f28-542f-b561-d4bc7d438290",
+      "document_id": "DOC-PRO-003",
+      "version": 1,
+      "title": "Tư vấn nội tại Bắc An",
+      "content": "## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).",
+      "source": "knowledge_base/promotions/pro003.md",
+      "locator": {
+        "line_start": 33,
+        "line_end": 50,
+        "display_char_start": 111,
+        "display_char_end": 214,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 38,
+        "source_line_end": 40
+      },
+      "score": 0.44949284195899963,
+      "branch_id": "BR003",
+      "metadata": {
+        "facts": [
+          {
+            "field": "price",
+            "value": "240000",
+            "rendered": "240.000 đồng",
+            "record_id": "PRI004"
+          }
+        ],
+        "title": "Tư vấn nội tại Bắc An",
+        "source": "knowledge_base/promotions/pro003.md",
+        "version": 1,
+        "category": "promotion",
+        "branch_id": "BR003",
+        "references": [
+          "PRO003",
+          "PRI004",
+          "DOC-POL-009"
+        ],
+        "document_id": "DOC-PRO-003",
+        "effective_to": "2026-12-31",
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-05",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": [
+          "SVC002"
+        ]
+      }
+    },
+    {
+      "chunk_id": "b88a1b82-a5a4-5f84-bfc7-2e4503a4754c",
+      "document_id": "DOC-FAQ-094",
+      "version": 1,
+      "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+      "content": "## Trả lời\n\nMức giá là 1.170.000 đồng tại chi nhánh Bắc An, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+      "source": "knowledge_base/faq/faq094.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 238,
+        "display_char_end": 404,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.42984193563461304,
+      "branch_id": null,
+      "metadata": {
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq094.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI044",
+          "DOC-SVC024",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-094",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "4a552fed-615e-52d1-8d37-0689104e16b6",
+      "document_id": "DOC-FAQ-094",
+      "version": 1,
+      "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+      "content": "## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+      "source": "knowledge_base/faq/faq094.md",
+      "locator": {
+        "line_start": 23,
+        "line_end": 38,
+        "display_char_start": 157,
+        "display_char_end": 236,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 28,
+        "source_line_end": 30
+      },
+      "score": 0.41874879598617554,
+      "branch_id": null,
+      "metadata": {
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq094.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "PRI044",
+          "DOC-SVC024",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-FAQ-094",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "c59b14ce-b2b6-5cde-8130-3bbf42ef1882",
+      "document_id": "DOC-FAQ-122",
+      "version": 1,
+      "title": "Tôi liên hệ chi nhánh Bắc An bằng email nào?",
+      "content": "## Câu hỏi\n\nTôi liên hệ chi nhánh Bắc An bằng email nào?",
+      "source": "knowledge_base/faq/faq122.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 37,
+        "display_char_start": 134,
+        "display_char_end": 190,
+        "raw_block_line_start": 6,
+        "raw_block_line_end": 8,
+        "source_line_start": 27,
+        "source_line_end": 29
+      },
+      "score": 0.38363030552864075,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi liên hệ chi nhánh Bắc An bằng email nào?",
+        "source": "knowledge_base/faq/faq122.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-BR003",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-FAQ-122",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": "BR003",
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "PRI044",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI044",
+          "service_id": "SVC024",
+          "branch_id": "BR003",
+          "price": "1170000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI044",
+        "title": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 44,
+          "physical_line_end": 45
+        },
+        "content": "Giá Gói kiểm tra tổng quát nâng cao — Bắc An: 1.170.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO005",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO005",
+          "title": "Gói nâng cao Bắc An",
+          "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR003",
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-25"
+        },
+        "document_id": "REC-PRO005",
+        "title": "Gói nâng cao Bắc An",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 5,
+          "physical_line_end": 6
+        },
+        "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-005",
+        "chunk_id": "49e93a83-663d-5dec-9c50-641553f406b7",
+        "version": 1,
+        "title": "Gói nâng cao Bắc An",
+        "source": "knowledge_base/promotions/pro005.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 109,
+          "display_char_end": 223,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).",
+        "score": 0.6131321787834167,
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRI004",
+        "record_table": "service_prices",
+        "record": {
+          "price_id": "PRI004",
+          "service_id": "SVC002",
+          "branch_id": "BR003",
+          "price": "240000",
+          "currency": "VND",
+          "effective_from": "2026-12-01",
+          "effective_to": null
+        },
+        "document_id": "REC-PRI004",
+        "title": "Giá Tư vấn nội tổng quát — Bắc An",
+        "source": "structured_data/service_prices.csv",
+        "locator": {
+          "record_number": 4,
+          "physical_line_end": 5
+        },
+        "content": "Giá Tư vấn nội tổng quát — Bắc An: 240.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "sql",
+        "record_id": "PRO003",
+        "record_table": "promotions",
+        "record": {
+          "promotion_id": "PRO003",
+          "title": "Tư vấn nội tại Bắc An",
+          "conditions": "Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+          "branch_id": "BR003",
+          "start_date": "2026-12-05",
+          "end_date": "2026-12-31"
+        },
+        "document_id": "REC-PRO003",
+        "title": "Tư vấn nội tại Bắc An",
+        "source": "structured_data/promotions.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Tư vấn nội tại Bắc An; chi nhánh Bắc An. Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-05 đến 2026-12-31.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-003",
+        "chunk_id": "cf377235-0f28-542f-b561-d4bc7d438290",
+        "version": 1,
+        "title": "Tư vấn nội tại Bắc An",
+        "source": "knowledge_base/promotions/pro003.md",
+        "locator": {
+          "line_start": 33,
+          "line_end": 50,
+          "display_char_start": 111,
+          "display_char_end": 214,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 38,
+          "source_line_end": 40
+        },
+        "content": "## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).",
+        "score": 0.44949284195899963,
+        "branch_id": "BR003",
+        "branch_scope": "declared",
+        "as_of": "2026-12-08",
+        "id": "S6"
+      },
+      {
+        "kind": "sql",
+        "record_id": "SVC024",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC024",
+          "name": "Gói kiểm tra tổng quát nâng cao",
+          "description": "Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc.",
+          "category": "package",
+          "active": true
+        },
+        "document_id": "REC-SVC024",
+        "title": "Gói kiểm tra tổng quát nâng cao",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 24,
+          "physical_line_end": 25
+        },
+        "content": "Gói kiểm tra tổng quát nâng cao: Gói hành chính gồm SVC002, SVC006, SVC008, SVC014 và SVC017; chỉ mục có tên trong gói được tính trong giá. Thời lượng dự kiến: 150 phút. Dự kiến tổng hợp trong 3 ngày làm việc. Có trong danh mục: có.",
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "id": "S7"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-094",
+        "chunk_id": "b88a1b82-a5a4-5f84-bfc7-2e4503a4754c",
+        "version": 1,
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq094.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 238,
+          "display_char_end": 404,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## Trả lời\n\nMức giá là 1.170.000 đồng tại chi nhánh Bắc An, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.",
+        "score": 0.42984193563461304,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S8"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-094",
+        "chunk_id": "4a552fed-615e-52d1-8d37-0689104e16b6",
+        "version": 1,
+        "title": "Gói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "source": "knowledge_base/faq/faq094.md",
+        "locator": {
+          "line_start": 23,
+          "line_end": 38,
+          "display_char_start": 157,
+          "display_char_end": 236,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 28,
+          "source_line_end": 30
+        },
+        "content": "## Câu hỏi\n\nGói kiểm tra tổng quát nâng cao tại Bắc An được niêm yết bao nhiêu?",
+        "score": 0.41874879598617554,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S9"
+      },
+      {
+        "kind": "sql",
+        "record_id": "BR003",
+        "record_table": "branches",
+        "record": {
+          "branch_id": "BR003",
+          "name": "Bắc An",
+          "address": "Lô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh",
+          "phone": null
+        },
+        "document_id": "REC-BR003",
+        "title": "Bắc An",
+        "source": "structured_data/branches.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "content": "Bắc An: Lô mô phỏng C3, khu Bắc An, thành phố giả lập An Minh.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S10"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR003-0",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR003",
+          "day_of_week": 0,
+          "closed": false,
+          "open_time": "09:00:00",
+          "close_time": "18:00:00"
+        },
+        "document_id": "REC-HOURS-BR003-0",
+        "title": "Giờ hoạt động Bắc An, thứ Hai",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 15,
+          "physical_line_end": 16
+        },
+        "content": "Giờ hoạt động Bắc An, thứ Hai: 09:00–18:00.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S11"
+      },
+      {
+        "kind": "sql",
+        "record_id": "HOURS-BR003-1",
+        "record_table": "working_hours",
+        "record": {
+          "branch_id": "BR003",
+          "day_of_week": 1,
+          "closed": false,
+          "open_time": "09:00:00",
+          "close_time": "18:00:00"
+        },
+        "document_id": "REC-HOURS-BR003-1",
+        "title": "Giờ hoạt động Bắc An, thứ Ba",
+        "source": "structured_data/working_hours.csv",
+        "locator": {
+          "record_number": 16,
+          "physical_line_end": 17
+        },
+        "content": "Giờ hoạt động Bắc An, thứ Ba: 09:00–18:00.",
+        "branch_id": "BR003",
+        "as_of": "2026-12-08",
+        "id": "S12"
+      }
+    ],
+    "rejected": [],
+    "characters": 7849,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR003"
+  },
+  "timings_ms": {
+    "embedding_ms": 89.775,
+    "retrieval_total_ms": 854.534,
+    "retrieval_without_embedding_ms": 764.759,
+    "context_ms": 1209.602,
+    "generation_ms": 1104.819,
+    "total_ms": 3175.402
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:26:53.446399+00:00",
+      "http_status": 200,
+      "latency_ms": 1102.326,
+      "usage": {
+        "promptTokenCount": 3792,
+        "candidatesTokenCount": 125,
+        "totalTokenCount": 3917
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:26:54.555225+00:00"
+}

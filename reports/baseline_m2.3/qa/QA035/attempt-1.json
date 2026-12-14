@@ -1,0 +1,456 @@
+{
+  "id": "QA035",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:23:47.124691+00:00",
+  "query": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Khi hồ sơ đã có đủ thông tin đối soát, thời gian nhân viên kiểm tra dự kiến là 3 ngày làm việc (từ thứ Hai đến thứ Sáu) [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "version": 1,
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 816,
+          "display_char_end": 1120,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 36,
+          "source_line_end": 38
+        },
+        "content": "## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.",
+        "score": 0.5402563810348511,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 26926,
+    "retrieval": [
+      {
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "score": 0.5402563810348511
+      },
+      {
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "score": 0.43745335936546326
+      },
+      {
+        "chunk_id": "46b7dc2e-e248-5333-bf92-8daae085448c",
+        "document_id": "DOC-FAQ-128",
+        "version": 1,
+        "score": 0.34244203567504883
+      },
+      {
+        "chunk_id": "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+        "document_id": "DOC-PROC-001",
+        "version": 1,
+        "score": 0.3364756405353546
+      },
+      {
+        "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+        "document_id": "DOC-PROC-003",
+        "version": 1,
+        "score": 0.3291175961494446
+      }
+    ],
+    "diagnostics": {
+      "scanned": 28,
+      "context_characters": 4377,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 2189,
+        "candidatesTokenCount": 68,
+        "totalTokenCount": 2257,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2189
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+      "document_id": "DOC-POL-005",
+      "version": 1,
+      "title": "Đối soát và hoàn tiền",
+      "content": "## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.",
+      "source": "knowledge_base/policies/pol005.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 816,
+        "display_char_end": 1120,
+        "raw_block_line_start": 18,
+        "raw_block_line_end": 20,
+        "source_line_start": 36,
+        "source_line_end": 38
+      },
+      "score": 0.5402563810348511,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-005",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+      "document_id": "DOC-PROC-008",
+      "version": 1,
+      "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+      "content": "## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.",
+      "source": "knowledge_base/procedures/proc008.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 262,
+        "display_char_end": 651,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.43745335936546326,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "source": "knowledge_base/procedures/proc008.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-005",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-PROC-008",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "46b7dc2e-e248-5333-bf92-8daae085448c",
+      "document_id": "DOC-FAQ-128",
+      "version": 1,
+      "title": "Cần báo trước bao lâu để hủy lịch theo quy định giả lập?",
+      "content": "## Trả lời\n\nĐề nghị báo trước ít nhất 2 giờ so với giờ hẹn. Cung cấp mã hẹn và chi nhánh để nhân viên đối chiếu. Việc hủy chỉ hoàn tất sau khi nhân viên xác nhận trạng thái.",
+      "source": "knowledge_base/faq/faq128.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 216,
+        "display_char_end": 389,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.34244203567504883,
+      "branch_id": null,
+      "metadata": {
+        "title": "Cần báo trước bao lâu để hủy lịch theo quy định giả lập?",
+        "source": "knowledge_base/faq/faq128.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-002"
+        ],
+        "document_id": "DOC-FAQ-128",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+      "document_id": "DOC-PROC-001",
+      "version": 1,
+      "title": "Tiếp nhận yêu cầu đặt lịch",
+      "content": "## Các bước\n\n1. Ghi nhận dịch vụ và chi nhánh khách mong muốn; nếu thiếu thì hỏi đúng trường còn thiếu.\n2. Đối chiếu dịch vụ đang có tại chi nhánh bằng bảng giá; không hứa còn lịch chỉ vì có bảng giá.\n3. Ghi nhận ngày, giờ và tên gọi; chỉ hỏi kênh liên hệ bổ sung khi cần và khi khách đồng ý.\n4. Chuyển yêu cầu cho nhân viên kiểm tra lịch. Chỉ thông báo đã xác nhận khi có mã hẹn và thông tin xác nhận thực tế.",
+      "source": "knowledge_base/procedures/proc001.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 255,
+        "display_char_end": 665,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.3364756405353546,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tiếp nhận yêu cầu đặt lịch",
+        "source": "knowledge_base/procedures/proc001.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-001",
+          "DOC-POL-008"
+        ],
+        "document_id": "DOC-PROC-001",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+      "document_id": "DOC-PROC-003",
+      "version": 1,
+      "title": "Xử lý đề nghị hủy lịch",
+      "content": "## Các bước\n\n1. Ghi nhận mã hẹn và chi nhánh cần hủy, tránh yêu cầu lại thông tin khách đã cung cấp.\n2. Thông báo quy tắc báo trước, không thu phí hủy trong dữ liệu giả lập và không có đặt cọc mặc định.\n3. Chuyển nhân viên đối chiếu lịch; chỉ báo hủy thành công sau khi có xác nhận.\n4. Nếu khách đồng thời hỏi khoản thanh toán, tách yêu cầu đối soát; không tự kết luận được hoàn tiền.",
+      "source": "knowledge_base/procedures/proc003.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 251,
+        "display_char_end": 635,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.3291175961494446,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xử lý đề nghị hủy lịch",
+        "source": "knowledge_base/procedures/proc003.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-002",
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-PROC-003",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "version": 1,
+        "title": "Đối soát và hoàn tiền",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 816,
+          "display_char_end": 1120,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 36,
+          "source_line_end": 38
+        },
+        "content": "## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.",
+        "score": 0.5402563810348511,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-008",
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "version": 1,
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "source": "knowledge_base/procedures/proc008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 262,
+          "display_char_end": 651,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.",
+        "score": 0.43745335936546326,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-128",
+        "chunk_id": "46b7dc2e-e248-5333-bf92-8daae085448c",
+        "version": 1,
+        "title": "Cần báo trước bao lâu để hủy lịch theo quy định giả lập?",
+        "source": "knowledge_base/faq/faq128.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 216,
+          "display_char_end": 389,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nĐề nghị báo trước ít nhất 2 giờ so với giờ hẹn. Cung cấp mã hẹn và chi nhánh để nhân viên đối chiếu. Việc hủy chỉ hoàn tất sau khi nhân viên xác nhận trạng thái.",
+        "score": 0.34244203567504883,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-001",
+        "chunk_id": "bec4926f-395b-50b2-9e38-ee963c9ae21c",
+        "version": 1,
+        "title": "Tiếp nhận yêu cầu đặt lịch",
+        "source": "knowledge_base/procedures/proc001.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 255,
+          "display_char_end": 665,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận dịch vụ và chi nhánh khách mong muốn; nếu thiếu thì hỏi đúng trường còn thiếu.\n2. Đối chiếu dịch vụ đang có tại chi nhánh bằng bảng giá; không hứa còn lịch chỉ vì có bảng giá.\n3. Ghi nhận ngày, giờ và tên gọi; chỉ hỏi kênh liên hệ bổ sung khi cần và khi khách đồng ý.\n4. Chuyển yêu cầu cho nhân viên kiểm tra lịch. Chỉ thông báo đã xác nhận khi có mã hẹn và thông tin xác nhận thực tế.",
+        "score": 0.3364756405353546,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-003",
+        "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+        "version": 1,
+        "title": "Xử lý đề nghị hủy lịch",
+        "source": "knowledge_base/procedures/proc003.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 251,
+          "display_char_end": 635,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận mã hẹn và chi nhánh cần hủy, tránh yêu cầu lại thông tin khách đã cung cấp.\n2. Thông báo quy tắc báo trước, không thu phí hủy trong dữ liệu giả lập và không có đặt cọc mặc định.\n3. Chuyển nhân viên đối chiếu lịch; chỉ báo hủy thành công sau khi có xác nhận.\n4. Nếu khách đồng thời hỏi khoản thanh toán, tách yêu cầu đối soát; không tự kết luận được hoàn tiền.",
+        "score": 0.3291175961494446,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 4377,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 719.754,
+    "retrieval_total_ms": 2583.835,
+    "retrieval_without_embedding_ms": 1864.082,
+    "context_ms": 954.261,
+    "generation_ms": 23377.642,
+    "total_ms": 26925.709
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:23:50.665879+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 1087.118
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T18:23:52.906225+00:00",
+      "http_status": 200,
+      "latency_ms": 21133.373,
+      "usage": {
+        "promptTokenCount": 2189,
+        "candidatesTokenCount": 68,
+        "totalTokenCount": 2257
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:24:14.051877+00:00"
+}

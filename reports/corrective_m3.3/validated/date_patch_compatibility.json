@@ -1,0 +1,447 @@
+{
+  "status": "passed",
+  "patch": "Prevent matching MM/YYYY inside an explicit DD/MM/YYYY date.",
+  "source_before_sha256": "ca0906592c748d290d062a927f3961712159671281267fa09b39f2ef053b4a3d",
+  "source_after_sha256": "773ceac5c2fbd5fb8c0baffcfb2a0bd9b633616cfd9bad98f2997c7536f30ab4",
+  "exact_change": "One regex literal only; all other measured pipeline source bytes unchanged.",
+  "measured_input_equivalence": [
+    {
+      "group": "new",
+      "id": "CQ001",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ002",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ003",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ004",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ005",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ006",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ007",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ008",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ009",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ010",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ011",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "new",
+      "id": "CQ012",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA001",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA002",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA003",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA004",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA005",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA006",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA007",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA008",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA009",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA010",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA011",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA012",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA013",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA014",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA015",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA016",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA017",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA018",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA019",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA020",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA021",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA022",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA023",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA024",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA025",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA026",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA027",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA028",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA029",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA030",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA031",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA032",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA033",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA034",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA035",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA036",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA037",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA038",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA039",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA040",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA041",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA042",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA043",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA044",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA045",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA046",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA047",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA048",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA049",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA050",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA051",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA052",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA053",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA054",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA055",
+      "promotion_month_override_applies": true,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA056",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA057",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA058",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA059",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    },
+    {
+      "group": "regression",
+      "id": "QA060",
+      "promotion_month_override_applies": false,
+      "override_equivalent": true
+    }
+  ],
+  "new_behavior_tests": [
+    "Full date 20/12/2026 remains Dec20, not Dec1.",
+    "PRO006 expired Dec15 is not retrieved for Dec20.",
+    "Standalone month 01/2027 still resolves to its month anchor."
+  ],
+  "methodology": "No new model calls: classifier/planner behavior before this regex is unchanged. For all 72 measured queries, its conditional result is identical. New explicit-day behavior tested separately; original attempts/snapshot retained."
+}

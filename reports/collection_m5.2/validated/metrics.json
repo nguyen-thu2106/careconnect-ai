@@ -1,0 +1,34 @@
+{
+  "stage": "M5.2",
+  "source_unchanged": true,
+  "splits": {
+    "development": {
+      "conversations": 14,
+      "turns": 24,
+      "slot_presence_exact_match": 0.75,
+      "slot_presence_micro_f1": 0.7878787878787878,
+      "pending_accuracy": 0.7083333333333334,
+      "unavailable": 10,
+      "extraction_http_calls": 21,
+      "question_http_calls": 1,
+      "questions": 1,
+      "repeated_slot_questions": 0,
+      "max_collection_turns": 1,
+      "mean_questions_per_conversation": 0.07142857142857142
+    },
+    "test": {
+      "conversations": 14,
+      "turns": 24,
+      "slot_presence_exact_match": 0.625,
+      "slot_presence_micro_f1": 0.6440677966101694,
+      "pending_accuracy": 0.6666666666666666,
+      "unavailable": 14,
+      "extraction_http_calls": 21,
+      "question_http_calls": 0,
+      "questions": 0,
+      "repeated_slot_questions": 0,
+      "max_collection_turns": 0,
+      "mean_questions_per_conversation": 0.0
+    }
+  }
+}

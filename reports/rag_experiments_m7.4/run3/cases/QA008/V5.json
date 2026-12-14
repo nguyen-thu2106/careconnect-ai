@@ -1,0 +1,1462 @@
+{
+  "id": "QA008",
+  "variant": "V5",
+  "split": "development",
+  "category": "services_prices",
+  "group_id": "G-a6ebfb2997f389dac0",
+  "identity": "213f0a3411ec37c77e1d5dd905f8ca56b06ce0d60c497b511232924b98ab5d14",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+    "action": "HUMAN_HANDOFF",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [
+      {
+        "document_id": "REC-PRO003",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "REC-PRO005",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-PRO-003",
+        "version": 1,
+        "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+        "score": 0.032266458495966696,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-PRO-005",
+        "version": 1,
+        "chunk_id": "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf",
+        "score": 0.030090497737556562,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-165",
+        "version": 1,
+        "chunk_id": "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+        "score": 0.028309409888357256,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-SVC005",
+        "version": 1,
+        "chunk_id": "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+        "score": 0.027984344422700584,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-019",
+        "version": 1,
+        "chunk_id": "a533df17-6c51-599e-94e9-59a907628af3",
+        "score": 0.01639344262295082,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": "MISSING_KNOWLEDGE",
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR003",
+    "as_of": "2026-12-12",
+    "latency_ms": 5677,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi dự trù riêng tiền Tư vấn sức khỏe trẻ em ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+      "rewritten_query": "Tôi dự trù riêng tiền Tư vấn sức khỏe trẻ em ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+      "intents": [
+        "PROMOTION"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC005",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        },
+        "branch": {
+          "value": "BR003",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "PROMOTION",
+          "query": "Tôi dự trù riêng tiền Tư vấn sức khỏe trẻ em ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+          "branch_id": "BR003",
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi dự trù riêng tiền Tư vấn sức khỏe trẻ em ở Bắc An; mức niêm yết hiện hành là bao nhiêu, chưa tính ưu đãi?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "decision-engine-m42-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 6,
+        "corrective_ms": 5466,
+        "confidence_ms": 0
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "56e116fcc5041f68058f75395717cfceaa734de2ee8d3ba79ae5df0bafc91f56",
+            "review": {
+              "status": "insufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "irrelevant",
+                  "requirements": [
+                    {
+                      "id": "promotion_scope",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khong co nguon nao cung cap thong tin ve muc niem yet cua dich vu Tu van suc khoe tre em tai chi nhanh Bac An."
+                    },
+                    {
+                      "id": "discount",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khong co nguon nao cung cap muc giam cho dich vu Tu van suc khoe tre em tai Bac An."
+                    },
+                    {
+                      "id": "validity_period",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khong co thong tin ve thoi han chuong trinh cho dich vu nay."
+                    },
+                    {
+                      "id": "eligibility_conditions",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khong co dieu kien cu the cho dich vu yeu cau."
+                    },
+                    {
+                      "id": "non_stacking",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khong co quy dinh ve khong cong don cho dich vu nay."
+                    },
+                    {
+                      "id": "staff_confirmation",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khong co thong tin yeu cau nhan vien xac nhan cho dich vu nay."
+                    }
+                  ]
+                }
+              ],
+              "missing": [
+                {
+                  "part": 1,
+                  "requirement": "promotion_scope",
+                  "reason": "Khong co nguon nao cung cap thong tin ve muc niem yet cua dich vu Tu van suc khoe tre em tai chi nhanh Bac An."
+                },
+                {
+                  "part": 1,
+                  "requirement": "discount",
+                  "reason": "Khong co nguon nao cung cap muc giam cho dich vu Tu van suc khoe tre em tai Bac An."
+                },
+                {
+                  "part": 1,
+                  "requirement": "validity_period",
+                  "reason": "Khong co thong tin ve thoi han chuong trinh cho dich vu nay."
+                },
+                {
+                  "part": 1,
+                  "requirement": "eligibility_conditions",
+                  "reason": "Khong co dieu kien cu the cho dich vu yeu cau."
+                },
+                {
+                  "part": 1,
+                  "requirement": "non_stacking",
+                  "reason": "Khong co quy dinh ve khong cong don cho dich vu nay."
+                },
+                {
+                  "part": 1,
+                  "requirement": "staff_confirmation",
+                  "reason": "Khong co thong tin yeu cau nhan vien xac nhan cho dich vu nay."
+                }
+              ],
+              "conflicts": [],
+              "irrelevant_parts": [
+                1
+              ],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4933,
+                  "candidatesTokenCount": 400,
+                  "totalTokenCount": 5333,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4933
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1755
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-PRO003",
+                "version": 1,
+                "record_id": "PRO003",
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "sql",
+                "document_id": "REC-PRO005",
+                "version": 1,
+                "record_id": "PRO005",
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-019",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-094",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-PRO-003",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S6",
+                "kind": "document",
+                "document_id": "DOC-PRO-005",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S7",
+                "kind": "document",
+                "document_id": "DOC-FAQ-035",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "SQL",
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "promotions",
+                  "matched": 2,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 16,
+                "timings": {
+                  "sql_ms": 156,
+                  "dense_ms": 442,
+                  "bm25_ms": 24,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": "BR003",
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "RETRIEVE_AGAIN",
+              "reason": "evidence_incomplete",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 37.613,
+              "target_parts": [
+                1
+              ],
+              "strategy": "broaden_hybrid",
+              "optimistic_score_bound": 0.45,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          },
+          {
+            "round": 2,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "5b183c9e702e1d10c1795b3521fd5e161a900814616e4e30f3ffb69baeadf373",
+            "review": {
+              "status": "insufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "promotion_scope",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Khách hỏi về tiền Tư vấn sức khỏe trẻ em ở Bắc An nhưng các nguồn ưu đãi (PRO003, PRO005) chỉ nói về Tư vấn nội tổng quát và Gói kiểm tra tổng quát nâng cao, không có chương trình ưu đãi nào áp dụng cho dịch vụ Tư vấn sức khỏe trẻ em."
+                    },
+                    {
+                      "id": "discount",
+                      "status": "supported",
+                      "source_ids": [
+                        "S6"
+                      ],
+                      "reason": "Nguồn S6 nêu rõ mức niêm yết hiện hành của dịch vụ Tư vấn sức khỏe trẻ em tại chi nhánh Bắc An là 250.000 đồng."
+                    },
+                    {
+                      "id": "validity_period",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Không có thông tin chương trình ưu đãi cho dịch vụ Tư vấn sức khỏe trẻ em tại Bắc An nên không có thời hiệu ưu đãi."
+                    },
+                    {
+                      "id": "eligibility_conditions",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Không có chương trình ưu đãi nào áp dụng cho dịch vụ này để xác định điều kiện cụ thể."
+                    },
+                    {
+                      "id": "non_stacking",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Không có chương trình ưu đãi áp dụng nên không có quy định không cộng dồn cho ưu đãi của dịch vụ này."
+                    },
+                    {
+                      "id": "staff_confirmation",
+                      "status": "missing",
+                      "source_ids": [],
+                      "reason": "Không có chương trình ưu đãi nên không áp dụng yêu cầu xác nhận ưu đãi từ nhân viên cho trường hợp này."
+                    }
+                  ]
+                }
+              ],
+              "missing": [
+                {
+                  "part": 1,
+                  "requirement": "promotion_scope",
+                  "reason": "Khách hỏi về tiền Tư vấn sức khỏe trẻ em ở Bắc An nhưng các nguồn ưu đãi (PRO003, PRO005) chỉ nói về Tư vấn nội tổng quát và Gói kiểm tra tổng quát nâng cao, không có chương trình ưu đãi nào áp dụng cho dịch vụ Tư vấn sức khỏe trẻ em."
+                },
+                {
+                  "part": 1,
+                  "requirement": "validity_period",
+                  "reason": "Không có thông tin chương trình ưu đãi cho dịch vụ Tư vấn sức khỏe trẻ em tại Bắc An nên không có thời hiệu ưu đãi."
+                },
+                {
+                  "part": 1,
+                  "requirement": "eligibility_conditions",
+                  "reason": "Không có chương trình ưu đãi nào áp dụng cho dịch vụ này để xác định điều kiện cụ thể."
+                },
+                {
+                  "part": 1,
+                  "requirement": "non_stacking",
+                  "reason": "Không có chương trình ưu đãi áp dụng nên không có quy định không cộng dồn cho ưu đãi của dịch vụ này."
+                },
+                {
+                  "part": 1,
+                  "requirement": "staff_confirmation",
+                  "reason": "Không có chương trình ưu đãi nên không áp dụng yêu cầu xác nhận ưu đãi từ nhân viên cho trường hợp này."
+                }
+              ],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 5073,
+                  "candidatesTokenCount": 485,
+                  "totalTokenCount": 5558,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 5073
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1911
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-PRO003",
+                "version": 1,
+                "record_id": "PRO003",
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "sql",
+                "document_id": "REC-PRO005",
+                "version": 1,
+                "record_id": "PRO005",
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-PRO-003",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-PRO-005",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-165",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S6",
+                "kind": "document",
+                "document_id": "DOC-SVC005",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S7",
+                "kind": "document",
+                "document_id": "DOC-FAQ-019",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "SQL",
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "promotions",
+                  "matched": 2,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 20,
+                "timings": {
+                  "sql_ms": 227,
+                  "dense_ms": 879,
+                  "bm25_ms": 29,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": "BR003",
+                "service_id": null,
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 2,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 2,
+              "remaining_retrieval_rounds": 0,
+              "remaining_seconds": 34.538,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.75,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          }
+        ],
+        "stop_reason": "round_limit",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 5466,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 2,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "PROMOTION",
+            "sql_records_found": 2,
+            "sql_records_in_context": 2,
+            "text_candidates": 26
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "promotions",
+            "matched": 2,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 16,
+          "timings": {
+            "sql_ms": 156,
+            "dense_ms": 442,
+            "bm25_ms": 24,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR003",
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        },
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "promotions",
+            "matched": 2,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 20,
+          "timings": {
+            "sql_ms": 227,
+            "dense_ms": 879,
+            "bm25_ms": 29,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": "BR003",
+          "service_id": null,
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 2,
+          "part": 1
+        }
+      ]
+    },
+    "confidence": {
+      "status": "unknown",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 0.16666666666666666,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": null,
+      "gates": [
+        "missing_mandatory_requirement"
+      ],
+      "reason": "round_limit",
+      "calibrated_probability": false,
+      "threshold_selected": false,
+      "decision_threshold_configured": true,
+      "answer_threshold": 0.85
+    },
+    "_confidence_record": {
+      "status": "unknown",
+      "policy_version": "confidence-estimation-m41-v1",
+      "relevance": 1.0,
+      "coverage": 0.16666666666666666,
+      "grounding": null,
+      "reliability": 1.0,
+      "freshness": 1.0,
+      "overall": null,
+      "details": {
+        "stage": "no_answer_draft",
+        "reason": "round_limit",
+        "weights": {
+          "relevance": 0.25,
+          "coverage": 0.3,
+          "grounding": 0.3,
+          "reliability": 0.1,
+          "freshness": 0.05
+        },
+        "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+        "gates": [
+          "missing_mandatory_requirement"
+        ],
+        "evidence": {
+          "parts": [
+            {
+              "part": 1,
+              "relevance": 1.0,
+              "coverage": 0.16666666666666666,
+              "requirements": [
+                {
+                  "id": "promotion_scope",
+                  "status": "missing",
+                  "source_ids": [],
+                  "reason": "Khách hỏi về tiền Tư vấn sức khỏe trẻ em ở Bắc An nhưng các nguồn ưu đãi (PRO003, PRO005) chỉ nói về Tư vấn nội tổng quát và Gói kiểm tra tổng quát nâng cao, không có chương trình ưu đãi nào áp dụng cho dịch vụ Tư vấn sức khỏe trẻ em.",
+                  "mandatory": true,
+                  "weight": 2
+                },
+                {
+                  "id": "discount",
+                  "status": "supported",
+                  "source_ids": [
+                    "S6"
+                  ],
+                  "reason": "Nguồn S6 nêu rõ mức niêm yết hiện hành của dịch vụ Tư vấn sức khỏe trẻ em tại chi nhánh Bắc An là 250.000 đồng.",
+                  "mandatory": true,
+                  "weight": 2
+                },
+                {
+                  "id": "validity_period",
+                  "status": "missing",
+                  "source_ids": [],
+                  "reason": "Không có thông tin chương trình ưu đãi cho dịch vụ Tư vấn sức khỏe trẻ em tại Bắc An nên không có thời hiệu ưu đãi.",
+                  "mandatory": true,
+                  "weight": 2
+                },
+                {
+                  "id": "eligibility_conditions",
+                  "status": "missing",
+                  "source_ids": [],
+                  "reason": "Không có chương trình ưu đãi nào áp dụng cho dịch vụ này để xác định điều kiện cụ thể.",
+                  "mandatory": true,
+                  "weight": 2
+                },
+                {
+                  "id": "non_stacking",
+                  "status": "missing",
+                  "source_ids": [],
+                  "reason": "Không có chương trình ưu đãi áp dụng nên không có quy định không cộng dồn cho ưu đãi của dịch vụ này.",
+                  "mandatory": true,
+                  "weight": 2
+                },
+                {
+                  "id": "staff_confirmation",
+                  "status": "missing",
+                  "source_ids": [],
+                  "reason": "Không có chương trình ưu đãi nên không áp dụng yêu cầu xác nhận ưu đãi từ nhân viên cho trường hợp này.",
+                  "mandatory": true,
+                  "weight": 2
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "S1",
+              "document_id": "REC-PRO003",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "68c5de52f552b312b38b02ad426832e31e67740a787a9ea91ab880eeb4149157"
+            },
+            {
+              "id": "S2",
+              "document_id": "REC-PRO005",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "db259d175fff0f74873334caa441c6d7662da4b021490234d1e4b958d484b781"
+            },
+            {
+              "id": "S3",
+              "document_id": "DOC-PRO-003",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "56b88b3ec084cbdf2aac21e145b1d0f02d814156a64174cddc286edf8446a379"
+            },
+            {
+              "id": "S4",
+              "document_id": "DOC-PRO-005",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "ac17086e36b16a4d8feed8edee8a9817f28cb56d3dbdefd4953a20497296f8f6"
+            },
+            {
+              "id": "S5",
+              "document_id": "DOC-FAQ-165",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "b770745e7f05423c1b904a66842c31cccb9e80ed8d0dbda27531febd70b79c93"
+            },
+            {
+              "id": "S6",
+              "document_id": "DOC-SVC005",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "cf511f811a86285b8d807d183dc32a9753e7f01edbd063a369d99ec1f94808d6"
+            },
+            {
+              "id": "S7",
+              "document_id": "DOC-FAQ-019",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "5a2b54bdb6488a628d0bccc7b9826757761b3d675d73bfe7cb8143ebb4bdd6e1"
+            }
+          ],
+          "rejected_sources": []
+        },
+        "grounding": {
+          "http_attempts": 0
+        },
+        "claims": [],
+        "answer_threshold": null,
+        "score_interpretation": "heuristic_not_probability",
+        "published_action": "HUMAN_HANDOFF",
+        "decision": {
+          "policy": {
+            "version": "decision-engine-m42-v1",
+            "answer_threshold": 0.85,
+            "strategy_switch_threshold": 0.65,
+            "threshold_status": "provisional_not_validation_selected",
+            "max_retrieval_rounds": 2,
+            "retrieval_budget_seconds": 40,
+            "max_generation_calls": 1,
+            "max_grounding_calls": 1,
+            "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+            "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+          },
+          "history": [
+            {
+              "action": "RETRIEVE_AGAIN",
+              "reason": "evidence_incomplete",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 37.613,
+              "target_parts": [
+                1
+              ],
+              "strategy": "broaden_hybrid",
+              "optimistic_score_bound": 0.45,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "round": 2,
+              "remaining_retrieval_rounds": 0,
+              "remaining_seconds": 34.538,
+              "target_parts": [
+                1
+              ],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 0.75,
+              "measured_confidence": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          ],
+          "final": {
+            "action": "HUMAN_HANDOFF",
+            "reason": "retrieval_round_limit",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": null,
+            "gates": [
+              "missing_mandatory_requirement"
+            ],
+            "published_action": "HUMAN_HANDOFF"
+          }
+        }
+      }
+    },
+    "decision": {
+      "action": "HUMAN_HANDOFF",
+      "reason": "retrieval_round_limit",
+      "phase": "final",
+      "policy_version": "decision-engine-m42-v1",
+      "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+      "threshold_status": "provisional_not_validation_selected",
+      "provisional": false,
+      "answer_threshold": 0.85,
+      "score": null,
+      "gates": [
+        "missing_mandatory_requirement"
+      ],
+      "published_action": "HUMAN_HANDOFF"
+    }
+  },
+  "latency_ms": 5676.662,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4933,
+        "candidatesTokenCount": 400,
+        "totalTokenCount": 5333,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4933
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1749.908
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 5073,
+        "candidatesTokenCount": 485,
+        "totalTokenCount": 5558,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5073
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1909.721
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "promotions",
+        "matched": 2,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 16,
+      "timings": {
+        "sql_ms": 156,
+        "dense_ms": 442,
+        "bm25_ms": 24,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR003",
+      "service_id": null
+    },
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "promotions",
+        "matched": 2,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 20,
+      "timings": {
+        "sql_ms": 227,
+        "dense_ms": 879,
+        "bm25_ms": 29,
+        "fusion_ms": 0
+      },
+      "branch_id": "BR003",
+      "service_id": null
+    }
+  ],
+  "generation": null,
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "PRO003",
+      "record_table": "promotions",
+      "record": {
+        "title": "Tư vấn nội tại Bắc An",
+        "end_date": "2026-12-31",
+        "branch_id": "BR003",
+        "conditions": "Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "start_date": "2026-12-05",
+        "promotion_id": "PRO003"
+      },
+      "document_id": "REC-PRO003",
+      "version": 1,
+      "title": "Tư vấn nội tại Bắc An",
+      "content": "Tư vấn nội tại Bắc An; chi nhánh Bắc An. Dịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-05 đến 2026-12-31.",
+      "source": "structured_data/promotions.csv",
+      "locator": {
+        "record_number": 3,
+        "physical_line_end": 4
+      },
+      "branch_id": "BR003",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "sql",
+      "record_id": "PRO005",
+      "record_table": "promotions",
+      "record": {
+        "title": "Gói nâng cao Bắc An",
+        "end_date": "2026-12-25",
+        "branch_id": "BR003",
+        "conditions": "Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+        "start_date": "2026-12-01",
+        "promotion_id": "PRO005"
+      },
+      "document_id": "REC-PRO005",
+      "version": 1,
+      "title": "Gói nâng cao Bắc An",
+      "content": "Gói nâng cao Bắc An; chi nhánh Bắc An. Dịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-25.",
+      "source": "structured_data/promotions.csv",
+      "locator": {
+        "record_number": 5,
+        "physical_line_end": 6
+      },
+      "branch_id": "BR003",
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-003",
+      "version": 1,
+      "chunk_id": "08ed9c0b-e365-53c6-a020-44eef2b6be04",
+      "chunk_ids": [
+        "a110f744-9706-5b48-8e53-b9b87598f513",
+        "cf377235-0f28-542f-b561-d4bc7d438290",
+        "579ff808-86be-5bf8-8e9a-49f93f2ff51f",
+        "08ed9c0b-e365-53c6-a020-44eef2b6be04"
+      ],
+      "title": "Tư vấn nội tại Bắc An",
+      "content": "# Tư vấn nội tại Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO003 cho Tư vấn nội tổng quát (SVC002) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-05 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC002; giảm 20.000 đồng trên giá niêm yết. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 240.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 220.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro003.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 714,
+        "source_line_start": 34,
+        "display_char_start": 321,
+        "raw_block_line_end": 18,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR003",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7123396396636963,
+        "bm25": 47.10748123795622
+      },
+      "rrf_score": 0.032266458495966696,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-005",
+      "version": 1,
+      "chunk_id": "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf",
+      "chunk_ids": [
+        "a39a3f18-a595-5d1e-806a-31b4f586e11f",
+        "49e93a83-663d-5dec-9c50-641553f406b7",
+        "09875af6-a9b6-5417-a96c-ea4c611b9dc2",
+        "cb4d26e3-12c9-5ab7-97a0-f0eaeedc5bdf"
+      ],
+      "title": "Gói nâng cao Bắc An",
+      "content": "# Gói nâng cao Bắc An\n\n## Phạm vi áp dụng\n\nChương trình PRO005 cho Gói kiểm tra tổng quát nâng cao (SVC024) tại chi nhánh Bắc An (BR003).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-25, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC024; giảm 70.000 đồng trên giá niêm yết. Chỉ áp dụng gói SVC024 tại Bắc An. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 1.170.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 1.100.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro005.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 718,
+        "source_line_start": 34,
+        "display_char_start": 330,
+        "raw_block_line_end": 18,
+        "raw_block_line_start": 14
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR003",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 8
+      },
+      "channel_scores": {
+        "dense": 0.697655200958252,
+        "bm25": 43.28821826264323
+      },
+      "rrf_score": 0.030090497737556562,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-165",
+      "version": 1,
+      "chunk_id": "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+      "chunk_ids": [
+        "4f890e51-a5d2-5ebd-b9f8-2df10691d354",
+        "e7887c7a-8d73-5215-b46b-a456ff1b3c3c",
+        "9843c57a-da64-5baa-bcb3-eb7a4792e928",
+        "2a8aa5ae-013d-551b-bdf5-a90013b94a57"
+      ],
+      "title": "Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Tư vấn nội tại Bắc An dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC002 tại Bắc An từ 2026-12-05 đến hết 2026-12-31. Áp dụng lịch hẹn có mã xác nhận tại Bắc An. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-003, PRO003, DOC-POL-009",
+      "source": "knowledge_base/faq/faq165.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 147,
+        "source_line_start": 24,
+        "display_char_start": 0,
+        "raw_block_line_end": 4,
+        "raw_block_line_start": 2
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 16
+      },
+      "channel_scores": {
+        "dense": 0.689881443977356,
+        "bm25": 27.659092125551464
+      },
+      "rrf_score": 0.028309409888357256,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC005",
+      "version": 1,
+      "chunk_id": "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+      "chunk_ids": [
+        "ac71fa35-3ce8-5223-a7b4-497a630bc959",
+        "c509344e-76a1-5ce4-a786-ee1594bab6e0",
+        "bb197421-a5b1-5bc4-9fcf-6096a66c78fa",
+        "da032e61-0e0c-574e-9c64-6d6f55239cc8",
+        "bdb10b4b-beaf-51a2-bc4f-807f3c4edf66"
+      ],
+      "title": "Tư vấn sức khỏe trẻ em",
+      "content": "# Tư vấn sức khỏe trẻ em\n\n## Dịch vụ\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI009 | Trung Tâm | 230.000 đồng |\n| PRI010 | Bắc An | 250.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc005.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 305,
+        "source_line_start": 42,
+        "display_char_start": 112,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 10,
+        "bm25": 13
+      },
+      "channel_scores": {
+        "dense": 0.6646949052810669,
+        "bm25": 30.292134939174414
+      },
+      "rrf_score": 0.027984344422700584,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-019",
+      "version": 1,
+      "chunk_id": "a533df17-6c51-599e-94e9-59a907628af3",
+      "chunk_ids": [
+        "19d995e4-7c99-5adf-8b3e-0cbf14744573",
+        "cc2e3fe7-0979-549b-99e1-c5cfc818fbc0",
+        "a533df17-6c51-599e-94e9-59a907628af3",
+        "37b966eb-6adc-57a0-8aa3-128ce8c3da97"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe trẻ em ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe trẻ em tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, PRI009, PRI010, DOC-POL-001",
+      "source": "knowledge_base/faq/faq019.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 395,
+        "source_line_start": 25,
+        "display_char_start": 222,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.7769511342048645
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S7",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "PRO003",
+    "PRO005",
+    "DOC-PRO-003",
+    "DOC-PRO-005",
+    "DOC-FAQ-165"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": true,
+    "reranker": false,
+    "drafts": 0
+  }
+}

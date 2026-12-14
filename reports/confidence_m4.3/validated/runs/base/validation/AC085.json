@@ -1,0 +1,1373 @@
+{
+  "id": "AC085",
+  "split": "validation",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "succeeded",
+      "result": {
+        "answer": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "score": 0.03278688524590164,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-149",
+            "version": 1,
+            "chunk_id": "2f7ac905-1265-5881-81d1-6cf81a2b0a3a",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-SVC021",
+            "version": 1,
+            "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-PROC-005",
+            "version": 1,
+            "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-151",
+            "version": 1,
+            "chunk_id": "8ec5d9c4-5e66-59a1-a3b1-0c80003939d7",
+            "score": 0.015625,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": "MISSING_KNOWLEDGE",
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2027-03-01",
+        "latency_ms": 20448,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+          "rewritten_query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "date": {
+              "value": "2027-03-01",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": "2027-03-01",
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "9326a07a742fe60f9dc931adddd09fe6e306acefaeffb7322f585c3ca8a5082f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1",
+            "explicit_month_query": "thang 03/2027"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 14,
+            "corrective_ms": 20163,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "28afef375c94d83b653a1d5cd71bff61aa54a6a3b3c8e8aa05ff837a0a38678e",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Các nguồn cung cấp chỉ nêu giá dịch vụ thông thường, chưa có mã hay chương trình ưu đãi cụ thể nào cho tháng 03/2027."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có thông tin về mức giảm giá ưu đãi trong các nguồn được cung cấp."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Các nguồn không cung cấp thời gian hiệu lực của chương trình ưu đãi cụ thể."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có điều kiện cụ thể của chương trình ưu đãi."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Nguồn S1 quy định rõ không cộng dồn ưu đãi trong bộ dữ liệu."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S2",
+                            "S3",
+                            "S4",
+                            "S5"
+                          ],
+                          "reason": "Các nguồn đều nêu rõ ưu đãi hoặc phát sinh cần nhân viên xác nhận trước khi chốt."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "promotion_scope",
+                      "reason": "Các nguồn cung cấp chỉ nêu giá dịch vụ thông thường, chưa có mã hay chương trình ưu đãi cụ thể nào cho tháng 03/2027."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "discount",
+                      "reason": "Chưa có thông tin về mức giảm giá ưu đãi trong các nguồn được cung cấp."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "validity_period",
+                      "reason": "Các nguồn không cung cấp thời gian hiệu lực của chương trình ưu đãi cụ thể."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "eligibility_conditions",
+                      "reason": "Chưa có điều kiện cụ thể của chương trình ưu đãi."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4081,
+                      "candidatesTokenCount": 416,
+                      "totalTokenCount": 4497,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4081
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 2230
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-POL-009",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-026",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-074",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-066",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-082",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 0,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 2,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 18,
+                    "timings": {
+                      "sql_ms": 238,
+                      "dense_ms": 1096,
+                      "bm25_ms": 1521,
+                      "fusion_ms": 0,
+                      "rerank_ms": 8076
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": true,
+                      "model": "BAAI/bge-reranker-v2-m3",
+                      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                      "candidates": 8,
+                      "max_length": 256,
+                      "quantization": "dynamic_int8_linear",
+                      "scores": [
+                        -1.6427745819091797,
+                        -7.481475830078125,
+                        -7.0055670738220215,
+                        -7.131278038024902,
+                        -5.249808311462402,
+                        -5.776220321655273,
+                        -5.550393581390381,
+                        -5.426510810852051
+                      ],
+                      "inference_ms": 8063,
+                      "rss_mib": 2496.7,
+                      "worker_load_ms": 5723
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "RETRIEVE_AGAIN",
+                  "reason": "evidence_incomplete",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 25.19,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 0.8,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              },
+              {
+                "round": 2,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "0dad21bbe714e52d1ea45104825d12f48d16217ea82547dbd13bdf64926eebec",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Các nguồn cung cấp quy định chung về phạm vi ưu đãi nhưng không có bảng dữ liệu cụ thể cho mã/chương trình ưu đãi tháng 03/2027."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Không có dữ liệu SQL hoặc nguồn nào nêu mức giảm giá cụ thể cho chương trình ưu đãi tháng 03/2027."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Các nguồn nhắc việc kiểm tra khoảng hiệu lực nhưng không nêu cụ thể ngày bắt đầu/kết thúc hay thông tin chương trình của tháng 03/2027."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có điều kiện cụ thể của chương trình ưu đãi áp dụng tháng 03/2027 được cung cấp trong nguồn."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Nguồn S1 nêu rõ không cộng dồn ưu đãi trong bộ dữ liệu này."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Nguồn S1 quy định nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá và ngoại lệ phải được nhân viên có quyền xác nhận."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "promotion_scope",
+                      "reason": "Các nguồn cung cấp quy định chung về phạm vi ưu đãi nhưng không có bảng dữ liệu cụ thể cho mã/chương trình ưu đãi tháng 03/2027."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "discount",
+                      "reason": "Không có dữ liệu SQL hoặc nguồn nào nêu mức giảm giá cụ thể cho chương trình ưu đãi tháng 03/2027."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "validity_period",
+                      "reason": "Các nguồn nhắc việc kiểm tra khoảng hiệu lực nhưng không nêu cụ thể ngày bắt đầu/kết thúc hay thông tin chương trình của tháng 03/2027."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "eligibility_conditions",
+                      "reason": "Chưa có điều kiện cụ thể của chương trình ưu đãi áp dụng tháng 03/2027 được cung cấp trong nguồn."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4213,
+                      "candidatesTokenCount": 484,
+                      "totalTokenCount": 4697,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4213
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 2727
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-POL-009",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-149",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-SVC021",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-PROC-005",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-151",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-03-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 0,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 3,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 20,
+                    "timings": {
+                      "sql_ms": 188,
+                      "dense_ms": 1058,
+                      "bm25_ms": 1334,
+                      "fusion_ms": 0,
+                      "rerank_ms": 8
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 2,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "HUMAN_HANDOFF",
+                  "reason": "retrieval_round_limit",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 2,
+                  "remaining_retrieval_rounds": 0,
+                  "remaining_seconds": 19.848,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 0.8,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "round_limit",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 20163,
+            "remaining_rerank_pairs": 0,
+            "semantic_http_calls": 2,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 21
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 0,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 2,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 18,
+              "timings": {
+                "sql_ms": 238,
+                "dense_ms": 1096,
+                "bm25_ms": 1521,
+                "fusion_ms": 0,
+                "rerank_ms": 8076
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": true,
+                "model": "BAAI/bge-reranker-v2-m3",
+                "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                "candidates": 8,
+                "max_length": 256,
+                "quantization": "dynamic_int8_linear",
+                "scores": [
+                  -1.6427745819091797,
+                  -7.481475830078125,
+                  -7.0055670738220215,
+                  -7.131278038024902,
+                  -5.249808311462402,
+                  -5.776220321655273,
+                  -5.550393581390381,
+                  -5.426510810852051
+                ],
+                "inference_ms": 8063,
+                "rss_mib": 2496.7,
+                "worker_load_ms": 5723
+              },
+              "round": 1,
+              "part": 1
+            },
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 0,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 3,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 20,
+              "timings": {
+                "sql_ms": 188,
+                "dense_ms": 1058,
+                "bm25_ms": 1334,
+                "fusion_ms": 0,
+                "rerank_ms": 8
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 2,
+              "part": 1
+            }
+          ]
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 0.3333333333333333,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "reason": "round_limit",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "retrieval_round_limit",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "assessment": {
+        "status": "unknown",
+        "policy_version": "confidence-estimation-m41-v1",
+        "relevance": 1.0,
+        "coverage": 0.3333333333333333,
+        "grounding": null,
+        "reliability": 1.0,
+        "freshness": 1.0,
+        "overall": null,
+        "details": {
+          "stage": "no_answer_draft",
+          "reason": "round_limit",
+          "weights": {
+            "relevance": 0.25,
+            "coverage": 0.3,
+            "grounding": 0.3,
+            "reliability": 0.1,
+            "freshness": 0.05
+          },
+          "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "evidence": {
+            "parts": [
+              {
+                "part": 1,
+                "relevance": 1.0,
+                "coverage": 0.3333333333333333,
+                "requirements": [
+                  {
+                    "id": "promotion_scope",
+                    "status": "missing",
+                    "source_ids": [],
+                    "reason": "Các nguồn cung cấp quy định chung về phạm vi ưu đãi nhưng không có bảng dữ liệu cụ thể cho mã/chương trình ưu đãi tháng 03/2027.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "discount",
+                    "status": "missing",
+                    "source_ids": [],
+                    "reason": "Không có dữ liệu SQL hoặc nguồn nào nêu mức giảm giá cụ thể cho chương trình ưu đãi tháng 03/2027.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "validity_period",
+                    "status": "missing",
+                    "source_ids": [],
+                    "reason": "Các nguồn nhắc việc kiểm tra khoảng hiệu lực nhưng không nêu cụ thể ngày bắt đầu/kết thúc hay thông tin chương trình của tháng 03/2027.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "eligibility_conditions",
+                    "status": "missing",
+                    "source_ids": [],
+                    "reason": "Chưa có điều kiện cụ thể của chương trình ưu đãi áp dụng tháng 03/2027 được cung cấp trong nguồn.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "non_stacking",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Nguồn S1 nêu rõ không cộng dồn ưu đãi trong bộ dữ liệu này.",
+                    "mandatory": true,
+                    "weight": 2
+                  },
+                  {
+                    "id": "staff_confirmation",
+                    "status": "supported",
+                    "source_ids": [
+                      "S1"
+                    ],
+                    "reason": "Nguồn S1 quy định nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá và ngoại lệ phải được nhân viên có quyền xác nhận.",
+                    "mandatory": true,
+                    "weight": 2
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "S1",
+                "document_id": "DOC-POL-009",
+                "version": 1,
+                "as_of": "2027-03-01",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "c05194098f39d224a286e36103b78e8881f6d5d792f38dbefb930783704602f5"
+              },
+              {
+                "id": "S2",
+                "document_id": "DOC-FAQ-149",
+                "version": 1,
+                "as_of": "2027-03-01",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "ff4ca727865d62725df4e698bca31cac211a63b9625d618b80a55223a6eb2606"
+              },
+              {
+                "id": "S3",
+                "document_id": "DOC-SVC021",
+                "version": 1,
+                "as_of": "2027-03-01",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "949cd1e3379ef00428698af40decd09ee94658f7b46c4a853e39c542a72bf25f"
+              },
+              {
+                "id": "S4",
+                "document_id": "DOC-PROC-005",
+                "version": 1,
+                "as_of": "2027-03-01",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "675f7d1279f0b69c6c6817b7657095ed4d606aaa89ba3427b9e92207d866e9c8"
+              },
+              {
+                "id": "S5",
+                "document_id": "DOC-FAQ-151",
+                "version": 1,
+                "as_of": "2027-03-01",
+                "reliability": 1.0,
+                "freshness": 1.0,
+                "content_sha256": "725437e9e71cd2d1136233f7a04b71fed79c88c4a97caeabf0f068ca622da0d3"
+              }
+            ],
+            "rejected_sources": []
+          },
+          "grounding": {
+            "http_attempts": 0
+          },
+          "claims": [],
+          "answer_threshold": null,
+          "score_interpretation": "heuristic_not_probability",
+          "published_action": "HUMAN_HANDOFF",
+          "decision": {
+            "policy": {
+              "version": "decision-engine-m42-v1",
+              "answer_threshold": 0.85,
+              "strategy_switch_threshold": 0.65,
+              "threshold_status": "provisional_not_validation_selected",
+              "max_retrieval_rounds": 2,
+              "retrieval_budget_seconds": 40,
+              "max_generation_calls": 1,
+              "max_grounding_calls": 1,
+              "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+              "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+            },
+            "history": [
+              {
+                "action": "RETRIEVE_AGAIN",
+                "reason": "evidence_incomplete",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "round": 1,
+                "remaining_retrieval_rounds": 1,
+                "remaining_seconds": 25.19,
+                "target_parts": [
+                  1
+                ],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 0.8,
+                "measured_confidence": null,
+                "gates": [
+                  "missing_mandatory_requirement"
+                ],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "retrieval_round_limit",
+                "phase": "evidence",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "round": 2,
+                "remaining_retrieval_rounds": 0,
+                "remaining_seconds": 19.848,
+                "target_parts": [
+                  1
+                ],
+                "strategy": "target_missing",
+                "optimistic_score_bound": 0.8,
+                "measured_confidence": null,
+                "gates": [
+                  "missing_mandatory_requirement"
+                ],
+                "component_availability": {
+                  "relevance": true,
+                  "coverage": true,
+                  "grounding": false,
+                  "reliability": true,
+                  "freshness": true
+                }
+              },
+              {
+                "action": "HUMAN_HANDOFF",
+                "reason": "retrieval_round_limit",
+                "phase": "final",
+                "policy_version": "decision-engine-m42-v1",
+                "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                "threshold_status": "provisional_not_validation_selected",
+                "provisional": false,
+                "answer_threshold": 0.85,
+                "score": null,
+                "gates": [
+                  "missing_mandatory_requirement"
+                ],
+                "published_action": "HUMAN_HANDOFF"
+              }
+            ],
+            "final": {
+              "action": "HUMAN_HANDOFF",
+              "reason": "retrieval_round_limit",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": null,
+              "gates": [
+                "missing_mandatory_requirement"
+              ],
+              "published_action": "HUMAN_HANDOFF"
+            }
+          }
+        }
+      },
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 2,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 18,
+            "timings": {
+              "sql_ms": 238,
+              "dense_ms": 1096,
+              "bm25_ms": 1521,
+              "fusion_ms": 0,
+              "rerank_ms": 8076
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -1.6427745819091797,
+                -7.481475830078125,
+                -7.0055670738220215,
+                -7.131278038024902,
+                -5.249808311462402,
+                -5.776220321655273,
+                -5.550393581390381,
+                -5.426510810852051
+              ],
+              "inference_ms": 8063,
+              "rss_mib": 2496.7,
+              "worker_load_ms": 5723
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5186777710914612,
+            0.3485451638698578
+          ]
+        },
+        {
+          "strategy": "HYBRID",
+          "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.\nThông tin cần tìm bổ sung: Đúng mã/chương trình, dịch vụ và chi nhánh. Mức giảm được công bố trong SQL. Ngày bắt đầu/kết thúc hoặc thông tin không có chương trình hiệu lực tại thời điểm yêu cầu. Điều kiện cụ thể của chương trình, không chỉ mức giảm.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 3,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 20,
+            "timings": {
+              "sql_ms": 188,
+              "dense_ms": 1058,
+              "bm25_ms": 1334,
+              "fusion_ms": 0,
+              "rerank_ms": 8
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "no_candidates_or_budget",
+              "fallback": "rrf"
+            },
+            "round": 2,
+            "part": 1
+          },
+          "dense_scores": [
+            0.563331663608551,
+            0.3641170263290405
+          ]
+        }
+      ],
+      "retrieved_context": {
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "chunk_ids": [
+              "a1cd8a14-c7e3-54f5-baff-43cbf9dbde31",
+              "80612573-eb2f-561c-9c78-0d23f1136334",
+              "f5dbda3f-64ba-5a66-919a-9b5cf4284ad6",
+              "fbd66616-7279-5858-8c57-2359c92d261b",
+              "a77c55d9-ff05-51cf-945c-971471c3e2e4",
+              "25798121-5104-587f-905d-40e0817871e1"
+            ],
+            "title": "Áp dụng ưu đãi",
+            "content": "# Áp dụng ưu đãi\n\n## Phạm vi\n\nĐiều kiện giảm giá trong bảng promotions có cấu trúc. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## scope — Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## stacking — Có thể cộng dồn hai chương trình giảm giá không?\n\nKhông cộng dồn ưu đãi trong bộ dữ liệu này. Nếu nhiều chương trình có vẻ cùng áp dụng, nhân viên xác nhận một chương trình phù hợp trước khi chốt giá.\n\n## expired — Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol009.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 104,
+              "display_char_end": 238,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2027-03-01",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.563331663608551,
+              "bm25": 27.701399
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": null,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-149",
+            "version": 1,
+            "chunk_id": "2f7ac905-1265-5881-81d1-6cf81a2b0a3a",
+            "chunk_ids": [
+              "0002d6b5-a3a8-53e9-9d2b-ed4a941443ca",
+              "e974ecd0-870b-555b-aae8-4698a96aa028",
+              "2f7ac905-1265-5881-81d1-6cf81a2b0a3a",
+              "1157e633-e139-5aa4-ae40-88f9820d16d7"
+            ],
+            "title": "Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?",
+            "content": "# Mã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\n## Câu hỏi\n\nMã ưu đãi của một chi nhánh có dùng ở nơi khác được không?\n\n## Trả lời\n\nChỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi. Không suy rộng sang nơi khác hoặc dịch vụ khác khi không có thông tin xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-POL-009",
+            "source": "knowledge_base/faq/faq149.md",
+            "locator": {
+              "line_end": 36,
+              "line_start": 21,
+              "source_line_end": 36,
+              "display_char_end": 393,
+              "source_line_start": 22,
+              "display_char_start": 220,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2027-03-01",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 2
+            },
+            "channel_scores": {
+              "bm25": 26.892395
+            },
+            "rrf_score": 0.016129032258064516,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-SVC021",
+            "version": 1,
+            "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+            "chunk_ids": [
+              "e5d95bfe-33df-51c6-a2d5-17f918c4c53f",
+              "0cc3a36a-8662-5ee7-b4d5-40487f8cb836",
+              "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+              "c6236c27-d642-52a1-a170-73ea5da15fb0",
+              "c0350c1c-2937-5aca-90f9-a16ed70eb50e"
+            ],
+            "title": "Đo thị lực",
+            "content": "# Đo thị lực\n\n## Dịch vụ\n\nDịch vụ đo thị lực theo lịch; không bao gồm kính hoặc sản phẩm. Thời lượng dự kiến: 15 phút. Trao đổi kết quả tại buổi hẹn.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI041 | Trung Tâm | 100.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+            "source": "knowledge_base/services/svc021.md",
+            "locator": {
+              "line_start": 34,
+              "line_end": 57,
+              "display_char_start": 237,
+              "display_char_end": 437,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 16,
+              "source_line_start": 35,
+              "source_line_end": 57
+            },
+            "as_of": "2027-03-01",
+            "branch_id": null,
+            "branch_scope": "inferred_text",
+            "inferred_branch_ids": [
+              "BR001"
+            ],
+            "requested_branch": null,
+            "retrievers": [
+              "dense"
+            ],
+            "channel_ranks": {
+              "dense": 2
+            },
+            "channel_scores": {
+              "dense": 0.3641170263290405
+            },
+            "rrf_score": 0.016129032258064516,
+            "rerank_score": null,
+            "id": "S3",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-PROC-005",
+            "version": 1,
+            "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+            "chunk_ids": [
+              "621aaf09-8301-54d0-8686-44ef058ad041",
+              "8562d2b6-7dd6-5278-ad76-894a224f87b1",
+              "d3d79f42-690a-50eb-a482-84ca347d1589",
+              "6619d370-0bd1-51e4-a309-989cbfe2a6ef",
+              "5ce07c33-6d9a-53f2-a724-1856e4041004"
+            ],
+            "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+            "content": "# Đối chiếu khoản thu và cấp lại chứng từ\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-004, DOC-POL-005",
+            "source": "knowledge_base/procedures/proc005.md",
+            "locator": {
+              "line_end": 44,
+              "line_start": 22,
+              "source_line_end": 44,
+              "display_char_end": 639,
+              "source_line_start": 23,
+              "display_char_start": 268,
+              "raw_block_line_end": 15,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2027-03-01",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 3
+            },
+            "channel_scores": {
+              "bm25": 22.705666
+            },
+            "rrf_score": 0.015873015873015872,
+            "rerank_score": null,
+            "id": "S4",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-151",
+            "version": 1,
+            "chunk_id": "8ec5d9c4-5e66-59a1-a3b1-0c80003939d7",
+            "chunk_ids": [
+              "da133fec-655e-5cd2-ba5c-3ed46366dcc2",
+              "bb83bd2f-1193-5b39-abb9-cf63320aa257",
+              "8ec5d9c4-5e66-59a1-a3b1-0c80003939d7",
+              "9cf0b66d-f6a4-5679-aa98-0f044e8e1600"
+            ],
+            "title": "Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?",
+            "content": "# Tôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\n## Câu hỏi\n\nTôi có thể dùng ưu đãi đã hết hạn hoặc chưa tới ngày bắt đầu không?\n\n## Trả lời\n\nKhông tự áp dụng. Kiểm tra ngày sử dụng nằm trong khoảng hiệu lực, gồm cả ngày đầu và ngày cuối. Ngoại lệ phải được nhân viên có quyền xác nhận; chatbot không tạo ưu đãi mới.\n\n## Nguồn đối chiếu\n\nDOC-POL-009",
+            "source": "knowledge_base/faq/faq151.md",
+            "locator": {
+              "line_end": 36,
+              "line_start": 21,
+              "source_line_end": 36,
+              "display_char_end": 424,
+              "source_line_start": 22,
+              "display_char_start": 238,
+              "raw_block_line_end": 12,
+              "raw_block_line_start": 10
+            },
+            "as_of": "2027-03-01",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "bm25"
+            ],
+            "channel_ranks": {
+              "bm25": 4
+            },
+            "channel_scores": {
+              "bm25": 22.226845
+            },
+            "rrf_score": 0.015625,
+            "rerank_score": null,
+            "id": "S5",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "rejected": [],
+        "characters": 3285,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null
+      },
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:47:22.588448+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 2229.466,
+          "usage": {
+            "promptTokenCount": 4081,
+            "candidatesTokenCount": 416,
+            "totalTokenCount": 4497
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T14:47:27.438229+00:00",
+          "http_status": 200,
+          "kind": "evidence_evaluation",
+          "latency_ms": 2726.835,
+          "usage": {
+            "promptTokenCount": 4213,
+            "candidatesTokenCount": 484,
+            "totalTokenCount": 4697
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        }
+      ],
+      "total_ms": 20448,
+      "cosine": 0.563331663608551
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:47:30.220832+00:00"
+}

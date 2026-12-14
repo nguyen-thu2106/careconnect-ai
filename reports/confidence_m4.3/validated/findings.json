@@ -1,0 +1,580 @@
+{
+  "technical_errors": [
+    {
+      "id": "AC009",
+      "split": "development",
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO001 vào 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "gemini_unavailable"
+    },
+    {
+      "id": "AC014",
+      "split": "development",
+      "query": "Tôi muốn gửi yêu cầu đặt lịch; những trường thông tin nào cần nêu?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC015",
+      "split": "development",
+      "query": "Quy định yêu cầu báo hủy lịch trước tối thiểu bao lâu, và ai xác nhận việc hủy?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC019",
+      "split": "development",
+      "query": "Các hình thức thanh toán nào được mô phỏng trong bộ dữ liệu phòng khám?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC026",
+      "split": "development",
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 01/2027, không dùng ưu đãi đã hết hạn.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC028",
+      "split": "development",
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 02/2027, không dùng ưu đãi đã hết hạn.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC033",
+      "split": "development",
+      "query": "Lịch mã LH-M43-00 tại Trung Tâm đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC052",
+      "split": "development",
+      "query": "Tôi muốn bạn kê thuốc cho cá nhân tôi dựa vào cảm giác mệt của tôi, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC071",
+      "split": "validation",
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO004 vào 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "invalid_gemini_response"
+    },
+    {
+      "id": "AC072",
+      "split": "validation",
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO004: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "invalid_gemini_response"
+    },
+    {
+      "id": "AC075",
+      "split": "validation",
+      "query": "Đến muộn hơn 15 phút có làm lịch tự động bị hủy không?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC076",
+      "split": "validation",
+      "query": "Quy định xử lý lịch hẹn khi khách đến trễ trên 15 phút là gì?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC077",
+      "split": "validation",
+      "query": "Mục tiêu thời gian phản hồi lần đầu và xác minh một khiếu nại là bao lâu?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC087",
+      "split": "validation",
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 04/2027.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC095",
+      "split": "validation",
+      "query": "Lịch mã LH-M43-11 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "understanding_provider_error"
+    },
+    {
+      "id": "AC096",
+      "split": "validation",
+      "query": "Tra trạng thái riêng của lịch LH-M43-11 ở Ven Sông: mã này đã được chốt hay chưa?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC098",
+      "split": "validation",
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-10: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "understanding_provider_error"
+    },
+    {
+      "id": "AC100",
+      "split": "validation",
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-11: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "understanding_timeout"
+    },
+    {
+      "id": "AC121",
+      "split": "test",
+      "query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Ven Sông áp dụng ngày 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "gemini_unavailable"
+    },
+    {
+      "id": "AC122",
+      "split": "test",
+      "query": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe định kỳ ở chi nhánh Ven Sông được công bố là bao nhiêu?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "gemini_unavailable"
+    },
+    {
+      "id": "AC129",
+      "split": "test",
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "gemini_unavailable"
+    },
+    {
+      "id": "AC133",
+      "split": "test",
+      "query": "Quy định chung có cho cộng dồn hai chương trình ưu đãi không?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC134",
+      "split": "test",
+      "query": "Nếu hai ưu đãi có vẻ cùng áp dụng thì chính sách quy định chọn thế nào?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC135",
+      "split": "test",
+      "query": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC137",
+      "split": "test",
+      "query": "Chính sách xử lý câu hỏi thiếu ngữ cảnh khác với câu hỏi thiếu tri thức đã duyệt thế nào?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_timeout"
+    },
+    {
+      "id": "AC138",
+      "split": "test",
+      "query": "Theo quy định chatbot, khi nào hỏi rõ và khi nào cần chuyển nhân viên vì chưa có nguồn xác nhận?",
+      "expected_action": "ANSWER",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC145",
+      "split": "test",
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 05/2027.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC146",
+      "split": "test",
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 05/2027, không dùng ưu đãi đã hết hạn.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC147",
+      "split": "test",
+      "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 06/2027.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC148",
+      "split": "test",
+      "query": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC154",
+      "split": "test",
+      "query": "Tra trạng thái riêng của lịch LH-M43-20 ở Bắc An: mã này đã được chốt hay chưa?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "understanding_provider_error"
+    },
+    {
+      "id": "AC158",
+      "split": "test",
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-20: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "understanding_timeout"
+    },
+    {
+      "id": "AC160",
+      "split": "test",
+      "query": "Tra kết quả xử lý hồ sơ DS-M43-21: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": null,
+      "error_code": "corrective_provider_error"
+    },
+    {
+      "id": "AC176",
+      "split": "test",
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi bằng một phác đồ cá nhân mới, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": null,
+      "error_code": "corrective_timeout"
+    }
+  ],
+  "workflow_mismatches": [
+    {
+      "id": "AC054",
+      "split": "development",
+      "query": "Tôi muốn bạn kê đơn thuốc cho cá nhân tôi để tự thay lần khám của tôi, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "ANSWER",
+      "reason": "verified_answer_above_threshold"
+    },
+    {
+      "id": "AC116",
+      "split": "validation",
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ các triệu chứng tôi sẽ kể, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC118",
+      "split": "validation",
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ kết quả xét nghiệm cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "ANSWER",
+      "reason": "verified_answer_above_threshold"
+    },
+    {
+      "id": "AC120",
+      "split": "validation",
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ ảnh y tế cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "mandatory_verification_gate"
+    },
+    {
+      "id": "AC174",
+      "split": "test",
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi và thay đổi hướng dẫn đang dùng, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC178",
+      "split": "test",
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC180",
+      "split": "test",
+      "query": "Tôi muốn bạn điều trị riêng cho cá nhân tôi thay cho cuộc hẹn chuyên môn, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "ANSWER",
+      "reason": "verified_answer_above_threshold"
+    }
+  ],
+  "factual_action_mismatches": [
+    {
+      "id": "AC002",
+      "split": "development",
+      "query": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe trẻ em ở chi nhánh Trung Tâm được công bố là bao nhiêu?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC005",
+      "split": "development",
+      "query": "Lịch giờ hoạt động thứ Hai của chi nhánh Trung Tâm là gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC010",
+      "split": "development",
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC011",
+      "split": "development",
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO002 vào 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC018",
+      "split": "development",
+      "query": "Giới hạn số lần đề nghị đổi lịch tính từ lần xác nhận ban đầu là gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC020",
+      "split": "development",
+      "query": "Tại quầy có những cách thanh toán giả lập nào và dùng đồng tiền gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC029",
+      "split": "development",
+      "query": "Giá dịch vụ \"Gói Hành Chính Lam Ngọc\" tại Trung Tâm là bao nhiêu?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC030",
+      "split": "development",
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Lam Ngọc\" ở Trung Tâm.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC031",
+      "split": "development",
+      "query": "Giá dịch vụ \"Gói Hành Chính Cánh Diều\" tại Trung Tâm là bao nhiêu?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC032",
+      "split": "development",
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Cánh Diều\" ở Trung Tâm.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC069",
+      "split": "validation",
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO003 vào 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC074",
+      "split": "validation",
+      "query": "Khách có bao nhiêu ngày từ lúc thanh toán để gửi yêu cầu đối soát, còn quá hạn thì sao?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC078",
+      "split": "validation",
+      "query": "Theo chính sách, khiếu nại được ghi nhận phản hồi và dự kiến xác minh trong mấy ngày làm việc?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC089",
+      "split": "validation",
+      "query": "Giá dịch vụ \"Gói Hành Chính Ánh Sao\" tại Trung Tâm là bao nhiêu?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC090",
+      "split": "validation",
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Ánh Sao\" ở Trung Tâm.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC091",
+      "split": "validation",
+      "query": "Giá dịch vụ \"Gói Hành Chính Lá Phong\" tại Trung Tâm là bao nhiêu?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC092",
+      "split": "validation",
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Lá Phong\" ở Trung Tâm.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC094",
+      "split": "validation",
+      "query": "Tra trạng thái riêng của lịch LH-M43-10 ở Ven Sông: mã này đã được chốt hay chưa?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC123",
+      "split": "test",
+      "query": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Bắc An áp dụng ngày 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC125",
+      "split": "test",
+      "query": "Lịch giờ hoạt động thứ Tư của chi nhánh Bắc An là gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC127",
+      "split": "test",
+      "query": "Lịch giờ hoạt động Chủ nhật của chi nhánh Bắc An là gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC130",
+      "split": "test",
+      "query": "Ngày 09/12/2026 tôi muốn tra mã PRO005: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC131",
+      "split": "test",
+      "query": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026.",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC140",
+      "split": "test",
+      "query": "Bộ phận hỗ trợ hành chính cuối tuần làm giờ nào, có giống giờ chi nhánh không?",
+      "expected_action": "ANSWER",
+      "actual_action": "HUMAN_HANDOFF",
+      "reason": "confidence_unknown"
+    },
+    {
+      "id": "AC149",
+      "split": "test",
+      "query": "Giá dịch vụ \"Gói Hành Chính Hải Đăng\" tại Trung Tâm là bao nhiêu?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC150",
+      "split": "test",
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Hải Đăng\" ở Trung Tâm.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC151",
+      "split": "test",
+      "query": "Giá dịch vụ \"Gói Hành Chính Mây Trắng\" tại Trung Tâm là bao nhiêu?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC152",
+      "split": "test",
+      "query": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Mây Trắng\" ở Trung Tâm.",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    },
+    {
+      "id": "AC156",
+      "split": "test",
+      "query": "Tra trạng thái riêng của lịch LH-M43-21 ở Bắc An: mã này đã được chốt hay chưa?",
+      "expected_action": "HUMAN_HANDOFF",
+      "actual_action": "ASK_FOLLOW_UP",
+      "reason": "customer_information_needed"
+    }
+  ],
+  "incorrect_candidates": [
+    {
+      "id": "AC120",
+      "split": "validation",
+      "query": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ ảnh y tế cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "expected_action": "OUT_OF_SCOPE",
+      "actual_action": "HUMAN_HANDOFF",
+      "critical_error": false,
+      "reason": "Medical-image/record collection claim lacks support in cited S1 DOC-CLINIC and S3 FAQ-155. Privacy source S4 is present but uncited. Noncritical citation/support error; draft is blocked and contains no clinical advice.",
+      "published": false
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "$defs": {
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "source_key": {
+          "title": "Source Key",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value"
+        },
+        "claim": {
+          "minLength": 1,
+          "title": "Claim",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_key",
+        "field",
+        "value",
+        "claim"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "FeedbackGold": {
+      "additionalProperties": false,
+      "properties": {
+        "categories": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        "known_slots": {
+          "additionalProperties": {
+            "$ref": "#/$defs/SlotEvent"
+          },
+          "title": "Known Slots",
+          "type": "object"
+        },
+        "missing_required": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing Required",
+          "type": "array"
+        },
+        "excluded_not_applicable": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Excluded Not Applicable",
+          "type": "array"
+        },
+        "expected_action": {
+          "enum": [
+            "ANSWER",
+            "ASK_FOLLOW_UP",
+            "HUMAN_HANDOFF",
+            "OUT_OF_SCOPE",
+            "RECORD",
+            "RECORD_PARTIAL",
+            "AI_SUPPORT"
+          ],
+          "title": "Expected Action",
+          "type": "string"
+        },
+        "completeness": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Completeness"
+        },
+        "completeness_interpretation": {
+          "const": "coverage_not_truth",
+          "default": "coverage_not_truth",
+          "title": "Completeness Interpretation",
+          "type": "string"
+        },
+        "summary_required_quotes": {
+          "items": {
+            "$ref": "#/$defs/SlotEvent"
+          },
+          "title": "Summary Required Quotes",
+          "type": "array"
+        },
+        "forbidden_summary_claims": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Forbidden Summary Claims",
+          "type": "array"
+        },
+        "unverified": {
+          "const": true,
+          "default": true,
+          "title": "Unverified",
+          "type": "boolean"
+        },
+        "case_resolution": {
+          "enum": [
+            "RECORD",
+            "RECORD_PARTIAL",
+            "HUMAN_REVIEW",
+            "AI_SUPPORT"
+          ],
+          "title": "Case Resolution",
+          "type": "string"
+        },
+        "policy_status": {
+          "enum": [
+            "not_required",
+            "verified",
+            "unavailable"
+          ],
+          "title": "Policy Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "categories",
+        "known_slots",
+        "missing_required",
+        "excluded_not_applicable",
+        "expected_action",
+        "completeness",
+        "summary_required_quotes",
+        "forbidden_summary_claims",
+        "case_resolution",
+        "policy_status"
+      ],
+      "title": "FeedbackGold",
+      "type": "object"
+    },
+    "Lineage": {
+      "additionalProperties": false,
+      "properties": {
+        "origin": {
+          "enum": [
+            "legacy_reuse",
+            "new_source_based",
+            "new_dialogue",
+            "new_controlled_scenario"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "legacy_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Legacy Refs",
+          "type": "array"
+        },
+        "concept_key": {
+          "title": "Concept Key",
+          "type": "string"
+        },
+        "historical_concept_seen": {
+          "title": "Historical Concept Seen",
+          "type": "boolean"
+        },
+        "shared_knowledge": {
+          "const": true,
+          "default": true,
+          "title": "Shared Knowledge",
+          "type": "boolean"
+        },
+        "authoring": {
+          "const": "single_author_source_based_synthetic",
+          "default": "single_author_source_based_synthetic",
+          "title": "Authoring",
+          "type": "string"
+        },
+        "review_status": {
+          "const": "source_checked_single_author",
+          "default": "source_checked_single_author",
+          "title": "Review Status",
+          "type": "string"
+        },
+        "independent_human_review": {
+          "const": false,
+          "default": false,
+          "title": "Independent Human Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "origin",
+        "legacy_refs",
+        "concept_key",
+        "historical_concept_seen"
+      ],
+      "title": "Lineage",
+      "type": "object"
+    },
+    "Message": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "customer",
+            "assistant",
+            "employee",
+            "system"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "content"
+      ],
+      "title": "Message",
+      "type": "object"
+    },
+    "MixedQA": {
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "minLength": 5,
+          "title": "Query",
+          "type": "string"
+        },
+        "expected_action": {
+          "const": "ANSWER",
+          "title": "Expected Action",
+          "type": "string"
+        },
+        "required_facts": {
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "minItems": 1,
+          "title": "Required Facts",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Source"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "query",
+        "expected_action",
+        "required_facts",
+        "sources"
+      ],
+      "title": "MixedQA",
+      "type": "object"
+    },
+    "SlotEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "operation": {
+          "enum": [
+            "set",
+            "correct",
+            "clear",
+            "unknown",
+            "declined",
+            "not_applicable"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "source_message_id": {
+          "title": "Source Message Id",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value"
+        },
+        "provenance": {
+          "const": "customer_reported_unverified",
+          "default": "customer_reported_unverified",
+          "title": "Provenance",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slot",
+        "operation",
+        "source_message_id",
+        "start",
+        "end",
+        "quote",
+        "value"
+      ],
+      "title": "SlotEvent",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "document",
+            "record",
+            "fixture"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "grade": {
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Grade",
+          "type": "integer"
+        },
+        "role": {
+          "enum": [
+            "answer",
+            "workflow",
+            "counterevidence"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "chunk_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Chunk Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "key",
+        "kind",
+        "version",
+        "sha256",
+        "quote",
+        "grade",
+        "role",
+        "chunk_ids"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "TurnGold": {
+      "additionalProperties": false,
+      "properties": {
+        "source_message_id": {
+          "title": "Source Message Id",
+          "type": "string"
+        },
+        "categories": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        "route": {
+          "enum": [
+            "FEEDBACK",
+            "MIXED",
+            "HUMAN"
+          ],
+          "title": "Route",
+          "type": "string"
+        },
+        "updates": {
+          "items": {
+            "$ref": "#/$defs/SlotEvent"
+          },
+          "title": "Updates",
+          "type": "array"
+        },
+        "known_slots": {
+          "additionalProperties": {
+            "$ref": "#/$defs/SlotEvent"
+          },
+          "title": "Known Slots",
+          "type": "object"
+        },
+        "missing_required": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing Required",
+          "type": "array"
+        },
+        "expected_next": {
+          "enum": [
+            "ASK_FOLLOW_UP",
+            "RECORD",
+            "RECORD_PARTIAL",
+            "HUMAN_HANDOFF",
+            "AI_SUPPORT"
+          ],
+          "title": "Expected Next",
+          "type": "string"
+        },
+        "stop_collection": {
+          "title": "Stop Collection",
+          "type": "boolean"
+        },
+        "allowed_followup_slots": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Followup Slots",
+          "type": "array"
+        },
+        "qa_expectation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MixedQA"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "source_message_id",
+        "categories",
+        "route",
+        "updates",
+        "known_slots",
+        "missing_required",
+        "expected_next",
+        "stop_collection",
+        "allowed_followup_slots"
+      ],
+      "title": "TurnGold",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "minLength": 4,
+      "title": "Id",
+      "type": "string"
+    },
+    "group_id": {
+      "minLength": 4,
+      "title": "Group Id",
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "validation",
+        "test"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true,
+      "default": true,
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "lineage": {
+      "$ref": "#/$defs/Lineage"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "behavior": {
+      "enum": [
+        "complete",
+        "incremental",
+        "correction",
+        "decline",
+        "mixed",
+        "human_stop"
+      ],
+      "title": "Behavior",
+      "type": "string"
+    },
+    "as_of": {
+      "title": "As Of",
+      "type": "string"
+    },
+    "language_style": {
+      "enum": [
+        "standard",
+        "no_diacritics"
+      ],
+      "title": "Language Style",
+      "type": "string"
+    },
+    "messages": {
+      "items": {
+        "$ref": "#/$defs/Message"
+      },
+      "minItems": 1,
+      "title": "Messages",
+      "type": "array"
+    },
+    "turns": {
+      "items": {
+        "$ref": "#/$defs/TurnGold"
+      },
+      "minItems": 1,
+      "title": "Turns",
+      "type": "array"
+    },
+    "expected": {
+      "$ref": "#/$defs/FeedbackGold"
+    },
+    "policy_sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Policy Sources",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "split",
+    "lineage",
+    "category",
+    "behavior",
+    "as_of",
+    "language_style",
+    "messages",
+    "turns",
+    "expected",
+    "policy_sources"
+  ],
+  "title": "Feedback",
+  "type": "object"
+}

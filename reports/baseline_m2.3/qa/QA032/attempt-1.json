@@ -1,0 +1,444 @@
+{
+  "id": "QA032",
+  "split": "dev",
+  "route": "vector",
+  "attempt": 1,
+  "started_at": "2026-12-08T18:23:39.722680+00:00",
+  "query": "Tôi muốn bỏ lịch hẹn và chưa thanh toán gì; dữ liệu có quy định phạt hủy hoặc hoàn cọc không?",
+  "as_of": "2026-12-08",
+  "branch_id": null,
+  "result": {
+    "answer": "Bộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-002",
+        "chunk_id": "cb6df80f-141d-56df-b971-7f9a7625cb4b",
+        "version": 1,
+        "title": "Hủy lịch",
+        "source": "knowledge_base/policies/pol002.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 454,
+          "display_char_end": 688,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## fee — Hủy lịch có bị thu phí không?\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+        "score": 0.5430111289024353,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 7390,
+    "retrieval": [
+      {
+        "chunk_id": "cb6df80f-141d-56df-b971-7f9a7625cb4b",
+        "document_id": "DOC-POL-002",
+        "version": 1,
+        "score": 0.5430111289024353
+      },
+      {
+        "chunk_id": "3dd2dc49-9ecb-5d40-a513-2982b2fcb28d",
+        "document_id": "DOC-FAQ-129",
+        "version": 1,
+        "score": 0.43467748165130615
+      },
+      {
+        "chunk_id": "bf815e78-52bc-5fc8-9e37-7f8db1394c47",
+        "document_id": "DOC-POL-002",
+        "version": 1,
+        "score": 0.42604464292526245
+      },
+      {
+        "chunk_id": "152bd60c-6ac2-5e70-9d02-870528dd0a6c",
+        "document_id": "DOC-FAQ-129",
+        "version": 1,
+        "score": 0.38202574849128723
+      },
+      {
+        "chunk_id": "7f8a1f78-681a-539d-8d7e-da15c8cd69f4",
+        "document_id": "DOC-FAQ-160",
+        "version": 1,
+        "score": 0.37974813580513
+      }
+    ],
+    "diagnostics": {
+      "scanned": 30,
+      "context_characters": 3606,
+      "context_budget_unit": "characters",
+      "rejected": [],
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 1973,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 2044,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1973
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "cb6df80f-141d-56df-b971-7f9a7625cb4b",
+      "document_id": "DOC-POL-002",
+      "version": 1,
+      "title": "Hủy lịch",
+      "content": "## fee — Hủy lịch có bị thu phí không?\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+      "source": "knowledge_base/policies/pol002.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 454,
+        "display_char_end": 688,
+        "raw_block_line_start": 14,
+        "raw_block_line_end": 16,
+        "source_line_start": 32,
+        "source_line_end": 34
+      },
+      "score": 0.5430111289024353,
+      "branch_id": null,
+      "metadata": {
+        "title": "Hủy lịch",
+        "source": "knowledge_base/policies/pol002.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "3dd2dc49-9ecb-5d40-a513-2982b2fcb28d",
+      "document_id": "DOC-FAQ-129",
+      "version": 1,
+      "title": "Hủy lịch có bị thu phí không?",
+      "content": "## Trả lời\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+      "source": "knowledge_base/faq/faq129.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 162,
+        "display_char_end": 368,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.43467748165130615,
+      "branch_id": null,
+      "metadata": {
+        "title": "Hủy lịch có bị thu phí không?",
+        "source": "knowledge_base/faq/faq129.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-002"
+        ],
+        "document_id": "DOC-FAQ-129",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "bf815e78-52bc-5fc8-9e37-7f8db1394c47",
+      "document_id": "DOC-POL-002",
+      "version": 1,
+      "title": "Hủy lịch",
+      "content": "## late_notice — Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.",
+      "source": "knowledge_base/policies/pol002.md",
+      "locator": {
+        "line_start": 19,
+        "line_end": 42,
+        "display_char_start": 690,
+        "display_char_end": 910,
+        "raw_block_line_start": 18,
+        "raw_block_line_end": 20,
+        "source_line_start": 36,
+        "source_line_end": 38
+      },
+      "score": 0.42604464292526245,
+      "branch_id": null,
+      "metadata": {
+        "title": "Hủy lịch",
+        "source": "knowledge_base/policies/pol002.md",
+        "version": 1,
+        "category": "policy",
+        "branch_id": null,
+        "references": [],
+        "document_id": "DOC-POL-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "152bd60c-6ac2-5e70-9d02-870528dd0a6c",
+      "document_id": "DOC-FAQ-129",
+      "version": 1,
+      "title": "Hủy lịch có bị thu phí không?",
+      "content": "# Hủy lịch có bị thu phí không?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+      "source": "knowledge_base/faq/faq129.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 0,
+        "display_char_end": 117,
+        "raw_block_line_start": 2,
+        "raw_block_line_end": 4,
+        "source_line_start": 22,
+        "source_line_end": 24
+      },
+      "score": 0.38202574849128723,
+      "branch_id": null,
+      "metadata": {
+        "title": "Hủy lịch có bị thu phí không?",
+        "source": "knowledge_base/faq/faq129.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-002"
+        ],
+        "document_id": "DOC-FAQ-129",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7f8a1f78-681a-539d-8d7e-da15c8cd69f4",
+      "document_id": "DOC-FAQ-160",
+      "version": 1,
+      "title": "Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?",
+      "content": "## Trả lời\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.",
+      "source": "knowledge_base/faq/faq160.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 220,
+        "display_char_end": 395,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.37974813580513,
+      "branch_id": null,
+      "metadata": {
+        "title": "Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?",
+        "source": "knowledge_base/faq/faq160.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-012"
+        ],
+        "document_id": "DOC-FAQ-160",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-002",
+        "chunk_id": "cb6df80f-141d-56df-b971-7f9a7625cb4b",
+        "version": 1,
+        "title": "Hủy lịch",
+        "source": "knowledge_base/policies/pol002.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 454,
+          "display_char_end": 688,
+          "raw_block_line_start": 14,
+          "raw_block_line_end": 16,
+          "source_line_start": 32,
+          "source_line_end": 34
+        },
+        "content": "## fee — Hủy lịch có bị thu phí không?\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+        "score": 0.5430111289024353,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-129",
+        "chunk_id": "3dd2dc49-9ecb-5d40-a513-2982b2fcb28d",
+        "version": 1,
+        "title": "Hủy lịch có bị thu phí không?",
+        "source": "knowledge_base/faq/faq129.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 162,
+          "display_char_end": 368,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nBộ chính sách giả lập không thu phí hủy lịch và không yêu cầu đặt cọc. Không suy ra có khoản tiền cần hoàn khi chưa phát sinh thanh toán; nếu có tranh chấp thanh toán, chuyển nhân viên kiểm tra.",
+        "score": 0.43467748165130615,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-002",
+        "chunk_id": "bf815e78-52bc-5fc8-9e37-7f8db1394c47",
+        "version": 1,
+        "title": "Hủy lịch",
+        "source": "knowledge_base/policies/pol002.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 690,
+          "display_char_end": 910,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 36,
+          "source_line_end": 38
+        },
+        "content": "## late_notice — Tôi báo hủy sát giờ hẹn thì xử lý thế nào?\n\nVẫn ghi nhận yêu cầu, thông báo nhân viên kiểm tra và xác nhận. Không tự đánh dấu khách vi phạm, không tự trừ tiền và không cam kết có khung giờ thay thế ngay.",
+        "score": 0.42604464292526245,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-129",
+        "chunk_id": "152bd60c-6ac2-5e70-9d02-870528dd0a6c",
+        "version": 1,
+        "title": "Hủy lịch có bị thu phí không?",
+        "source": "knowledge_base/faq/faq129.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 0,
+          "display_char_end": 117,
+          "raw_block_line_start": 2,
+          "raw_block_line_end": 4,
+          "source_line_start": 22,
+          "source_line_end": 24
+        },
+        "content": "# Hủy lịch có bị thu phí không?\n\n> Dữ liệu hoàn toàn giả lập của CareConnect Clinic, chỉ dùng phát triển và đánh giá.",
+        "score": 0.38202574849128723,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-160",
+        "chunk_id": "7f8a1f78-681a-539d-8d7e-da15c8cd69f4",
+        "version": 1,
+        "title": "Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?",
+        "source": "knowledge_base/faq/faq160.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 220,
+          "display_char_end": 395,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.",
+        "score": 0.37974813580513,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 3606,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 81.915,
+    "retrieval_total_ms": 809.749,
+    "retrieval_without_embedding_ms": 727.834,
+    "context_ms": 1297.015,
+    "generation_ms": 5280.689,
+    "total_ms": 7389.952
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T18:23:41.825769+00:00",
+      "http_status": 200,
+      "latency_ms": 5278.687,
+      "usage": {
+        "promptTokenCount": 1973,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 2044
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "finished_at": "2026-12-08T18:23:47.110074+00:00"
+}

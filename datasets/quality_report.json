@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "dataset_version": "1.0.0",
+  "snapshot_date": "2026-12-08",
+  "counts": {
+    "branches": 3,
+    "services": 25,
+    "service_prices": 45,
+    "working_hours": 21,
+    "promotions": 6,
+    "policies": 12,
+    "procedures": 10,
+    "faq": 180,
+    "fixtures": 5,
+    "retrieval": 40,
+    "qa": 60,
+    "feedback": 20
+  },
+  "split_counts": {
+    "retrieval": {
+      "dev": 34,
+      "test": 6
+    },
+    "qa": {
+      "dev": 47,
+      "test": 13
+    },
+    "feedback": {
+      "dev": 17,
+      "test": 3
+    }
+  },
+  "error_count": 0,
+  "errors": [],
+  "scope": "Structure, references, eligibility, canonical facts and label provenance. Not chatbot benchmark results."
+}

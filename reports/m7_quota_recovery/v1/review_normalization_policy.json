@@ -1,0 +1,17 @@
+{
+  "version": "retained-json-format-recovery-v1",
+  "normalizer": "scripts/normalize_m74_reviews.py",
+  "normalizer_sha256": "ede36eea27538341959e712cf433b018a8ca9a406b98866ba30f36e71f3e1d69",
+  "study_protocol_sha256": "7a8043096016311c14f6df1760cdf86e588ed2683988897887a162e815a6f8a2",
+  "scope": "development review_error rows with retained raw JSON; before bounded model retry",
+  "api_calls": 0,
+  "raw_json_preserved": true,
+  "original_review_archived": true,
+  "binding_and_sample_id_checks": true,
+  "source_quotes_must_match": true,
+  "score_based_selection": false,
+  "scoring_rubric_changed": false,
+  "fresh_model_judgments_created": false,
+  "validation_lock_may_not_change": true,
+  "note": "Legacy retained-response normalizer accepts object or array shape and information-preserving numeric/Unicode/whitespace formatting; unresolved semantic/witness failures remain invalid."
+}

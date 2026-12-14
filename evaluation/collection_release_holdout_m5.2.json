@@ -1,0 +1,16 @@
+{
+ "stage":"M5.2", "synthetic":true, "split_unit":"conversation",
+ "scope":"Fresh single-turn examples frozen after development fixes; gold routes isolate collector. Does not replace the first 28-conversation run.",
+ "conversations":[
+  {"id":"release-wait","split":"test","categories":["waiting_time"],"turns":[{"query":"Hôm nay tại Bắc An, tôi có đặt lịch trước nhưng đã phải đợi 35 phút.","provided_slots":["branch","incident_time","booking_type","waiting_duration"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-staff","split":"test","categories":["staff_attitude"],"turns":[{"query":"Sáng nay ở Trung Tâm, nhân viên tiếp nhận cáu gắt khi tôi hỏi hướng dẫn.","provided_slots":["branch","incident_time","description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-price","split":"test","categories":["pricing_issue"],"turns":[{"query":"Khám tổng quát ban đầu được báo giá 180 nghìn đồng, nhưng hóa đơn thu cao hơn báo giá đó.","provided_slots":["service","quoted_price","description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-service","split":"test","categories":["service_quality"],"turns":[{"query":"Hôm kia dịch vụ tư vấn dinh dưỡng hướng dẫn quá sơ sài khiến tôi thất vọng.","provided_slots":["service","incident_time","description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-booking","split":"test","categories":["booking_issue"],"turns":[{"query":"Tôi đặt lịch tại Bắc An vào 2026-12-12 lúc 10h, nhưng hệ thống xác nhận nhầm giờ.","provided_slots":["branch","booking_time","description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-refund","split":"test","categories":["refund_issue"],"turns":[{"query":"Với dịch vụ tư vấn dinh dưỡng, tôi đề nghị hoàn khoản đã thanh toán; phía tiếp nhận báo đang kiểm tra và tôi chưa nhận được tiền.","provided_slots":["service","refund_request","refund_status"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-web","split":"test","categories":["website_issue"],"turns":[{"query":"Hôm kia trang tìm chi nhánh trên website không tải được danh sách khi tôi bấm tìm.","provided_slots":["function","incident_time","error_description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-suggestion","split":"test","categories":["suggestion"],"turns":[{"query":"Tôi góp ý nên tăng cỡ chữ trên bảng hướng dẫn ở sảnh để dễ đọc hơn.","provided_slots":["description","desired_change"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-positive","split":"test","categories":["positive_feedback"],"turns":[{"query":"Cảm ơn nhân viên tiếp nhận đã chỉ dẫn rõ ràng, tôi rất hài lòng với trải nghiệm này.","provided_slots":["description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]},
+  {"id":"release-other","split":"test","categories":["other"],"turns":[{"query":"Khu vực ghế chờ có tiếng nhạc quá lớn làm tôi khó chịu.","provided_slots":["description"],"expected_pending":null,"route":"FEEDBACK","stop":null}]}
+ ]
+}

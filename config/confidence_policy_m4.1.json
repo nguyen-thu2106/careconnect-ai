@@ -1,0 +1,14 @@
+{
+  "version": "confidence-estimation-m41-v1",
+  "weights": {"relevance": 0.25, "coverage": 0.30, "grounding": 0.30, "reliability": 0.10, "freshness": 0.05},
+  "max_claims": 24,
+  "grounding_timeout_seconds": 12,
+  "grounding_max_output_tokens": 4096,
+  "max_grounding_http_calls_per_draft": 1,
+  "mandatory_requirement_weight": 2,
+  "optional_requirement_weight": 1,
+  "critical_claim_weight": 2,
+  "ordinary_claim_weight": 1,
+  "answer_threshold": null,
+  "note": "Heuristic component/weighted scores, not calibrated probabilities. Threshold selection and full Decision Engine are M4.2/M4.3."
+}

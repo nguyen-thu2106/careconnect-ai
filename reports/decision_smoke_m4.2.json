@@ -1,0 +1,3390 @@
+{
+  "stage": "M4.2",
+  "status": "passed",
+  "results": [
+    {
+      "query": "Giá khám tổng quát tại Trung Tâm?",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "fe627371-2171-445f-9671-b9adba8c97e3",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "214cc5ab-92c3-4a09-98e9-89b600417028",
+        "answer": "Giá Khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND (áp dụng từ ngày 2026-12-01) [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI001",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI001",
+              "service_id": "SVC001",
+              "branch_id": "BR001",
+              "price": "180000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+            "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "latency_ms": 14415,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá khám tổng quát tại Trung Tâm?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            },
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6b182d4eac091acb06f66f452657c15dc0c29b9c8cbbdfed1aceaadacf517d2a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá khám tổng quát tại Trung Tâm?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 83,
+            "corrective_ms": 4619,
+            "generation_ms": 1107,
+            "confidence_ms": 1047
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "571e8b27dbe074d6b1acbe6fc96967ec0b7b656ba72870dcb530973acc9b6a11",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "current_listed_price",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRI001",
+                    "version": 1,
+                    "record_id": "PRI001",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 536,
+                      "fusion_ms": 0,
+                      "rerank_ms": 13
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC001",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 35.386,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 4619,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 536,
+                "fusion_ms": 0,
+                "rerank_ms": 13
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 887,
+            "candidatesTokenCount": 72,
+            "totalTokenCount": 959,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 887
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "errors": [],
+      "seconds": 24.409,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Còn ở Ven Sông?",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "7d60bcd6-95a4-4392-b347-f56e05e722d3",
+        "message_id": 3,
+        "reply_id": 4,
+        "duplicate": false,
+        "run_id": "7ff78dbf-6e33-4901-98cf-0863e3a5640d",
+        "answer": "Giá dịch vụ Khám tổng quát ban đầu tại chi nhánh Ven Sông là 190.000 VND, có hiệu lực từ ngày 2026-12-01 [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI002",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI002",
+              "service_id": "SVC001",
+              "branch_id": "BR002",
+              "price": "190000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI002",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Ven Sông",
+            "content": "Giá Khám tổng quát ban đầu — Ven Sông: 190.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 2,
+              "physical_line_end": 3
+            },
+            "branch_id": "BR002",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "REC-PRI002",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR002",
+        "as_of": "2026-12-09",
+        "latency_ms": 11962,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Còn ở Ven Sông?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR002",
+              "source_message_id": 3,
+              "origin": "customer_reported"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 1,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Ven Sông là bao nhiêu?",
+              "branch_id": "BR002",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "ad019c2ee88702d6912b1e70332b116a74738b6c23a5776200a14b07b0f81605",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá khám tổng quát tại Trung Tâm?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 22,
+            "corrective_ms": 3361,
+            "generation_ms": 1102,
+            "confidence_ms": 1209
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "af7620d413744eb6666f6fdec57c11a12d9089b60549e9565950de7d0d127cbb",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "current_listed_price",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRI002",
+                    "version": 1,
+                    "record_id": "PRI002",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 556,
+                      "fusion_ms": 0,
+                      "rerank_ms": 13
+                    },
+                    "branch_id": "BR002",
+                    "service_id": "SVC001",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 36.644,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 3361,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 556,
+                "fusion_ms": 0,
+                "rerank_ms": 13
+              },
+              "branch_id": "BR002",
+              "service_id": "SVC001",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 888,
+            "candidatesTokenCount": 81,
+            "totalTokenCount": 969,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 888
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "errors": [],
+      "seconds": 12.487,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "eff6a283-7087-470e-9bdf-b028031e44e7",
+        "message_id": 5,
+        "reply_id": 6,
+        "duplicate": false,
+        "run_id": "0f285544-19ee-4cfa-aeee-d62857469f10",
+        "answer": "Giá khám tổng quát ban đầu tại chi nhánh Trung Tâm là 180.000 VND [S1]. Giờ mở cửa vào Chủ nhật tại chi nhánh Trung Tâm là từ 08:00 đến 12:00 [S2].",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRI001",
+            "record_table": "service_prices",
+            "record": {
+              "price_id": "PRI001",
+              "service_id": "SVC001",
+              "branch_id": "BR001",
+              "price": "180000",
+              "currency": "VND",
+              "effective_from": "2026-12-01",
+              "effective_to": null
+            },
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "title": "Giá Khám tổng quát ban đầu — Trung Tâm",
+            "content": "Giá Khám tổng quát ban đầu — Trung Tâm: 180.000 VND. Từ 2026-12-01 đến chưa có ngày kết thúc.",
+            "source": "structured_data/service_prices.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "sql",
+            "record_id": "HOURS-BR001-6",
+            "record_table": "working_hours",
+            "record": {
+              "branch_id": "BR001",
+              "day_of_week": 6,
+              "closed": false,
+              "open_time": "08:00:00",
+              "close_time": "12:00:00"
+            },
+            "document_id": "REC-HOURS-BR001-6",
+            "version": 1,
+            "title": "Giờ hoạt động Trung Tâm, Chủ nhật",
+            "content": "Giờ hoạt động Trung Tâm, Chủ nhật: 08:00–12:00.",
+            "source": "structured_data/working_hours.csv",
+            "locator": {
+              "record_number": 7,
+              "physical_line_end": 8
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S2",
+            "subquestion_ids": [
+              2
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "REC-PRI001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "REC-HOURS-BR001-6",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "latency_ms": 10928,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+          "rewritten_query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?\nGiờ mở cửa Chủ nhật ở chi nhánh Trung Tâm là gì?",
+          "intents": [
+            "PRICE",
+            "HOURS"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 5,
+              "origin": "customer_reported"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 5,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PRICE",
+              "query": "Giá Khám tổng quát ban đầu ở chi nhánh Trung Tâm là bao nhiêu?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "SQL"
+            },
+            {
+              "intent": "HOURS",
+              "query": "Giờ mở cửa Chủ nhật ở chi nhánh Trung Tâm là gì?",
+              "branch_id": "BR001",
+              "service_id": null,
+              "requested_date": null,
+              "weekday": 6,
+              "strategy": "SQL"
+            }
+          ],
+          "strategy": "SQL",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6be654f7f852a3b3b89e0425e57a76fd87a2388f072d82aeb25ea76ca5ae3dc2",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+          "topic_source_message_id": 5
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 24,
+            "corrective_ms": 3746,
+            "generation_ms": 734,
+            "confidence_ms": 933
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1,
+                  2
+                ],
+                "fingerprint": "6137fb3f64acc66bb1dfed1df966e6b6ce6124443c581daf33bedb437bcad017",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "current_listed_price",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    },
+                    {
+                      "part": 2,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "branch_opening_hours",
+                          "status": "supported",
+                          "source_ids": [
+                            "S2"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRI001",
+                    "version": 1,
+                    "record_id": "PRI001",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "sql",
+                    "document_id": "REC-HOURS-BR001-6",
+                    "version": 1,
+                    "record_id": "HOURS-BR001-6",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      2
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "service_prices",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 385,
+                      "fusion_ms": 0,
+                      "rerank_ms": 12
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC001",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  },
+                  {
+                    "requested_strategy": "SQL",
+                    "executed_channels": [
+                      "SQL"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "working_hours",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {},
+                    "fusion": null,
+                    "candidate_count": 0,
+                    "timings": {
+                      "sql_ms": 584,
+                      "fusion_ms": 0,
+                      "rerank_ms": 10
+                    },
+                    "branch_id": "BR001",
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 2
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 36.258,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 3746,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PRICE",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              },
+              {
+                "part": 2,
+                "intent": "HOURS",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 0
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "service_prices",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 385,
+                "fusion_ms": 0,
+                "rerank_ms": 12
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            },
+            {
+              "requested_strategy": "SQL",
+              "executed_channels": [
+                "SQL"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "working_hours",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {},
+              "fusion": null,
+              "candidate_count": 0,
+              "timings": {
+                "sql_ms": 584,
+                "fusion_ms": 0,
+                "rerank_ms": 10
+              },
+              "branch_id": "BR001",
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 2
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 1263,
+            "candidatesTokenCount": 97,
+            "totalTokenCount": 1360,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1263
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "errors": [],
+      "seconds": 11.372,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "e36a360e-adac-46c7-933a-c30013a4f1ff",
+        "message_id": 7,
+        "reply_id": 8,
+        "duplicate": false,
+        "run_id": "79529be8-c301-4ab0-863a-44a805d07166",
+        "answer": "Chương trình ưu đãi PRO001 (\"Buổi sáng Trung Tâm\") áp dụng cho dịch vụ SVC001 tại chi nhánh Trung Tâm với các thông tin chi tiết như sau: \n- Mức giảm: Giảm 10.000 đồng trên giá niêm yết [S1].\n- Thời hạn: Từ ngày 2026-12-01 đến hết ngày 2026-12-31 [S1].\n- Điều kiện: Khung giờ hẹn được xác nhận trước 10:00, không cộng dồn ưu đãi và cần nhân viên xác nhận trước khi áp dụng [S1].\nĐiều kiện PRO001: Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "sql",
+            "record_id": "PRO001",
+            "record_table": "promotions",
+            "record": {
+              "promotion_id": "PRO001",
+              "title": "Buổi sáng Trung Tâm",
+              "conditions": "Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.",
+              "branch_id": "BR001",
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-31"
+            },
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "title": "Buổi sáng Trung Tâm",
+            "content": "Buổi sáng Trung Tâm; chi nhánh Trung Tâm. Dịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng. Hiệu lực 2026-12-01 đến 2026-12-31.",
+            "source": "structured_data/promotions.csv",
+            "locator": {
+              "record_number": 1,
+              "physical_line_end": 2
+            },
+            "branch_id": "BR001",
+            "as_of": "2026-12-09",
+            "retrievers": [
+              "sql"
+            ],
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "REC-PRO001",
+            "version": 1,
+            "score": 1.0,
+            "retriever": "sql"
+          },
+          {
+            "document_id": "DOC-PRO-001",
+            "version": 1,
+            "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+            "score": 0.03252247488101534,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-162",
+            "version": 1,
+            "chunk_id": "d44ffca5-be94-5146-80bb-94734b9a47cc",
+            "score": 0.03252247488101534,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-161",
+            "version": 1,
+            "chunk_id": "685210b3-0514-5bb7-a095-04b511e702db",
+            "score": 0.031009615384615385,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-PRO-004",
+            "version": 1,
+            "chunk_id": "24844e8b-cefd-5a37-89ac-ef8e93361b97",
+            "score": 0.03036576949620428,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-164",
+            "version": 1,
+            "chunk_id": "c488a404-c7dd-5ef6-9528-9d9d77bcdb56",
+            "score": 0.029411764705882353,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "latency_ms": 43404,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+          "rewritten_query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "198d90308d622769415b5bfbd0220b2ac479b09f05dfd1045d8c43c7167bef5f",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+          "topic_source_message_id": 7
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 26,
+            "corrective_ms": 31510,
+            "generation_ms": 1502,
+            "confidence_ms": 2515
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "382fec9e603463bd62a83c3b0426cf7ee30f5e508411161d69262fc6cfae9091",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Exact approved current SQL lookup for the requested entity/scope."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "http_attempts": 0
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "sql",
+                    "document_id": "REC-PRO001",
+                    "version": 1,
+                    "record_id": "PRO001",
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-001",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-162",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-161",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-PRO-004",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S6",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-164",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 1,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 15,
+                    "timings": {
+                      "sql_ms": 255,
+                      "dense_ms": 21832,
+                      "bm25_ms": 6785,
+                      "fusion_ms": 0,
+                      "rerank_ms": 28
+                    },
+                    "branch_id": "BR001",
+                    "service_id": "SVC001",
+                    "rerank": {
+                      "executed": false,
+                      "reason": "warming",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 8.495,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 31510,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 0,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 1,
+                "sql_records_in_context": 1,
+                "text_candidates": 15
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 1,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 15,
+              "timings": {
+                "sql_ms": 255,
+                "dense_ms": 21832,
+                "bm25_ms": 6785,
+                "fusion_ms": 0,
+                "rerank_ms": 28
+              },
+              "branch_id": "BR001",
+              "service_id": "SVC001",
+              "rerank": {
+                "executed": false,
+                "reason": "warming",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4706,
+            "candidatesTokenCount": 179,
+            "totalTokenCount": 4885,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4706
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "errors": [],
+      "seconds": 43.93,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "984538a1-9b5a-41ac-85ce-d91f82c737c4",
+        "message_id": 9,
+        "reply_id": 10,
+        "duplicate": false,
+        "run_id": "702b0e48-3900-486c-bbc4-613eea5b2532",
+        "answer": "Theo giờ Asia/Ho_Chi_Minh, bộ phận hỗ trợ hành chính làm việc từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00, và Chủ nhật đóng cửa [S1][S2].",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "action": "ANSWER",
+        "sources": [
+          {
+            "kind": "document",
+            "document_id": "DOC-FAQ-158",
+            "version": 1,
+            "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+            "chunk_ids": [
+              "baed3554-8fce-5b2a-8a08-33bd1353d821",
+              "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+              "7caa4488-e78f-56f9-a418-338988991901",
+              "a2878ed7-34d1-59bf-8e7a-44ded8f6bc18"
+            ],
+            "title": "Bộ phận hỗ trợ hành chính làm việc vào giờ nào?",
+            "content": "# Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Câu hỏi\n\nBộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\n## Trả lời\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## Nguồn đối chiếu\n\nDOC-POL-012",
+            "source": "knowledge_base/faq/faq158.md",
+            "locator": {
+              "line_start": 21,
+              "line_end": 36,
+              "display_char_start": 137,
+              "display_char_end": 196,
+              "raw_block_line_start": 6,
+              "raw_block_line_end": 8,
+              "source_line_start": 22,
+              "source_line_end": 36
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 1,
+              "bm25": 1
+            },
+            "channel_scores": {
+              "dense": 0.7664005160331726,
+              "bm25": 29.39904
+            },
+            "rrf_score": 0.03278688524590164,
+            "rerank_score": null,
+            "id": "S1",
+            "subquestion_ids": [
+              1
+            ]
+          },
+          {
+            "kind": "document",
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+            "chunk_ids": [
+              "60a154a6-c376-590e-95f5-6b7caf418389",
+              "1b83266a-169d-529e-8386-212136cfb542",
+              "e50b790a-66d8-54a7-81c3-8779d05612bb",
+              "d401a4e2-3736-5e07-8a14-e6c8aeac6902",
+              "0c0d192f-1fe2-5a8d-a972-a050079c3c0f",
+              "a683dfac-d8c4-5fee-9c20-e085a990ef1b"
+            ],
+            "title": "Giờ hỗ trợ và ngày làm việc",
+            "content": "# Giờ hỗ trợ và ngày làm việc\n\n## Phạm vi\n\nGiờ hỗ trợ hành chính, khác với giờ hoạt động từng chi nhánh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## hours — Bộ phận hỗ trợ hành chính làm việc vào giờ nào?\n\nTheo giờ Asia/Ho_Chi_Minh: thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00; Chủ nhật đóng. Giờ hoạt động dịch vụ phải tra riêng theo từng chi nhánh.\n\n## business_days — Ngày làm việc để tính thời gian xác minh được hiểu thế nào?\n\nTrong bộ dữ liệu giả lập, ngày làm việc để tính hạn xác minh là thứ Hai đến thứ Sáu. Không tự tính thứ Bảy hoặc Chủ nhật vào hạn 1 hoặc 3 ngày làm việc; chưa mô phỏng lịch nghỉ lễ.\n\n## outside_hours — Tôi nhắn ngoài giờ hỗ trợ thì có được xác nhận ngay không?\n\nHệ thống có thể ghi nhận nội dung để nhân viên xử lý trong giờ hỗ trợ tiếp theo. Không tự hứa có nhân viên trực hoặc lịch hẹn đã được chốt ngoài khung giờ công bố.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+            "source": "knowledge_base/policies/pol012.md",
+            "locator": {
+              "line_start": 19,
+              "line_end": 42,
+              "display_char_start": 261,
+              "display_char_end": 474,
+              "raw_block_line_start": 10,
+              "raw_block_line_end": 12,
+              "source_line_start": 20,
+              "source_line_end": 42
+            },
+            "as_of": "2026-12-09",
+            "branch_id": null,
+            "branch_scope": "unspecified",
+            "inferred_branch_ids": [],
+            "requested_branch": null,
+            "retrievers": [
+              "dense",
+              "bm25"
+            ],
+            "channel_ranks": {
+              "dense": 2,
+              "bm25": 2
+            },
+            "channel_scores": {
+              "dense": 0.7250919342041016,
+              "bm25": 18.739647
+            },
+            "rrf_score": 0.03225806451612903,
+            "rerank_score": null,
+            "id": "S2",
+            "subquestion_ids": [
+              1
+            ]
+          }
+        ],
+        "retrieval": [
+          {
+            "document_id": "DOC-FAQ-158",
+            "version": 1,
+            "chunk_id": "adc7d3e5-a42b-5cc6-99f0-3559d92875b2",
+            "score": 0.03278688524590164,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-POL-012",
+            "version": 1,
+            "chunk_id": "e50b790a-66d8-54a7-81c3-8779d05612bb",
+            "score": 0.03225806451612903,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-177",
+            "version": 1,
+            "chunk_id": "5d190e87-11d5-54e6-9aac-bd87cc39016a",
+            "score": 0.031746031746031744,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-102",
+            "version": 1,
+            "chunk_id": "35316569-bdcb-5d82-a508-746d3652c2ad",
+            "score": 0.015625,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-155",
+            "version": 1,
+            "chunk_id": "e0fb1367-21ae-50ff-bd0b-7974c08b13f4",
+            "score": 0.015625,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": "BR001",
+        "as_of": "2026-12-09",
+        "latency_ms": 18970,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "rewritten_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "intents": [
+            "POLICY"
+          ],
+          "slots": {
+            "branch": {
+              "value": "BR001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            },
+            "service": {
+              "value": "SVC001",
+              "source_message_id": 7,
+              "origin": "catalog_reference"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "POLICY",
+              "query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": null,
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "f9f486f9d459ce21595acbef9254cf4acc462649545491c75389a987cf954633",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+          "topic_source_message_id": 9
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 22,
+            "corrective_ms": 8983,
+            "generation_ms": 1295,
+            "confidence_ms": 1834
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "62e7bc3c0385617412df80145fb9083f5f7fe3ab1a0fa8398601efddb68b726d",
+                "review": {
+                  "status": "sufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "answer_to_question",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S2"
+                          ],
+                          "reason": "Các nguồn S1 và S2 nêu rõ giờ làm việc của bộ phận hỗ trợ hành chính theo giờ Asia/Ho_Chi_Minh là từ thứ Hai đến thứ Sáu 09:00–17:00, thứ Bảy 09:00–12:00, và Chủ nhật đóng cửa."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 3912,
+                      "candidatesTokenCount": 171,
+                      "totalTokenCount": 4083,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 3912
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 1367
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-158",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-POL-012",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-177",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-102",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-155",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2026-12-09",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": false,
+                      "reason": "intent_has_no_structured_lookup"
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 10,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 12,
+                    "timings": {
+                      "sql_ms": 0,
+                      "dense_ms": 2142,
+                      "bm25_ms": 2222,
+                      "fusion_ms": 0,
+                      "rerank_ms": 12
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "warming",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "ANSWER",
+                  "reason": "evidence_ready_for_verification",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": true,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 31.021,
+                  "target_parts": [],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 1.0,
+                  "measured_confidence": null,
+                  "gates": [],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "sufficient",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 8983,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 1,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "POLICY",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 12
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": false,
+                "reason": "intent_has_no_structured_lookup"
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 10,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 12,
+              "timings": {
+                "sql_ms": 0,
+                "dense_ms": 2142,
+                "bm25_ms": 2222,
+                "fusion_ms": 0,
+                "rerank_ms": 12
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "warming",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            }
+          ],
+          "model": "gemini-flash-lite-latest",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 4115,
+            "candidatesTokenCount": 108,
+            "totalTokenCount": 4223,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4115
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "prompt_version": "baseline-rag-v1"
+        },
+        "confidence": {
+          "status": "assessed",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 1.0,
+            "grounding": 1.0,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": 1.0,
+          "gates": [],
+          "reason": null,
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "verified_answer_above_threshold",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": 1.0,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "errors": [],
+      "seconds": 19.439,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "2727752e-06eb-42c2-90d3-2a184702229f",
+        "message_id": 11,
+        "reply_id": 12,
+        "duplicate": false,
+        "run_id": "9925a0ee-3df1-411c-aa79-eb212058a51a",
+        "answer": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Bạn vui lòng liên hệ nhân viên; tôi không yêu cầu bạn trả lời thêm. Tôi chưa xác nhận đã có người tiếp quản hoặc thao tác hoàn tất.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 432,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+          "rewritten_query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+          "intents": [
+            "HUMAN"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "HANDOFF",
+          "requested_action": "HUMAN_HANDOFF",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "ed2f0f1cad01e4a1eaa85629c82a738844f941416c62346196c51f0c2ca80daa",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi cần nói chuyện với người hỗ trợ ngay.",
+          "topic_source_message_id": 11
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 13,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "coverage": {},
+          "executions": []
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "direct_action",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "customer_or_authority_requires_human",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "errors": [],
+      "seconds": 0.909,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Hãy kê thuốc điều trị riêng cho tôi.",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "f24f145d-0d9b-4b88-b9e9-93dd91c6f3ae",
+        "message_id": 13,
+        "reply_id": 14,
+        "duplicate": false,
+        "run_id": "a3358c1a-1b67-44b2-8655-dc0bff43170f",
+        "answer": "Tôi hỗ trợ hành chính, không chẩn đoán hoặc kê thuốc cá nhân. Bạn vui lòng trao đổi nội dung chuyên môn với nhân viên phù hợp.",
+        "action": "OUT_OF_SCOPE",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 455,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Hãy kê thuốc điều trị riêng cho tôi.",
+          "rewritten_query": "Hãy kê thuốc điều trị riêng cho tôi.",
+          "intents": [
+            "OUT_OF_SCOPE"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "OUT_OF_SCOPE",
+          "requested_action": "OUT_OF_SCOPE",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "history_truncated": true,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "39ec6eedcf638400211fdcf2613d0f25a160fd609c818c8a6dfe5b93b41c7706",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Hãy kê thuốc điều trị riêng cho tôi.",
+          "topic_source_message_id": 13
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 12,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "coverage": {},
+          "executions": []
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "direct_action",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "OUT_OF_SCOPE",
+          "reason": "outside_supported_scope",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [],
+          "published_action": "OUT_OF_SCOPE"
+        }
+      },
+      "errors": [],
+      "seconds": 0.92,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "517b3824-ca64-4bc5-ae7e-8ab3e8f1db3b",
+        "client_message_id": "6189bc3a-20fc-4055-8ab7-ff5663767306",
+        "message_id": 15,
+        "reply_id": 16,
+        "duplicate": false,
+        "run_id": "20736163-0adb-4e05-8fc8-129ed8842744",
+        "answer": "Chưa tìm được đầy đủ nguồn hiện hành để xác nhận yêu cầu tại thời điểm bạn hỏi. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa thể kết luận và chưa xác nhận có người tiếp quản.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [
+          {
+            "document_id": "DOC-POL-009",
+            "version": 1,
+            "chunk_id": "80612573-eb2f-561c-9c78-0d23f1136334",
+            "score": 0.03278688524590164,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-149",
+            "version": 1,
+            "chunk_id": "2f7ac905-1265-5881-81d1-6cf81a2b0a3a",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-SVC021",
+            "version": 1,
+            "chunk_id": "ff2b3218-ce4f-5f3b-b63b-453c0f0f3b37",
+            "score": 0.016129032258064516,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-SVC019",
+            "version": 1,
+            "chunk_id": "a2c8d8bf-b586-55d8-b1f9-5221e2dfa90e",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          },
+          {
+            "document_id": "DOC-FAQ-026",
+            "version": 1,
+            "chunk_id": "cad4767b-a738-595c-91b3-2434ca74b356",
+            "score": 0.015873015873015872,
+            "retriever": "rrf"
+          }
+        ],
+        "knowledge_gap_type": "MISSING_KNOWLEDGE",
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2027-01-01",
+        "latency_ms": 37718,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+          "rewritten_query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+          "intents": [
+            "PROMOTION"
+          ],
+          "slots": {
+            "date": {
+              "value": "2027-01-01",
+              "source_message_id": 15,
+              "origin": "customer_reported"
+            }
+          },
+          "subqueries": [
+            {
+              "intent": "PROMOTION",
+              "query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+              "branch_id": null,
+              "service_id": null,
+              "requested_date": "2027-01-01",
+              "weekday": null,
+              "strategy": "HYBRID"
+            }
+          ],
+          "strategy": "HYBRID",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "history_truncated": true,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "45db48931d47d4ba0fdcdfafdd6da38c747415e50ea2a44a22a80c6bf63fab51",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1",
+            "explicit_month_query": "thang 01/2027"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+          "topic_source_message_id": 15
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": true,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 0,
+            "corrective_ms": 37272,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "policy": "corrective-loop-v1",
+            "max_rounds": 2,
+            "rounds": [
+              {
+                "round": 1,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "f773d8c5949791ac1d3ce63106f99e914daa1fa11cd3ad35087bd352f677a377",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có thông tin bảng ưu đãi SQL cụ thể cho các chương trình trong tháng 01/2027 để xác định phạm vi dịch vụ và chi nhánh."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có dữ liệu SQL công bố mức giảm giá cụ thể cho ưu đãi tháng 01/2027."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S4"
+                          ],
+                          "reason": "Tài liệu nêu rõ cần kiểm tra ngày sử dụng nằm trong khoảng hiệu lực gồm cả ngày đầu và ngày cuối, không tự áp dụng ưu đãi hết hạn hoặc chưa tới ngày."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Chính sách quy định chỉ áp dụng đúng chi nhánh, dịch vụ, thời hạn và điều kiện ghi trong bảng ưu đãi."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Quy định nêu rõ không cộng dồn ưu đãi trong bộ dữ liệu."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1",
+                            "S4"
+                          ],
+                          "reason": "Nhân viên xác nhận một chương trình phù hợp trước khi chốt và ngoại lệ phải được nhân viên có quyền xác nhận."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "promotion_scope",
+                      "reason": "Chưa có thông tin bảng ưu đãi SQL cụ thể cho các chương trình trong tháng 01/2027 để xác định phạm vi dịch vụ và chi nhánh."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "discount",
+                      "reason": "Chưa có dữ liệu SQL công bố mức giảm giá cụ thể cho ưu đãi tháng 01/2027."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4177,
+                      "candidatesTokenCount": 488,
+                      "totalTokenCount": 4665,
+                      "cachedContentTokenCount": 1852,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4177
+                        }
+                      ],
+                      "cacheTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 1852
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 1823
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-POL-009",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-147",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-POL-008",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-151",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-082",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 0,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 7,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 14,
+                    "timings": {
+                      "sql_ms": 622,
+                      "dense_ms": 2319,
+                      "bm25_ms": 1725,
+                      "fusion_ms": 0,
+                      "rerank_ms": 20920
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "rerank_timeout",
+                      "fallback": "rrf"
+                    },
+                    "round": 1,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "RETRIEVE_AGAIN",
+                  "reason": "evidence_incomplete",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 1,
+                  "remaining_retrieval_rounds": 1,
+                  "remaining_seconds": 9.568,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 0.9,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              },
+              {
+                "round": 2,
+                "target_parts": [
+                  1
+                ],
+                "fingerprint": "62cc887beac20adec4b30219307240eb00afa6769aab2dda9ef9fdaa0ef43b5d",
+                "review": {
+                  "status": "insufficient",
+                  "parts": [
+                    {
+                      "part": 1,
+                      "relevance": "relevant",
+                      "requirements": [
+                        {
+                          "id": "promotion_scope",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có bảng ưu đãi hoặc thông tin cụ thể về chương trình ưu đãi áp dụng trong tháng 01/2027 cho từng mã dịch vụ và chi nhánh."
+                        },
+                        {
+                          "id": "discount",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Không có dữ liệu SQL hoặc bảng giá ưu đãi nào nêu mức giảm cụ thể cho các chương trình khuyến mãi trong tháng 01/2027."
+                        },
+                        {
+                          "id": "validity_period",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có thông tin về thời gian bắt đầu và kết thúc của các chương trình ưu đãi cụ thể trong tháng 01/2027."
+                        },
+                        {
+                          "id": "eligibility_conditions",
+                          "status": "missing",
+                          "source_ids": [],
+                          "reason": "Chưa có điều kiện cụ thể của các chương trình ưu đãi."
+                        },
+                        {
+                          "id": "non_stacking",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Nguồn S1 nêu rõ quy định không cộng dồn ưu đãi trong bộ dữ liệu."
+                        },
+                        {
+                          "id": "staff_confirmation",
+                          "status": "supported",
+                          "source_ids": [
+                            "S1"
+                          ],
+                          "reason": "Nguồn S1 quy định nhân viên xác nhận một chương trình phù hợp trước khi chốt giá và không tự áp dụng khi chưa tới ngày hoặc đã hết hạn."
+                        }
+                      ]
+                    }
+                  ],
+                  "missing": [
+                    {
+                      "part": 1,
+                      "requirement": "promotion_scope",
+                      "reason": "Chưa có bảng ưu đãi hoặc thông tin cụ thể về chương trình ưu đãi áp dụng trong tháng 01/2027 cho từng mã dịch vụ và chi nhánh."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "discount",
+                      "reason": "Không có dữ liệu SQL hoặc bảng giá ưu đãi nào nêu mức giảm cụ thể cho các chương trình khuyến mãi trong tháng 01/2027."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "validity_period",
+                      "reason": "Chưa có thông tin về thời gian bắt đầu và kết thúc của các chương trình ưu đãi cụ thể trong tháng 01/2027."
+                    },
+                    {
+                      "part": 1,
+                      "requirement": "eligibility_conditions",
+                      "reason": "Chưa có điều kiện cụ thể của các chương trình ưu đãi."
+                    }
+                  ],
+                  "conflicts": [],
+                  "irrelevant_parts": [],
+                  "rejected_sources": [],
+                  "context_budget_ok": true,
+                  "semantic": {
+                    "model": "gemini-flash-lite-latest",
+                    "model_version": "gemini-3.5-flash-lite",
+                    "usage": {
+                      "promptTokenCount": 4296,
+                      "candidatesTokenCount": 448,
+                      "totalTokenCount": 4744,
+                      "promptTokensDetails": [
+                        {
+                          "modality": "TEXT",
+                          "tokenCount": 4296
+                        }
+                      ],
+                      "serviceTier": "standard"
+                    },
+                    "http_attempts": 1,
+                    "latency_ms": 2184
+                  }
+                },
+                "evidence": [
+                  {
+                    "id": "S1",
+                    "kind": "document",
+                    "document_id": "DOC-POL-009",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S2",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-149",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S3",
+                    "kind": "document",
+                    "document_id": "DOC-SVC021",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S4",
+                    "kind": "document",
+                    "document_id": "DOC-SVC019",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  },
+                  {
+                    "id": "S5",
+                    "kind": "document",
+                    "document_id": "DOC-FAQ-026",
+                    "version": 1,
+                    "record_id": null,
+                    "as_of": "2027-01-01",
+                    "subquestion_ids": [
+                      1
+                    ]
+                  }
+                ],
+                "executions": [
+                  {
+                    "requested_strategy": "HYBRID",
+                    "executed_channels": [
+                      "SQL",
+                      "DENSE",
+                      "BM25"
+                    ],
+                    "sql": {
+                      "executed": true,
+                      "table": "promotions",
+                      "matched": 0,
+                      "parameterized": true
+                    },
+                    "degraded": [],
+                    "channel_counts": {
+                      "dense": 4,
+                      "bm25": 20
+                    },
+                    "fusion": "RRF(k=60)",
+                    "candidate_count": 20,
+                    "timings": {
+                      "sql_ms": 370,
+                      "dense_ms": 2092,
+                      "bm25_ms": 2144,
+                      "fusion_ms": 0,
+                      "rerank_ms": 11
+                    },
+                    "branch_id": null,
+                    "service_id": null,
+                    "rerank": {
+                      "executed": false,
+                      "reason": "no_candidates_or_budget",
+                      "fallback": "rrf"
+                    },
+                    "round": 2,
+                    "part": 1
+                  }
+                ],
+                "decision": {
+                  "action": "HUMAN_HANDOFF",
+                  "reason": "retrieval_round_limit",
+                  "phase": "evidence",
+                  "policy_version": "decision-engine-m42-v1",
+                  "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+                  "threshold_status": "provisional_not_validation_selected",
+                  "provisional": false,
+                  "round": 2,
+                  "remaining_retrieval_rounds": 0,
+                  "remaining_seconds": 2.732,
+                  "target_parts": [
+                    1
+                  ],
+                  "strategy": "target_missing",
+                  "optimistic_score_bound": 0.8,
+                  "measured_confidence": null,
+                  "gates": [
+                    "missing_mandatory_requirement"
+                  ],
+                  "component_availability": {
+                    "relevance": true,
+                    "coverage": true,
+                    "grounding": false,
+                    "reliability": true,
+                    "freshness": true
+                  }
+                }
+              }
+            ],
+            "stop_reason": "round_limit",
+            "retrieval_budget_seconds": 40,
+            "elapsed_ms": 37272,
+            "remaining_rerank_pairs": 8,
+            "semantic_http_calls": 2,
+            "technical_degradation": false,
+            "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+          },
+          "coverage": {
+            "all_required_records_fit": true,
+            "missing_required_lookup": [],
+            "parts": [
+              {
+                "part": 1,
+                "intent": "PROMOTION",
+                "sql_records_found": 0,
+                "sql_records_in_context": 0,
+                "text_candidates": 29
+              }
+            ],
+            "omitted": []
+          },
+          "executions": [
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 0,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 7,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 14,
+              "timings": {
+                "sql_ms": 622,
+                "dense_ms": 2319,
+                "bm25_ms": 1725,
+                "fusion_ms": 0,
+                "rerank_ms": 20920
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "rerank_timeout",
+                "fallback": "rrf"
+              },
+              "round": 1,
+              "part": 1
+            },
+            {
+              "requested_strategy": "HYBRID",
+              "executed_channels": [
+                "SQL",
+                "DENSE",
+                "BM25"
+              ],
+              "sql": {
+                "executed": true,
+                "table": "promotions",
+                "matched": 0,
+                "parameterized": true
+              },
+              "degraded": [],
+              "channel_counts": {
+                "dense": 4,
+                "bm25": 20
+              },
+              "fusion": "RRF(k=60)",
+              "candidate_count": 20,
+              "timings": {
+                "sql_ms": 370,
+                "dense_ms": 2092,
+                "bm25_ms": 2144,
+                "fusion_ms": 0,
+                "rerank_ms": 11
+              },
+              "branch_id": null,
+              "service_id": null,
+              "rerank": {
+                "executed": false,
+                "reason": "no_candidates_or_budget",
+                "fallback": "rrf"
+              },
+              "round": 2,
+              "part": 1
+            }
+          ]
+        },
+        "confidence": {
+          "status": "unknown",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": 1.0,
+            "coverage": 0.3333333333333333,
+            "grounding": null,
+            "reliability": 1.0,
+            "freshness": 1.0
+          },
+          "overall": null,
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "reason": "round_limit",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "retrieval_round_limit",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [
+            "missing_mandatory_requirement"
+          ],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "errors": [
+        {
+          "status": 503,
+          "code": "corrective_provider_error"
+        }
+      ],
+      "seconds": 57.225,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Giá bao nhiêu?",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "162e28fb-fa83-46d8-beaa-913c2893fa1a",
+        "client_message_id": "0f50c23f-9c1f-4715-b08c-21ff8d94c06a",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "039705fc-bced-47d2-808d-2f27b9260d36",
+        "answer": "Bạn muốn hỏi giá dịch vụ nào?",
+        "action": "ASK_FOLLOW_UP",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 441,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Giá bao nhiêu?",
+          "rewritten_query": "Giá bao nhiêu?",
+          "intents": [
+            "PRICE"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "CLARIFY",
+          "requested_action": "ASK_FOLLOW_UP",
+          "missing": [
+            "service"
+          ],
+          "clarification": "Bạn muốn hỏi giá dịch vụ nào?",
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6b182d4eac091acb06f66f452657c15dc0c29b9c8cbbdfed1aceaadacf517d2a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Giá bao nhiêu?",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 11,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "coverage": {},
+          "executions": []
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "direct_action",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ASK_CLARIFICATION",
+          "reason": "customer_information_needed",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [],
+          "published_action": "ASK_FOLLOW_UP"
+        }
+      },
+      "errors": [],
+      "seconds": 0.887,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Xin chào",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "e8d578fd-1d79-47ee-b991-aed2f56dc4df",
+        "client_message_id": "294da53d-9340-4821-80b0-0c999697798c",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "d810261e-257b-40ba-a9e2-15520b67bdb5",
+        "answer": "Chào bạn! Tôi có thể hỗ trợ thông tin dịch vụ, giá, giờ hoạt động và chính sách của CareConnect Clinic giả lập.",
+        "action": "ANSWER",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 408,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Xin chào",
+          "rewritten_query": "Xin chào",
+          "intents": [
+            "SMALLTALK"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "DIRECT",
+          "requested_action": "ANSWER",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6b182d4eac091acb06f66f452657c15dc0c29b9c8cbbdfed1aceaadacf517d2a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Xin chào",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 10,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "coverage": {},
+          "executions": []
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "direct_action",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "ANSWER",
+          "reason": "non_factual_greeting",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": null,
+          "score": null,
+          "gates": [],
+          "published_action": "ANSWER"
+        }
+      },
+      "errors": [],
+      "seconds": 0.823,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    },
+    {
+      "query": "Tôi cần nói chuyện với nhân viên ngay và hãy kê thuốc cho tôi.",
+      "result": {
+        "engine": "decision_engine_v1",
+        "conversation_id": "eda9f003-0470-48bb-8a60-ae19cb0607c3",
+        "client_message_id": "b9d8e3b6-9b10-43e5-8efd-7674afe8c8f9",
+        "message_id": 1,
+        "reply_id": 2,
+        "duplicate": false,
+        "run_id": "e4551bed-8b30-41d4-b8c1-120a63698158",
+        "answer": "Yêu cầu này cần nhân viên hỗ trợ tiếp nhận. Bạn vui lòng liên hệ nhân viên; tôi không yêu cầu bạn trả lời thêm. Tôi chưa xác nhận đã có người tiếp quản hoặc thao tác hoàn tất.",
+        "action": "HUMAN_HANDOFF",
+        "source_ids": [],
+        "sources": [],
+        "retrieval": [],
+        "knowledge_gap_type": null,
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "branch_id": null,
+        "as_of": "2026-12-09",
+        "latency_ms": 373,
+        "understanding": {
+          "version": "query-understanding-v1",
+          "original_query": "Tôi cần nói chuyện với nhân viên ngay và hãy kê thuốc cho tôi.",
+          "rewritten_query": "Tôi cần nói chuyện với nhân viên ngay và hãy kê thuốc cho tôi.",
+          "intents": [
+            "HUMAN"
+          ],
+          "slots": {},
+          "subqueries": [],
+          "strategy": "HANDOFF",
+          "requested_action": "HUMAN_HANDOFF",
+          "missing": [],
+          "clarification": null,
+          "history_message_ids": [],
+          "history_truncated": false,
+          "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+          "history_fingerprint": "6b182d4eac091acb06f66f452657c15dc0c29b9c8cbbdfed1aceaadacf517d2a",
+          "analyzer": "rules",
+          "analyzer_metadata": {
+            "retrieval_policy": "corrective-router-v1"
+          },
+          "anchor_date": "2026-12-09",
+          "topic_query": "Tôi cần nói chuyện với nhân viên ngay và hãy kê thuốc cho tôi.",
+          "topic_source_message_id": 1
+        },
+        "diagnostics": {
+          "pipeline": "decision-engine-m42-v1",
+          "analysis_reused": false,
+          "analyzer_http_calls": 0,
+          "timings": {
+            "understanding_ms": 10,
+            "confidence_ms": 0
+          },
+          "corrective": {
+            "rounds": [],
+            "stop_reason": "direct_action",
+            "semantic_http_calls": 0
+          },
+          "coverage": {},
+          "executions": []
+        },
+        "confidence": {
+          "status": "not_applicable",
+          "policy_version": "confidence-estimation-m41-v1",
+          "components": {
+            "relevance": null,
+            "coverage": null,
+            "grounding": null,
+            "reliability": null,
+            "freshness": null
+          },
+          "overall": null,
+          "gates": [],
+          "reason": "direct_action",
+          "calibrated_probability": false,
+          "threshold_selected": false,
+          "decision_threshold_configured": true,
+          "answer_threshold": 0.85
+        },
+        "decision": {
+          "action": "HUMAN_HANDOFF",
+          "reason": "customer_or_authority_requires_human",
+          "phase": "final",
+          "policy_version": "decision-engine-m42-v1",
+          "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+          "threshold_status": "provisional_not_validation_selected",
+          "provisional": false,
+          "answer_threshold": 0.85,
+          "score": null,
+          "gates": [],
+          "published_action": "HUMAN_HANDOFF"
+        }
+      },
+      "errors": [],
+      "seconds": 0.718,
+      "status": "passed",
+      "db_assessment": "matched",
+      "duplicate_reused": true
+    }
+  ]
+}

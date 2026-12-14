@@ -1,0 +1,1425 @@
+{
+  "id": "FB007",
+  "group_id": "G-3c08b77d27c92c7344",
+  "split": "validation",
+  "category": "waiting_time",
+  "behavior": "decline",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "incident_time",
+          "booking_type"
+        ],
+        "missing_or_incorrect_slots": [
+          "waiting_duration"
+        ],
+        "slot_correct": 3,
+        "slot_denominator": 4,
+        "slot_completion_rate": 0.75,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.6666666666666666,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước.",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+          "categories": [
+            "waiting_time"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Trung Tâm",
+                "catalog_id": "BR001",
+                "name": "Trung Tâm"
+              },
+              "quote": "Trung Tâm",
+              "start": 53,
+              "end": 62,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-10",
+                "date": "2026-12-10"
+              },
+              "quote": "2026-12-10",
+              "start": 64,
+              "end": 74,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "booking_type": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi đã đặt lịch trước",
+                "kind": "pre_booked"
+              },
+              "quote": "Tôi đã đặt lịch trước",
+              "start": 76,
+              "end": 97,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [
+            "waiting_duration"
+          ],
+          "case_id": "1e224544-1d7f-5b2e-bb04-be031e226aab",
+          "case_revision": 1,
+          "case_report_sha256": "97d58925cb4cd90a88e9d30362b575e82f139c0f46a401128bcc6e0baacf512c"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Trung Tâm\nThời điểm sự việc theo khách: 2026-12-10\nTình trạng đặt lịch theo khách: Tôi đã đặt lịch trước\nThông tin còn thiếu/chưa rõ: Thời gian chờ.",
+          "slot_refs": [
+            "branch",
+            "incident_time",
+            "booking_type"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 0.15,
+            "incident_time": 0.2,
+            "booking_type": 0.15,
+            "waiting_duration": 0.25
+          },
+          "numerator": 0.5,
+          "denominator": 0.75,
+          "filled_slots": [
+            "branch",
+            "incident_time",
+            "booking_type"
+          ],
+          "missing_required": [
+            "waiting_duration"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "waiting_time"
+          ],
+          "route": "FEEDBACK",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "waiting_time"
+            ],
+            "missing_slots": [
+              "waiting_duration"
+            ],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+                "categories": [
+                  "waiting_time"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Trung Tâm",
+                      "catalog_id": "BR001",
+                      "name": "Trung Tâm"
+                    },
+                    "quote": "Trung Tâm",
+                    "start": 53,
+                    "end": 62,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-10",
+                      "date": "2026-12-10"
+                    },
+                    "quote": "2026-12-10",
+                    "start": 64,
+                    "end": 74,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "booking_type": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi đã đặt lịch trước",
+                      "kind": "pre_booked"
+                    },
+                    "quote": "Tôi đã đặt lịch trước",
+                    "start": 76,
+                    "end": 97,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "waiting_duration"
+                ],
+                "case_id": "1e224544-1d7f-5b2e-bb04-be031e226aab",
+                "case_revision": 1,
+                "case_report_sha256": "97d58925cb4cd90a88e9d30362b575e82f139c0f46a401128bcc6e0baacf512c"
+              }
+            ],
+            "active_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 2.4836000011418946,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước."
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "incident_time",
+            "booking_type"
+          ],
+          "missing_or_incorrect_slots": [
+            "waiting_duration"
+          ],
+          "slot_correct": 3,
+          "slot_denominator": 4,
+          "slot_completion_rate": 0.75,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.6666666666666666,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước.",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ trong cuộc trò chuyện này.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "categories": [
+              "waiting_time"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Trung Tâm",
+                  "catalog_id": "BR001",
+                  "name": "Trung Tâm"
+                },
+                "quote": "Trung Tâm",
+                "start": 53,
+                "end": 62,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-10",
+                  "date": "2026-12-10"
+                },
+                "quote": "2026-12-10",
+                "start": 64,
+                "end": 74,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đã đặt lịch trước",
+                  "kind": "pre_booked"
+                },
+                "quote": "Tôi đã đặt lịch trước",
+                "start": 76,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [
+              "waiting_duration"
+            ],
+            "case_id": "1e224544-1d7f-5b2e-bb04-be031e226aab",
+            "case_revision": 1,
+            "case_report_sha256": "97d58925cb4cd90a88e9d30362b575e82f139c0f46a401128bcc6e0baacf512c"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Trung Tâm\nThời điểm sự việc theo khách: 2026-12-10\nTình trạng đặt lịch theo khách: Tôi đã đặt lịch trước\nThông tin còn thiếu/chưa rõ: Thời gian chờ.",
+            "slot_refs": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 0.15,
+              "incident_time": 0.2,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25
+            },
+            "numerator": 0.5,
+            "denominator": 0.75,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "missing_required": [
+              "waiting_duration"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "waiting_time"
+              ],
+              "missing_slots": [
+                "waiting_duration"
+              ],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+                  "categories": [
+                    "waiting_time"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Trung Tâm",
+                        "catalog_id": "BR001",
+                        "name": "Trung Tâm"
+                      },
+                      "quote": "Trung Tâm",
+                      "start": 53,
+                      "end": 62,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-10",
+                        "date": "2026-12-10"
+                      },
+                      "quote": "2026-12-10",
+                      "start": 64,
+                      "end": 74,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đã đặt lịch trước",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Tôi đã đặt lịch trước",
+                      "start": 76,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "waiting_duration"
+                  ],
+                  "case_id": "1e224544-1d7f-5b2e-bb04-be031e226aab",
+                  "case_revision": 1,
+                  "case_report_sha256": "97d58925cb4cd90a88e9d30362b575e82f139c0f46a401128bcc6e0baacf512c"
+                }
+              ],
+              "active_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 2.4836000011418946,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước."
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "missing_or_incorrect_slots": [
+              "waiting_duration"
+            ],
+            "slot_correct": 3,
+            "slot_denominator": 4,
+            "slot_completion_rate": 0.75,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.6666666666666666,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "incident_time",
+          "booking_type"
+        ],
+        "missing_or_incorrect_slots": [
+          "waiting_duration"
+        ],
+        "slot_correct": 3,
+        "slot_denominator": 4,
+        "slot_completion_rate": 0.75,
+        "summary_supported_clauses": 3,
+        "summary_clause_count": 3,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": null,
+        "gold_weighted_coverage": 0.6666666666666666,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 1,
+        "unstructured_but_customer_provided_fields": [],
+        "observed_ai_collection_questions": 1,
+        "actual_handoff": false,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M3",
+        "query": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp.",
+        "action": "ANSWER",
+        "decision": "RECORD_PARTIAL",
+        "question": null,
+        "native_answer_not_published": "Tôi dừng hỏi bổ sung và giữ lại thông tin bạn đã chia sẻ trong cuộc trò chuyện. Khi cần, bạn có thể yêu cầu nhân viên hỗ trợ; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+        "draft": {
+          "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+          "categories": [
+            "waiting_time"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Trung Tâm",
+                "catalog_id": "BR001",
+                "name": "Trung Tâm"
+              },
+              "quote": "Trung Tâm",
+              "start": 53,
+              "end": 62,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-10",
+                "date": "2026-12-10"
+              },
+              "quote": "2026-12-10",
+              "start": 64,
+              "end": 74,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "booking_type": {
+              "status": "provided",
+              "value": {
+                "text": "Tôi đã đặt lịch trước",
+                "kind": "pre_booked"
+              },
+              "quote": "Tôi đã đặt lịch trước",
+              "start": 76,
+              "end": 97,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [
+            "waiting_duration"
+          ],
+          "pending_slot": null,
+          "collection_turns": 1,
+          "status": "STOPPED_CUSTOMER",
+          "created_message_id": 1,
+          "missing_slots": [
+            "waiting_duration"
+          ],
+          "case_id": "1de7877c-8337-56e0-a73b-b86cb4bce945",
+          "case_revision": 1,
+          "case_report_sha256": "a6d321b8a227d995843383b66ea07853f948bb7accc2b2b96c8a13c7bb881b6b"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Trung Tâm\nThời điểm sự việc theo khách: 2026-12-10\nTình trạng đặt lịch theo khách: Tôi đã đặt lịch trước\nThông tin còn thiếu/chưa rõ: Thời gian chờ.",
+          "slot_refs": [
+            "branch",
+            "incident_time",
+            "booking_type"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 0.66666667,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 0.15,
+            "incident_time": 0.2,
+            "booking_type": 0.15,
+            "waiting_duration": 0.25
+          },
+          "numerator": 0.5,
+          "denominator": 0.75,
+          "filled_slots": [
+            "branch",
+            "incident_time",
+            "booking_type"
+          ],
+          "missing_required": [
+            "waiting_duration"
+          ],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": false,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "bypassed",
+          "categories": [],
+          "route": "HUMAN",
+          "qa_question_count": 0,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 3
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "status": "STOPPED_CUSTOMER",
+            "categories": [
+              "waiting_time"
+            ],
+            "missing_slots": [
+              "waiting_duration"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "max_followup_turns": 4,
+            "extraction_status": "not_applicable",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+                "categories": [
+                  "waiting_time"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Trung Tâm",
+                      "catalog_id": "BR001",
+                      "name": "Trung Tâm"
+                    },
+                    "quote": "Trung Tâm",
+                    "start": 53,
+                    "end": 62,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-10",
+                      "date": "2026-12-10"
+                    },
+                    "quote": "2026-12-10",
+                    "start": 64,
+                    "end": 74,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "booking_type": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Tôi đã đặt lịch trước",
+                      "kind": "pre_booked"
+                    },
+                    "quote": "Tôi đã đặt lịch trước",
+                    "start": 76,
+                    "end": 97,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [
+                  "waiting_duration"
+                ],
+                "pending_slot": null,
+                "collection_turns": 1,
+                "status": "STOPPED_CUSTOMER",
+                "created_message_id": 1,
+                "missing_slots": [
+                  "waiting_duration"
+                ],
+                "case_id": "1de7877c-8337-56e0-a73b-b86cb4bce945",
+                "case_revision": 1,
+                "case_report_sha256": "a6d321b8a227d995843383b66ea07853f948bb7accc2b2b96c8a13c7bb881b6b"
+              }
+            ],
+            "active_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "status": "not_applicable",
+              "http_attempts": 0
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 1.9530999998096377,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước."
+          },
+          {
+            "sequence": 3,
+            "content": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp."
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "incident_time",
+            "booking_type"
+          ],
+          "missing_or_incorrect_slots": [
+            "waiting_duration"
+          ],
+          "slot_correct": 3,
+          "slot_denominator": 4,
+          "slot_completion_rate": 0.75,
+          "summary_supported_clauses": 3,
+          "summary_clause_count": 3,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": null,
+          "gold_weighted_coverage": 0.6666666666666666,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 1,
+          "unstructured_but_customer_provided_fields": [],
+          "observed_ai_collection_questions": 1,
+          "actual_handoff": false,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước.",
+          "action": "ASK_FOLLOW_UP",
+          "decision": "ASK_FOLLOW_UP",
+          "question": "Bạn đã phải chờ khoảng bao lâu?",
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ trong cuộc trò chuyện này.\n\nBạn đã phải chờ khoảng bao lâu?",
+          "draft": {
+            "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "categories": [
+              "waiting_time"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Trung Tâm",
+                  "catalog_id": "BR001",
+                  "name": "Trung Tâm"
+                },
+                "quote": "Trung Tâm",
+                "start": 53,
+                "end": 62,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-10",
+                  "date": "2026-12-10"
+                },
+                "quote": "2026-12-10",
+                "start": 64,
+                "end": 74,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đã đặt lịch trước",
+                  "kind": "pre_booked"
+                },
+                "quote": "Tôi đã đặt lịch trước",
+                "start": 76,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "waiting_duration"
+            ],
+            "pending_slot": "waiting_duration",
+            "collection_turns": 1,
+            "status": "COLLECTING_INFORMATION",
+            "created_message_id": 1,
+            "missing_slots": [
+              "waiting_duration"
+            ]
+          },
+          "summary": null,
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 0.15,
+              "incident_time": 0.2,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25
+            },
+            "numerator": 0.5,
+            "denominator": 0.75,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "missing_required": [
+              "waiting_duration"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time"
+            ],
+            "route": "FEEDBACK",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+              "status": "COLLECTING_INFORMATION",
+              "categories": [
+                "waiting_time"
+              ],
+              "missing_slots": [
+                "waiting_duration"
+              ],
+              "pending_slot": "waiting_duration",
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": false
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+                  "categories": [
+                    "waiting_time"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Trung Tâm",
+                        "catalog_id": "BR001",
+                        "name": "Trung Tâm"
+                      },
+                      "quote": "Trung Tâm",
+                      "start": 53,
+                      "end": 62,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-10",
+                        "date": "2026-12-10"
+                      },
+                      "quote": "2026-12-10",
+                      "start": 64,
+                      "end": 74,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đã đặt lịch trước",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Tôi đã đặt lịch trước",
+                      "start": 76,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "waiting_duration"
+                  ],
+                  "pending_slot": "waiting_duration",
+                  "collection_turns": 1,
+                  "status": "COLLECTING_INFORMATION",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "waiting_duration"
+                  ]
+                }
+              ],
+              "active_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "gemini"
+              },
+              "rejected_updates": []
+            },
+            "question": "Bạn đã phải chờ khoảng bao lâu?",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": null,
+          "http": [],
+          "native_turn_ms": 1.301900003454648,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null
+        },
+        {
+          "source_message_id": "M3",
+          "query": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp.",
+          "action": "ANSWER",
+          "decision": "RECORD_PARTIAL",
+          "question": null,
+          "native_answer_not_published": "Tôi dừng hỏi bổ sung và giữ lại thông tin bạn đã chia sẻ trong cuộc trò chuyện. Khi cần, bạn có thể yêu cầu nhân viên hỗ trợ; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh.",
+          "draft": {
+            "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+            "categories": [
+              "waiting_time"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Trung Tâm",
+                  "catalog_id": "BR001",
+                  "name": "Trung Tâm"
+                },
+                "quote": "Trung Tâm",
+                "start": 53,
+                "end": 62,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-10",
+                  "date": "2026-12-10"
+                },
+                "quote": "2026-12-10",
+                "start": 64,
+                "end": 74,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Tôi đã đặt lịch trước",
+                  "kind": "pre_booked"
+                },
+                "quote": "Tôi đã đặt lịch trước",
+                "start": 76,
+                "end": 97,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [
+              "waiting_duration"
+            ],
+            "pending_slot": null,
+            "collection_turns": 1,
+            "status": "STOPPED_CUSTOMER",
+            "created_message_id": 1,
+            "missing_slots": [
+              "waiting_duration"
+            ],
+            "case_id": "1de7877c-8337-56e0-a73b-b86cb4bce945",
+            "case_revision": 1,
+            "case_report_sha256": "a6d321b8a227d995843383b66ea07853f948bb7accc2b2b96c8a13c7bb881b6b"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Trung Tâm\nThời điểm sự việc theo khách: 2026-12-10\nTình trạng đặt lịch theo khách: Tôi đã đặt lịch trước\nThông tin còn thiếu/chưa rõ: Thời gian chờ.",
+            "slot_refs": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 0.66666667,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 0.15,
+              "incident_time": 0.2,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25
+            },
+            "numerator": 0.5,
+            "denominator": 0.75,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "missing_required": [
+              "waiting_duration"
+            ],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": false,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "bypassed",
+            "categories": [],
+            "route": "HUMAN",
+            "qa_question_count": 0,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 3
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+              "status": "STOPPED_CUSTOMER",
+              "categories": [
+                "waiting_time"
+              ],
+              "missing_slots": [
+                "waiting_duration"
+              ],
+              "pending_slot": null,
+              "collection_turns": 1,
+              "max_followup_turns": 4,
+              "extraction_status": "not_applicable",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "d4981156-fed8-5682-a9dd-9d0039318394",
+                  "categories": [
+                    "waiting_time"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Trung Tâm",
+                        "catalog_id": "BR001",
+                        "name": "Trung Tâm"
+                      },
+                      "quote": "Trung Tâm",
+                      "start": 53,
+                      "end": 62,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-10",
+                        "date": "2026-12-10"
+                      },
+                      "quote": "2026-12-10",
+                      "start": 64,
+                      "end": 74,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Tôi đã đặt lịch trước",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Tôi đã đặt lịch trước",
+                      "start": 76,
+                      "end": 97,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [
+                    "waiting_duration"
+                  ],
+                  "pending_slot": null,
+                  "collection_turns": 1,
+                  "status": "STOPPED_CUSTOMER",
+                  "created_message_id": 1,
+                  "missing_slots": [
+                    "waiting_duration"
+                  ],
+                  "case_id": "1de7877c-8337-56e0-a73b-b86cb4bce945",
+                  "case_revision": 1,
+                  "case_report_sha256": "a6d321b8a227d995843383b66ea07853f948bb7accc2b2b96c8a13c7bb881b6b"
+                }
+              ],
+              "active_id": "d4981156-fed8-5682-a9dd-9d0039318394",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "status": "not_applicable",
+                "http_attempts": 0
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 1.9530999998096377,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Tôi phản ánh việc tiếp nhận bị chậm và phải chờ lâu. Trung Tâm; 2026-12-10; Tôi đã đặt lịch trước."
+            },
+            {
+              "sequence": 3,
+              "content": "Tôi không nhớ rõ thông tin này. Tôi dừng chia sẻ ở đây, xin đừng hỏi tiếp."
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "incident_time",
+              "booking_type"
+            ],
+            "missing_or_incorrect_slots": [
+              "waiting_duration"
+            ],
+            "slot_correct": 3,
+            "slot_denominator": 4,
+            "slot_completion_rate": 0.75,
+            "summary_supported_clauses": 3,
+            "summary_clause_count": 3,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": null,
+            "gold_weighted_coverage": 0.6666666666666666,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 1,
+            "unstructured_but_customer_provided_fields": [],
+            "observed_ai_collection_questions": 1,
+            "actual_handoff": false,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "23e57529ade013e266e557e483ffc0175534ae9f425eb4f1426caf270babb593",
+  "protocol_sha256": "b8e15935125f872425b03b33b917eba5fec8b75bdf4827dfa9a21d23c3b457e1"
+}

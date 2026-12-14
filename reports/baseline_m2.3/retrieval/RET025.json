@@ -1,0 +1,354 @@
+{
+  "id": "RET025",
+  "split": "dev",
+  "route": "vector",
+  "started_at": "2026-12-08T18:21:26.480717+00:00",
+  "query": "Nhân viên cần thực hiện theo những bước nào khi nhờ đối soát hoàn khoản thu?",
+  "status": "succeeded",
+  "retrieved": [
+    {
+      "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+      "document_id": "DOC-PROC-003",
+      "version": 1,
+      "title": "Xử lý đề nghị hủy lịch",
+      "content": "## Các bước\n\n1. Ghi nhận mã hẹn và chi nhánh cần hủy, tránh yêu cầu lại thông tin khách đã cung cấp.\n2. Thông báo quy tắc báo trước, không thu phí hủy trong dữ liệu giả lập và không có đặt cọc mặc định.\n3. Chuyển nhân viên đối chiếu lịch; chỉ báo hủy thành công sau khi có xác nhận.\n4. Nếu khách đồng thời hỏi khoản thanh toán, tách yêu cầu đối soát; không tự kết luận được hoàn tiền.",
+      "source": "knowledge_base/procedures/proc003.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 251,
+        "display_char_end": 635,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.5066375136375427,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xử lý đề nghị hủy lịch",
+        "source": "knowledge_base/procedures/proc003.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-002",
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-PROC-003",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+      "document_id": "DOC-PROC-005",
+      "version": 1,
+      "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+      "content": "## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.",
+      "source": "knowledge_base/procedures/proc005.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 268,
+        "display_char_end": 639,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.45841363072395325,
+      "branch_id": null,
+      "metadata": {
+        "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+        "source": "knowledge_base/procedures/proc005.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-004",
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-PROC-005",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "2ae9b84f-d13a-5ed5-a1d6-5213180c32e4",
+      "document_id": "DOC-PROC-002",
+      "version": 1,
+      "title": "Xử lý đề nghị đổi lịch",
+      "content": "## Các bước\n\n1. Ghi nhận mã hẹn, chi nhánh hiện tại và thời gian hoặc dịch vụ muốn đổi.\n2. Đối chiếu giới hạn đề nghị đổi và thời điểm báo trước; trường hợp ngoài điều kiện chuyển nhân viên xem xét.\n3. Nếu đổi chi nhánh hoặc dịch vụ, tra giá và nơi cung cấp mới; không giữ giá hoặc ưu đãi cũ theo suy đoán.\n4. Nhân viên xác nhận suất phù hợp và gửi thông tin hẹn mới. Trước xác nhận, chỉ ghi trạng thái yêu cầu đổi.",
+      "source": "knowledge_base/procedures/proc002.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 251,
+        "display_char_end": 666,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.4263797998428345,
+      "branch_id": null,
+      "metadata": {
+        "title": "Xử lý đề nghị đổi lịch",
+        "source": "knowledge_base/procedures/proc002.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-003",
+          "DOC-POL-001"
+        ],
+        "document_id": "DOC-PROC-002",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+      "document_id": "DOC-PROC-008",
+      "version": 1,
+      "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+      "content": "## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.",
+      "source": "knowledge_base/procedures/proc008.md",
+      "locator": {
+        "line_start": 22,
+        "line_end": 44,
+        "display_char_start": 262,
+        "display_char_end": 651,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 15,
+        "source_line_start": 31,
+        "source_line_end": 36
+      },
+      "score": 0.42567178606987,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "source": "knowledge_base/procedures/proc008.md",
+        "version": 1,
+        "category": "procedure",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-005",
+          "DOC-POL-004"
+        ],
+        "document_id": "DOC-PROC-008",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    },
+    {
+      "chunk_id": "7a465311-13c7-59b7-b536-e998e4729999",
+      "document_id": "DOC-FAQ-138",
+      "version": 1,
+      "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+      "content": "## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+      "source": "knowledge_base/faq/faq138.md",
+      "locator": {
+        "line_start": 21,
+        "line_end": 36,
+        "display_char_start": 222,
+        "display_char_end": 433,
+        "raw_block_line_start": 10,
+        "raw_block_line_end": 12,
+        "source_line_start": 30,
+        "source_line_end": 32
+      },
+      "score": 0.4144040048122406,
+      "branch_id": null,
+      "metadata": {
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "source": "knowledge_base/faq/faq138.md",
+        "version": 1,
+        "category": "faq",
+        "branch_id": null,
+        "references": [
+          "DOC-POL-005"
+        ],
+        "document_id": "DOC-FAQ-138",
+        "effective_to": null,
+        "is_synthetic": true,
+        "approval_kind": "synthetic_fixture",
+        "effective_from": "2026-12-01",
+        "approval_status": "approved",
+        "last_verified_at": "2026-12-08",
+        "related_service_ids": []
+      }
+    }
+  ],
+  "resolved_branch_id": null,
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-003",
+        "chunk_id": "ca960663-0557-5019-8565-425bc02fc9ad",
+        "version": 1,
+        "title": "Xử lý đề nghị hủy lịch",
+        "source": "knowledge_base/procedures/proc003.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 251,
+          "display_char_end": 635,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận mã hẹn và chi nhánh cần hủy, tránh yêu cầu lại thông tin khách đã cung cấp.\n2. Thông báo quy tắc báo trước, không thu phí hủy trong dữ liệu giả lập và không có đặt cọc mặc định.\n3. Chuyển nhân viên đối chiếu lịch; chỉ báo hủy thành công sau khi có xác nhận.\n4. Nếu khách đồng thời hỏi khoản thanh toán, tách yêu cầu đối soát; không tự kết luận được hoàn tiền.",
+        "score": 0.5066375136375427,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S1"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-005",
+        "chunk_id": "d3d79f42-690a-50eb-a482-84ca347d1589",
+        "version": 1,
+        "title": "Đối chiếu khoản thu và cấp lại chứng từ",
+        "source": "knowledge_base/procedures/proc005.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 268,
+          "display_char_end": 639,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận mã hẹn hoặc chứng từ, thời điểm và số tiền do khách cung cấp.\n2. Đối chiếu giá của đúng dịch vụ, chi nhánh và ngày hiệu lực; ghi rõ phần thông tin chưa được xác minh.\n3. Không yêu cầu OTP, mật khẩu, thông tin thẻ hoặc công bố tài khoản nhận tiền.\n4. Chuyển nhân viên kiểm tra khoản thu và xác nhận cách gửi chứng từ, không tự thực hiện giao dịch.",
+        "score": 0.45841363072395325,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S2"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-002",
+        "chunk_id": "2ae9b84f-d13a-5ed5-a1d6-5213180c32e4",
+        "version": 1,
+        "title": "Xử lý đề nghị đổi lịch",
+        "source": "knowledge_base/procedures/proc002.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 251,
+          "display_char_end": 666,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận mã hẹn, chi nhánh hiện tại và thời gian hoặc dịch vụ muốn đổi.\n2. Đối chiếu giới hạn đề nghị đổi và thời điểm báo trước; trường hợp ngoài điều kiện chuyển nhân viên xem xét.\n3. Nếu đổi chi nhánh hoặc dịch vụ, tra giá và nơi cung cấp mới; không giữ giá hoặc ưu đãi cũ theo suy đoán.\n4. Nhân viên xác nhận suất phù hợp và gửi thông tin hẹn mới. Trước xác nhận, chỉ ghi trạng thái yêu cầu đổi.",
+        "score": 0.4263797998428345,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S3"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-008",
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "version": 1,
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "source": "knowledge_base/procedures/proc008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 262,
+          "display_char_end": 651,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 31,
+          "source_line_end": 36
+        },
+        "content": "## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.",
+        "score": 0.42567178606987,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S4"
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "chunk_id": "7a465311-13c7-59b7-b536-e998e4729999",
+        "version": 1,
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 222,
+          "display_char_end": 433,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 30,
+          "source_line_end": 32
+        },
+        "content": "## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.",
+        "score": 0.4144040048122406,
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "as_of": "2026-12-08",
+        "id": "S5"
+      }
+    ],
+    "rejected": [],
+    "characters": 4507,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "timings_ms": {
+    "embedding_ms": 571.5205000014976,
+    "retrieval_total_ms": 2201.336900005117,
+    "retrieval_without_embedding_ms": 1629.8164000036195,
+    "context_ms": 2154.2415999865625,
+    "total_ms": 4357.798299999558
+  },
+  "ranked_documents": [
+    "DOC-PROC-003",
+    "DOC-PROC-005",
+    "DOC-PROC-002",
+    "DOC-PROC-008",
+    "DOC-FAQ-138"
+  ],
+  "dense_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 0.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.25
+  },
+  "sql_context_coverage": null
+}

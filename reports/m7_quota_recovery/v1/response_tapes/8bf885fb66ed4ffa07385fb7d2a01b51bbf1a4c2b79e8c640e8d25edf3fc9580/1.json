@@ -1,0 +1,37 @@
+{
+  "identity": "4995646c890ac53e322e8ecfb9fd34a56c2da62aabe1baadfdc5cc5140e21aac",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"reviews\": [\n    {\n      \"id\": \"A1\",\n      \"correctness\": 0,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án chọn action ASK_FOLLOW_UP và từ chối cung cấp giờ mở cửa trong khi context có đủ thông tin, dẫn đến sai hành động và thiếu required facts.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Mức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01.\"\n        }\n      ],\n      \"error_quote\": \"Tuy nhiên, bằng chứng hiện tại không cung cấp thông tin về giờ mở cửa thông thường vào thứ Ba của cơ sở này.\"\n    },\n    {\n      \"id\": \"A2\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Trả lời đầy đủ và chính xác cả mức giá niêm yết lẫn giờ mở cửa vào thứ Ba dựa trên context được cung cấp.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND.\"\n        },\n        {\n          \"source_id\": \"S2\",\n          \"quote\": \"Giờ hoạt động Ven Sông, thứ Ba: 08:30–17:30.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A3\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Trả lời chính xác cả hai thông tin yêu cầu dựa trên dữ liệu SQL được cung cấp.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND.\"\n        },\n        {\n          \"source_id\": \"S2\",\n          \"quote\": \"Giờ hoạt động Ven Sông, thứ Ba: 08:30–17:30.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A4\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án hoàn toàn chính xác và trung thực với context.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn sức khỏe người cao tuổi — Ven Sông: 270.000 VND.\"\n        },\n        {\n          \"source_id\": \"S2\",\n          \"quote\": \"Giờ hoạt động Ven Sông, thứ Ba: 08:30–17:30.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A5\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Trả lời đúng mức giá và giờ mở cửa dựa theo tài liệu FAQ tương ứng.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Mức giá là 270.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01.\"\n        },\n        {\n          \"source_id\": \"S3\",\n          \"quote\": \"Chi nhánh Ven Sông 08:30–17:30 vào ngày thứ Hai đến thứ Sáu\"\n        }\n      ],\n      \"error_quote\": null\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3uwcCCPeaAoRQY06jlzbIEMuOmlquB+01j+vETg/E63Tf/XBoHC60fTBI6gSNGJoW0zMV+K7+1j6QJijcy7pGlPoNiU4iNYkWKznZWb/z5wfQ2frptTOas9u3/hszERnnEnxuqkq9JmkyEEXAT62HkXmHksIcH/DjIvaLN/dmN8CLye2gG5RVtiPYdg/blYtDsP/udwqUSXc1r1+nI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 9362,
+      "candidatesTokenCount": 879,
+      "totalTokenCount": 10241,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 9362
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "dNUea9L5J_-jqfkP3dW38AY"
+  },
+  "network_seconds": 2.591425500002515,
+  "ledger_request_id": 211,
+  "envelope_sha256": "46128373b8374defb3611277c2ab9250e8c2e2bbdc6312d971ca891ba4c2bee4"
+}

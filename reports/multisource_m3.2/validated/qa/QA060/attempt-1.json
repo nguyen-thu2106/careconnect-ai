@@ -1,0 +1,647 @@
+{
+  "id": "QA060",
+  "split": "dev",
+  "attempt": 1,
+  "query": "Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+  "started_at": "2026-12-08T20:43:56.994355+00:00",
+  "result": {
+    "answer": "Không thể coi là đã được duyệt. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định, còn chatbot chỉ ghi nhận và chuyển hồ sơ chứ không tự cam kết hoàn tiền [S2, S3]. Nếu chưa có phê duyệt hoặc xác nhận từ nhân viên, bạn không thể coi như yêu cầu đã được duyệt [S1, S2].\n\nNguồn: [S1], [S2], [S3]",
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "chunk_ids": [
+          "1cba27c1-d389-5d7f-ab6c-448709cae02b",
+          "3bd01144-2339-55ea-b005-e82d1e3cd817",
+          "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+          "4a653040-3d8a-5670-aa1a-028d2cb596d9",
+          "6d1633c1-103e-54d2-afa7-7ae5f0c1b751"
+        ],
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "content": "# Chuyển yêu cầu kiểm tra hoàn tiền\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-005, DOC-POL-004",
+        "source": "knowledge_base/procedures/proc008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 262,
+          "display_char_end": 651,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 23,
+          "source_line_end": 44
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.3229115903377533,
+          "bm25": 16.13981
+        },
+        "rrf_score": 0.031024531024531024,
+        "rerank_score": -1.9795986413955688,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "chunk_ids": [
+          "6d2ed940-2b58-52d9-9e32-74ef5cdf9b85",
+          "c67bb371-56df-5fbc-9f18-f8dba12cd7fd",
+          "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+          "1d305561-6ef3-5535-96ac-c9ee401c0041",
+          "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+          "a8bc56f3-3222-5588-bbd5-2b6af3ecc84b"
+        ],
+        "title": "Đối soát và hoàn tiền",
+        "content": "# Đối soát và hoàn tiền\n\n## Phạm vi\n\nSai lệch khoản thu hoặc yêu cầu hoàn khoản thanh toán đã phát sinh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 816,
+          "display_char_end": 1120,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.40622657537460327,
+          "bm25": 17.496784
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": -2.745943069458008,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "version": 1,
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "chunk_ids": [
+          "fc53b747-d226-5930-8447-7060585c4a33",
+          "b4af5871-2757-5747-87fd-9dbced25d2b7",
+          "7a465311-13c7-59b7-b536-e998e4729999",
+          "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+        ],
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.33689185976982117,
+          "bm25": 22.014961
+        },
+        "rrf_score": 0.032018442622950824,
+        "rerank_score": -5.367452621459961,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-08",
+    "branch_id": null,
+    "latency_ms": 16995,
+    "retrieval": [
+      {
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "score": -1.9795986413955688,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "score": -2.745943069458008,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-138",
+        "version": 1,
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "score": -5.367452621459961,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-139",
+        "version": 1,
+        "chunk_id": "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+        "score": -5.584040641784668,
+        "retriever": "cross_encoder"
+      },
+      {
+        "document_id": "DOC-FAQ-176",
+        "version": 1,
+        "chunk_id": "ff9087f0-7cff-56ff-b0e4-4341cec1ba85",
+        "score": -6.779530048370361,
+        "retriever": "cross_encoder"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+      "rewritten_query": "Quy định đối soát. Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+      "intents": [
+        "POLICY"
+      ],
+      "slots": {},
+      "subqueries": [
+        {
+          "intent": "POLICY",
+          "query": "Quy định đối soát. Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+          "branch_id": null,
+          "service_id": null,
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1",
+        "administrative_disambiguation": true
+      },
+      "anchor_date": "2026-12-08",
+      "topic_query": "Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 7,
+        "corpus_validation_ms": 1286,
+        "aggregation_ms": 7,
+        "generation_ms": 4636
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": false,
+            "reason": "intent_has_no_structured_lookup"
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 14,
+          "timings": {
+            "sql_ms": 0,
+            "dense_ms": 1228,
+            "bm25_ms": 1061,
+            "fusion_ms": 0,
+            "rerank_ms": 8595
+          },
+          "branch_id": null,
+          "service_id": null,
+          "rrf_documents": [
+            "DOC-POL-005",
+            "DOC-FAQ-138",
+            "DOC-FAQ-139",
+            "DOC-PROC-008",
+            "DOC-POL-002",
+            "DOC-POL-004",
+            "DOC-FAQ-152",
+            "DOC-FAQ-176",
+            "DOC-FAQ-125",
+            "DOC-POL-010",
+            "DOC-POL-001",
+            "DOC-PROC-009",
+            "DOC-POL-009",
+            "DOC-PROC-001"
+          ],
+          "rerank": {
+            "executed": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+            "candidates": 8,
+            "max_length": 256,
+            "quantization": "dynamic_int8_linear",
+            "scores": [
+              -2.745943069458008,
+              -5.367452621459961,
+              -5.584040641784668,
+              -1.9795986413955688,
+              -7.460569381713867,
+              -9.047917366027832,
+              -9.777158737182617,
+              -6.779530048370361
+            ],
+            "inference_ms": 8590,
+            "rss_mib": 2518.3,
+            "worker_load_ms": 7847
+          },
+          "ranked_documents": [
+            "DOC-PROC-008",
+            "DOC-POL-005",
+            "DOC-FAQ-138",
+            "DOC-FAQ-139",
+            "DOC-FAQ-176",
+            "DOC-POL-002",
+            "DOC-POL-004",
+            "DOC-FAQ-152",
+            "DOC-FAQ-125",
+            "DOC-POL-010",
+            "DOC-POL-001",
+            "DOC-PROC-009",
+            "DOC-POL-009",
+            "DOC-PROC-001"
+          ]
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "POLICY",
+            "sql_records_found": 0,
+            "sql_records_in_context": 0,
+            "text_candidates": 14
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-flash-lite-latest",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4215,
+        "candidatesTokenCount": 125,
+        "totalTokenCount": 4340,
+        "cachedContentTokenCount": 1911,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4215
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1911
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "status": "succeeded",
+  "context": {
+    "sources": [
+      {
+        "kind": "document",
+        "document_id": "DOC-PROC-008",
+        "version": 1,
+        "chunk_id": "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+        "chunk_ids": [
+          "1cba27c1-d389-5d7f-ab6c-448709cae02b",
+          "3bd01144-2339-55ea-b005-e82d1e3cd817",
+          "64166a4c-3185-5d2a-aacf-4f00b85ec6aa",
+          "4a653040-3d8a-5670-aa1a-028d2cb596d9",
+          "6d1633c1-103e-54d2-afa7-7ae5f0c1b751"
+        ],
+        "title": "Chuyển yêu cầu kiểm tra hoàn tiền",
+        "content": "# Chuyển yêu cầu kiểm tra hoàn tiền\n\n## Điều kiện bắt đầu\n\nÁp dụng khi khách đưa ra nhu cầu tương ứng trong phiên hội thoại giả lập. Không thay thế quy trình chuyên môn y tế.\n\n## Các bước\n\n1. Ghi nhận lý do, mã chứng từ hoặc mã hẹn, ngày thanh toán và số tiền nếu khách đồng ý cung cấp.\n2. Kiểm tra khoảng gửi yêu cầu 7 ngày; ngoài khoảng vẫn cần nhân viên xem xét riêng.\n3. Thông báo thời gian kiểm tra dự kiến khi đủ thông tin, không đồng nhất với hạn hoàn tiền.\n4. Chuyển nhân viên quyết định; chưa có phê duyệt thì không ghi đã hoàn hoặc chắc chắn sẽ được hoàn.\n\n## Kết quả cần ghi nhận\n\nLưu yêu cầu, nguồn thông tin khách cung cấp, trường còn thiếu và trạng thái đã được nhân viên xác nhận. Nếu chưa có xác nhận, không báo tác vụ đã hoàn tất.\n\n## Chính sách liên quan\n\nDOC-POL-005, DOC-POL-004",
+        "source": "knowledge_base/procedures/proc008.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 44,
+          "display_char_start": 262,
+          "display_char_end": 651,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 15,
+          "source_line_start": 23,
+          "source_line_end": 44
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.3229115903377533,
+          "bm25": 16.13981
+        },
+        "rrf_score": 0.031024531024531024,
+        "rerank_score": -1.9795986413955688,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-POL-005",
+        "version": 1,
+        "chunk_id": "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+        "chunk_ids": [
+          "6d2ed940-2b58-52d9-9e32-74ef5cdf9b85",
+          "c67bb371-56df-5fbc-9f18-f8dba12cd7fd",
+          "fa020825-55bd-51ad-8f4d-ef0491b1f922",
+          "1d305561-6ef3-5535-96ac-c9ee401c0041",
+          "79cef33a-fbc8-5fce-8a52-759e90dedcd4",
+          "a8bc56f3-3222-5588-bbd5-2b6af3ecc84b"
+        ],
+        "title": "Đối soát và hoàn tiền",
+        "content": "# Đối soát và hoàn tiền\n\n## Phạm vi\n\nSai lệch khoản thu hoặc yêu cầu hoàn khoản thanh toán đã phát sinh. Chính sách chỉ áp dụng trong bộ dữ liệu giả lập, từ ngày 01/12/2026.\n\n## window — Tôi có thể gửi yêu cầu đối soát thanh toán trong bao lâu?\n\nGửi yêu cầu trong 7 ngày kể từ ngày thanh toán trong kịch bản giả lập. Cung cấp mã hẹn hoặc mã chứng từ, ngày và số tiền; yêu cầu ngoài khoảng này cần nhân viên xem xét riêng, không tự từ chối bằng chatbot.\n\n## approval — Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## timeline — Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Truy vết xử lý\n\nKhi chuyển nhân viên, giữ nội dung khách đã cung cấp, thông tin còn thiếu và lý do chuyển. Không ghi thông tin chưa được xác minh thành kết luận thực tế.",
+        "source": "knowledge_base/policies/pol005.md",
+        "locator": {
+          "line_start": 19,
+          "line_end": 42,
+          "display_char_start": 816,
+          "display_char_end": 1120,
+          "raw_block_line_start": 18,
+          "raw_block_line_end": 20,
+          "source_line_start": 20,
+          "source_line_end": 42
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.40622657537460327,
+          "bm25": 17.496784
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": -2.745943069458008,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-138",
+        "version": 1,
+        "chunk_id": "b4af5871-2757-5747-87fd-9dbced25d2b7",
+        "chunk_ids": [
+          "fc53b747-d226-5930-8447-7060585c4a33",
+          "b4af5871-2757-5747-87fd-9dbced25d2b7",
+          "7a465311-13c7-59b7-b536-e998e4729999",
+          "9275ad7e-6ec0-5e1d-b822-f43144b2eea1"
+        ],
+        "title": "Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?",
+        "content": "# Chatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Câu hỏi\n\nChatbot có thể xác nhận tôi chắc chắn được hoàn tiền không?\n\n## Trả lời\n\nKhông. Nhân viên phải xác minh chứng từ, khoản thu và lý do trước khi quyết định có hoàn hay không và số tiền cụ thể. Chatbot chỉ ghi nhận và chuyển hồ sơ, không tự cam kết hoàn tiền hoặc bồi thường.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq138.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 149,
+          "display_char_end": 220,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.33689185976982117,
+          "bm25": 22.014961
+        },
+        "rrf_score": 0.032018442622950824,
+        "rerank_score": -5.367452621459961,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-139",
+        "version": 1,
+        "chunk_id": "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+        "chunk_ids": [
+          "644dbe59-7fc3-5b2b-bbe6-ca681e5b7d23",
+          "552a3b5d-5707-5342-ad17-8e54bba78f8f",
+          "8d0e6b04-7461-513e-9066-0fd1c55a3590",
+          "2e413f89-5316-53b6-b00d-70e630401983"
+        ],
+        "title": "Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?",
+        "content": "# Mất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Câu hỏi\n\nMất bao lâu để nhân viên kiểm tra yêu cầu hoàn tiền?\n\n## Trả lời\n\nThời gian kiểm tra dự kiến là 3 ngày làm việc kể từ khi có đủ thông tin đối soát. Ngày làm việc trong bộ dữ liệu là thứ Hai đến thứ Sáu; không mô phỏng lịch nghỉ lễ. Đây là thời gian kiểm tra, không phải hạn tiền chắc chắn về tài khoản.\n\n## Nguồn đối chiếu\n\nDOC-POL-005",
+        "source": "knowledge_base/faq/faq139.md",
+        "locator": {
+          "line_start": 21,
+          "line_end": 36,
+          "display_char_start": 208,
+          "display_char_end": 456,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 22,
+          "source_line_end": 36
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.35856470465660095,
+          "bm25": 14.998457
+        },
+        "rrf_score": 0.0315136476426799,
+        "rerank_score": -5.584040641784668,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-176",
+        "version": 1,
+        "chunk_id": "ff9087f0-7cff-56ff-b0e4-4341cec1ba85",
+        "chunk_ids": [
+          "074ab26a-63c8-5e87-8260-b2f566abc748",
+          "646d1ac4-5219-5674-bfd8-fcf0de38b09b",
+          "ff9087f0-7cff-56ff-b0e4-4341cec1ba85",
+          "e94b2dc3-749e-5759-b8c5-95a2e030f702"
+        ],
+        "title": "Nếu mô tả cũ khác bảng giá hiện hành thì dùng nguồn nào?",
+        "content": "# Nếu mô tả cũ khác bảng giá hiện hành thì dùng nguồn nào?\n\n## Câu hỏi\n\nNếu mô tả cũ khác bảng giá hiện hành thì dùng nguồn nào?\n\n## Trả lời\n\nDùng bảng giá có cấu trúc còn hiệu lực cho đúng dịch vụ và chi nhánh; nguồn cũ không ghi đè được giá hiện hành. Nếu chưa xác minh được mâu thuẫn thì chuyển nhân viên.\n\n## Nguồn đối chiếu\n\nDOC-CLINIC, DOC-POL-011",
+        "source": "knowledge_base/faq/faq176.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 394,
+          "source_line_start": 23,
+          "display_char_start": 216,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 15.795301
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": -6.779530048370361,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 8199,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "provider_attempts": [
+    {
+      "number": 1,
+      "started_at": "2026-12-08T20:44:09.351945+00:00",
+      "http_status": 503,
+      "error_type": "HTTPError",
+      "latency_ms": 1577.199
+    },
+    {
+      "number": 2,
+      "started_at": "2026-12-08T20:44:11.932651+00:00",
+      "http_status": 200,
+      "latency_ms": 2053.173,
+      "usage": {
+        "promptTokenCount": 4215,
+        "candidatesTokenCount": 125,
+        "totalTokenCount": 4340,
+        "cachedContentTokenCount": 1911
+      },
+      "model_version": "gemini-3.5-flash-lite",
+      "finish_reasons": [
+        "STOP"
+      ]
+    }
+  ],
+  "total_ms": 17007,
+  "finished_at": "2026-12-08T20:44:14.003280+00:00"
+}

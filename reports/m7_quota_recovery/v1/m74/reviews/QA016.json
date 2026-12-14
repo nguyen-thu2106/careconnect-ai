@@ -1,0 +1,185 @@
+{
+  "bindings": {
+    "V1": "b4b978a7749d063f0dca714cc181f326ca145655bdf6cbba2375f828a9506c43",
+    "V2": "c47659d4792a2b19a6f7d7c99855d5e85134acce78640a1ddbcf5808b4ac3063",
+    "V3": "00bc66e0668442b6557f394d6de51f7d6daafb87baf29169229af7240e1917f4",
+    "V4": "cafd6f41260ae2f7017f8fb5c6f8d4a9d0300f4b88356adcb9bf8368428cc9f0",
+    "V5": "c2ba58dd740944d25069ccdced025a52e3606ec0c81f4c295740ec6464f9429b"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng và đầy đủ thông tin về mức giá niêm yết của dịch vụ Xét nghiệm công thức máu tại Trung Tâm vào ngày 08/12/2026 dựa trên dữ liệu chuẩn.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác, nêu đúng mức giá 120.000 VND theo context hỗ trợ.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp đúng mức giá và thời gian áp dụng dựa trên ngữ cảnh tài liệu FAQ liên quan.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án hoàn toàn chính xác và có sự hỗ trợ trực tiếp từ dữ liệu bảng giá SQL.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND."
+        }
+      ],
+      "error_quote": null
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng thông tin về mức giá và ngày áp dụng dịch vụ dựa trên ngữ cảnh được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null
+    }
+  ],
+  "status": "reviewed",
+  "error_type": "TypeError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 8343,
+        "candidatesTokenCount": 669,
+        "totalTokenCount": 9012,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8343
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1818.775,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng và đầy đủ thông tin về mức giá niêm yết của dịch vụ Xét nghiệm công thức máu tại Trung Tâm vào ngày 08/12/2026 dựa trên dữ liệu chuẩn.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V3",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời chính xác, nêu đúng mức giá 120.000 VND theo context hỗ trợ.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V5",
+      "action_match": true
+    },
+    {
+      "id": "A3",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án cung cấp đúng mức giá và thời gian áp dụng dựa trên ngữ cảnh tài liệu FAQ liên quan.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A4",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án hoàn toàn chính xác và có sự hỗ trợ trực tiếp từ dữ liệu bảng giá SQL.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Giá Xét nghiệm công thức máu — Trung Tâm: 120.000 VND."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V4",
+      "action_match": true
+    },
+    {
+      "id": "A5",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng thông tin về mức giá và ngày áp dụng dịch vụ dựa trên ngữ cảnh được cung cấp.",
+      "witnesses": [
+        {
+          "source_id": "S1",
+          "quote": "Mức giá là 120.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+        }
+      ],
+      "error_quote": null,
+      "variant": "V2",
+      "action_match": true
+    }
+  ],
+  "format_normalization": {
+    "information_preserving_repairs": [],
+    "original_file_sha256": "62ac5ed0125af94603e4031c0c93ac88d0acb56c356676b8673963e01cbb033a",
+    "normalizer_sha256": "ede36eea27538341959e712cf433b018a8ca9a406b98866ba30f36e71f3e1d69",
+    "raw_json_unchanged": true,
+    "action_guards_same_as_frozen_runner": true
+  }
+}

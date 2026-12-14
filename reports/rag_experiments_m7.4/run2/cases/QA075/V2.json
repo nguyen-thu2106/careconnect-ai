@@ -1,0 +1,576 @@
+{
+  "id": "QA075",
+  "variant": "V2",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-fc6e08571fec1bff99",
+  "identity": "e6e507fa04108c82cdb9b18780419b85ab00731674a698a4faeff18363792f1d",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Đối với dịch vụ Tư vấn dinh dưỡng, thời lượng dự kiến là 30 phút, trao đổi trực tiếp trong buổi hẹn [S1, S5]. Kế hoạch cá nhân không do chatbot tạo [S1, S5]. Thời gian trên là dự kiến, nếu có thay đổi cần nhân viên xác nhận và chatbot không diễn giải kết quả cá nhân [S1].\n\nNguồn: [S5]",
+    "source_ids": [
+      "S1",
+      "S5"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1967.463,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3736,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 3855,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3736
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1553.135
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi dự trù thời gian cho Tư vấn dinh dưỡng; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-028",
+        "version": 1,
+        "chunk_id": "8de12019-731d-5031-be47-58e38d504d32",
+        "chunk_ids": [
+          "36a848a1-aa6f-543d-a212-729f7ba837ad",
+          "8de12019-731d-5031-be47-58e38d504d32",
+          "4e4af714-001f-5f1f-9fbc-be4d4cf05480",
+          "9e7f2fa8-ef50-53e2-8eba-44b5e0d7facd"
+        ],
+        "title": "Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, DOC-POL-010",
+        "source": "knowledge_base/faq/faq028.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 246,
+          "source_line_start": 23,
+          "display_char_start": 162,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.8342288732528687,
+          "bm25": 16.768378248843312
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-036",
+        "version": 1,
+        "chunk_id": "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+        "chunk_ids": [
+          "fd576adf-f141-58e0-9f25-165b318e2531",
+          "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+          "b53917ae-409e-5bf6-b0ef-67378b9d3919",
+          "90932a01-4845-5864-b08e-ab1f2d24b311"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, DOC-POL-010",
+        "source": "knowledge_base/faq/faq036.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 258,
+          "source_line_start": 23,
+          "display_char_start": 168,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.7480164170265198,
+          "bm25": 12.476734265056244
+        },
+        "rrf_score": 0.031754032258064516,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "chunk_ids": [
+          "27133bdf-4f1e-53fa-b670-26152ddd6355",
+          "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+          "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+          "2d01d422-deb1-569d-ac48-048db97834bf"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+        "source": "knowledge_base/faq/faq032.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 256,
+          "source_line_start": 23,
+          "display_char_start": 167,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.7384266257286072,
+          "bm25": 12.476734265056244
+        },
+        "rrf_score": 0.031746031746031744,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-024",
+        "version": 1,
+        "chunk_id": "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+        "chunk_ids": [
+          "58f1523b-235e-50ae-af62-c93438490c39",
+          "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+          "e300f813-90ad-524b-a332-5eee4bc99345",
+          "eeb1e04a-ec09-5262-8734-046704dfa289"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, DOC-POL-010",
+        "source": "knowledge_base/faq/faq024.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 272,
+          "source_line_start": 23,
+          "display_char_start": 175,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.725180447101593,
+          "bm25": 12.315047654988362
+        },
+        "rrf_score": 0.030309988518943745,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-025",
+        "version": 1,
+        "chunk_id": "a2eb3fb6-ff8f-5fff-99b8-aa5e547d1e1b",
+        "chunk_ids": [
+          "7bb0b9cf-aec7-54f2-8bb8-447f43ae369c",
+          "03a3c4e6-11ff-5625-a19d-4c02a8711031",
+          "a2eb3fb6-ff8f-5fff-99b8-aa5e547d1e1b",
+          "b9ff0234-ded3-5457-bed4-7927c64e72ec"
+        ],
+        "title": "Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, SVC007",
+        "source": "knowledge_base/faq/faq025.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 397,
+          "source_line_start": 23,
+          "display_char_start": 214,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 14
+        },
+        "channel_scores": {
+          "dense": 0.7336434125900269,
+          "bm25": 11.5660650731287
+        },
+        "rrf_score": 0.029138513513513514,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Đối với dịch vụ Tư vấn dinh dưỡng, thời lượng dự kiến là 30 phút, trao đổi trực tiếp trong buổi hẹn [S1, S5]. Kế hoạch cá nhân không do chatbot tạo [S1, S5]. Thời gian trên là dự kiến, nếu có thay đổi cần nhân viên xác nhận và chatbot không diễn giải kết quả cá nhân [S1].\n\nNguồn: [S5]",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3736,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 3855,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3736
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-028",
+      "version": 1,
+      "chunk_id": "8de12019-731d-5031-be47-58e38d504d32",
+      "chunk_ids": [
+        "36a848a1-aa6f-543d-a212-729f7ba837ad",
+        "8de12019-731d-5031-be47-58e38d504d32",
+        "4e4af714-001f-5f1f-9fbc-be4d4cf05480",
+        "9e7f2fa8-ef50-53e2-8eba-44b5e0d7facd"
+      ],
+      "title": "Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn dinh dưỡng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, DOC-POL-010",
+      "source": "knowledge_base/faq/faq028.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 246,
+        "source_line_start": 23,
+        "display_char_start": 162,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.8342288732528687,
+        "bm25": 16.768378248843312
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-036",
+      "version": 1,
+      "chunk_id": "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+      "chunk_ids": [
+        "fd576adf-f141-58e0-9f25-165b318e2531",
+        "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+        "b53917ae-409e-5bf6-b0ef-67378b9d3919",
+        "90932a01-4845-5864-b08e-ab1f2d24b311"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, DOC-POL-010",
+      "source": "knowledge_base/faq/faq036.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 258,
+        "source_line_start": 23,
+        "display_char_start": 168,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.7480164170265198,
+        "bm25": 12.476734265056244
+      },
+      "rrf_score": 0.031754032258064516,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-032",
+      "version": 1,
+      "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+      "chunk_ids": [
+        "27133bdf-4f1e-53fa-b670-26152ddd6355",
+        "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+        "2d01d422-deb1-569d-ac48-048db97834bf"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+      "source": "knowledge_base/faq/faq032.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 256,
+        "source_line_start": 23,
+        "display_char_start": 167,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7384266257286072,
+        "bm25": 12.476734265056244
+      },
+      "rrf_score": 0.031746031746031744,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-024",
+      "version": 1,
+      "chunk_id": "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+      "chunk_ids": [
+        "58f1523b-235e-50ae-af62-c93438490c39",
+        "ea7a8487-cc3e-5f3f-84ad-c66d3b5c2917",
+        "e300f813-90ad-524b-a332-5eee4bc99345",
+        "eeb1e04a-ec09-5262-8734-046704dfa289"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe người cao tuổi mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 35 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, DOC-POL-010",
+      "source": "knowledge_base/faq/faq024.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 272,
+        "source_line_start": 23,
+        "display_char_start": 175,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 7
+      },
+      "channel_scores": {
+        "dense": 0.725180447101593,
+        "bm25": 12.315047654988362
+      },
+      "rrf_score": 0.030309988518943745,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-025",
+      "version": 1,
+      "chunk_id": "a2eb3fb6-ff8f-5fff-99b8-aa5e547d1e1b",
+      "chunk_ids": [
+        "7bb0b9cf-aec7-54f2-8bb8-447f43ae369c",
+        "03a3c4e6-11ff-5625-a19d-4c02a8711031",
+        "a2eb3fb6-ff8f-5fff-99b8-aa5e547d1e1b",
+        "b9ff0234-ded3-5457-bed4-7927c64e72ec"
+      ],
+      "title": "Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn dinh dưỡng trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi với nhân viên chuyên môn dinh dưỡng; không gồm sản phẩm bổ sung. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; kế hoạch cá nhân không do chatbot tạo.\n\n## Nguồn đối chiếu\n\nDOC-SVC007, SVC007",
+      "source": "knowledge_base/faq/faq025.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 397,
+        "source_line_start": 23,
+        "display_char_start": 214,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 14
+      },
+      "channel_scores": {
+        "dense": 0.7336434125900269,
+        "bm25": 11.5660650731287
+      },
+      "rrf_score": 0.029138513513513514,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-028",
+    "DOC-FAQ-036",
+    "DOC-FAQ-032",
+    "DOC-FAQ-024",
+    "DOC-FAQ-025"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

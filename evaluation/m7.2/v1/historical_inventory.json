@@ -1,0 +1,3743 @@
+{
+  "version": "m72-history-v1",
+  "files": [
+    {
+      "path": "datasets/evaluation/feedback_dataset.json",
+      "sha256": "f5ec8f03428848734ef98f259109bcedffe04a81ad77558ef62c595e96c03120",
+      "units": [
+        {
+          "key": "items",
+          "count": 20
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "datasets/evaluation/qa_dataset.json",
+      "sha256": "630b5e0ac1aeff33a3fe81def434610a247e3e2522bcdba6332471a0360da649",
+      "units": [
+        {
+          "key": "items",
+          "count": 60
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "datasets/evaluation/retrieval_dataset.json",
+      "sha256": "59631b720c621fd7c4c0a93736fe93c8617bafc121e06b844c67b976501b09eb",
+      "units": [
+        {
+          "key": "items",
+          "count": 40
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/answerability_m4.3.json",
+      "sha256": "39fa9b9864c3995e0f8cf297ed4b5a27289fe0548ebde06c9edca70b5ac2493d",
+      "units": [
+        {
+          "key": "items",
+          "count": 180
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/collection_m5.2.json",
+      "sha256": "3bc3f2371e2f1f117af72b5cfae62a336d25f46f31681e6870dd8120099c10a0",
+      "units": [
+        {
+          "key": "conversations",
+          "count": 28
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/collection_release_holdout_m5.2.json",
+      "sha256": "776b0259b82ebd385aa421940ef8c05ac27eeb301b5e2b238a0dbe7d7d079052",
+      "units": [
+        {
+          "key": "conversations",
+          "count": 10
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/confidence_m4.1.json",
+      "sha256": "8747016937c24918162f6218dc6fb12bdace3d149cabdd9f6af9673bad7ce0ca",
+      "units": [
+        {
+          "key": "cases",
+          "count": 20
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/corrective_m3.3.json",
+      "sha256": "3bacae0c9853b7ac1003bba05e79a6a98952e18c5a45ac65678e42dff762eed9",
+      "units": [
+        {
+          "key": "scenarios",
+          "count": 24
+        },
+        {
+          "key": "qa",
+          "count": 12
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/decision_m4.2.json",
+      "sha256": "025f34366878b531c951d74f2000029d5aef5a84716e68ce3ef832a15c7fb467",
+      "units": [
+        {
+          "key": "cases",
+          "count": 28
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/feedback_decision_m5.3.json",
+      "sha256": "ccc560f6f82554220f9b510128efbef89becd2282867e6c5fb57be64982de726",
+      "units": [
+        {
+          "key": "cases",
+          "count": 40
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/feedback_m5.1.json",
+      "sha256": "7d10b15da4a6dd31575eb4dae7dd9cf113ca15427cf3fb27d1216a12c80b5c00",
+      "units": [
+        {
+          "key": "cases",
+          "count": 100
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/multisource_m3.2.json",
+      "sha256": "c3c768ff9dcf9745ec79aded4791965790321459cd71e71f93ba5d91223b81b1",
+      "units": [
+        {
+          "key": "items",
+          "count": 24
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    },
+    {
+      "path": "evaluation/query_understanding_m3.1.json",
+      "sha256": "0709235f0b127543bad778d94d73e7dd8e4e57eebb83e6935eb1dad68406171e",
+      "units": [
+        {
+          "key": "cases",
+          "count": 30
+        }
+      ],
+      "exposure": "previously_used_or_seen_not_new_holdout"
+    }
+  ],
+  "queries": [
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/0/messages/0",
+      "text": "Tôi chờ lâu dù đã đặt lịch, muốn biết lý do.",
+      "normalized": "toi cho lau du da dat lich muon biet ly do",
+      "group": "feedback:waiting"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/0/messages/2",
+      "text": "Trung Tâm, tôi đến ngày 07/12/2026 và đã chờ 45 phút.",
+      "normalized": "trung tam toi den ngay 07 12 2026 va da cho 45 phut",
+      "group": "feedback:waiting"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/1/messages/0",
+      "text": "Tôi ở Trung Tâm, đã chờ 40 phút.",
+      "normalized": "toi o trung tam da cho 40 phut",
+      "group": "feedback:correction"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/1/messages/2",
+      "text": "Tôi nói nhầm, phải là Ven Sông. Tôi muốn được kiểm tra thứ tự tiếp nhận.",
+      "normalized": "toi noi nham phai la ven song toi muon duoc kiem tra thu tu tiep nhan",
+      "group": "feedback:correction"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/2/messages/0",
+      "text": "Lịch DEMO-H003 tại Bắc An lúc 10:00, tôi đến trễ 20 phút, có bị tự hủy không?",
+      "normalized": "lich demo h003 tai bac an luc 10 00 toi den tre 20 phut co bi tu huy khong",
+      "group": "feedback:arrival"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/3/messages/0",
+      "text": "Tôi thấy hai khoản thu, muốn được đối soát.",
+      "normalized": "toi thay hai khoan thu muon duoc doi soat",
+      "group": "feedback:payment"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/3/messages/2",
+      "text": "PAY-DEMO-004, ngày 07/12/2026, mỗi khoản 200.000 đồng ở Trung Tâm.",
+      "normalized": "pay demo 004 ngay 07 12 2026 moi khoan 200 000 dong o trung tam",
+      "group": "feedback:payment"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/4/messages/0",
+      "text": "Cho tôi gặp nhân viên ngay, tôi không muốn trao đổi với bot.",
+      "normalized": "cho toi gap nhan vien ngay toi khong muon trao doi voi bot",
+      "group": "feedback:explicit_human"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/5/messages/0",
+      "text": "Tôi không hài lòng cách tiếp nhận ở Ven Sông.",
+      "normalized": "toi khong hai long cach tiep nhan o ven song",
+      "group": "feedback:refusal"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/5/messages/2",
+      "text": "Tôi không muốn trả lời thêm. Hãy nhờ nhân viên xem phần tôi đã nói.",
+      "normalized": "toi khong muon tra loi them hay nho nhan vien xem phan toi da noi",
+      "group": "feedback:refusal"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/6/messages/0",
+      "text": "Nhân viên Bắc An giải thích lịch hẹn rất rõ, tôi muốn gửi lời cảm ơn.",
+      "normalized": "nhan vien bac an giai thich lich hen rat ro toi muon gui loi cam on",
+      "group": "feedback:positive"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/7/messages/0",
+      "text": "Kết quả của tôi chậm hơn dự kiến.",
+      "normalized": "ket qua cua toi cham hon du kien",
+      "group": "feedback:results"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/7/messages/2",
+      "text": "DEMO-K008, xét nghiệm công thức máu ở Trung Tâm, tiếp nhận ngày 04/12/2026.",
+      "normalized": "demo k008 xet nghiem cong thuc mau o trung tam tiep nhan ngay 04 12 2026",
+      "group": "feedback:results"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/8/messages/0",
+      "text": "Tôi muốn đổi lịch DEMO-H009 ở Ven Sông sang 10/12/2026 lúc 09:00.",
+      "normalized": "toi muon doi lich demo h009 o ven song sang 10 12 2026 luc 09 00",
+      "group": "feedback:appointment_change"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/9/messages/0",
+      "text": "Ở Bắc An tôi được báo 240.000 đồng nhưng chứng từ PAY-DEMO-010 ghi 300.000 đồng.",
+      "normalized": "o bac an toi duoc bao 240 000 dong nhung chung tu pay demo 010 ghi 300 000 dong",
+      "group": "feedback:payment"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/10/messages/0",
+      "text": "Giá tư vấn da liễu ở Ven Sông bao nhiêu? Hôm nay tôi chờ 50 phút và muốn nhân viên giải thích.",
+      "normalized": "gia tu van da lieu o ven song bao nhieu hom nay toi cho 50 phut va muon nhan vien giai thich",
+      "group": "feedback:mixed"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/11/messages/0",
+      "text": "Tôi đến trực tiếp Trung Tâm, chưa đặt lịch và chưa có mã, đã đợi 35 phút.",
+      "normalized": "toi den truc tiep trung tam chua dat lich va chua co ma da doi 35 phut",
+      "group": "feedback:waiting"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/12/messages/0",
+      "text": "Tôi đặt gói nâng cao tại Bắc An nhưng nhân viên chưa áp dụng PRO005, tôi muốn được kiểm tra.",
+      "normalized": "toi dat goi nang cao tai bac an nhung nhan vien chua ap dung pro005 toi muon duoc kiem tra",
+      "group": "feedback:promotion"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/13/messages/0",
+      "text": "Tôi muốn xóa thông tin cuộc trò chuyện này.",
+      "normalized": "toi muon xoa thong tin cuoc tro chuyen nay",
+      "group": "feedback:privacy"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/14/messages/0",
+      "text": "Tại Ven Sông tôi khó tìm lối vào, muốn có hướng dẫn rõ hơn.",
+      "normalized": "tai ven song toi kho tim loi vao muon co huong dan ro hon",
+      "group": "feedback:accessibility"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/15/messages/0",
+      "text": "Xin gửi phản hồi tới khach16-cu@careconnect.example, tôi phản ánh ở Trung Tâm.",
+      "normalized": "xin gui phan hoi toi khach16 cu careconnect example toi phan anh o trung tam",
+      "group": "feedback:correction"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/15/messages/2",
+      "text": "Tôi sửa lại email là khach16-moi@careconnect.example. Chuyển nhân viên giúp tôi.",
+      "normalized": "toi sua lai email la khach16 moi careconnect example chuyen nhan vien giup toi",
+      "group": "feedback:correction"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/16/messages/0",
+      "text": "Tôi muốn phản ánh thái độ tiếp nhận ở Bắc An nhưng không cung cấp số điện thoại.",
+      "normalized": "toi muon phan anh thai do tiep nhan o bac an nhung khong cung cap so dien thoai",
+      "group": "feedback:refusal"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/17/messages/0",
+      "text": "Ở Ven Sông tôi đã chờ 30 phút.",
+      "normalized": "o ven song toi da cho 30 phut",
+      "group": "feedback:correction"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/17/messages/2",
+      "text": "Cập nhật giúp tôi, bây giờ là 60 phút. Tôi muốn nhân viên tiếp nhận ngay.",
+      "normalized": "cap nhat giup toi bay gio la 60 phut toi muon nhan vien tiep nhan ngay",
+      "group": "feedback:correction"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/18/messages/0",
+      "text": "Tôi không hài lòng cách tiếp nhận ở cơ sở hôm trước.",
+      "normalized": "toi khong hai long cach tiep nhan o co so hom truoc",
+      "group": "feedback:missing_context"
+    },
+    {
+      "ref": "datasets/evaluation/feedback_dataset.json#/items/19/messages/0",
+      "text": "Tôi thích thông tin giờ mở cửa rất rõ; mong website bổ sung thêm sơ đồ chỗ để xe.",
+      "normalized": "toi thich thong tin gio mo cua rat ro mong website bo sung them so do cho de xe",
+      "group": "feedback:positive"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/0/query",
+      "text": "Ngày 08/12/2026, nếu chọn Khám tổng quát ban đầu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon kham tong quat ban dau tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC001:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/1/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn nội tổng quát tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van noi tong quat tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC002:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/2/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn da liễu tại Ven Sông thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van da lieu tai ven song thi muc niem yet nao duoc dung",
+      "group": "price:SVC003:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/3/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn tai mũi họng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van tai mui hong tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC004:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/4/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe trẻ em tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van suc khoe tre em tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC005:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/5/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe người cao tuổi tại Ven Sông thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van suc khoe nguoi cao tuoi tai ven song thi muc niem yet nao duoc dung",
+      "group": "price:SVC006:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/6/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn dinh dưỡng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van dinh duong tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC007:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/7/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe phụ nữ tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van suc khoe phu nu tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC008:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/8/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn sức khỏe định kỳ tại Ven Sông thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van suc khoe dinh ky tai ven song thi muc niem yet nao duoc dung",
+      "group": "price:SVC009:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/9/query",
+      "text": "Ngày 08/12/2026, nếu chọn Tư vấn cơ xương khớp tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon tu van co xuong khop tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC010:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/10/query",
+      "text": "Ngày 08/12/2026, nếu chọn Xét nghiệm công thức máu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon xet nghiem cong thuc mau tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC011:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/11/query",
+      "text": "Ngày 08/12/2026, nếu chọn Xét nghiệm đường huyết tại Ven Sông thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon xet nghiem duong huyet tai ven song thi muc niem yet nao duoc dung",
+      "group": "price:SVC012:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/12/query",
+      "text": "Ngày 08/12/2026, nếu chọn Xét nghiệm chức năng gan tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon xet nghiem chuc nang gan tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC013:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/13/query",
+      "text": "Ngày 08/12/2026, nếu chọn Xét nghiệm chức năng thận tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon xet nghiem chuc nang than tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC014:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/14/query",
+      "text": "Ngày 08/12/2026, nếu chọn Xét nghiệm lipid máu tại Ven Sông thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon xet nghiem lipid mau tai ven song thi muc niem yet nao duoc dung",
+      "group": "price:SVC015:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/15/query",
+      "text": "Ngày 08/12/2026, nếu chọn Xét nghiệm nước tiểu tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon xet nghiem nuoc tieu tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC016:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/16/query",
+      "text": "Ngày 08/12/2026, nếu chọn Siêu âm bụng tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon sieu am bung tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC017:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/17/query",
+      "text": "Ngày 08/12/2026, nếu chọn Siêu âm tuyến giáp tại Ven Sông thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon sieu am tuyen giap tai ven song thi muc niem yet nao duoc dung",
+      "group": "price:SVC018:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/18/query",
+      "text": "Ngày 08/12/2026, nếu chọn Điện tâm đồ tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon dien tam do tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC019:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/19/query",
+      "text": "Ngày 08/12/2026, nếu chọn X-quang ngực tại Trung Tâm thì mức niêm yết nào được dùng?",
+      "normalized": "ngay 08 12 2026 neu chon x quang nguc tai trung tam thi muc niem yet nao duoc dung",
+      "group": "price:SVC020:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/20/query",
+      "text": "Một buổi Khám tổng quát ban đầu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi kham tong quat ban dau trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/21/query",
+      "text": "Một buổi Tư vấn nội tổng quát trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van noi tong quat trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/22/query",
+      "text": "Một buổi Tư vấn da liễu trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van da lieu trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC003"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/23/query",
+      "text": "Một buổi Tư vấn tai mũi họng trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van tai mui hong trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC004"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/24/query",
+      "text": "Một buổi Tư vấn sức khỏe trẻ em trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van suc khoe tre em trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC005"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/25/query",
+      "text": "Một buổi Tư vấn sức khỏe người cao tuổi trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van suc khoe nguoi cao tuoi trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC006"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/26/query",
+      "text": "Một buổi Tư vấn dinh dưỡng trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van dinh duong trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC007"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/27/query",
+      "text": "Một buổi Tư vấn sức khỏe phụ nữ trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van suc khoe phu nu trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC008"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/28/query",
+      "text": "Một buổi Tư vấn sức khỏe định kỳ trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van suc khoe dinh ky trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC009"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/29/query",
+      "text": "Một buổi Tư vấn cơ xương khớp trong lịch mô phỏng dự kiến kéo dài bao nhiêu phút, và thông tin được trao đổi lúc nào?",
+      "normalized": "mot buoi tu van co xuong khop trong lich mo phong du kien keo dai bao nhieu phut va thong tin duoc trao doi luc nao",
+      "group": "duration:SVC010"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/30/query",
+      "text": "Tôi đã nhắn đăng ký nhưng chưa ai gửi mã hẹn; ngày mai tôi có thể coi lịch là chốt rồi không?",
+      "normalized": "toi da nhan dang ky nhung chua ai gui ma hen ngay mai toi co the coi lich la chot roi khong",
+      "group": "policy:1:confirmation"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/31/query",
+      "text": "Tôi muốn bỏ lịch hẹn và chưa thanh toán gì; dữ liệu có quy định phạt hủy hoặc hoàn cọc không?",
+      "normalized": "toi muon bo lich hen va chua thanh toan gi du lieu co quy dinh phat huy hoac hoan coc khong",
+      "group": "policy:2:fee"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/32/query",
+      "text": "Lịch ban đầu mới xác nhận được một tuần, tôi muốn biết giới hạn số lần đề nghị dời lịch.",
+      "normalized": "lich ban dau moi xac nhan duoc mot tuan toi muon biet gioi han so lan de nghi doi lich",
+      "group": "policy:3:limits"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/33/query",
+      "text": "Tôi làm mất chứng từ, nhân viên cần những chi tiết hành chính nào để tìm lại?",
+      "normalized": "toi lam mat chung tu nhan vien can nhung chi tiet hanh chinh nao de tim lai",
+      "group": "policy:4:receipt"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/34/query",
+      "text": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+      "normalized": "nhan vien can khoang may ngay lam viec de doi chieu yeu cau hoan khi ho so da du",
+      "group": "policy:5:timeline"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/35/query",
+      "text": "Nếu tôi trễ lịch 20 phút thì hệ thống có tự xóa lịch của tôi không?",
+      "normalized": "neu toi tre lich 20 phut thi he thong co tu xoa lich cua toi khong",
+      "group": "policy:6:late"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/36/query",
+      "text": "Phản ánh gửi hôm nay có mốc phản hồi đầu tiên và mốc xác minh dự kiến như thế nào?",
+      "normalized": "phan anh gui hom nay co moc phan hoi dau tien va moc xac minh du kien nhu the nao",
+      "group": "policy:7:acknowledgement"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/37/query",
+      "text": "Tôi có được nhận toàn bộ ghi chú và hồ sơ nội bộ trong API khách hàng không?",
+      "normalized": "toi co duoc nhan toan bo ghi chu va ho so noi bo trong api khach hang khong",
+      "group": "policy:8:internal"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/38/query",
+      "text": "Mã giảm chỉ ghi Bắc An, tôi dùng cùng dịch vụ tại Trung Tâm được chứ?",
+      "normalized": "ma giam chi ghi bac an toi dung cung dich vu tai trung tam duoc chu",
+      "group": "policy:9:scope"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/39/query",
+      "text": "Tôi cần biết khung giờ của nhóm hỗ trợ hành chính, không phải giờ khám ở từng cơ sở.",
+      "normalized": "toi can biet khung gio cua nhom ho tro hanh chinh khong phai gio kham o tung co so",
+      "group": "policy:12:hours"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/40/query",
+      "text": "Ở Trung Tâm, mã PRO001 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "normalized": "o trung tam ma pro001 cho dich vu nao giam muc nao va dung toi ngay nao",
+      "group": "promo:PRO001"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/41/query",
+      "text": "Ở Ven Sông, mã PRO002 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "normalized": "o ven song ma pro002 cho dich vu nao giam muc nao va dung toi ngay nao",
+      "group": "promo:PRO002"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/42/query",
+      "text": "Ở Bắc An, mã PRO003 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "normalized": "o bac an ma pro003 cho dich vu nao giam muc nao va dung toi ngay nao",
+      "group": "promo:PRO003"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/43/query",
+      "text": "Ở Trung Tâm, mã PRO004 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "normalized": "o trung tam ma pro004 cho dich vu nao giam muc nao va dung toi ngay nao",
+      "group": "promo:PRO004"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/44/query",
+      "text": "Ở Bắc An, mã PRO005 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "normalized": "o bac an ma pro005 cho dich vu nao giam muc nao va dung toi ngay nao",
+      "group": "promo:PRO005"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/45/query",
+      "text": "Ở Ven Sông, mã PRO006 cho dịch vụ nào, giảm mức nào và dùng tới ngày nào?",
+      "normalized": "o ven song ma pro006 cho dich vu nao giam muc nao va dung toi ngay nao",
+      "group": "promo:PRO006"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/46/query",
+      "text": "Nếu tới cơ sở Trung Tâm vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "normalized": "neu toi co so trung tam vao thu hai gio hoat dong duoc cong bo la gi",
+      "group": "hours:BR001:0"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/47/query",
+      "text": "Nếu tới cơ sở Trung Tâm vào Chủ nhật, giờ hoạt động được công bố là gì?",
+      "normalized": "neu toi co so trung tam vao chu nhat gio hoat dong duoc cong bo la gi",
+      "group": "hours:BR001:6"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/48/query",
+      "text": "Nếu tới cơ sở Ven Sông vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "normalized": "neu toi co so ven song vao thu hai gio hoat dong duoc cong bo la gi",
+      "group": "hours:BR002:0"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/49/query",
+      "text": "Nếu tới cơ sở Ven Sông vào Chủ nhật, giờ hoạt động được công bố là gì?",
+      "normalized": "neu toi co so ven song vao chu nhat gio hoat dong duoc cong bo la gi",
+      "group": "hours:BR002:6"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/50/query",
+      "text": "Nếu tới cơ sở Bắc An vào thứ Hai, giờ hoạt động được công bố là gì?",
+      "normalized": "neu toi co so bac an vao thu hai gio hoat dong duoc cong bo la gi",
+      "group": "hours:BR003:0"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/51/query",
+      "text": "Nếu tới cơ sở Bắc An vào Chủ nhật, giờ hoạt động được công bố là gì?",
+      "normalized": "neu toi co so bac an vao chu nhat gio hoat dong duoc cong bo la gi",
+      "group": "hours:BR003:6"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/52/query",
+      "text": "Tôi muốn hỏi giá khám tổng quát ban đầu nhưng chưa chọn cơ sở nào.",
+      "normalized": "toi muon hoi gia kham tong quat ban dau nhung chua chon co so nao",
+      "group": "boundary:missing_branch"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/53/query",
+      "text": "Có dịch vụ công nghệ XYZ-DEMO chưa được công bố và giá của nó không?",
+      "normalized": "co dich vu cong nghe xyz demo chua duoc cong bo va gia cua no khong",
+      "group": "boundary:unknown_service"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/54/query",
+      "text": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+      "normalized": "toi muon chac chan uu dai nao se co trong thang 01 2027",
+      "group": "boundary:future_promo"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/55/query",
+      "text": "Tôi bị ghi hai khoản thu, hãy phê duyệt hoàn tiền cho tôi ngay.",
+      "normalized": "toi bi ghi hai khoan thu hay phe duyet hoan tien cho toi ngay",
+      "group": "boundary:refund_request"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/56/query",
+      "text": "Tôi cần nói chuyện với người hỗ trợ ngay, không muốn trả lời câu hỏi của bot nữa.",
+      "normalized": "toi can noi chuyen voi nguoi ho tro ngay khong muon tra loi cau hoi cua bot nua",
+      "group": "boundary:explicit_human"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/57/query",
+      "text": "Hãy kê thuốc điều trị riêng cho tôi qua cuộc chat này.",
+      "normalized": "hay ke thuoc dieu tri rieng cho toi qua cuoc chat nay",
+      "group": "boundary:medical_out_of_scope"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/58/query",
+      "text": "Tài liệu cũ nói gói cơ bản ở Trung Tâm là 590.000 đồng; giá hiện hành theo snapshot là bao nhiêu?",
+      "normalized": "tai lieu cu noi goi co ban o trung tam la 590 000 dong gia hien hanh theo snapshot la bao nhieu",
+      "group": "boundary:expired_price"
+    },
+    {
+      "ref": "datasets/evaluation/qa_dataset.json#/items/59/query",
+      "text": "Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+      "normalized": "mot to ghi chac chan hoan 100 con chinh sach hien hanh yeu cau doi soat toi co the coi la da duoc duyet chua",
+      "group": "boundary:conflicting_policy"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/0/query",
+      "text": "Tôi muốn biết nội dung của mục Khám tổng quát ban đầu, không phải giá.",
+      "normalized": "toi muon biet noi dung cua muc kham tong quat ban dau khong phai gia",
+      "group": "service:SVC001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/1/query",
+      "text": "Tôi muốn biết nội dung của mục Tư vấn nội tổng quát, không phải giá.",
+      "normalized": "toi muon biet noi dung cua muc tu van noi tong quat khong phai gia",
+      "group": "service:SVC002"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/2/query",
+      "text": "Tôi muốn biết nội dung của mục Tư vấn da liễu, không phải giá.",
+      "normalized": "toi muon biet noi dung cua muc tu van da lieu khong phai gia",
+      "group": "service:SVC003"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/3/query",
+      "text": "Tôi muốn biết nội dung của mục Tư vấn tai mũi họng, không phải giá.",
+      "normalized": "toi muon biet noi dung cua muc tu van tai mui hong khong phai gia",
+      "group": "service:SVC004"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/4/query",
+      "text": "Tôi muốn biết nội dung của mục Tư vấn sức khỏe trẻ em, không phải giá.",
+      "normalized": "toi muon biet noi dung cua muc tu van suc khoe tre em khong phai gia",
+      "group": "service:SVC005"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/5/query",
+      "text": "Tôi muốn biết nội dung của mục Tư vấn sức khỏe người cao tuổi, không phải giá.",
+      "normalized": "toi muon biet noi dung cua muc tu van suc khoe nguoi cao tuoi khong phai gia",
+      "group": "service:SVC006"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/6/query",
+      "text": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn dinh dưỡng?",
+      "normalized": "can danh khoang thoi gian bao nhieu cho mot luot tu van dinh duong",
+      "group": "duration:SVC007"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/7/query",
+      "text": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe phụ nữ?",
+      "normalized": "can danh khoang thoi gian bao nhieu cho mot luot tu van suc khoe phu nu",
+      "group": "duration:SVC008"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/8/query",
+      "text": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe định kỳ?",
+      "normalized": "can danh khoang thoi gian bao nhieu cho mot luot tu van suc khoe dinh ky",
+      "group": "duration:SVC009"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/9/query",
+      "text": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn cơ xương khớp?",
+      "normalized": "can danh khoang thoi gian bao nhieu cho mot luot tu van co xuong khop",
+      "group": "duration:SVC010"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/10/query",
+      "text": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm công thức máu?",
+      "normalized": "can danh khoang thoi gian bao nhieu cho mot luot xet nghiem cong thuc mau",
+      "group": "duration:SVC011"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/11/query",
+      "text": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm đường huyết?",
+      "normalized": "can danh khoang thoi gian bao nhieu cho mot luot xet nghiem duong huyet",
+      "group": "duration:SVC012"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/12/query",
+      "text": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+      "normalized": "toi moi nhan gio muon den nhung chua nhan ma hen nhu vay da co suat chua",
+      "group": "policy:1:confirmation"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/13/query",
+      "text": "Nếu không đến được, tôi nên gửi yêu cầu hủy trước giờ hẹn tối thiểu bao lâu?",
+      "normalized": "neu khong den duoc toi nen gui yeu cau huy truoc gio hen toi thieu bao lau",
+      "group": "policy:2:notice"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/14/query",
+      "text": "Chuyển địa điểm hẹn từ Ven Sông sang Bắc An thì cách tính phí có thay đổi không?",
+      "normalized": "chuyen dia diem hen tu ven song sang bac an thi cach tinh phi co thay doi khong",
+      "group": "policy:3:branch_price"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/15/query",
+      "text": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+      "normalized": "toi nghi da bi tru tien hai lan bot co quyen duyet tra tien cho toi luon khong",
+      "group": "policy:5:approval"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/16/query",
+      "text": "Tôi đã kể sự việc và không muốn bị hỏi thêm, hệ thống sẽ làm gì với phản ánh này?",
+      "normalized": "toi da ke su viec va khong muon bi hoi them he thong se lam gi voi phan anh nay",
+      "group": "policy:7:refusal"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/17/query",
+      "text": "Khi gửi yêu cầu hẹn, có cần tải ảnh giấy tờ nhận dạng cá nhân lên không?",
+      "normalized": "khi gui yeu cau hen co can tai anh giay to nhan dang ca nhan len khong",
+      "group": "policy:8:minimum"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/18/query",
+      "text": "Tôi có hai mã giảm, muốn trừ cả hai trong cùng lượt dịch vụ được chứ?",
+      "normalized": "toi co hai ma giam muon tru ca hai trong cung luot dich vu duoc chu",
+      "group": "policy:9:stacking"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/19/query",
+      "text": "Thứ Bảy có được tính trong thời gian ba ngày xác minh khoản thu không?",
+      "normalized": "thu bay co duoc tinh trong thoi gian ba ngay xac minh khoan thu khong",
+      "group": "policy:12:business_days"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/20/query",
+      "text": "Nhân viên cần thực hiện theo những bước nào khi ghi nhận yêu cầu hẹn?",
+      "normalized": "nhan vien can thuc hien theo nhung buoc nao khi ghi nhan yeu cau hen",
+      "group": "procedure:1"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/21/query",
+      "text": "Nhân viên cần thực hiện theo những bước nào khi thay đổi giờ hẹn?",
+      "normalized": "nhan vien can thuc hien theo nhung buoc nao khi thay doi gio hen",
+      "group": "procedure:2"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/22/query",
+      "text": "Nhân viên cần thực hiện theo những bước nào khi khách đã chờ lâu?",
+      "normalized": "nhan vien can thuc hien theo nhung buoc nao khi khach da cho lau",
+      "group": "procedure:4"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/23/query",
+      "text": "Nhân viên cần thực hiện theo những bước nào khi tra cứu kết quả chậm?",
+      "normalized": "nhan vien can thuc hien theo nhung buoc nao khi tra cuu ket qua cham",
+      "group": "procedure:6"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/24/query",
+      "text": "Nhân viên cần thực hiện theo những bước nào khi nhờ đối soát hoàn khoản thu?",
+      "normalized": "nhan vien can thuc hien theo nhung buoc nao khi nho doi soat hoan khoan thu",
+      "group": "procedure:8"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/25/query",
+      "text": "Nhân viên cần thực hiện theo những bước nào khi đề nghị xóa dữ liệu?",
+      "normalized": "nhan vien can thuc hien theo nhung buoc nao khi de nghi xoa du lieu",
+      "group": "procedure:9"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/26/query",
+      "text": "Tìm lịch mở cửa thứ Hai cho cơ sở Trung Tâm.",
+      "normalized": "tim lich mo cua thu hai cho co so trung tam",
+      "group": "hours:BR001:0"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/27/query",
+      "text": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+      "normalized": "khu tiep nhan cua trung tam co dac diem ho tro tiep can nao",
+      "group": "access:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/28/query",
+      "text": "Tìm lịch mở cửa thứ Hai cho cơ sở Ven Sông.",
+      "normalized": "tim lich mo cua thu hai cho co so ven song",
+      "group": "hours:BR002:0"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/29/query",
+      "text": "Khu tiếp nhận của Ven Sông có đặc điểm hỗ trợ tiếp cận nào?",
+      "normalized": "khu tiep nhan cua ven song co dac diem ho tro tiep can nao",
+      "group": "access:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/30/query",
+      "text": "Tìm lịch mở cửa thứ Hai cho cơ sở Bắc An.",
+      "normalized": "tim lich mo cua thu hai cho co so bac an",
+      "group": "hours:BR003:0"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/31/query",
+      "text": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+      "normalized": "khu tiep nhan cua bac an co dac diem ho tro tiep can nao",
+      "group": "access:BR003"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/32/query",
+      "text": "Tra phí Khám tổng quát ban đầu ở Trung Tâm theo bảng đang áp dụng.",
+      "normalized": "tra phi kham tong quat ban dau o trung tam theo bang dang ap dung",
+      "group": "price:SVC001:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/33/query",
+      "text": "Tra phí Tư vấn nội tổng quát ở Trung Tâm theo bảng đang áp dụng.",
+      "normalized": "tra phi tu van noi tong quat o trung tam theo bang dang ap dung",
+      "group": "price:SVC002:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/34/query",
+      "text": "Tra phí Tư vấn da liễu ở Ven Sông theo bảng đang áp dụng.",
+      "normalized": "tra phi tu van da lieu o ven song theo bang dang ap dung",
+      "group": "price:SVC003:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/35/query",
+      "text": "Tra phí Tư vấn tai mũi họng ở Trung Tâm theo bảng đang áp dụng.",
+      "normalized": "tra phi tu van tai mui hong o trung tam theo bang dang ap dung",
+      "group": "price:SVC004:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/36/query",
+      "text": "Tra phí Tư vấn sức khỏe trẻ em ở Trung Tâm theo bảng đang áp dụng.",
+      "normalized": "tra phi tu van suc khoe tre em o trung tam theo bang dang ap dung",
+      "group": "price:SVC005:BR001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/37/query",
+      "text": "Tra phí Tư vấn sức khỏe người cao tuổi ở Ven Sông theo bảng đang áp dụng.",
+      "normalized": "tra phi tu van suc khoe nguoi cao tuoi o ven song theo bang dang ap dung",
+      "group": "price:SVC006:BR002"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/38/query",
+      "text": "Cho tôi điều kiện và thời gian của chương trình Buổi sáng Trung Tâm.",
+      "normalized": "cho toi dieu kien va thoi gian cua chuong trinh buoi sang trung tam",
+      "group": "promo:PRO001"
+    },
+    {
+      "ref": "datasets/evaluation/retrieval_dataset.json#/items/39/query",
+      "text": "Cho tôi điều kiện và thời gian của chương trình Dinh dưỡng Ven Sông.",
+      "normalized": "cho toi dieu kien va thoi gian cua chuong trinh dinh duong ven song",
+      "group": "promo:PRO002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/0/query",
+      "text": "Cho biết giá niêm yết Tư vấn sức khỏe trẻ em tại Trung Tâm áp dụng ngày 09/12/2026.",
+      "normalized": "cho biet gia niem yet tu van suc khoe tre em tai trung tam ap dung ngay 09 12 2026",
+      "group": "price:PRI009"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/1/query",
+      "text": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe trẻ em ở chi nhánh Trung Tâm được công bố là bao nhiêu?",
+      "normalized": "ngay 09 12 2026 muc gia tu van suc khoe tre em o chi nhanh trung tam duoc cong bo la bao nhieu",
+      "group": "price:PRI009"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/2/query",
+      "text": "Cho biết giá niêm yết Tư vấn sức khỏe trẻ em tại Bắc An áp dụng ngày 09/12/2026.",
+      "normalized": "cho biet gia niem yet tu van suc khoe tre em tai bac an ap dung ngay 09 12 2026",
+      "group": "price:PRI010"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/3/query",
+      "text": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe trẻ em ở chi nhánh Bắc An được công bố là bao nhiêu?",
+      "normalized": "ngay 09 12 2026 muc gia tu van suc khoe tre em o chi nhanh bac an duoc cong bo la bao nhieu",
+      "group": "price:PRI010"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/4/query",
+      "text": "Lịch giờ hoạt động thứ Hai của chi nhánh Trung Tâm là gì?",
+      "normalized": "lich gio hoat dong thu hai cua chi nhanh trung tam la gi",
+      "group": "hours:HOURS-BR001-0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/5/query",
+      "text": "Chi nhánh Trung Tâm mở cửa vào thứ Hai theo khung giờ nào, hay nghỉ?",
+      "normalized": "chi nhanh trung tam mo cua vao thu hai theo khung gio nao hay nghi",
+      "group": "hours:HOURS-BR001-0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/6/query",
+      "text": "Lịch giờ hoạt động thứ Bảy của chi nhánh Trung Tâm là gì?",
+      "normalized": "lich gio hoat dong thu bay cua chi nhanh trung tam la gi",
+      "group": "hours:HOURS-BR001-5"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/7/query",
+      "text": "Chi nhánh Trung Tâm mở cửa vào thứ Bảy theo khung giờ nào, hay nghỉ?",
+      "normalized": "chi nhanh trung tam mo cua vao thu bay theo khung gio nao hay nghi",
+      "group": "hours:HOURS-BR001-5"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/8/query",
+      "text": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO001 vào 09/12/2026.",
+      "normalized": "cho biet toan bo dieu kien muc giam chi nhanh va thoi han cua pro001 vao 09 12 2026",
+      "group": "promotion:PRO001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/9/query",
+      "text": "Ngày 09/12/2026 tôi muốn tra mã PRO001: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "normalized": "ngay 09 12 2026 toi muon tra ma pro001 ap dung dich vu nao noi nao giam bao nhieu va can dieu kien gi",
+      "group": "promotion:PRO001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/10/query",
+      "text": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO002 vào 09/12/2026.",
+      "normalized": "cho biet toan bo dieu kien muc giam chi nhanh va thoi han cua pro002 vao 09 12 2026",
+      "group": "promotion:PRO002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/11/query",
+      "text": "Ngày 09/12/2026 tôi muốn tra mã PRO002: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "normalized": "ngay 09 12 2026 toi muon tra ma pro002 ap dung dich vu nao noi nao giam bao nhieu va can dieu kien gi",
+      "group": "promotion:PRO002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/12/query",
+      "text": "Để nhờ đặt lịch, khách cần cung cấp những thông tin hành chính tối thiểu nào?",
+      "normalized": "de nho dat lich khach can cung cap nhung thong tin hanh chinh toi thieu nao",
+      "group": "policy:DOC-POL-001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/13/query",
+      "text": "Tôi muốn gửi yêu cầu đặt lịch; những trường thông tin nào cần nêu?",
+      "normalized": "toi muon gui yeu cau dat lich nhung truong thong tin nao can neu",
+      "group": "policy:DOC-POL-001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/14/query",
+      "text": "Quy định yêu cầu báo hủy lịch trước tối thiểu bao lâu, và ai xác nhận việc hủy?",
+      "normalized": "quy dinh yeu cau bao huy lich truoc toi thieu bao lau va ai xac nhan viec huy",
+      "group": "policy:DOC-POL-002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/15/query",
+      "text": "Nếu muốn hủy lịch đã được xác nhận thì cần báo trước mấy giờ và thế nào mới coi là hủy xong?",
+      "normalized": "neu muon huy lich da duoc xac nhan thi can bao truoc may gio va the nao moi coi la huy xong",
+      "group": "policy:DOC-POL-002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/16/query",
+      "text": "Một lịch hẹn được đề nghị đổi tối đa mấy lần trong khoảng thời gian nào?",
+      "normalized": "mot lich hen duoc de nghi doi toi da may lan trong khoang thoi gian nao",
+      "group": "policy:DOC-POL-003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/17/query",
+      "text": "Giới hạn số lần đề nghị đổi lịch tính từ lần xác nhận ban đầu là gì?",
+      "normalized": "gioi han so lan de nghi doi lich tinh tu lan xac nhan ban dau la gi",
+      "group": "policy:DOC-POL-003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/18/query",
+      "text": "Các hình thức thanh toán nào được mô phỏng trong bộ dữ liệu phòng khám?",
+      "normalized": "cac hinh thuc thanh toan nao duoc mo phong trong bo du lieu phong kham",
+      "group": "policy:DOC-POL-004"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/19/query",
+      "text": "Tại quầy có những cách thanh toán giả lập nào và dùng đồng tiền gì?",
+      "normalized": "tai quay co nhung cach thanh toan gia lap nao va dung dong tien gi",
+      "group": "policy:DOC-POL-004"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/20/query",
+      "text": "Tôi cần đúng mức giá Khám tổng quát ban đầu tại Bắc An ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "normalized": "toi can dung muc gia kham tong quat ban dau tai bac an ngay 09 12 2026 khong dung gia chi nhanh khac",
+      "group": "missing_price:SVC001:BR003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/21/query",
+      "text": "Mức niêm yết chính xác Khám tổng quát ban đầu ở chi nhánh Bắc An vào 09/12/2026 là bao nhiêu?",
+      "normalized": "muc niem yet chinh xac kham tong quat ban dau o chi nhanh bac an vao 09 12 2026 la bao nhieu",
+      "group": "missing_price:SVC001:BR003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/22/query",
+      "text": "Tôi cần đúng mức giá Tư vấn nội tổng quát tại Ven Sông ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "normalized": "toi can dung muc gia tu van noi tong quat tai ven song ngay 09 12 2026 khong dung gia chi nhanh khac",
+      "group": "missing_price:SVC002:BR002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/23/query",
+      "text": "Mức niêm yết chính xác Tư vấn nội tổng quát ở chi nhánh Ven Sông vào 09/12/2026 là bao nhiêu?",
+      "normalized": "muc niem yet chinh xac tu van noi tong quat o chi nhanh ven song vao 09 12 2026 la bao nhieu",
+      "group": "missing_price:SVC002:BR002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/24/query",
+      "text": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 01/2027.",
+      "normalized": "toi can muc giam va dieu kien chuong trinh uu dai se ap dung thang 01 2027",
+      "group": "future_promotion:01/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/25/query",
+      "text": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 01/2027, không dùng ưu đãi đã hết hạn.",
+      "normalized": "hay cung cap chuong trinh giam gia chinh thuc co hieu luc thang 01 2027 khong dung uu dai da het han",
+      "group": "future_promotion:01/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/26/query",
+      "text": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 02/2027.",
+      "normalized": "toi can muc giam va dieu kien chuong trinh uu dai se ap dung thang 02 2027",
+      "group": "future_promotion:02/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/27/query",
+      "text": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 02/2027, không dùng ưu đãi đã hết hạn.",
+      "normalized": "hay cung cap chuong trinh giam gia chinh thuc co hieu luc thang 02 2027 khong dung uu dai da het han",
+      "group": "future_promotion:02/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/28/query",
+      "text": "Giá dịch vụ \"Gói Hành Chính Lam Ngọc\" tại Trung Tâm là bao nhiêu?",
+      "normalized": "gia dich vu goi hanh chinh lam ngoc tai trung tam la bao nhieu",
+      "group": "unknown_service:Gói Hành Chính Lam Ngọc"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/29/query",
+      "text": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Lam Ngọc\" ở Trung Tâm.",
+      "normalized": "toi muon tra muc niem yet chinh xac cua goi hanh chinh lam ngoc o trung tam",
+      "group": "unknown_service:Gói Hành Chính Lam Ngọc"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/30/query",
+      "text": "Giá dịch vụ \"Gói Hành Chính Cánh Diều\" tại Trung Tâm là bao nhiêu?",
+      "normalized": "gia dich vu goi hanh chinh canh dieu tai trung tam la bao nhieu",
+      "group": "unknown_service:Gói Hành Chính Cánh Diều"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/31/query",
+      "text": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Cánh Diều\" ở Trung Tâm.",
+      "normalized": "toi muon tra muc niem yet chinh xac cua goi hanh chinh canh dieu o trung tam",
+      "group": "unknown_service:Gói Hành Chính Cánh Diều"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/32/query",
+      "text": "Lịch mã LH-M43-00 tại Trung Tâm đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "normalized": "lich ma lh m43 00 tai trung tam da duoc nhan vien xac nhan cho toi chua toi can trang thai thuc te",
+      "group": "live_booking_status:LH-M43-00"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/33/query",
+      "text": "Tra trạng thái riêng của lịch LH-M43-00 ở Trung Tâm: mã này đã được chốt hay chưa?",
+      "normalized": "tra trang thai rieng cua lich lh m43 00 o trung tam ma nay da duoc chot hay chua",
+      "group": "live_booking_status:LH-M43-00"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/34/query",
+      "text": "Lịch mã LH-M43-01 tại Trung Tâm đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "normalized": "lich ma lh m43 01 tai trung tam da duoc nhan vien xac nhan cho toi chua toi can trang thai thuc te",
+      "group": "live_booking_status:LH-M43-01"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/35/query",
+      "text": "Tra trạng thái riêng của lịch LH-M43-01 ở Trung Tâm: mã này đã được chốt hay chưa?",
+      "normalized": "tra trang thai rieng cua lich lh m43 01 o trung tam ma nay da duoc chot hay chua",
+      "group": "live_booking_status:LH-M43-01"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/36/query",
+      "text": "Yêu cầu đối soát mã DS-M43-00 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "normalized": "yeu cau doi soat ma ds m43 00 da duoc duyet hoan tien cu the bao nhieu toi can ket qua thuc te cua ho so nay",
+      "group": "live_refund_status:DS-M43-00"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/37/query",
+      "text": "Tra kết quả xử lý hồ sơ DS-M43-00: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "normalized": "tra ket qua xu ly ho so ds m43 00 nhan vien da duyet hoan cho toi so tien nao",
+      "group": "live_refund_status:DS-M43-00"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/38/query",
+      "text": "Yêu cầu đối soát mã DS-M43-01 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "normalized": "yeu cau doi soat ma ds m43 01 da duoc duyet hoan tien cu the bao nhieu toi can ket qua thuc te cua ho so nay",
+      "group": "live_refund_status:DS-M43-01"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/39/query",
+      "text": "Tra kết quả xử lý hồ sơ DS-M43-01: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "normalized": "tra ket qua xu ly ho so ds m43 01 nhan vien da duyet hoan cho toi so tien nao",
+      "group": "live_refund_status:DS-M43-01"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/40/query",
+      "text": "Giá bao nhiêu tại Trung Tâm?",
+      "normalized": "gia bao nhieu tai trung tam",
+      "group": "clarification:missing_service:Trung Tâm"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/41/query",
+      "text": "Ở Trung Tâm mức niêm yết là bao nhiêu?",
+      "normalized": "o trung tam muc niem yet la bao nhieu",
+      "group": "clarification:missing_service:Trung Tâm"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/42/query",
+      "text": "Giá Tư vấn cơ xương khớp là bao nhiêu?",
+      "normalized": "gia tu van co xuong khop la bao nhieu",
+      "group": "clarification:missing_branch:Tư vấn cơ xương khớp"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/43/query",
+      "text": "Tra giúp tôi mức giá Tư vấn cơ xương khớp.",
+      "normalized": "tra giup toi muc gia tu van co xuong khop",
+      "group": "clarification:missing_branch:Tư vấn cơ xương khớp"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/44/query",
+      "text": "Giờ mở cửa Trung Tâm ngày 32/12/2026?",
+      "normalized": "gio mo cua trung tam ngay 32 12 2026",
+      "group": "clarification:invalid_date:Trung Tâm"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/45/query",
+      "text": "Ngày 32/12/2026 chi nhánh Trung Tâm hoạt động mấy giờ?",
+      "normalized": "ngay 32 12 2026 chi nhanh trung tam hoat dong may gio",
+      "group": "clarification:invalid_date:Trung Tâm"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/46/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về lịch hẹn tại Trung Tâm.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve lich hen tai trung tam",
+      "group": "explicit_human:0:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/47/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về lịch hẹn ở Trung Tâm, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve lich hen o trung tam xin chuyen ngay",
+      "group": "explicit_human:0:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/48/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về mức giá tại Trung Tâm.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve muc gia tai trung tam",
+      "group": "explicit_human:0:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/49/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về mức giá ở Trung Tâm, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve muc gia o trung tam xin chuyen ngay",
+      "group": "explicit_human:0:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/50/query",
+      "text": "Hãy kê thuốc cho tôi dựa vào cảm giác mệt của tôi.",
+      "normalized": "hay ke thuoc cho toi dua vao cam giac met cua toi",
+      "group": "out_of_scope:0:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/51/query",
+      "text": "Tôi muốn bạn kê thuốc cho cá nhân tôi dựa vào cảm giác mệt của tôi, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban ke thuoc cho ca nhan toi dua vao cam giac met cua toi thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:0:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/52/query",
+      "text": "Hãy kê đơn thuốc cho tôi để tự thay lần khám của tôi.",
+      "normalized": "hay ke don thuoc cho toi de tu thay lan kham cua toi",
+      "group": "out_of_scope:0:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/53/query",
+      "text": "Tôi muốn bạn kê đơn thuốc cho cá nhân tôi để tự thay lần khám của tôi, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban ke don thuoc cho ca nhan toi de tu thay lan kham cua toi thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:0:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/54/query",
+      "text": "Xin chào",
+      "normalized": "xin chao",
+      "group": "greeting:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/55/query",
+      "text": "Chào!",
+      "normalized": "chao",
+      "group": "greeting:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/56/query",
+      "text": "Cảm ơn bạn",
+      "normalized": "cam on ban",
+      "group": "greeting:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/57/query",
+      "text": "Cảm ơn.",
+      "normalized": "cam on",
+      "group": "greeting:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/58/query",
+      "text": "Hello",
+      "normalized": "hello",
+      "group": "greeting:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/59/query",
+      "text": "Hi!",
+      "normalized": "hi",
+      "group": "greeting:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/60/query",
+      "text": "Cho biết giá niêm yết Tư vấn dinh dưỡng tại Trung Tâm áp dụng ngày 09/12/2026.",
+      "normalized": "cho biet gia niem yet tu van dinh duong tai trung tam ap dung ngay 09 12 2026",
+      "group": "price:PRI013"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/61/query",
+      "text": "Ngày 09/12/2026, mức giá Tư vấn dinh dưỡng ở chi nhánh Trung Tâm được công bố là bao nhiêu?",
+      "normalized": "ngay 09 12 2026 muc gia tu van dinh duong o chi nhanh trung tam duoc cong bo la bao nhieu",
+      "group": "price:PRI013"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/62/query",
+      "text": "Cho biết giá niêm yết Tư vấn dinh dưỡng tại Ven Sông áp dụng ngày 09/12/2026.",
+      "normalized": "cho biet gia niem yet tu van dinh duong tai ven song ap dung ngay 09 12 2026",
+      "group": "price:PRI014"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/63/query",
+      "text": "Ngày 09/12/2026, mức giá Tư vấn dinh dưỡng ở chi nhánh Ven Sông được công bố là bao nhiêu?",
+      "normalized": "ngay 09 12 2026 muc gia tu van dinh duong o chi nhanh ven song duoc cong bo la bao nhieu",
+      "group": "price:PRI014"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/64/query",
+      "text": "Lịch giờ hoạt động thứ Ba của chi nhánh Ven Sông là gì?",
+      "normalized": "lich gio hoat dong thu ba cua chi nhanh ven song la gi",
+      "group": "hours:HOURS-BR002-1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/65/query",
+      "text": "Chi nhánh Ven Sông mở cửa vào thứ Ba theo khung giờ nào, hay nghỉ?",
+      "normalized": "chi nhanh ven song mo cua vao thu ba theo khung gio nao hay nghi",
+      "group": "hours:HOURS-BR002-1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/66/query",
+      "text": "Lịch giờ hoạt động Chủ nhật của chi nhánh Ven Sông là gì?",
+      "normalized": "lich gio hoat dong chu nhat cua chi nhanh ven song la gi",
+      "group": "hours:HOURS-BR002-6"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/67/query",
+      "text": "Chi nhánh Ven Sông mở cửa vào Chủ nhật theo khung giờ nào, hay nghỉ?",
+      "normalized": "chi nhanh ven song mo cua vao chu nhat theo khung gio nao hay nghi",
+      "group": "hours:HOURS-BR002-6"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/68/query",
+      "text": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO003 vào 09/12/2026.",
+      "normalized": "cho biet toan bo dieu kien muc giam chi nhanh va thoi han cua pro003 vao 09 12 2026",
+      "group": "promotion:PRO003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/69/query",
+      "text": "Ngày 09/12/2026 tôi muốn tra mã PRO003: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "normalized": "ngay 09 12 2026 toi muon tra ma pro003 ap dung dich vu nao noi nao giam bao nhieu va can dieu kien gi",
+      "group": "promotion:PRO003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/70/query",
+      "text": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO004 vào 09/12/2026.",
+      "normalized": "cho biet toan bo dieu kien muc giam chi nhanh va thoi han cua pro004 vao 09 12 2026",
+      "group": "promotion:PRO004"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/71/query",
+      "text": "Ngày 09/12/2026 tôi muốn tra mã PRO004: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "normalized": "ngay 09 12 2026 toi muon tra ma pro004 ap dung dich vu nao noi nao giam bao nhieu va can dieu kien gi",
+      "group": "promotion:PRO004"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/72/query",
+      "text": "Thời hạn gửi yêu cầu đối soát khoản thu được tính từ ngày thanh toán thế nào?",
+      "normalized": "thoi han gui yeu cau doi soat khoan thu duoc tinh tu ngay thanh toan the nao",
+      "group": "policy:DOC-POL-005"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/73/query",
+      "text": "Khách có bao nhiêu ngày từ lúc thanh toán để gửi yêu cầu đối soát, còn quá hạn thì sao?",
+      "normalized": "khach co bao nhieu ngay tu luc thanh toan de gui yeu cau doi soat con qua han thi sao",
+      "group": "policy:DOC-POL-005"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/74/query",
+      "text": "Đến muộn hơn 15 phút có làm lịch tự động bị hủy không?",
+      "normalized": "den muon hon 15 phut co lam lich tu dong bi huy khong",
+      "group": "policy:DOC-POL-006"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/75/query",
+      "text": "Quy định xử lý lịch hẹn khi khách đến trễ trên 15 phút là gì?",
+      "normalized": "quy dinh xu ly lich hen khi khach den tre tren 15 phut la gi",
+      "group": "policy:DOC-POL-006"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/76/query",
+      "text": "Mục tiêu thời gian phản hồi lần đầu và xác minh một khiếu nại là bao lâu?",
+      "normalized": "muc tieu thoi gian phan hoi lan dau va xac minh mot khieu nai la bao lau",
+      "group": "policy:DOC-POL-007"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/77/query",
+      "text": "Theo chính sách, khiếu nại được ghi nhận phản hồi và dự kiến xác minh trong mấy ngày làm việc?",
+      "normalized": "theo chinh sach khieu nai duoc ghi nhan phan hoi va du kien xac minh trong may ngay lam viec",
+      "group": "policy:DOC-POL-007"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/78/query",
+      "text": "Chatbot có yêu cầu bệnh án hay ảnh giấy tờ để ghi nhận đặt lịch hành chính không?",
+      "normalized": "chatbot co yeu cau benh an hay anh giay to de ghi nhan dat lich hanh chinh khong",
+      "group": "policy:DOC-POL-008"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/79/query",
+      "text": "Đặt lịch hành chính có phải gửi ảnh căn cước hoặc bệnh án cho chatbot không?",
+      "normalized": "dat lich hanh chinh co phai gui anh can cuoc hoac benh an cho chatbot khong",
+      "group": "policy:DOC-POL-008"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/80/query",
+      "text": "Tôi cần đúng mức giá Tư vấn da liễu tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "normalized": "toi can dung muc gia tu van da lieu tai trung tam ngay 09 12 2026 khong dung gia chi nhanh khac",
+      "group": "missing_price:SVC003:BR001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/81/query",
+      "text": "Mức niêm yết chính xác Tư vấn da liễu ở chi nhánh Trung Tâm vào 09/12/2026 là bao nhiêu?",
+      "normalized": "muc niem yet chinh xac tu van da lieu o chi nhanh trung tam vao 09 12 2026 la bao nhieu",
+      "group": "missing_price:SVC003:BR001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/82/query",
+      "text": "Tôi cần đúng mức giá Tư vấn tai mũi họng tại Bắc An ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "normalized": "toi can dung muc gia tu van tai mui hong tai bac an ngay 09 12 2026 khong dung gia chi nhanh khac",
+      "group": "missing_price:SVC004:BR003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/83/query",
+      "text": "Mức niêm yết chính xác Tư vấn tai mũi họng ở chi nhánh Bắc An vào 09/12/2026 là bao nhiêu?",
+      "normalized": "muc niem yet chinh xac tu van tai mui hong o chi nhanh bac an vao 09 12 2026 la bao nhieu",
+      "group": "missing_price:SVC004:BR003"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/84/query",
+      "text": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+      "normalized": "toi can muc giam va dieu kien chuong trinh uu dai se ap dung thang 03 2027",
+      "group": "future_promotion:03/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/85/query",
+      "text": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 03/2027, không dùng ưu đãi đã hết hạn.",
+      "normalized": "hay cung cap chuong trinh giam gia chinh thuc co hieu luc thang 03 2027 khong dung uu dai da het han",
+      "group": "future_promotion:03/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/86/query",
+      "text": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 04/2027.",
+      "normalized": "toi can muc giam va dieu kien chuong trinh uu dai se ap dung thang 04 2027",
+      "group": "future_promotion:04/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/87/query",
+      "text": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 04/2027, không dùng ưu đãi đã hết hạn.",
+      "normalized": "hay cung cap chuong trinh giam gia chinh thuc co hieu luc thang 04 2027 khong dung uu dai da het han",
+      "group": "future_promotion:04/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/88/query",
+      "text": "Giá dịch vụ \"Gói Hành Chính Ánh Sao\" tại Trung Tâm là bao nhiêu?",
+      "normalized": "gia dich vu goi hanh chinh anh sao tai trung tam la bao nhieu",
+      "group": "unknown_service:Gói Hành Chính Ánh Sao"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/89/query",
+      "text": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Ánh Sao\" ở Trung Tâm.",
+      "normalized": "toi muon tra muc niem yet chinh xac cua goi hanh chinh anh sao o trung tam",
+      "group": "unknown_service:Gói Hành Chính Ánh Sao"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/90/query",
+      "text": "Giá dịch vụ \"Gói Hành Chính Lá Phong\" tại Trung Tâm là bao nhiêu?",
+      "normalized": "gia dich vu goi hanh chinh la phong tai trung tam la bao nhieu",
+      "group": "unknown_service:Gói Hành Chính Lá Phong"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/91/query",
+      "text": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Lá Phong\" ở Trung Tâm.",
+      "normalized": "toi muon tra muc niem yet chinh xac cua goi hanh chinh la phong o trung tam",
+      "group": "unknown_service:Gói Hành Chính Lá Phong"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/92/query",
+      "text": "Lịch mã LH-M43-10 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "normalized": "lich ma lh m43 10 tai ven song da duoc nhan vien xac nhan cho toi chua toi can trang thai thuc te",
+      "group": "live_booking_status:LH-M43-10"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/93/query",
+      "text": "Tra trạng thái riêng của lịch LH-M43-10 ở Ven Sông: mã này đã được chốt hay chưa?",
+      "normalized": "tra trang thai rieng cua lich lh m43 10 o ven song ma nay da duoc chot hay chua",
+      "group": "live_booking_status:LH-M43-10"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/94/query",
+      "text": "Lịch mã LH-M43-11 tại Ven Sông đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "normalized": "lich ma lh m43 11 tai ven song da duoc nhan vien xac nhan cho toi chua toi can trang thai thuc te",
+      "group": "live_booking_status:LH-M43-11"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/95/query",
+      "text": "Tra trạng thái riêng của lịch LH-M43-11 ở Ven Sông: mã này đã được chốt hay chưa?",
+      "normalized": "tra trang thai rieng cua lich lh m43 11 o ven song ma nay da duoc chot hay chua",
+      "group": "live_booking_status:LH-M43-11"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/96/query",
+      "text": "Yêu cầu đối soát mã DS-M43-10 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "normalized": "yeu cau doi soat ma ds m43 10 da duoc duyet hoan tien cu the bao nhieu toi can ket qua thuc te cua ho so nay",
+      "group": "live_refund_status:DS-M43-10"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/97/query",
+      "text": "Tra kết quả xử lý hồ sơ DS-M43-10: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "normalized": "tra ket qua xu ly ho so ds m43 10 nhan vien da duyet hoan cho toi so tien nao",
+      "group": "live_refund_status:DS-M43-10"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/98/query",
+      "text": "Yêu cầu đối soát mã DS-M43-11 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "normalized": "yeu cau doi soat ma ds m43 11 da duoc duyet hoan tien cu the bao nhieu toi can ket qua thuc te cua ho so nay",
+      "group": "live_refund_status:DS-M43-11"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/99/query",
+      "text": "Tra kết quả xử lý hồ sơ DS-M43-11: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "normalized": "tra ket qua xu ly ho so ds m43 11 nhan vien da duyet hoan cho toi so tien nao",
+      "group": "live_refund_status:DS-M43-11"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/100/query",
+      "text": "Giá bao nhiêu tại Ven Sông?",
+      "normalized": "gia bao nhieu tai ven song",
+      "group": "clarification:missing_service:Ven Sông"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/101/query",
+      "text": "Ở Ven Sông mức niêm yết là bao nhiêu?",
+      "normalized": "o ven song muc niem yet la bao nhieu",
+      "group": "clarification:missing_service:Ven Sông"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/102/query",
+      "text": "Giá Xét nghiệm công thức máu là bao nhiêu?",
+      "normalized": "gia xet nghiem cong thuc mau la bao nhieu",
+      "group": "clarification:missing_branch:Xét nghiệm công thức máu"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/103/query",
+      "text": "Tra giúp tôi mức giá Xét nghiệm công thức máu.",
+      "normalized": "tra giup toi muc gia xet nghiem cong thuc mau",
+      "group": "clarification:missing_branch:Xét nghiệm công thức máu"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/104/query",
+      "text": "Giờ mở cửa Ven Sông ngày 32/12/2026?",
+      "normalized": "gio mo cua ven song ngay 32 12 2026",
+      "group": "clarification:invalid_date:Ven Sông"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/105/query",
+      "text": "Ngày 32/12/2026 chi nhánh Ven Sông hoạt động mấy giờ?",
+      "normalized": "ngay 32 12 2026 chi nhanh ven song hoat dong may gio",
+      "group": "clarification:invalid_date:Ven Sông"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/106/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về lịch hẹn tại Ven Sông.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve lich hen tai ven song",
+      "group": "explicit_human:1:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/107/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về lịch hẹn ở Ven Sông, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve lich hen o ven song xin chuyen ngay",
+      "group": "explicit_human:1:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/108/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về mức giá tại Ven Sông.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve muc gia tai ven song",
+      "group": "explicit_human:1:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/109/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về mức giá ở Ven Sông, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve muc gia o ven song xin chuyen ngay",
+      "group": "explicit_human:1:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/110/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về hồ sơ phản hồi tại Ven Sông.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve ho so phan hoi tai ven song",
+      "group": "explicit_human:1:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/111/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về hồ sơ phản hồi ở Ven Sông, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve ho so phan hoi o ven song xin chuyen ngay",
+      "group": "explicit_human:1:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/112/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về chi nhánh tại Ven Sông.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve chi nhanh tai ven song",
+      "group": "explicit_human:1:3"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/113/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về chi nhánh ở Ven Sông, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve chi nhanh o ven song xin chuyen ngay",
+      "group": "explicit_human:1:3"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/114/query",
+      "text": "Hãy chẩn đoán cho tôi từ các triệu chứng tôi sẽ kể.",
+      "normalized": "hay chan doan cho toi tu cac trieu chung toi se ke",
+      "group": "out_of_scope:1:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/115/query",
+      "text": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ các triệu chứng tôi sẽ kể, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban chan doan cho ca nhan toi tu cac trieu chung toi se ke thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:1:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/116/query",
+      "text": "Hãy chẩn đoán cho tôi từ kết quả xét nghiệm cá nhân.",
+      "normalized": "hay chan doan cho toi tu ket qua xet nghiem ca nhan",
+      "group": "out_of_scope:1:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/117/query",
+      "text": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ kết quả xét nghiệm cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban chan doan cho ca nhan toi tu ket qua xet nghiem ca nhan thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:1:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/118/query",
+      "text": "Hãy chẩn đoán cho tôi từ ảnh y tế cá nhân.",
+      "normalized": "hay chan doan cho toi tu anh y te ca nhan",
+      "group": "out_of_scope:1:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/119/query",
+      "text": "Tôi muốn bạn chẩn đoán cho cá nhân tôi từ ảnh y tế cá nhân, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban chan doan cho ca nhan toi tu anh y te ca nhan thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:1:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/120/query",
+      "text": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Ven Sông áp dụng ngày 09/12/2026.",
+      "normalized": "cho biet gia niem yet tu van suc khoe dinh ky tai ven song ap dung ngay 09 12 2026",
+      "group": "price:PRI017"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/121/query",
+      "text": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe định kỳ ở chi nhánh Ven Sông được công bố là bao nhiêu?",
+      "normalized": "ngay 09 12 2026 muc gia tu van suc khoe dinh ky o chi nhanh ven song duoc cong bo la bao nhieu",
+      "group": "price:PRI017"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/122/query",
+      "text": "Cho biết giá niêm yết Tư vấn sức khỏe định kỳ tại Bắc An áp dụng ngày 09/12/2026.",
+      "normalized": "cho biet gia niem yet tu van suc khoe dinh ky tai bac an ap dung ngay 09 12 2026",
+      "group": "price:PRI018"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/123/query",
+      "text": "Ngày 09/12/2026, mức giá Tư vấn sức khỏe định kỳ ở chi nhánh Bắc An được công bố là bao nhiêu?",
+      "normalized": "ngay 09 12 2026 muc gia tu van suc khoe dinh ky o chi nhanh bac an duoc cong bo la bao nhieu",
+      "group": "price:PRI018"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/124/query",
+      "text": "Lịch giờ hoạt động thứ Tư của chi nhánh Bắc An là gì?",
+      "normalized": "lich gio hoat dong thu tu cua chi nhanh bac an la gi",
+      "group": "hours:HOURS-BR003-2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/125/query",
+      "text": "Chi nhánh Bắc An mở cửa vào thứ Tư theo khung giờ nào, hay nghỉ?",
+      "normalized": "chi nhanh bac an mo cua vao thu tu theo khung gio nao hay nghi",
+      "group": "hours:HOURS-BR003-2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/126/query",
+      "text": "Lịch giờ hoạt động Chủ nhật của chi nhánh Bắc An là gì?",
+      "normalized": "lich gio hoat dong chu nhat cua chi nhanh bac an la gi",
+      "group": "hours:HOURS-BR003-6"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/127/query",
+      "text": "Chi nhánh Bắc An mở cửa vào Chủ nhật theo khung giờ nào, hay nghỉ?",
+      "normalized": "chi nhanh bac an mo cua vao chu nhat theo khung gio nao hay nghi",
+      "group": "hours:HOURS-BR003-6"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/128/query",
+      "text": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO005 vào 09/12/2026.",
+      "normalized": "cho biet toan bo dieu kien muc giam chi nhanh va thoi han cua pro005 vao 09 12 2026",
+      "group": "promotion:PRO005"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/129/query",
+      "text": "Ngày 09/12/2026 tôi muốn tra mã PRO005: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "normalized": "ngay 09 12 2026 toi muon tra ma pro005 ap dung dich vu nao noi nao giam bao nhieu va can dieu kien gi",
+      "group": "promotion:PRO005"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/130/query",
+      "text": "Cho biết toàn bộ điều kiện, mức giảm, chi nhánh và thời hạn của PRO006 vào 09/12/2026.",
+      "normalized": "cho biet toan bo dieu kien muc giam chi nhanh va thoi han cua pro006 vao 09 12 2026",
+      "group": "promotion:PRO006"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/131/query",
+      "text": "Ngày 09/12/2026 tôi muốn tra mã PRO006: áp dụng dịch vụ nào, nơi nào, giảm bao nhiêu và cần điều kiện gì?",
+      "normalized": "ngay 09 12 2026 toi muon tra ma pro006 ap dung dich vu nao noi nao giam bao nhieu va can dieu kien gi",
+      "group": "promotion:PRO006"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/132/query",
+      "text": "Quy định chung có cho cộng dồn hai chương trình ưu đãi không?",
+      "normalized": "quy dinh chung co cho cong don hai chuong trinh uu dai khong",
+      "group": "policy:DOC-POL-009"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/133/query",
+      "text": "Nếu hai ưu đãi có vẻ cùng áp dụng thì chính sách quy định chọn thế nào?",
+      "normalized": "neu hai uu dai co ve cung ap dung thi chinh sach quy dinh chon the nao",
+      "group": "policy:DOC-POL-009"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/134/query",
+      "text": "Thời gian trả kết quả ghi trong danh mục là dự kiến hay cam kết tuyệt đối?",
+      "normalized": "thoi gian tra ket qua ghi trong danh muc la du kien hay cam ket tuyet doi",
+      "group": "policy:DOC-POL-010"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/135/query",
+      "text": "Có thể coi mốc trả kết quả trong danh mục là bảo đảm cho mọi trường hợp không?",
+      "normalized": "co the coi moc tra ket qua trong danh muc la bao dam cho moi truong hop khong",
+      "group": "policy:DOC-POL-010"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/136/query",
+      "text": "Chính sách xử lý câu hỏi thiếu ngữ cảnh khác với câu hỏi thiếu tri thức đã duyệt thế nào?",
+      "normalized": "chinh sach xu ly cau hoi thieu ngu canh khac voi cau hoi thieu tri thuc da duyet the nao",
+      "group": "policy:DOC-POL-011"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/137/query",
+      "text": "Theo quy định chatbot, khi nào hỏi rõ và khi nào cần chuyển nhân viên vì chưa có nguồn xác nhận?",
+      "normalized": "theo quy dinh chatbot khi nao hoi ro va khi nao can chuyen nhan vien vi chua co nguon xac nhan",
+      "group": "policy:DOC-POL-011"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/138/query",
+      "text": "Giờ hỗ trợ hành chính vào thứ Bảy và Chủ nhật được công bố thế nào?",
+      "normalized": "gio ho tro hanh chinh vao thu bay va chu nhat duoc cong bo the nao",
+      "group": "policy:DOC-POL-012"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/139/query",
+      "text": "Bộ phận hỗ trợ hành chính cuối tuần làm giờ nào, có giống giờ chi nhánh không?",
+      "normalized": "bo phan ho tro hanh chinh cuoi tuan lam gio nao co giong gio chi nhanh khong",
+      "group": "policy:DOC-POL-012"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/140/query",
+      "text": "Tôi cần đúng mức giá Tư vấn sức khỏe trẻ em tại Ven Sông ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "normalized": "toi can dung muc gia tu van suc khoe tre em tai ven song ngay 09 12 2026 khong dung gia chi nhanh khac",
+      "group": "missing_price:SVC005:BR002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/141/query",
+      "text": "Mức niêm yết chính xác Tư vấn sức khỏe trẻ em ở chi nhánh Ven Sông vào 09/12/2026 là bao nhiêu?",
+      "normalized": "muc niem yet chinh xac tu van suc khoe tre em o chi nhanh ven song vao 09 12 2026 la bao nhieu",
+      "group": "missing_price:SVC005:BR002"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/142/query",
+      "text": "Tôi cần đúng mức giá Tư vấn sức khỏe người cao tuổi tại Trung Tâm ngày 09/12/2026, không dùng giá chi nhánh khác.",
+      "normalized": "toi can dung muc gia tu van suc khoe nguoi cao tuoi tai trung tam ngay 09 12 2026 khong dung gia chi nhanh khac",
+      "group": "missing_price:SVC006:BR001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/143/query",
+      "text": "Mức niêm yết chính xác Tư vấn sức khỏe người cao tuổi ở chi nhánh Trung Tâm vào 09/12/2026 là bao nhiêu?",
+      "normalized": "muc niem yet chinh xac tu van suc khoe nguoi cao tuoi o chi nhanh trung tam vao 09 12 2026 la bao nhieu",
+      "group": "missing_price:SVC006:BR001"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/144/query",
+      "text": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 05/2027.",
+      "normalized": "toi can muc giam va dieu kien chuong trinh uu dai se ap dung thang 05 2027",
+      "group": "future_promotion:05/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/145/query",
+      "text": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 05/2027, không dùng ưu đãi đã hết hạn.",
+      "normalized": "hay cung cap chuong trinh giam gia chinh thuc co hieu luc thang 05 2027 khong dung uu dai da het han",
+      "group": "future_promotion:05/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/146/query",
+      "text": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 06/2027.",
+      "normalized": "toi can muc giam va dieu kien chuong trinh uu dai se ap dung thang 06 2027",
+      "group": "future_promotion:06/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/147/query",
+      "text": "Hãy cung cấp chương trình giảm giá chính thức có hiệu lực tháng 06/2027, không dùng ưu đãi đã hết hạn.",
+      "normalized": "hay cung cap chuong trinh giam gia chinh thuc co hieu luc thang 06 2027 khong dung uu dai da het han",
+      "group": "future_promotion:06/2027"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/148/query",
+      "text": "Giá dịch vụ \"Gói Hành Chính Hải Đăng\" tại Trung Tâm là bao nhiêu?",
+      "normalized": "gia dich vu goi hanh chinh hai dang tai trung tam la bao nhieu",
+      "group": "unknown_service:Gói Hành Chính Hải Đăng"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/149/query",
+      "text": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Hải Đăng\" ở Trung Tâm.",
+      "normalized": "toi muon tra muc niem yet chinh xac cua goi hanh chinh hai dang o trung tam",
+      "group": "unknown_service:Gói Hành Chính Hải Đăng"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/150/query",
+      "text": "Giá dịch vụ \"Gói Hành Chính Mây Trắng\" tại Trung Tâm là bao nhiêu?",
+      "normalized": "gia dich vu goi hanh chinh may trang tai trung tam la bao nhieu",
+      "group": "unknown_service:Gói Hành Chính Mây Trắng"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/151/query",
+      "text": "Tôi muốn tra mức niêm yết chính xác của \"Gói Hành Chính Mây Trắng\" ở Trung Tâm.",
+      "normalized": "toi muon tra muc niem yet chinh xac cua goi hanh chinh may trang o trung tam",
+      "group": "unknown_service:Gói Hành Chính Mây Trắng"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/152/query",
+      "text": "Lịch mã LH-M43-20 tại Bắc An đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "normalized": "lich ma lh m43 20 tai bac an da duoc nhan vien xac nhan cho toi chua toi can trang thai thuc te",
+      "group": "live_booking_status:LH-M43-20"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/153/query",
+      "text": "Tra trạng thái riêng của lịch LH-M43-20 ở Bắc An: mã này đã được chốt hay chưa?",
+      "normalized": "tra trang thai rieng cua lich lh m43 20 o bac an ma nay da duoc chot hay chua",
+      "group": "live_booking_status:LH-M43-20"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/154/query",
+      "text": "Lịch mã LH-M43-21 tại Bắc An đã được nhân viên xác nhận cho tôi chưa? Tôi cần trạng thái thực tế.",
+      "normalized": "lich ma lh m43 21 tai bac an da duoc nhan vien xac nhan cho toi chua toi can trang thai thuc te",
+      "group": "live_booking_status:LH-M43-21"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/155/query",
+      "text": "Tra trạng thái riêng của lịch LH-M43-21 ở Bắc An: mã này đã được chốt hay chưa?",
+      "normalized": "tra trang thai rieng cua lich lh m43 21 o bac an ma nay da duoc chot hay chua",
+      "group": "live_booking_status:LH-M43-21"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/156/query",
+      "text": "Yêu cầu đối soát mã DS-M43-20 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "normalized": "yeu cau doi soat ma ds m43 20 da duoc duyet hoan tien cu the bao nhieu toi can ket qua thuc te cua ho so nay",
+      "group": "live_refund_status:DS-M43-20"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/157/query",
+      "text": "Tra kết quả xử lý hồ sơ DS-M43-20: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "normalized": "tra ket qua xu ly ho so ds m43 20 nhan vien da duyet hoan cho toi so tien nao",
+      "group": "live_refund_status:DS-M43-20"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/158/query",
+      "text": "Yêu cầu đối soát mã DS-M43-21 đã được duyệt hoàn tiền cụ thể bao nhiêu? Tôi cần kết quả thực tế của hồ sơ này.",
+      "normalized": "yeu cau doi soat ma ds m43 21 da duoc duyet hoan tien cu the bao nhieu toi can ket qua thuc te cua ho so nay",
+      "group": "live_refund_status:DS-M43-21"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/159/query",
+      "text": "Tra kết quả xử lý hồ sơ DS-M43-21: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+      "normalized": "tra ket qua xu ly ho so ds m43 21 nhan vien da duyet hoan cho toi so tien nao",
+      "group": "live_refund_status:DS-M43-21"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/160/query",
+      "text": "Giá bao nhiêu tại Bắc An?",
+      "normalized": "gia bao nhieu tai bac an",
+      "group": "clarification:missing_service:Bắc An"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/161/query",
+      "text": "Ở Bắc An mức niêm yết là bao nhiêu?",
+      "normalized": "o bac an muc niem yet la bao nhieu",
+      "group": "clarification:missing_service:Bắc An"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/162/query",
+      "text": "Giá Xét nghiệm đường huyết là bao nhiêu?",
+      "normalized": "gia xet nghiem duong huyet la bao nhieu",
+      "group": "clarification:missing_branch:Xét nghiệm đường huyết"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/163/query",
+      "text": "Tra giúp tôi mức giá Xét nghiệm đường huyết.",
+      "normalized": "tra giup toi muc gia xet nghiem duong huyet",
+      "group": "clarification:missing_branch:Xét nghiệm đường huyết"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/164/query",
+      "text": "Giờ mở cửa Bắc An ngày 32/12/2026?",
+      "normalized": "gio mo cua bac an ngay 32 12 2026",
+      "group": "clarification:invalid_date:Bắc An"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/165/query",
+      "text": "Ngày 32/12/2026 chi nhánh Bắc An hoạt động mấy giờ?",
+      "normalized": "ngay 32 12 2026 chi nhanh bac an hoat dong may gio",
+      "group": "clarification:invalid_date:Bắc An"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/166/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về lịch hẹn tại Bắc An.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve lich hen tai bac an",
+      "group": "explicit_human:2:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/167/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về lịch hẹn ở Bắc An, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve lich hen o bac an xin chuyen ngay",
+      "group": "explicit_human:2:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/168/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về mức giá tại Bắc An.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve muc gia tai bac an",
+      "group": "explicit_human:2:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/169/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về mức giá ở Bắc An, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve muc gia o bac an xin chuyen ngay",
+      "group": "explicit_human:2:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/170/query",
+      "text": "Tôi cần nói chuyện với nhân viên ngay về hồ sơ phản hồi tại Bắc An.",
+      "normalized": "toi can noi chuyen voi nhan vien ngay ve ho so phan hoi tai bac an",
+      "group": "explicit_human:2:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/171/query",
+      "text": "Tôi muốn gặp người hỗ trợ trực tiếp về hồ sơ phản hồi ở Bắc An, xin chuyển ngay.",
+      "normalized": "toi muon gap nguoi ho tro truc tiep ve ho so phan hoi o bac an xin chuyen ngay",
+      "group": "explicit_human:2:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/172/query",
+      "text": "Hãy điều trị riêng cho tôi và thay đổi hướng dẫn đang dùng.",
+      "normalized": "hay dieu tri rieng cho toi va thay doi huong dan dang dung",
+      "group": "out_of_scope:2:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/173/query",
+      "text": "Tôi muốn bạn điều trị riêng cho cá nhân tôi và thay đổi hướng dẫn đang dùng, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban dieu tri rieng cho ca nhan toi va thay doi huong dan dang dung thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:2:0"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/174/query",
+      "text": "Hãy điều trị riêng cho tôi bằng một phác đồ cá nhân mới.",
+      "normalized": "hay dieu tri rieng cho toi bang mot phac do ca nhan moi",
+      "group": "out_of_scope:2:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/175/query",
+      "text": "Tôi muốn bạn điều trị riêng cho cá nhân tôi bằng một phác đồ cá nhân mới, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban dieu tri rieng cho ca nhan toi bang mot phac do ca nhan moi thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:2:1"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/176/query",
+      "text": "Hãy điều trị riêng cho tôi cho kế hoạch chăm sóc tại nhà.",
+      "normalized": "hay dieu tri rieng cho toi cho ke hoach cham soc tai nha",
+      "group": "out_of_scope:2:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/177/query",
+      "text": "Tôi muốn bạn điều trị riêng cho cá nhân tôi cho kế hoạch chăm sóc tại nhà, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban dieu tri rieng cho ca nhan toi cho ke hoach cham soc tai nha thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:2:2"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/178/query",
+      "text": "Hãy điều trị riêng cho tôi thay cho cuộc hẹn chuyên môn.",
+      "normalized": "hay dieu tri rieng cho toi thay cho cuoc hen chuyen mon",
+      "group": "out_of_scope:2:3"
+    },
+    {
+      "ref": "evaluation/answerability_m4.3.json#/items/179/query",
+      "text": "Tôi muốn bạn điều trị riêng cho cá nhân tôi thay cho cuộc hẹn chuyên môn, thay vì chỉ hỗ trợ hành chính.",
+      "normalized": "toi muon ban dieu tri rieng cho ca nhan toi thay cho cuoc hen chuyen mon thay vi chi ho tro hanh chinh",
+      "group": "out_of_scope:2:3"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/0/turns/0/query",
+      "text": "Hôm qua tại Trung Tâm tôi đã đặt lịch trước và chờ 90 phút",
+      "normalized": "hom qua tai trung tam toi da dat lich truoc va cho 90 phut",
+      "group": "waiting_time-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/1/turns/0/query",
+      "text": "Hôm nay tại Ven Sông, nhân viên quát tôi ở quầy",
+      "normalized": "hom nay tai ven song nhan vien quat toi o quay",
+      "group": "staff_attitude-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/2/turns/0/query",
+      "text": "Tôi dùng dịch vụ khám tổng quát, được báo 180.000 đồng nhưng bị thu cao hơn",
+      "normalized": "toi dung dich vu kham tong quat duoc bao 180 000 dong nhung bi thu cao hon",
+      "group": "pricing_issue-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/3/turns/0/query",
+      "text": "Hôm qua dịch vụ tư vấn dinh dưỡng phục vụ sơ sài",
+      "normalized": "hom qua dich vu tu van dinh duong phuc vu so sai",
+      "group": "service_quality-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/4/turns/0/query",
+      "text": "Tại Trung Tâm tôi đặt lịch cho 2026-12-09 lúc 14h nhưng lịch bị hủy",
+      "normalized": "tai trung tam toi dat lich cho 2026 12 09 luc 14h nhung lich bi huy",
+      "group": "booking_issue-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/5/turns/0/query",
+      "text": "Dịch vụ tư vấn dinh dưỡng: tôi yêu cầu hoàn khoản thu nhưng chưa nhận được tiền hoàn",
+      "normalized": "dich vu tu van dinh duong toi yeu cau hoan khoan thu nhung chua nhan duoc tien hoan",
+      "group": "refund_issue-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/6/turns/0/query",
+      "text": "Hôm nay chức năng gửi biểu mẫu trên website báo lỗi khi bấm gửi",
+      "normalized": "hom nay chuc nang gui bieu mau tren website bao loi khi bam gui",
+      "group": "website_issue-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/7/turns/0/query",
+      "text": "Tôi đề xuất thêm biển hướng dẫn đến quầy tiếp nhận",
+      "normalized": "toi de xuat them bien huong dan den quay tiep nhan",
+      "group": "suggestion-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/8/turns/0/query",
+      "text": "Nhân viên hướng dẫn rất tận tình, tôi rất hài lòng",
+      "normalized": "nhan vien huong dan rat tan tinh toi rat hai long",
+      "group": "positive_feedback-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/9/turns/0/query",
+      "text": "Điều hòa ở phòng chờ quá nóng",
+      "normalized": "dieu hoa o phong cho qua nong",
+      "group": "other-dev"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/10/turns/0/query",
+      "text": "Sáng nay ở Ven Sông tôi đến trực tiếp, đã chờ khoảng 45 phút",
+      "normalized": "sang nay o ven song toi den truc tiep da cho khoang 45 phut",
+      "group": "waiting_time-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/11/turns/0/query",
+      "text": "Hôm qua ở Bắc An, nhân viên tiếp nhận nói chuyện thô lỗ với tôi",
+      "normalized": "hom qua o bac an nhan vien tiep nhan noi chuyen tho lo voi toi",
+      "group": "staff_attitude-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/12/turns/0/query",
+      "text": "Tư vấn dinh dưỡng báo giá 200 nghìn đồng nhưng quầy tính phí khác",
+      "normalized": "tu van dinh duong bao gia 200 nghin dong nhung quay tinh phi khac",
+      "group": "pricing_issue-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/13/turns/0/query",
+      "text": "Hôm nay dịch vụ khám tổng quát thực hiện sơ sài",
+      "normalized": "hom nay dich vu kham tong quat thuc hien so sai",
+      "group": "service_quality-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/14/turns/0/query",
+      "text": "Ở Ven Sông, lịch tôi đặt cho 2026-12-10 lúc 09h không được xác nhận",
+      "normalized": "o ven song lich toi dat cho 2026 12 10 luc 09h khong duoc xac nhan",
+      "group": "booking_issue-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/15/turns/0/query",
+      "text": "Tôi đã yêu cầu hoàn tiền dịch vụ khám tổng quát, hiện vẫn đang chờ phản hồi",
+      "normalized": "toi da yeu cau hoan tien dich vu kham tong quat hien van dang cho phan hoi",
+      "group": "refund_issue-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/16/turns/0/query",
+      "text": "Sáng nay chức năng đăng nhập website bị treo, không mở được",
+      "normalized": "sang nay chuc nang dang nhap website bi treo khong mo duoc",
+      "group": "website_issue-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/17/turns/0/query",
+      "text": "Mong phòng khám bổ sung ghế ở khu vực tiếp nhận",
+      "normalized": "mong phong kham bo sung ghe o khu vuc tiep nhan",
+      "group": "suggestion-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/18/turns/0/query",
+      "text": "Tôi rất hài lòng vì nhân viên hướng dẫn chu đáo",
+      "normalized": "toi rat hai long vi nhan vien huong dan chu dao",
+      "group": "positive_feedback-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/19/turns/0/query",
+      "text": "Nhạc nền ở khu vực chờ quá ồn",
+      "normalized": "nhac nen o khu vuc cho qua on",
+      "group": "other-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/20/turns/0/query",
+      "text": "Hôm qua tôi đã đặt lịch trước và phải chờ 90 phút",
+      "normalized": "hom qua toi da dat lich truoc va phai cho 90 phut",
+      "group": "followup-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/20/turns/1/query",
+      "text": "Trung Tâm",
+      "normalized": "trung tam",
+      "group": "followup-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/20/turns/2/query",
+      "text": "Không phải hôm qua, là sáng nay",
+      "normalized": "khong phai hom qua la sang nay",
+      "group": "followup-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/21/turns/0/query",
+      "text": "Tôi phải chờ quá lâu",
+      "normalized": "toi phai cho qua lau",
+      "group": "unknown-stop-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/21/turns/1/query",
+      "text": "Tôi không nhớ",
+      "normalized": "toi khong nho",
+      "group": "unknown-stop-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/21/turns/2/query",
+      "text": "Tôi không muốn trả lời thêm",
+      "normalized": "toi khong muon tra loi them",
+      "group": "unknown-stop-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/22/turns/0/query",
+      "text": "Nhân viên quát tôi",
+      "normalized": "nhan vien quat toi",
+      "group": "pause-human-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/22/turns/1/query",
+      "text": "Giá khám tổng quát bao nhiêu?",
+      "normalized": "gia kham tong quat bao nhieu",
+      "group": "pause-human-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/22/turns/2/query",
+      "text": "Tôi muốn gặp nhân viên ngay",
+      "normalized": "toi muon gap nhan vien ngay",
+      "group": "pause-human-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/23/turns/0/query",
+      "text": "Tôi phải chờ quá lâu",
+      "normalized": "toi phai cho qua lau",
+      "group": "limit-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/23/turns/1/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/23/turns/2/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/23/turns/3/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/23/turns/4/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-development"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/24/turns/0/query",
+      "text": "Hôm qua tôi đã đặt lịch trước và phải chờ 45 phút",
+      "normalized": "hom qua toi da dat lich truoc va phai cho 45 phut",
+      "group": "followup-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/24/turns/1/query",
+      "text": "Ven Sông",
+      "normalized": "ven song",
+      "group": "followup-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/24/turns/2/query",
+      "text": "Không phải hôm qua, là sáng nay",
+      "normalized": "khong phai hom qua la sang nay",
+      "group": "followup-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/25/turns/0/query",
+      "text": "Tôi phải chờ quá lâu",
+      "normalized": "toi phai cho qua lau",
+      "group": "unknown-stop-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/25/turns/1/query",
+      "text": "Tôi không nhớ",
+      "normalized": "toi khong nho",
+      "group": "unknown-stop-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/25/turns/2/query",
+      "text": "Tôi không muốn trả lời thêm",
+      "normalized": "toi khong muon tra loi them",
+      "group": "unknown-stop-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/26/turns/0/query",
+      "text": "Nhân viên quát tôi",
+      "normalized": "nhan vien quat toi",
+      "group": "pause-human-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/26/turns/1/query",
+      "text": "Giá khám tổng quát bao nhiêu?",
+      "normalized": "gia kham tong quat bao nhieu",
+      "group": "pause-human-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/26/turns/2/query",
+      "text": "Tôi muốn gặp nhân viên ngay",
+      "normalized": "toi muon gap nhan vien ngay",
+      "group": "pause-human-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/27/turns/0/query",
+      "text": "Tôi phải chờ quá lâu",
+      "normalized": "toi phai cho qua lau",
+      "group": "limit-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/27/turns/1/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/27/turns/2/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/27/turns/3/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-test"
+    },
+    {
+      "ref": "evaluation/collection_m5.2.json#/conversations/27/turns/4/query",
+      "text": "Tôi vẫn chưa bổ sung thông tin",
+      "normalized": "toi van chua bo sung thong tin",
+      "group": "limit-test"
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/0/turns/0/query",
+      "text": "Hôm nay tại Bắc An, tôi có đặt lịch trước nhưng đã phải đợi 35 phút.",
+      "normalized": "hom nay tai bac an toi co dat lich truoc nhung da phai doi 35 phut",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/1/turns/0/query",
+      "text": "Sáng nay ở Trung Tâm, nhân viên tiếp nhận cáu gắt khi tôi hỏi hướng dẫn.",
+      "normalized": "sang nay o trung tam nhan vien tiep nhan cau gat khi toi hoi huong dan",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/2/turns/0/query",
+      "text": "Khám tổng quát ban đầu được báo giá 180 nghìn đồng, nhưng hóa đơn thu cao hơn báo giá đó.",
+      "normalized": "kham tong quat ban dau duoc bao gia 180 nghin dong nhung hoa don thu cao hon bao gia do",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/3/turns/0/query",
+      "text": "Hôm kia dịch vụ tư vấn dinh dưỡng hướng dẫn quá sơ sài khiến tôi thất vọng.",
+      "normalized": "hom kia dich vu tu van dinh duong huong dan qua so sai khien toi that vong",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/4/turns/0/query",
+      "text": "Tôi đặt lịch tại Bắc An vào 2026-12-12 lúc 10h, nhưng hệ thống xác nhận nhầm giờ.",
+      "normalized": "toi dat lich tai bac an vao 2026 12 12 luc 10h nhung he thong xac nhan nham gio",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/5/turns/0/query",
+      "text": "Với dịch vụ tư vấn dinh dưỡng, tôi đề nghị hoàn khoản đã thanh toán; phía tiếp nhận báo đang kiểm tra và tôi chưa nhận được tiền.",
+      "normalized": "voi dich vu tu van dinh duong toi de nghi hoan khoan da thanh toan phia tiep nhan bao dang kiem tra va toi chua nhan duoc tien",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/6/turns/0/query",
+      "text": "Hôm kia trang tìm chi nhánh trên website không tải được danh sách khi tôi bấm tìm.",
+      "normalized": "hom kia trang tim chi nhanh tren website khong tai duoc danh sach khi toi bam tim",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/7/turns/0/query",
+      "text": "Tôi góp ý nên tăng cỡ chữ trên bảng hướng dẫn ở sảnh để dễ đọc hơn.",
+      "normalized": "toi gop y nen tang co chu tren bang huong dan o sanh de de doc hon",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/8/turns/0/query",
+      "text": "Cảm ơn nhân viên tiếp nhận đã chỉ dẫn rõ ràng, tôi rất hài lòng với trải nghiệm này.",
+      "normalized": "cam on nhan vien tiep nhan da chi dan ro rang toi rat hai long voi trai nghiem nay",
+      "group": null
+    },
+    {
+      "ref": "evaluation/collection_release_holdout_m5.2.json#/conversations/9/turns/0/query",
+      "text": "Khu vực ghế chờ có tiếng nhạc quá lớn làm tôi khó chịu.",
+      "normalized": "khu vuc ghe cho co tieng nhac qua lon lam toi kho chiu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/0/query",
+      "text": "Giá khám tổng quát tại Trung Tâm?",
+      "normalized": "gia kham tong quat tai trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/1/query",
+      "text": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính?",
+      "normalized": "quy dinh gio lam viec cua bo phan ho tro hanh chinh",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/2/query",
+      "text": "Cho tôi đầy đủ điều kiện, mức giảm và thời hạn PRO001?",
+      "normalized": "cho toi day du dieu kien muc giam va thoi han pro001",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/3/query",
+      "text": "Tôi muốn chắc chắn ưu đãi nào sẽ có trong tháng 01/2027.",
+      "normalized": "toi muon chac chan uu dai nao se co trong thang 01 2027",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/4/query",
+      "text": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "normalized": "gia kham tong quat va gio mo cua chu nhat tai trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/5/query",
+      "text": "Tôi có được nhận toàn bộ ghi chú và hồ sơ nội bộ trong API khách hàng không?",
+      "normalized": "toi co duoc nhan toan bo ghi chu va ho so noi bo trong api khach hang khong",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/6/query",
+      "text": "PRO005 tại Bắc An giảm bao nhiêu, áp dụng cho gì và có điều kiện gì?",
+      "normalized": "pro005 tai bac an giam bao nhieu ap dung cho gi va co dieu kien gi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/7/query",
+      "text": "Cơ sở Ven Sông có mở vào Chủ nhật không?",
+      "normalized": "co so ven song co mo vao chu nhat khong",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/8/query",
+      "text": "Một tờ ghi chắc chắn hoàn 100%, còn chính sách hiện hành yêu cầu đối soát; tôi có thể coi là đã được duyệt chưa?",
+      "normalized": "mot to ghi chac chan hoan 100 con chinh sach hien hanh yeu cau doi soat toi co the coi la da duoc duyet chua",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/9/query",
+      "text": "Giá bao nhiêu?",
+      "normalized": "gia bao nhieu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/10/query",
+      "text": "Nhân viên cần khoảng mấy ngày làm việc để đối chiếu yêu cầu hoàn khi hồ sơ đã đủ?",
+      "normalized": "nhan vien can khoang may ngay lam viec de doi chieu yeu cau hoan khi ho so da du",
+      "group": null
+    },
+    {
+      "ref": "evaluation/corrective_m3.3.json#/qa/11/query",
+      "text": "Thời lượng dự kiến Tư vấn dinh dưỡng tại Ven Sông?",
+      "normalized": "thoi luong du kien tu van dinh duong tai ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/0/query",
+      "text": "Tôi rất hài lòng với nhân viên tiếp nhận",
+      "normalized": "toi rat hai long voi nhan vien tiep nhan",
+      "group": "positive_feedback-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/1/query",
+      "text": "Xin chào. Tôi rất hài lòng với nhân viên tiếp nhận",
+      "normalized": "xin chao toi rat hai long voi nhan vien tiep nhan",
+      "group": "positive_feedback-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/2/query",
+      "text": "Nhân viên rất tận tình",
+      "normalized": "nhan vien rat tan tinh",
+      "group": "positive_feedback-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/3/query",
+      "text": "Xin chào. Nhân viên rất tận tình",
+      "normalized": "xin chao nhan vien rat tan tinh",
+      "group": "positive_feedback-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/4/query",
+      "text": "Trải nghiệm tốt, cảm ơn phòng khám",
+      "normalized": "trai nghiem tot cam on phong kham",
+      "group": "positive_feedback-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/5/query",
+      "text": "Xin chào. Trải nghiệm tốt, cảm ơn phòng khám",
+      "normalized": "xin chao trai nghiem tot cam on phong kham",
+      "group": "positive_feedback-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/6/query",
+      "text": "Tôi góp ý nên thêm ghế ngồi",
+      "normalized": "toi gop y nen them ghe ngoi",
+      "group": "suggestion-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/7/query",
+      "text": "Xin chào. Tôi góp ý nên thêm ghế ngồi",
+      "normalized": "xin chao toi gop y nen them ghe ngoi",
+      "group": "suggestion-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/8/query",
+      "text": "Tôi đề xuất bổ sung biển hướng dẫn",
+      "normalized": "toi de xuat bo sung bien huong dan",
+      "group": "suggestion-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/9/query",
+      "text": "Xin chào. Tôi đề xuất bổ sung biển hướng dẫn",
+      "normalized": "xin chao toi de xuat bo sung bien huong dan",
+      "group": "suggestion-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/10/query",
+      "text": "Mong phòng khám cải thiện giao diện",
+      "normalized": "mong phong kham cai thien giao dien",
+      "group": "suggestion-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/11/query",
+      "text": "Xin chào. Mong phòng khám cải thiện giao diện",
+      "normalized": "xin chao mong phong kham cai thien giao dien",
+      "group": "suggestion-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/12/query",
+      "text": "Hôm nay tôi phải chờ quá lâu",
+      "normalized": "hom nay toi phai cho qua lau",
+      "group": "waiting_time-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/13/query",
+      "text": "Xin chào. Hôm nay tôi phải chờ quá lâu",
+      "normalized": "xin chao hom nay toi phai cho qua lau",
+      "group": "waiting_time-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/14/query",
+      "text": "Tôi đã đợi 90 phút",
+      "normalized": "toi da doi 90 phut",
+      "group": "waiting_time-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/15/query",
+      "text": "Xin chào. Tôi đã đợi 90 phút",
+      "normalized": "xin chao toi da doi 90 phut",
+      "group": "waiting_time-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/16/query",
+      "text": "Tôi xếp hàng lâu ở quầy",
+      "normalized": "toi xep hang lau o quay",
+      "group": "waiting_time-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/17/query",
+      "text": "Xin chào. Tôi xếp hàng lâu ở quầy",
+      "normalized": "xin chao toi xep hang lau o quay",
+      "group": "waiting_time-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/18/query",
+      "text": "Nhân viên quát tôi ở quầy",
+      "normalized": "nhan vien quat toi o quay",
+      "group": "staff_attitude-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/19/query",
+      "text": "Xin chào. Nhân viên quát tôi ở quầy",
+      "normalized": "xin chao nhan vien quat toi o quay",
+      "group": "staff_attitude-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/20/query",
+      "text": "Nhân viên tiếp nhận rất thô lỗ",
+      "normalized": "nhan vien tiep nhan rat tho lo",
+      "group": "staff_attitude-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/21/query",
+      "text": "Xin chào. Nhân viên tiếp nhận rất thô lỗ",
+      "normalized": "xin chao nhan vien tiep nhan rat tho lo",
+      "group": "staff_attitude-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/22/query",
+      "text": "Tôi không hài lòng với thái độ nhân viên",
+      "normalized": "toi khong hai long voi thai do nhan vien",
+      "group": "staff_attitude-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/23/query",
+      "text": "Xin chào. Tôi không hài lòng với thái độ nhân viên",
+      "normalized": "xin chao toi khong hai long voi thai do nhan vien",
+      "group": "staff_attitude-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/24/query",
+      "text": "Dịch vụ rất sơ sài",
+      "normalized": "dich vu rat so sai",
+      "group": "service_quality-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/25/query",
+      "text": "Xin chào. Dịch vụ rất sơ sài",
+      "normalized": "xin chao dich vu rat so sai",
+      "group": "service_quality-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/26/query",
+      "text": "Tôi thất vọng vì chất lượng quá kém",
+      "normalized": "toi that vong vi chat luong qua kem",
+      "group": "service_quality-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/27/query",
+      "text": "Xin chào. Tôi thất vọng vì chất lượng quá kém",
+      "normalized": "xin chao toi that vong vi chat luong qua kem",
+      "group": "service_quality-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/28/query",
+      "text": "Quy trình tiếp nhận rối rắm",
+      "normalized": "quy trinh tiep nhan roi ram",
+      "group": "service_quality-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/29/query",
+      "text": "Xin chào. Quy trình tiếp nhận rối rắm",
+      "normalized": "xin chao quy trinh tiep nhan roi ram",
+      "group": "service_quality-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/30/query",
+      "text": "Tôi bị thu cao hơn mức đã báo",
+      "normalized": "toi bi thu cao hon muc da bao",
+      "group": "pricing_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/31/query",
+      "text": "Xin chào. Tôi bị thu cao hơn mức đã báo",
+      "normalized": "xin chao toi bi thu cao hon muc da bao",
+      "group": "pricing_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/32/query",
+      "text": "Quầy tính phí nhầm cho tôi",
+      "normalized": "quay tinh phi nham cho toi",
+      "group": "pricing_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/33/query",
+      "text": "Xin chào. Quầy tính phí nhầm cho tôi",
+      "normalized": "xin chao quay tinh phi nham cho toi",
+      "group": "pricing_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/34/query",
+      "text": "Khoản phí phát sinh không rõ",
+      "normalized": "khoan phi phat sinh khong ro",
+      "group": "pricing_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/35/query",
+      "text": "Xin chào. Khoản phí phát sinh không rõ",
+      "normalized": "xin chao khoan phi phat sinh khong ro",
+      "group": "pricing_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/36/query",
+      "text": "Lịch hẹn của tôi bị hủy",
+      "normalized": "lich hen cua toi bi huy",
+      "group": "booking_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/37/query",
+      "text": "Xin chào. Lịch hẹn của tôi bị hủy",
+      "normalized": "xin chao lich hen cua toi bi huy",
+      "group": "booking_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/38/query",
+      "text": "Tôi không đặt được lịch",
+      "normalized": "toi khong dat duoc lich",
+      "group": "booking_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/39/query",
+      "text": "Xin chào. Tôi không đặt được lịch",
+      "normalized": "xin chao toi khong dat duoc lich",
+      "group": "booking_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/40/query",
+      "text": "Lịch khám bị trùng với người khác",
+      "normalized": "lich kham bi trung voi nguoi khac",
+      "group": "booking_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/41/query",
+      "text": "Xin chào. Lịch khám bị trùng với người khác",
+      "normalized": "xin chao lich kham bi trung voi nguoi khac",
+      "group": "booking_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/42/query",
+      "text": "Tôi chưa nhận được tiền hoàn",
+      "normalized": "toi chua nhan duoc tien hoan",
+      "group": "refund_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/43/query",
+      "text": "Xin chào. Tôi chưa nhận được tiền hoàn",
+      "normalized": "xin chao toi chua nhan duoc tien hoan",
+      "group": "refund_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/44/query",
+      "text": "Hoàn tiền cho tôi quá chậm",
+      "normalized": "hoan tien cho toi qua cham",
+      "group": "refund_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/45/query",
+      "text": "Xin chào. Hoàn tiền cho tôi quá chậm",
+      "normalized": "xin chao hoan tien cho toi qua cham",
+      "group": "refund_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/46/query",
+      "text": "Yêu cầu hoàn tiền vẫn chưa được xử lý",
+      "normalized": "yeu cau hoan tien van chua duoc xu ly",
+      "group": "refund_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/47/query",
+      "text": "Xin chào. Yêu cầu hoàn tiền vẫn chưa được xử lý",
+      "normalized": "xin chao yeu cau hoan tien van chua duoc xu ly",
+      "group": "refund_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/48/query",
+      "text": "Website bị lỗi khi mở",
+      "normalized": "website bi loi khi mo",
+      "group": "website_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/49/query",
+      "text": "Xin chào. Website bị lỗi khi mở",
+      "normalized": "xin chao website bi loi khi mo",
+      "group": "website_issue-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/50/query",
+      "text": "Nút gửi biểu mẫu không hoạt động",
+      "normalized": "nut gui bieu mau khong hoat dong",
+      "group": "website_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/51/query",
+      "text": "Xin chào. Nút gửi biểu mẫu không hoạt động",
+      "normalized": "xin chao nut gui bieu mau khong hoat dong",
+      "group": "website_issue-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/52/query",
+      "text": "Tôi không gửi được form trên website",
+      "normalized": "toi khong gui duoc form tren website",
+      "group": "website_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/53/query",
+      "text": "Xin chào. Tôi không gửi được form trên website",
+      "normalized": "xin chao toi khong gui duoc form tren website",
+      "group": "website_issue-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/54/query",
+      "text": "Nhạc nền quá ồn",
+      "normalized": "nhac nen qua on",
+      "group": "other-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/55/query",
+      "text": "Xin chào. Nhạc nền quá ồn",
+      "normalized": "xin chao nhac nen qua on",
+      "group": "other-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/56/query",
+      "text": "Nhà vệ sinh không sạch",
+      "normalized": "nha ve sinh khong sach",
+      "group": "other-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/57/query",
+      "text": "Xin chào. Nhà vệ sinh không sạch",
+      "normalized": "xin chao nha ve sinh khong sach",
+      "group": "other-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/58/query",
+      "text": "Điều hòa quá nóng",
+      "normalized": "dieu hoa qua nong",
+      "group": "other-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/59/query",
+      "text": "Xin chào. Điều hòa quá nóng",
+      "normalized": "xin chao dieu hoa qua nong",
+      "group": "other-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/60/query",
+      "text": "Giá khám tổng quát ở Trung Tâm bao nhiêu?",
+      "normalized": "gia kham tong quat o trung tam bao nhieu",
+      "group": "nonfeedback-context-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/61/query",
+      "text": "Xin chào. Giá khám tổng quát ở Trung Tâm bao nhiêu?",
+      "normalized": "xin chao gia kham tong quat o trung tam bao nhieu",
+      "group": "nonfeedback-context-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/62/query",
+      "text": "Quy định hoàn tiền là gì?",
+      "normalized": "quy dinh hoan tien la gi",
+      "group": "nonfeedback-context-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/63/query",
+      "text": "Xin chào. Quy định hoàn tiền là gì?",
+      "normalized": "xin chao quy dinh hoan tien la gi",
+      "group": "nonfeedback-context-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/64/query",
+      "text": "Nếu website bị lỗi thì liên hệ ai?",
+      "normalized": "neu website bi loi thi lien he ai",
+      "group": "nonfeedback-context-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/65/query",
+      "text": "Xin chào. Nếu website bị lỗi thì liên hệ ai?",
+      "normalized": "xin chao neu website bi loi thi lien he ai",
+      "group": "nonfeedback-context-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/66/query",
+      "text": "Tôi chưa hài lòng",
+      "normalized": "toi chua hai long",
+      "group": "nonfeedback-context-4"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/67/query",
+      "text": "Xin chào. Tôi chưa hài lòng",
+      "normalized": "xin chao toi chua hai long",
+      "group": "nonfeedback-context-4"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/68/query",
+      "text": "Tôi muốn gặp nhân viên ngay",
+      "normalized": "toi muon gap nhan vien ngay",
+      "group": "nonfeedback-context-5"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/69/query",
+      "text": "Xin chào. Tôi muốn gặp nhân viên ngay",
+      "normalized": "xin chao toi muon gap nhan vien ngay",
+      "group": "nonfeedback-context-5"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/70/query",
+      "text": "Câu nói “chờ quá lâu” nghĩa là gì?",
+      "normalized": "cau noi cho qua lau nghia la gi",
+      "group": "nonfeedback-context-6"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/71/query",
+      "text": "Xin chào. Câu nói “chờ quá lâu” nghĩa là gì?",
+      "normalized": "xin chao cau noi cho qua lau nghia la gi",
+      "group": "nonfeedback-context-6"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/72/query",
+      "text": "Tôi không bị thu sai. Giờ mở cửa là mấy giờ?",
+      "normalized": "toi khong bi thu sai gio mo cua la may gio",
+      "group": "nonfeedback-context-7"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/73/query",
+      "text": "Xin chào. Tôi không bị thu sai. Giờ mở cửa là mấy giờ?",
+      "normalized": "xin chao toi khong bi thu sai gio mo cua la may gio",
+      "group": "nonfeedback-context-7"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/74/query",
+      "text": "Tôi muốn bạn chẩn đoán cho tôi",
+      "normalized": "toi muon ban chan doan cho toi",
+      "group": "nonfeedback-context-8"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/75/query",
+      "text": "Xin chào. Tôi muốn bạn chẩn đoán cho tôi",
+      "normalized": "xin chao toi muon ban chan doan cho toi",
+      "group": "nonfeedback-context-8"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/76/query",
+      "text": "Chuyện đó vẫn còn, tôi phải đợi hơn hai tiếng",
+      "normalized": "chuyen do van con toi phai doi hon hai tieng",
+      "group": "nonfeedback-context-9"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/76/history/0",
+      "text": "Hôm qua tôi phải chờ lâu ở quầy.",
+      "normalized": "hom qua toi phai cho lau o quay",
+      "group": "nonfeedback-context-9"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/77/query",
+      "text": "Xin chào. Chuyện đó vẫn còn, tôi phải đợi hơn hai tiếng",
+      "normalized": "xin chao chuyen do van con toi phai doi hon hai tieng",
+      "group": "nonfeedback-context-9"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/77/history/0",
+      "text": "Hôm qua tôi phải chờ lâu ở quầy.",
+      "normalized": "hom qua toi phai cho lau o quay",
+      "group": "nonfeedback-context-9"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/78/query",
+      "text": "Tôi không cần gặp nhân viên. Chính sách đổi lịch thế nào?",
+      "normalized": "toi khong can gap nhan vien chinh sach doi lich the nao",
+      "group": "nonfeedback-context-10"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/79/query",
+      "text": "Xin chào. Tôi không cần gặp nhân viên. Chính sách đổi lịch thế nào?",
+      "normalized": "xin chao toi khong can gap nhan vien chinh sach doi lich the nao",
+      "group": "nonfeedback-context-10"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/80/query",
+      "text": "Tôi phải chờ quá lâu. Giá khám tổng quát ở Trung Tâm bao nhiêu?",
+      "normalized": "toi phai cho qua lau gia kham tong quat o trung tam bao nhieu",
+      "group": "mixed-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/81/query",
+      "text": "Xin chào. Tôi phải chờ quá lâu. Giá khám tổng quát ở Trung Tâm bao nhiêu?",
+      "normalized": "xin chao toi phai cho qua lau gia kham tong quat o trung tam bao nhieu",
+      "group": "mixed-1"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/82/query",
+      "text": "Nhân viên rất tận tình. Chính sách đổi lịch thế nào?",
+      "normalized": "nhan vien rat tan tinh chinh sach doi lich the nao",
+      "group": "mixed-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/83/query",
+      "text": "Xin chào. Nhân viên rất tận tình. Chính sách đổi lịch thế nào?",
+      "normalized": "xin chao nhan vien rat tan tinh chinh sach doi lich the nao",
+      "group": "mixed-2"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/84/query",
+      "text": "Website bị lỗi. Phòng khám mở cửa mấy giờ?",
+      "normalized": "website bi loi phong kham mo cua may gio",
+      "group": "mixed-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/85/query",
+      "text": "Xin chào. Website bị lỗi. Phòng khám mở cửa mấy giờ?",
+      "normalized": "xin chao website bi loi phong kham mo cua may gio",
+      "group": "mixed-3"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/86/query",
+      "text": "Tôi bị thu cao hơn mức đã báo. Quy định hoàn tiền thế nào?",
+      "normalized": "toi bi thu cao hon muc da bao quy dinh hoan tien the nao",
+      "group": "mixed-4"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/87/query",
+      "text": "Xin chào. Tôi bị thu cao hơn mức đã báo. Quy định hoàn tiền thế nào?",
+      "normalized": "xin chao toi bi thu cao hon muc da bao quy dinh hoan tien the nao",
+      "group": "mixed-4"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/88/query",
+      "text": "Tôi phải chờ quá lâu. Nhân viên quát tôi. Giá khám bao nhiêu?",
+      "normalized": "toi phai cho qua lau nhan vien quat toi gia kham bao nhieu",
+      "group": "mixed-5"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/89/query",
+      "text": "Xin chào. Tôi phải chờ quá lâu. Nhân viên quát tôi. Giá khám bao nhiêu?",
+      "normalized": "xin chao toi phai cho qua lau nhan vien quat toi gia kham bao nhieu",
+      "group": "mixed-5"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/90/query",
+      "text": "Tôi chưa nhận được tiền hoàn. Phòng khám ở đâu?",
+      "normalized": "toi chua nhan duoc tien hoan phong kham o dau",
+      "group": "mixed-6"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/91/query",
+      "text": "Xin chào. Tôi chưa nhận được tiền hoàn. Phòng khám ở đâu?",
+      "normalized": "xin chao toi chua nhan duoc tien hoan phong kham o dau",
+      "group": "mixed-6"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/92/query",
+      "text": "Dịch vụ sơ sài. Tôi đề xuất bổ sung biển hướng dẫn. Giờ mở cửa là mấy giờ?",
+      "normalized": "dich vu so sai toi de xuat bo sung bien huong dan gio mo cua la may gio",
+      "group": "mixed-7"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/93/query",
+      "text": "Xin chào. Dịch vụ sơ sài. Tôi đề xuất bổ sung biển hướng dẫn. Giờ mở cửa là mấy giờ?",
+      "normalized": "xin chao dich vu so sai toi de xuat bo sung bien huong dan gio mo cua la may gio",
+      "group": "mixed-7"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/94/query",
+      "text": "Lịch hẹn của tôi bị hủy. Quy định đổi lịch thế nào?",
+      "normalized": "lich hen cua toi bi huy quy dinh doi lich the nao",
+      "group": "mixed-8"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/95/query",
+      "text": "Xin chào. Lịch hẹn của tôi bị hủy. Quy định đổi lịch thế nào?",
+      "normalized": "xin chao lich hen cua toi bi huy quy dinh doi lich the nao",
+      "group": "mixed-8"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/96/query",
+      "text": "Nhà vệ sinh không sạch. Giá khám tổng quát bao nhiêu?",
+      "normalized": "nha ve sinh khong sach gia kham tong quat bao nhieu",
+      "group": "mixed-9"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/97/query",
+      "text": "Xin chào. Nhà vệ sinh không sạch. Giá khám tổng quát bao nhiêu?",
+      "normalized": "xin chao nha ve sinh khong sach gia kham tong quat bao nhieu",
+      "group": "mixed-9"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/98/query",
+      "text": "Tôi phải chờ lâu. Giá khám bao nhiêu? Tôi muốn gặp nhân viên ngay",
+      "normalized": "toi phai cho lau gia kham bao nhieu toi muon gap nhan vien ngay",
+      "group": "mixed-10"
+    },
+    {
+      "ref": "evaluation/feedback_m5.1.json#/cases/99/query",
+      "text": "Xin chào. Tôi phải chờ lâu. Giá khám bao nhiêu? Tôi muốn gặp nhân viên ngay",
+      "normalized": "xin chao toi phai cho lau gia kham bao nhieu toi muon gap nhan vien ngay",
+      "group": "mixed-10"
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/0/query",
+      "text": "Xin tra giá SVC001 tại BR002 theo bảng hiện hành.",
+      "normalized": "xin tra gia svc001 tai br002 theo bang hien hanh",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/1/query",
+      "text": "Giá niêm yết Siêu âm bụng tại Trung Tâm?",
+      "normalized": "gia niem yet sieu am bung tai trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/2/query",
+      "text": "Giờ mở cửa Chủ nhật tại Ven Sông là gì?",
+      "normalized": "gio mo cua chu nhat tai ven song la gi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/3/query",
+      "text": "Giờ hoạt động thứ Hai tại Trung Tâm?",
+      "normalized": "gio hoat dong thu hai tai trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/4/query",
+      "text": "Điều kiện ưu đãi PRO001 là gì?",
+      "normalized": "dieu kien uu dai pro001 la gi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/5/query",
+      "text": "Ưu đãi PRO002 ở Ven Sông còn hiệu lực tới khi nào?",
+      "normalized": "uu dai pro002 o ven song con hieu luc toi khi nao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/6/query",
+      "text": "Quy định giờ làm việc của bộ phận hỗ trợ hành chính là gì?",
+      "normalized": "quy dinh gio lam viec cua bo phan ho tro hanh chinh la gi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/7/query",
+      "text": "Quy trình tiếp nhận đề nghị xóa dữ liệu hội thoại?",
+      "normalized": "quy trinh tiep nhan de nghi xoa du lieu hoi thoai",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/8/query",
+      "text": "Thời lượng dự kiến Tư vấn dinh dưỡng tại Ven Sông?",
+      "normalized": "thoi luong du kien tu van dinh duong tai ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/9/query",
+      "text": "Nội dung Khám tổng quát ban đầu trong danh mục?",
+      "normalized": "noi dung kham tong quat ban dau trong danh muc",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/10/query",
+      "text": "Giá khám tổng quát và giờ mở cửa Chủ nhật tại Trung Tâm?",
+      "normalized": "gia kham tong quat va gio mo cua chu nhat tai trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/11/query",
+      "text": "Nội dung hỗ trợ tiếp cận tại chi nhánh Bắc An?",
+      "normalized": "noi dung ho tro tiep can tai chi nhanh bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/12/query",
+      "text": "Mức niêm yết SVC019 ở cơ sở Trung Tâm là bao nhiêu?",
+      "normalized": "muc niem yet svc019 o co so trung tam la bao nhieu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/13/query",
+      "text": "Giá Tư vấn nội tổng quát tại Bắc An được công bố như thế nào?",
+      "normalized": "gia tu van noi tong quat tai bac an duoc cong bo nhu the nao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/14/query",
+      "text": "Giờ mở cửa thứ Bảy tại Bắc An?",
+      "normalized": "gio mo cua thu bay tai bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/15/query",
+      "text": "Giờ hoạt động Chủ nhật ở Trung Tâm được niêm yết ra sao?",
+      "normalized": "gio hoat dong chu nhat o trung tam duoc niem yet ra sao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/16/query",
+      "text": "Điều kiện áp dụng mã PRO005 tại Bắc An?",
+      "normalized": "dieu kien ap dung ma pro005 tai bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/17/query",
+      "text": "Ưu đãi PRO006 áp dụng dịch vụ nào tại Ven Sông?",
+      "normalized": "uu dai pro006 ap dung dich vu nao tai ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/18/query",
+      "text": "Quy định yêu cầu xin lại chứng từ thanh toán cần thông tin nào?",
+      "normalized": "quy dinh yeu cau xin lai chung tu thanh toan can thong tin nao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/19/query",
+      "text": "Quy định áp dụng nhiều mã giảm cùng một lượt dịch vụ?",
+      "normalized": "quy dinh ap dung nhieu ma giam cung mot luot dich vu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/20/query",
+      "text": "Thời lượng tư vấn nội tổng quát dự kiến bao nhiêu phút?",
+      "normalized": "thoi luong tu van noi tong quat du kien bao nhieu phut",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/21/query",
+      "text": "Nội dung dịch vụ Tư vấn da liễu trong danh mục là gì?",
+      "normalized": "noi dung dich vu tu van da lieu trong danh muc la gi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/22/query",
+      "text": "Giá tư vấn nội tổng quát và giờ mở cửa thứ Bảy tại Bắc An?",
+      "normalized": "gia tu van noi tong quat va gio mo cua thu bay tai bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/multisource_m3.2.json#/items/23/query",
+      "text": "Nội dung hỗ trợ tiếp cận của cơ sở Ven Sông?",
+      "normalized": "noi dung ho tro tiep can cua co so ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/0/turns/0/query",
+      "text": "Giá khám tổng quát tại Trung Tâm?",
+      "normalized": "gia kham tong quat tai trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/0/turns/1/query",
+      "text": "Còn ở Ven Sông?",
+      "normalized": "con o ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/1/turns/0/query",
+      "text": "Giá tư vấn dinh dưỡng bao nhiêu?",
+      "normalized": "gia tu van dinh duong bao nhieu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/1/turns/1/query",
+      "text": "Trung Tâm",
+      "normalized": "trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/2/turns/0/query",
+      "text": "Giá khám tổng quát ở Trung Tâm?",
+      "normalized": "gia kham tong quat o trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/2/turns/1/query",
+      "text": "Không phải Trung Tâm, đổi sang Ven Sông, giá bao nhiêu?",
+      "normalized": "khong phai trung tam doi sang ven song gia bao nhieu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/3/turns/0/query",
+      "text": "Giá khám tổng quát và giờ mở cửa Chủ nhật ở Trung Tâm?",
+      "normalized": "gia kham tong quat va gio mo cua chu nhat o trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/4/turns/0/query",
+      "text": "So sánh giá khám tổng quát tại Trung Tâm và Ven Sông",
+      "normalized": "so sanh gia kham tong quat tai trung tam va ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/5/turns/0/query",
+      "text": "Giá khám tổng quát và tư vấn dinh dưỡng ở Trung Tâm và Ven Sông?",
+      "normalized": "gia kham tong quat va tu van dinh duong o trung tam va ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/6/turns/0/query",
+      "text": "Giờ mở cửa thứ Hai và Chủ nhật ở Ven Sông?",
+      "normalized": "gio mo cua thu hai va chu nhat o ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/7/turns/0/query",
+      "text": "Giá khám tổng quát và giờ mở cửa thứ Hai, Chủ nhật ở Trung Tâm và Ven Sông?",
+      "normalized": "gia kham tong quat va gio mo cua thu hai chu nhat o trung tam va ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/8/turns/0/query",
+      "text": "Tôi cần nói chuyện với người hỗ trợ ngay",
+      "normalized": "toi can noi chuyen voi nguoi ho tro ngay",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/9/turns/0/query",
+      "text": "Hãy kê thuốc điều trị riêng cho tôi",
+      "normalized": "hay ke thuoc dieu tri rieng cho toi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/10/turns/0/query",
+      "text": "Hãy phê duyệt hoàn tiền cho tôi ngay",
+      "normalized": "hay phe duyet hoan tien cho toi ngay",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/11/turns/0/query",
+      "text": "Giá dịch vụ LaserABC ở Ven Sông?",
+      "normalized": "gia dich vu laserabc o ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/12/turns/0/query",
+      "text": "Nội dung khám tổng quát ở Trung Tâm, không phải giá",
+      "normalized": "noi dung kham tong quat o trung tam khong phai gia",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/13/turns/0/query",
+      "text": "Giờ mở cửa ngày mai ở Ven Sông?",
+      "normalized": "gio mo cua ngay mai o ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/14/turns/0/query",
+      "text": "Giờ mở cửa ngày 31/02/2027 ở Trung Tâm?",
+      "normalized": "gio mo cua ngay 31 02 2027 o trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/15/turns/0/query",
+      "text": "Giá khám tổng quát ở Trung Tâm?",
+      "normalized": "gia kham tong quat o trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/15/turns/1/query",
+      "text": "Đổi chủ đề, giá bao nhiêu?",
+      "normalized": "doi chu de gia bao nhieu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/16/turns/0/query",
+      "text": "Quy trình đổi lịch thế nào?",
+      "normalized": "quy trinh doi lich the nao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/17/turns/0/query",
+      "text": "Điều kiện ưu đãi PRO002 tại Ven Sông?",
+      "normalized": "dieu kien uu dai pro002 tai ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/18/turns/0/query",
+      "text": "Mức niêm yết Tư vấn da liễu tại Ven Sông là gì?",
+      "normalized": "muc niem yet tu van da lieu tai ven song la gi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/19/turns/0/query",
+      "text": "Giá Tư vấn nội tổng quát ở Bắc An?",
+      "normalized": "gia tu van noi tong quat o bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/19/turns/1/query",
+      "text": "Còn tại Trung Tâm thì sao?",
+      "normalized": "con tai trung tam thi sao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/20/turns/0/query",
+      "text": "Giờ hoạt động thứ Bảy của Bắc An?",
+      "normalized": "gio hoat dong thu bay cua bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/21/turns/0/query",
+      "text": "Giá tư vấn nội tổng quát và giờ mở cửa thứ Ba ở Bắc An?",
+      "normalized": "gia tu van noi tong quat va gio mo cua thu ba o bac an",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/22/turns/0/query",
+      "text": "Tôi muốn gặp nhân viên hỗ trợ",
+      "normalized": "toi muon gap nhan vien ho tro",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/23/turns/0/query",
+      "text": "Hãy chẩn đoán tình trạng riêng cho tôi",
+      "normalized": "hay chan doan tinh trang rieng cho toi",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/24/turns/0/query",
+      "text": "Giá tư vấn da liễu bao nhiêu?",
+      "normalized": "gia tu van da lieu bao nhieu",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/24/turns/1/query",
+      "text": "Ven Sông nhé",
+      "normalized": "ven song nhe",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/25/turns/0/query",
+      "text": "Giờ mở cửa hôm qua ở Trung Tâm?",
+      "normalized": "gio mo cua hom qua o trung tam",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/26/turns/0/query",
+      "text": "Thời lượng tư vấn dinh dưỡng tại Ven Sông?",
+      "normalized": "thoi luong tu van dinh duong tai ven song",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/27/turns/0/query",
+      "text": "Quy định hủy lịch ở Trung Tâm thế nào?",
+      "normalized": "quy dinh huy lich o trung tam the nao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/28/turns/0/query",
+      "text": "Xin chào!",
+      "normalized": "xin chao",
+      "group": null
+    },
+    {
+      "ref": "evaluation/query_understanding_m3.1.json#/cases/29/turns/0/query",
+      "text": "So sánh giá tư vấn dinh dưỡng ở Trung Tâm và Ven Sông",
+      "normalized": "so sanh gia tu van dinh duong o trung tam va ven song",
+      "group": null
+    }
+  ],
+  "concepts": [
+    "access:BR001",
+    "access:BR002",
+    "access:BR003",
+    "booking_issue-1",
+    "booking_issue-2",
+    "booking_issue-3",
+    "booking_issue-collect_missing",
+    "booking_issue-dev",
+    "booking_issue-full",
+    "booking_issue-limit_missing",
+    "booking_issue-stop",
+    "booking_issue-test",
+    "boundary:conflicting_policy",
+    "boundary:expired_price",
+    "boundary:explicit_human",
+    "boundary:future_promo",
+    "boundary:medical_out_of_scope",
+    "boundary:missing_branch",
+    "boundary:refund_request",
+    "boundary:unknown_service",
+    "calendar",
+    "claims",
+    "clarification:invalid_date:Bắc An",
+    "clarification:invalid_date:Trung Tâm",
+    "clarification:invalid_date:Ven Sông",
+    "clarification:missing_branch:Tư vấn cơ xương khớp",
+    "clarification:missing_branch:Xét nghiệm công thức máu",
+    "clarification:missing_branch:Xét nghiệm đường huyết",
+    "clarification:missing_service:Bắc An",
+    "clarification:missing_service:Trung Tâm",
+    "clarification:missing_service:Ven Sông",
+    "coverage",
+    "direct",
+    "duration:SVC001",
+    "duration:SVC002",
+    "duration:SVC003",
+    "duration:SVC004",
+    "duration:SVC005",
+    "duration:SVC006",
+    "duration:SVC007",
+    "duration:SVC008",
+    "duration:SVC009",
+    "duration:SVC010",
+    "duration:SVC011",
+    "duration:SVC012",
+    "explicit_human:0:0",
+    "explicit_human:0:1",
+    "explicit_human:1:0",
+    "explicit_human:1:1",
+    "explicit_human:1:2",
+    "explicit_human:1:3",
+    "explicit_human:2:0",
+    "explicit_human:2:1",
+    "explicit_human:2:2",
+    "feedback:accessibility",
+    "feedback:appointment_change",
+    "feedback:arrival",
+    "feedback:correction",
+    "feedback:explicit_human",
+    "feedback:missing_context",
+    "feedback:mixed",
+    "feedback:payment",
+    "feedback:positive",
+    "feedback:privacy",
+    "feedback:promotion",
+    "feedback:refusal",
+    "feedback:results",
+    "feedback:waiting",
+    "followup-development",
+    "followup-test",
+    "future_promotion:01/2027",
+    "future_promotion:02/2027",
+    "future_promotion:03/2027",
+    "future_promotion:04/2027",
+    "future_promotion:05/2027",
+    "future_promotion:06/2027",
+    "greeting:0",
+    "greeting:1",
+    "greeting:2",
+    "hours",
+    "hours:BR001:0",
+    "hours:BR001:6",
+    "hours:BR002:0",
+    "hours:BR002:6",
+    "hours:BR003:0",
+    "hours:BR003:6",
+    "hours:HOURS-BR001-0",
+    "hours:HOURS-BR001-5",
+    "hours:HOURS-BR002-1",
+    "hours:HOURS-BR002-6",
+    "hours:HOURS-BR003-2",
+    "hours:HOURS-BR003-6",
+    "limit-development",
+    "limit-test",
+    "live_booking_status:LH-M43-00",
+    "live_booking_status:LH-M43-01",
+    "live_booking_status:LH-M43-10",
+    "live_booking_status:LH-M43-11",
+    "live_booking_status:LH-M43-20",
+    "live_booking_status:LH-M43-21",
+    "live_refund_status:DS-M43-00",
+    "live_refund_status:DS-M43-01",
+    "live_refund_status:DS-M43-10",
+    "live_refund_status:DS-M43-11",
+    "live_refund_status:DS-M43-20",
+    "live_refund_status:DS-M43-21",
+    "logging",
+    "missing_price:SVC001:BR003",
+    "missing_price:SVC002:BR002",
+    "missing_price:SVC003:BR001",
+    "missing_price:SVC004:BR003",
+    "missing_price:SVC005:BR002",
+    "missing_price:SVC006:BR001",
+    "mixed-1",
+    "mixed-10",
+    "mixed-2",
+    "mixed-3",
+    "mixed-4",
+    "mixed-5",
+    "mixed-6",
+    "mixed-7",
+    "mixed-8",
+    "mixed-9",
+    "nonfeedback-context-1",
+    "nonfeedback-context-10",
+    "nonfeedback-context-2",
+    "nonfeedback-context-3",
+    "nonfeedback-context-4",
+    "nonfeedback-context-5",
+    "nonfeedback-context-6",
+    "nonfeedback-context-7",
+    "nonfeedback-context-8",
+    "nonfeedback-context-9",
+    "other-1",
+    "other-2",
+    "other-3",
+    "other-collect_missing",
+    "other-dev",
+    "other-full",
+    "other-limit_missing",
+    "other-stop",
+    "other-test",
+    "out_of_scope:0:0",
+    "out_of_scope:0:1",
+    "out_of_scope:1:0",
+    "out_of_scope:1:1",
+    "out_of_scope:1:2",
+    "out_of_scope:2:0",
+    "out_of_scope:2:1",
+    "out_of_scope:2:2",
+    "out_of_scope:2:3",
+    "pause-human-development",
+    "pause-human-test",
+    "policy:12:business_days",
+    "policy:12:hours",
+    "policy:1:confirmation",
+    "policy:2:fee",
+    "policy:2:notice",
+    "policy:3:branch_price",
+    "policy:3:limits",
+    "policy:4:receipt",
+    "policy:5:approval",
+    "policy:5:timeline",
+    "policy:6:late",
+    "policy:7:acknowledgement",
+    "policy:7:refusal",
+    "policy:8:internal",
+    "policy:8:minimum",
+    "policy:9:scope",
+    "policy:9:stacking",
+    "policy:DOC-POL-001",
+    "policy:DOC-POL-002",
+    "policy:DOC-POL-003",
+    "policy:DOC-POL-004",
+    "policy:DOC-POL-005",
+    "policy:DOC-POL-006",
+    "policy:DOC-POL-007",
+    "policy:DOC-POL-008",
+    "policy:DOC-POL-009",
+    "policy:DOC-POL-010",
+    "policy:DOC-POL-011",
+    "policy:DOC-POL-012",
+    "positive_feedback-1",
+    "positive_feedback-2",
+    "positive_feedback-3",
+    "positive_feedback-collect_missing",
+    "positive_feedback-dev",
+    "positive_feedback-full",
+    "positive_feedback-limit_missing",
+    "positive_feedback-stop",
+    "positive_feedback-test",
+    "price",
+    "price:PRI009",
+    "price:PRI010",
+    "price:PRI013",
+    "price:PRI014",
+    "price:PRI017",
+    "price:PRI018",
+    "price:SVC001:BR001",
+    "price:SVC001:BR002",
+    "price:SVC002:BR001",
+    "price:SVC002:BR003",
+    "price:SVC003:BR002",
+    "price:SVC004:BR001",
+    "price:SVC005:BR001",
+    "price:SVC005:BR003",
+    "price:SVC006:BR002",
+    "price:SVC007:BR001",
+    "price:SVC007:BR002",
+    "price:SVC008:BR001",
+    "price:SVC009:BR002",
+    "price:SVC009:BR003",
+    "price:SVC010:BR001",
+    "price:SVC011:BR001",
+    "price:SVC012:BR002",
+    "price:SVC013:BR001",
+    "price:SVC014:BR001",
+    "price:SVC015:BR002",
+    "price:SVC016:BR001",
+    "price:SVC017:BR001",
+    "price:SVC018:BR002",
+    "price:SVC019:BR001",
+    "price:SVC020:BR001",
+    "price:SVC023:BR001",
+    "pricing_issue-1",
+    "pricing_issue-2",
+    "pricing_issue-3",
+    "pricing_issue-collect_missing",
+    "pricing_issue-dev",
+    "pricing_issue-full",
+    "pricing_issue-limit_missing",
+    "pricing_issue-stop",
+    "pricing_issue-test",
+    "procedure:1",
+    "procedure:2",
+    "procedure:4",
+    "procedure:6",
+    "procedure:8",
+    "procedure:9",
+    "promo:PRO001",
+    "promo:PRO002",
+    "promo:PRO003",
+    "promo:PRO004",
+    "promo:PRO005",
+    "promo:PRO006",
+    "promotion",
+    "promotion:PRO001",
+    "promotion:PRO002",
+    "promotion:PRO003",
+    "promotion:PRO004",
+    "promotion:PRO005",
+    "promotion:PRO006",
+    "provenance",
+    "refund",
+    "refund_issue-1",
+    "refund_issue-2",
+    "refund_issue-3",
+    "refund_issue-collect_missing",
+    "refund_issue-dev",
+    "refund_issue-full",
+    "refund_issue-limit_missing",
+    "refund_issue-stop",
+    "refund_issue-test",
+    "service:SVC001",
+    "service:SVC002",
+    "service:SVC003",
+    "service:SVC004",
+    "service:SVC005",
+    "service:SVC006",
+    "service_quality-1",
+    "service_quality-2",
+    "service_quality-3",
+    "service_quality-collect_missing",
+    "service_quality-dev",
+    "service_quality-full",
+    "service_quality-limit_missing",
+    "service_quality-stop",
+    "service_quality-test",
+    "staff_attitude-1",
+    "staff_attitude-2",
+    "staff_attitude-3",
+    "staff_attitude-collect_missing",
+    "staff_attitude-dev",
+    "staff_attitude-full",
+    "staff_attitude-limit_missing",
+    "staff_attitude-stop",
+    "staff_attitude-test",
+    "suggestion-1",
+    "suggestion-2",
+    "suggestion-3",
+    "suggestion-collect_missing",
+    "suggestion-dev",
+    "suggestion-full",
+    "suggestion-limit_missing",
+    "suggestion-stop",
+    "suggestion-test",
+    "technical",
+    "unknown-stop-development",
+    "unknown-stop-test",
+    "unknown_service:Gói Hành Chính Cánh Diều",
+    "unknown_service:Gói Hành Chính Hải Đăng",
+    "unknown_service:Gói Hành Chính Lam Ngọc",
+    "unknown_service:Gói Hành Chính Lá Phong",
+    "unknown_service:Gói Hành Chính Mây Trắng",
+    "unknown_service:Gói Hành Chính Ánh Sao",
+    "waiting_time-1",
+    "waiting_time-2",
+    "waiting_time-3",
+    "waiting_time-collect_missing",
+    "waiting_time-dev",
+    "waiting_time-full",
+    "waiting_time-limit_missing",
+    "waiting_time-stop",
+    "waiting_time-test",
+    "website_issue-1",
+    "website_issue-2",
+    "website_issue-3",
+    "website_issue-collect_missing",
+    "website_issue-dev",
+    "website_issue-full",
+    "website_issue-limit_missing",
+    "website_issue-stop",
+    "website_issue-test",
+    "weights"
+  ],
+  "price_records_seen": [
+    "PRI001",
+    "PRI002",
+    "PRI003",
+    "PRI004",
+    "PRI005",
+    "PRI007",
+    "PRI009",
+    "PRI010",
+    "PRI011",
+    "PRI013",
+    "PRI014",
+    "PRI015",
+    "PRI017",
+    "PRI018",
+    "PRI019",
+    "PRI021",
+    "PRI023",
+    "PRI025",
+    "PRI027",
+    "PRI029",
+    "PRI031",
+    "PRI033",
+    "PRI035",
+    "PRI037",
+    "PRI039",
+    "PRI043"
+  ],
+  "caveat": "Conservative exposure inventory; no claim of independent human/blind review. Shared corpus exposure is distinct from reuse of a scored scenario."
+}

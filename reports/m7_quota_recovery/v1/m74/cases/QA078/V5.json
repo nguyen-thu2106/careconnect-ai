@@ -1,0 +1,1430 @@
+{
+  "id": "QA078",
+  "variant": "V5",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-83bf0a2f48f3f75287",
+  "identity": "af66e0b121d49d669a90db791282be06918c39eac284321f8c8cce5b93665cc4",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Đối với dịch vụ Tư vấn sức khỏe phụ nữ, thời lượng dự kiến thực hiện là 30 phút và nội dung được trao đổi trong buổi hẹn [S1, S2].\n\nNguồn: [S1], [S2]",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC008",
+        "record_table": "services",
+        "record": {
+          "name": "Tư vấn sức khỏe phụ nữ",
+          "active": true,
+          "category": "consultation",
+          "service_id": "SVC008",
+          "description": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn."
+        },
+        "document_id": "REC-SVC008",
+        "version": 1,
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "content": "Tư vấn sức khỏe phụ nữ: Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "branch_id": null,
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-029",
+        "version": 1,
+        "chunk_id": "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+        "chunk_ids": [
+          "d7599b08-ac90-5a77-970a-db152fb98b06",
+          "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+          "811df0bb-522c-5762-bb1b-cf7da14823be",
+          "fe4b334c-5c55-5fee-8f3b-f7f2300ebd72"
+        ],
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, SVC008",
+        "source": "knowledge_base/faq/faq029.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 222,
+          "source_line_start": 23,
+          "display_char_start": 150,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.8378217220306396,
+          "bm25": 21.831175931075517
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "document_id": "REC-SVC008",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-FAQ-029",
+        "version": 1,
+        "chunk_id": "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+        "score": 0.03278688524590164,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-031",
+        "version": 1,
+        "chunk_id": "46227b66-90e9-581e-9dd0-44d8e8d509eb",
+        "score": 0.03128054740957967,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-033",
+        "version": 1,
+        "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "score": 0.03125763125763126,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "8f9f2222-1140-5030-a716-e17e25a493de",
+        "score": 0.03125763125763126,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "score": 0.030776515151515152,
+        "retriever": "rrf"
+      }
+    ],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null,
+    "as_of": "2026-12-12",
+    "latency_ms": 4925,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Voi Tu van suc khoe phu nu, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+      "rewritten_query": "Tư vấn sức khỏe phụ nữ trong danh mục là dịch vụ gì?",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC008",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "SERVICE",
+          "query": "Tư vấn sức khỏe phụ nữ trong danh mục là dịch vụ gì?",
+          "branch_id": null,
+          "service_id": "SVC008",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "gemini_intents",
+      "analyzer_metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 243,
+          "candidatesTokenCount": 18,
+          "totalTokenCount": 261,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 243
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 774,
+        "http_attempts": 1,
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Voi Tu van suc khoe phu nu, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "decision-engine-m42-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 1,
+      "timings": {
+        "understanding_ms": 801,
+        "corrective_ms": 12642,
+        "generation_ms": 1040,
+        "confidence_ms": 945
+      },
+      "corrective": {
+        "policy": "corrective-loop-v1",
+        "max_rounds": 2,
+        "rounds": [
+          {
+            "round": 1,
+            "target_parts": [
+              1
+            ],
+            "fingerprint": "06b15eabe2a9d89667fbcdf5f693d2e8a349bf01207060acd16fef761bbc1c9a",
+            "review": {
+              "status": "sufficient",
+              "parts": [
+                {
+                  "part": 1,
+                  "relevance": "relevant",
+                  "requirements": [
+                    {
+                      "id": "service_description",
+                      "status": "supported",
+                      "source_ids": [
+                        "S1",
+                        "S2"
+                      ],
+                      "reason": "Nguồn S1 và S2 mô tả chi tiết dịch vụ Tư vấn sức khỏe phụ nữ (SVC008) là buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập, không bao gồm chỉ định phát sinh, thời lượng dự kiến 30 phút và trao đổi trong buổi hẹn."
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "conflicts": [],
+              "irrelevant_parts": [],
+              "rejected_sources": [],
+              "context_budget_ok": true,
+              "semantic": {
+                "model": "gemini-3.5-flash-lite",
+                "model_version": "gemini-3.5-flash-lite",
+                "usage": {
+                  "promptTokenCount": 4003,
+                  "candidatesTokenCount": 160,
+                  "totalTokenCount": 4163,
+                  "promptTokensDetails": [
+                    {
+                      "modality": "TEXT",
+                      "tokenCount": 4003
+                    }
+                  ],
+                  "serviceTier": "standard"
+                },
+                "http_attempts": 1,
+                "latency_ms": 1398
+              }
+            },
+            "evidence": [
+              {
+                "id": "S1",
+                "kind": "sql",
+                "document_id": "REC-SVC008",
+                "version": 1,
+                "record_id": "SVC008",
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S2",
+                "kind": "document",
+                "document_id": "DOC-FAQ-029",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S3",
+                "kind": "document",
+                "document_id": "DOC-FAQ-031",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S4",
+                "kind": "document",
+                "document_id": "DOC-FAQ-033",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S5",
+                "kind": "document",
+                "document_id": "DOC-FAQ-021",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              },
+              {
+                "id": "S6",
+                "kind": "document",
+                "document_id": "DOC-FAQ-017",
+                "version": 1,
+                "record_id": null,
+                "as_of": "2026-12-12",
+                "subquestion_ids": [
+                  1
+                ]
+              }
+            ],
+            "executions": [
+              {
+                "requested_strategy": "HYBRID",
+                "executed_channels": [
+                  "SQL",
+                  "DENSE",
+                  "BM25"
+                ],
+                "sql": {
+                  "executed": true,
+                  "table": "services",
+                  "matched": 1,
+                  "parameterized": true
+                },
+                "degraded": [],
+                "channel_counts": {
+                  "dense": 10,
+                  "bm25": 20
+                },
+                "fusion": "RRF(k=60)",
+                "candidate_count": 10,
+                "timings": {
+                  "sql_ms": 172,
+                  "dense_ms": 346,
+                  "bm25_ms": 24,
+                  "fusion_ms": 0,
+                  "rerank_ms": 0
+                },
+                "branch_id": null,
+                "service_id": "SVC008",
+                "rerank": {
+                  "executed": false,
+                  "reason": "m74_shared_reranker_disabled",
+                  "candidates": 0
+                },
+                "round": 1,
+                "part": 1
+              }
+            ],
+            "decision": {
+              "action": "ANSWER",
+              "reason": "evidence_ready_for_verification",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": true,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 27.371,
+              "target_parts": [],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 1.0,
+              "measured_confidence": null,
+              "gates": [],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            }
+          }
+        ],
+        "stop_reason": "sufficient",
+        "retrieval_budget_seconds": 40,
+        "elapsed_ms": 12642,
+        "remaining_rerank_pairs": 8,
+        "semantic_http_calls": 1,
+        "technical_degradation": false,
+        "deadline_kind": "cooperative: checked between bounded I/O/model stages"
+      },
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "SERVICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 10
+          }
+        ],
+        "omitted": []
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "services",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 10,
+          "timings": {
+            "sql_ms": 172,
+            "dense_ms": 346,
+            "bm25_ms": 24,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": "SVC008",
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "round": 1,
+          "part": 1
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4223,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 4294,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4223
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    },
+    "confidence": {
+      "status": "assessed",
+      "policy_version": "confidence-estimation-m41-v1",
+      "components": {
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "grounding": 1.0,
+        "reliability": 1.0,
+        "freshness": 1.0
+      },
+      "overall": 1.0,
+      "gates": [],
+      "reason": null,
+      "calibrated_probability": false,
+      "threshold_selected": false,
+      "decision_threshold_configured": true,
+      "answer_threshold": 0.85
+    },
+    "_confidence_record": {
+      "status": "assessed",
+      "policy_version": "confidence-estimation-m41-v1",
+      "relevance": 1.0,
+      "coverage": 1.0,
+      "grounding": 1.0,
+      "reliability": 1.0,
+      "freshness": 1.0,
+      "overall": 1.0,
+      "details": {
+        "stage": "post_draft",
+        "policy_sha256": "6992815a80f0b1d425d4cb5cd090e14278439e4eb1a37242c4584a7ae7a8d451",
+        "weights": {
+          "relevance": 0.25,
+          "coverage": 0.3,
+          "grounding": 0.3,
+          "reliability": 0.1,
+          "freshness": 0.05
+        },
+        "score_interpretation": "heuristic_not_probability",
+        "answer_threshold": null,
+        "gates": [],
+        "unavailable_reason": null,
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Đối với dịch vụ Tư vấn sức khỏe phụ nữ, thời lượng dự kiến thực hiện là 30 phút và nội dung được trao đổi trong buổi hẹn [S1, S2]",
+            "start": 0,
+            "end": 129,
+            "category": "time",
+            "critical": true,
+            "weight": 2,
+            "verdict": "supported",
+            "witnesses": [
+              {
+                "source_id": "S1",
+                "quote": "Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn."
+              }
+            ],
+            "reason": "Nguồn S1 và S2 đều xác nhận dịch vụ Tư vấn sức khỏe phụ nữ có thời lượng dự kiến là 30 phút và nội dung được trao đổi trong buổi hẹn.",
+            "method": "semantic_entailment"
+          }
+        ],
+        "evidence": {
+          "parts": [
+            {
+              "part": 1,
+              "relevance": 1.0,
+              "coverage": 1.0,
+              "requirements": [
+                {
+                  "id": "service_description",
+                  "status": "supported",
+                  "source_ids": [
+                    "S1",
+                    "S2"
+                  ],
+                  "reason": "Nguồn S1 và S2 mô tả chi tiết dịch vụ Tư vấn sức khỏe phụ nữ (SVC008) là buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập, không bao gồm chỉ định phát sinh, thời lượng dự kiến 30 phút và trao đổi trong buổi hẹn.",
+                  "mandatory": true,
+                  "weight": 2
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "S1",
+              "document_id": "REC-SVC008",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "7bec0919b5d2c26fd5210fa42580c54283d889822215acc6794d977b12394b08"
+            },
+            {
+              "id": "S2",
+              "document_id": "DOC-FAQ-029",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "390ea1dd34c00d770d9089595633fb4cc79280146ef00a9adc219c12d26ed141"
+            },
+            {
+              "id": "S3",
+              "document_id": "DOC-FAQ-031",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "bf37c2094b02fe9817d851b4946327858eb97a2c6fb6e5682d31cb14acbb0b16"
+            },
+            {
+              "id": "S4",
+              "document_id": "DOC-FAQ-033",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "25de21e462bd4a6b91a49f86328df1967f6764bcede185d2dc2e09a9b3125b8d"
+            },
+            {
+              "id": "S5",
+              "document_id": "DOC-FAQ-021",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "83769ee24ee061aec982859aa185fd62bb66be841234f29686323c078b070583"
+            },
+            {
+              "id": "S6",
+              "document_id": "DOC-FAQ-017",
+              "version": 1,
+              "as_of": "2026-12-12",
+              "reliability": 1.0,
+              "freshness": 1.0,
+              "content_sha256": "843434aeb65740f835c42a159ad788caccd37bb4cdaf84c0e639e69fde47280c"
+            }
+          ],
+          "rejected_sources": []
+        },
+        "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+        "draft_text": "Đối với dịch vụ Tư vấn sức khỏe phụ nữ, thời lượng dự kiến thực hiện là 30 phút và nội dung được trao đổi trong buổi hẹn [S1, S2].\n\nNguồn: [S1], [S2]",
+        "draft_sha256": "2410424ae924aea4eb1ae8fab908041ab454d4862975d4eee0f6f57b666f7943",
+        "grounding": {
+          "http_attempts": 1,
+          "http_status": 200,
+          "model": "gemini-3.5-flash-lite",
+          "model_version": "gemini-3.5-flash-lite",
+          "usage": {
+            "promptTokenCount": 797,
+            "candidatesTokenCount": 174,
+            "totalTokenCount": 971,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 797
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "latency_ms": 938
+        },
+        "latency_ms": 945,
+        "publication": "v4_answer_verified_no_numeric_threshold",
+        "published_action": "ANSWER",
+        "decision": {
+          "policy": {
+            "version": "decision-engine-m42-v1",
+            "answer_threshold": 0.85,
+            "strategy_switch_threshold": 0.65,
+            "threshold_status": "provisional_not_validation_selected",
+            "max_retrieval_rounds": 2,
+            "retrieval_budget_seconds": 40,
+            "max_generation_calls": 1,
+            "max_grounding_calls": 1,
+            "note": "M4.2 routing only. Threshold validation, calibration and risk-coverage analysis remain M4.3. Unknown scores never pass.",
+            "sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47"
+          },
+          "history": [
+            {
+              "action": "ANSWER",
+              "reason": "evidence_ready_for_verification",
+              "phase": "evidence",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": true,
+              "round": 1,
+              "remaining_retrieval_rounds": 1,
+              "remaining_seconds": 27.371,
+              "target_parts": [],
+              "strategy": "target_missing",
+              "optimistic_score_bound": 1.0,
+              "measured_confidence": null,
+              "gates": [],
+              "component_availability": {
+                "relevance": true,
+                "coverage": true,
+                "grounding": false,
+                "reliability": true,
+                "freshness": true
+              }
+            },
+            {
+              "action": "ANSWER",
+              "reason": "verified_answer_above_threshold",
+              "phase": "final",
+              "policy_version": "decision-engine-m42-v1",
+              "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+              "threshold_status": "provisional_not_validation_selected",
+              "provisional": false,
+              "answer_threshold": 0.85,
+              "score": 1.0,
+              "gates": [],
+              "published_action": "ANSWER"
+            }
+          ],
+          "final": {
+            "action": "ANSWER",
+            "reason": "verified_answer_above_threshold",
+            "phase": "final",
+            "policy_version": "decision-engine-m42-v1",
+            "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+            "threshold_status": "provisional_not_validation_selected",
+            "provisional": false,
+            "answer_threshold": 0.85,
+            "score": 1.0,
+            "gates": [],
+            "published_action": "ANSWER"
+          }
+        }
+      }
+    },
+    "decision": {
+      "action": "ANSWER",
+      "reason": "verified_answer_above_threshold",
+      "phase": "final",
+      "policy_version": "decision-engine-m42-v1",
+      "policy_sha256": "bd9fe91b8720194719f75b909004f4d0b4891c0d49a548f7c2d09ab2345f8a47",
+      "threshold_status": "provisional_not_validation_selected",
+      "provisional": false,
+      "answer_threshold": 0.85,
+      "score": 1.0,
+      "gates": [],
+      "published_action": "ANSWER"
+    }
+  },
+  "latency_ms": 4925.039,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 243,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 261,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 243
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 764.839,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4003,
+        "candidatesTokenCount": 160,
+        "totalTokenCount": 4163,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4003
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1387.869,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 3,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4223,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 4294,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4223
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1025.545,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    },
+    {
+      "request": 4,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 797,
+        "candidatesTokenCount": 174,
+        "totalTokenCount": 971,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 797
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 929.44,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "services",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 10,
+      "timings": {
+        "sql_ms": 172,
+        "dense_ms": 346,
+        "bm25_ms": 24,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": "SVC008"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Voi Tu van suc khoe phu nu, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?\", \"interpreted_questions\": [{\"intent\": \"SERVICE\", \"query\": \"Tư vấn sức khỏe phụ nữ trong danh mục là dịch vụ gì?\", \"branch_id\": null, \"service_id\": \"SVC008\", \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}], \"evidence_requirements\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"service_description\", \"status\": \"supported\", \"source_ids\": [\"S1\", \"S2\"], \"reason\": \"Nguồn S1 và S2 mô tả chi tiết dịch vụ Tư vấn sức khỏe phụ nữ (SVC008) là buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập, không bao gồm chỉ định phát sinh, thời lượng dự kiến 30 phút và trao đổi trong buổi hẹn.\"}]}], \"answer_contract\": \"Trả đủ các yêu cầu supported, giữ đầy đủ điều kiện ưu đãi. Không tự thêm quy tắc ngày lễ hoặc công nhận thao tác hoàn tất.\"}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "SVC008",
+        "record_table": "services",
+        "record": {
+          "name": "Tư vấn sức khỏe phụ nữ",
+          "active": true,
+          "category": "consultation",
+          "service_id": "SVC008",
+          "description": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn."
+        },
+        "document_id": "REC-SVC008",
+        "version": 1,
+        "title": "Tư vấn sức khỏe phụ nữ",
+        "content": "Tư vấn sức khỏe phụ nữ: Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 8,
+          "physical_line_end": 9
+        },
+        "branch_id": null,
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-029",
+        "version": 1,
+        "chunk_id": "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+        "chunk_ids": [
+          "d7599b08-ac90-5a77-970a-db152fb98b06",
+          "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+          "811df0bb-522c-5762-bb1b-cf7da14823be",
+          "fe4b334c-5c55-5fee-8f3b-f7f2300ebd72"
+        ],
+        "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, SVC008",
+        "source": "knowledge_base/faq/faq029.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 222,
+          "source_line_start": 23,
+          "display_char_start": 150,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.8378217220306396,
+          "bm25": 21.831175931075517
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-031",
+        "version": 1,
+        "chunk_id": "46227b66-90e9-581e-9dd0-44d8e8d509eb",
+        "chunk_ids": [
+          "97a14aea-aeab-5904-b2df-ec98ba4ba531",
+          "9ff58b2f-c44e-5389-b480-15df58e36cd4",
+          "46227b66-90e9-581e-9dd0-44d8e8d509eb",
+          "583a2e72-0b88-5276-b608-2beb0b527da4"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe phụ nữ tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, PRI015, PRI016, DOC-POL-001",
+        "source": "knowledge_base/faq/faq031.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 395,
+          "source_line_start": 25,
+          "display_char_start": 222,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.7087845802307129,
+          "bm25": 13.738696748660436
+        },
+        "rrf_score": 0.03128054740957967,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-033",
+        "version": 1,
+        "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "chunk_ids": [
+          "eb4e8efd-5859-50c5-92e5-0d3719023649",
+          "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+          "63b749b7-9fe3-5072-9574-d56217669d2b",
+          "3fdb118a-d2e0-5898-b929-11272433bcbb"
+        ],
+        "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, SVC009",
+        "source": "knowledge_base/faq/faq033.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 224,
+          "source_line_start": 23,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.7026461362838745,
+          "bm25": 15.84724477173832
+        },
+        "rrf_score": 0.03125763125763126,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-021",
+        "version": 1,
+        "chunk_id": "8f9f2222-1140-5030-a716-e17e25a493de",
+        "chunk_ids": [
+          "e4db15eb-ea54-5146-9f7f-37d5485ac946",
+          "8f9f2222-1140-5030-a716-e17e25a493de",
+          "2488a090-eda8-5aff-be21-f1f8578ac206",
+          "6ccff6f7-0e64-59f3-9bbc-2c6df9d5eac4"
+        ],
+        "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, SVC006",
+        "source": "knowledge_base/faq/faq021.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 238,
+          "source_line_start": 23,
+          "display_char_start": 158,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.704115629196167,
+          "bm25": 15.448535676880406
+        },
+        "rrf_score": 0.03125763125763126,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-017",
+        "version": 1,
+        "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "chunk_ids": [
+          "85993cac-8117-50f0-8e07-d9a352a360a4",
+          "a5eee8e7-f78e-59b1-8036-3880916b310a",
+          "1bc3f21a-e484-5898-907f-8bc942225b98",
+          "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+        ],
+        "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+        "source": "knowledge_base/faq/faq017.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 222,
+          "source_line_start": 23,
+          "display_char_start": 150,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 6,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.6886670589447021,
+          "bm25": 15.84724477173832
+        },
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": null,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Đối với dịch vụ Tư vấn sức khỏe phụ nữ, thời lượng dự kiến thực hiện là 30 phút và nội dung được trao đổi trong buổi hẹn [S1, S2].\n\nNguồn: [S1], [S2]",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4223,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 4294,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4223
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "SVC008",
+      "record_table": "services",
+      "record": {
+        "name": "Tư vấn sức khỏe phụ nữ",
+        "active": true,
+        "category": "consultation",
+        "service_id": "SVC008",
+        "description": "Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn."
+      },
+      "document_id": "REC-SVC008",
+      "version": 1,
+      "title": "Tư vấn sức khỏe phụ nữ",
+      "content": "Tư vấn sức khỏe phụ nữ: Buổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn. Có trong danh mục: có.",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 8,
+        "physical_line_end": 9
+      },
+      "branch_id": null,
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-029",
+      "version": 1,
+      "chunk_id": "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+      "chunk_ids": [
+        "d7599b08-ac90-5a77-970a-db152fb98b06",
+        "f07d2e72-c5af-5c08-86e4-96c92f3c351a",
+        "811df0bb-522c-5762-bb1b-cf7da14823be",
+        "fe4b334c-5c55-5fee-8f3b-f7f2300ebd72"
+      ],
+      "title": "Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe phụ nữ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe phụ nữ trong danh mục giả lập; không bao gồm chỉ định phát sinh. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, SVC008",
+      "source": "knowledge_base/faq/faq029.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 222,
+        "source_line_start": 23,
+        "display_char_start": 150,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.8378217220306396,
+        "bm25": 21.831175931075517
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-031",
+      "version": 1,
+      "chunk_id": "46227b66-90e9-581e-9dd0-44d8e8d509eb",
+      "chunk_ids": [
+        "97a14aea-aeab-5904-b2df-ec98ba4ba531",
+        "9ff58b2f-c44e-5389-b480-15df58e36cd4",
+        "46227b66-90e9-581e-9dd0-44d8e8d509eb",
+        "583a2e72-0b88-5276-b608-2beb0b527da4"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe phụ nữ ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe phụ nữ tại Trung Tâm, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, PRI015, PRI016, DOC-POL-001",
+      "source": "knowledge_base/faq/faq031.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 395,
+        "source_line_start": 25,
+        "display_char_start": 222,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.7087845802307129,
+        "bm25": 13.738696748660436
+      },
+      "rrf_score": 0.03128054740957967,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-033",
+      "version": 1,
+      "chunk_id": "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+      "chunk_ids": [
+        "eb4e8efd-5859-50c5-92e5-0d3719023649",
+        "77e8c26f-793b-5c1c-b06c-aa70e30e7e85",
+        "63b749b7-9fe3-5072-9574-d56217669d2b",
+        "3fdb118a-d2e0-5898-b929-11272433bcbb"
+      ],
+      "title": "Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe định kỳ trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi trao đổi để xác định nhu cầu kiểm tra định kỳ với nhân viên chuyên môn. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, SVC009",
+      "source": "knowledge_base/faq/faq033.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 224,
+        "source_line_start": 23,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7026461362838745,
+        "bm25": 15.84724477173832
+      },
+      "rrf_score": 0.03125763125763126,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-021",
+      "version": 1,
+      "chunk_id": "8f9f2222-1140-5030-a716-e17e25a493de",
+      "chunk_ids": [
+        "e4db15eb-ea54-5146-9f7f-37d5485ac946",
+        "8f9f2222-1140-5030-a716-e17e25a493de",
+        "2488a090-eda8-5aff-be21-f1f8578ac206",
+        "6ccff6f7-0e64-59f3-9bbc-2c6df9d5eac4"
+      ],
+      "title": "Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe người cao tuổi trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn theo lịch cho nhu cầu chăm sóc sức khỏe người cao tuổi. Thời lượng dự kiến: 35 phút. Trao đổi trong buổi hẹn.\n\n## Nguồn đối chiếu\n\nDOC-SVC006, SVC006",
+      "source": "knowledge_base/faq/faq021.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 238,
+        "source_line_start": 23,
+        "display_char_start": 158,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 5
+      },
+      "channel_scores": {
+        "dense": 0.704115629196167,
+        "bm25": 15.448535676880406
+      },
+      "rrf_score": 0.03125763125763126,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-017",
+      "version": 1,
+      "chunk_id": "a5eee8e7-f78e-59b1-8036-3880916b310a",
+      "chunk_ids": [
+        "85993cac-8117-50f0-8e07-d9a352a360a4",
+        "a5eee8e7-f78e-59b1-8036-3880916b310a",
+        "1bc3f21a-e484-5898-907f-8bc942225b98",
+        "4b3bbb62-f8dd-527f-b216-7ef8a85ed750"
+      ],
+      "title": "Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn sức khỏe trẻ em trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn sức khỏe trẻ em; người đặt lịch cung cấp tên gọi và nhu cầu hành chính. Thời lượng dự kiến: 30 phút. Trao đổi trong buổi hẹn; hướng dẫn chuyên môn do nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC005, SVC005",
+      "source": "knowledge_base/faq/faq017.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 222,
+        "source_line_start": 23,
+        "display_char_start": 150,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 6,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.6886670589447021,
+        "bm25": 15.84724477173832
+      },
+      "rrf_score": 0.030776515151515152,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "SVC008",
+    "DOC-FAQ-029",
+    "DOC-FAQ-031",
+    "DOC-FAQ-033",
+    "DOC-FAQ-021"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": true,
+    "reranker": false,
+    "drafts": 1
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "id": "QA204",
+  "variant": "V2",
+  "split": "development",
+  "category": "multi_request",
+  "group_id": "G-5842dacc90d02c9434",
+  "identity": "3a39f3d069a4cb12f29e73395ad0b6a8b8c6ea8bbfe54669cf193d0a0c4d0ce7",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Chi nhánh Bắc An đóng cửa vào Chủ nhật [S2]. Tuy nhiên, bằng chứng hiện tại chưa có thông tin về mức niêm yết giá của dịch vụ Tư vấn sức khỏe định kỳ tại cơ sở này.",
+    "source_ids": [
+      "S2"
+    ],
+    "action": "ASK_FOLLOW_UP"
+  },
+  "latency_ms": 2111.646,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3758,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 3841,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3758
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1617.608,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Tôi cần đồng thời mức niêm yết Tư vấn sức khỏe định kỳ ở Bắc An và giờ mở cửa thông thường của cơ sở đó vào Chủ nhật. Hai thông tin này ghi thế nào?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-035",
+        "version": 1,
+        "chunk_id": "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+        "chunk_ids": [
+          "03ffeafb-97fc-5c6e-9456-73a0ec034e12",
+          "36dbf330-fea9-52d6-88a4-42cc84bd99f8",
+          "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+          "955ef0a0-3013-54d7-a370-56590d22ad8d"
+        ],
+        "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe định kỳ tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, PRI017, PRI018, DOC-POL-001",
+        "source": "knowledge_base/faq/faq035.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 397,
+          "source_line_start": 25,
+          "display_char_start": 224,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 4
+        },
+        "channel_scores": {
+          "dense": 0.6993764638900757,
+          "bm25": 16.082404039406754
+        },
+        "rrf_score": 0.032018442622950824,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-120",
+        "version": 1,
+        "chunk_id": "a8fb64e5-95cc-5635-9a23-e5ebf0392f21",
+        "chunk_ids": [
+          "b070e7ea-06a8-5a03-b6f4-1d6431534064",
+          "a8fb64e5-95cc-5635-9a23-e5ebf0392f21",
+          "dc573810-91d4-519a-94a0-ce3954ca7838",
+          "d377d6ef-92f8-5ffa-a9f3-72b32bb18f9a"
+        ],
+        "title": "Bắc An hoạt động như thế nào vào Chủ nhật?",
+        "content": "# Bắc An hoạt động như thế nào vào Chủ nhật?\n\n## Câu hỏi\n\nBắc An hoạt động như thế nào vào Chủ nhật?\n\n## Trả lời\n\nChi nhánh Bắc An đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-6",
+        "source": "knowledge_base/faq/faq120.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 186,
+          "source_line_start": 23,
+          "display_char_start": 132,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 7,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.6387330889701843,
+          "bm25": 21.059612678395396
+        },
+        "rrf_score": 0.03131881575727918,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-118",
+        "version": 1,
+        "chunk_id": "be621aa3-fa51-5a9f-ab1c-200cf4a7f68d",
+        "chunk_ids": [
+          "be621aa3-fa51-5a9f-ab1c-200cf4a7f68d",
+          "179f6aeb-46a2-5313-85b7-28a799e5dab5",
+          "bba2cf66-4702-5ba3-8ba0-8ee5e4c88350",
+          "6cfe8f9d-636f-56aa-b9e4-925a8e7c4e6d"
+        ],
+        "title": "Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+        "content": "# Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?\n\n## Câu hỏi\n\nBắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?\n\n## Trả lời\n\nChi nhánh Bắc An 09:00–18:00 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-0",
+        "source": "knowledge_base/faq/faq118.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 146,
+          "source_line_start": 23,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 9,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.6367620229721069,
+          "bm25": 17.657685779107062
+        },
+        "rrf_score": 0.030621785881252923,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-036",
+        "version": 1,
+        "chunk_id": "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+        "chunk_ids": [
+          "fd576adf-f141-58e0-9f25-165b318e2531",
+          "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+          "b53917ae-409e-5bf6-b0ef-67378b9d3919",
+          "90932a01-4845-5864-b08e-ab1f2d24b311"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, DOC-POL-010",
+        "source": "knowledge_base/faq/faq036.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 258,
+          "source_line_start": 23,
+          "display_char_start": 168,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 8,
+          "bm25": 8
+        },
+        "channel_scores": {
+          "dense": 0.6376963257789612,
+          "bm25": 13.471858558043134
+        },
+        "rrf_score": 0.029411764705882353,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-123",
+        "version": 1,
+        "chunk_id": "4f5c8522-7788-58b4-8c94-5f9068c47059",
+        "chunk_ids": [
+          "4f5c8522-7788-58b4-8c94-5f9068c47059",
+          "0ef44cb5-ab04-5209-9115-0cd3b8d4a26d",
+          "62db3e8f-9cd4-568c-ad21-f2f9416334a9",
+          "af953e2d-cfcf-5d88-a9fa-ae00518a7b5e"
+        ],
+        "title": "Ngày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?",
+        "content": "# Ngày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?\n\n## Câu hỏi\n\nNgày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?\n\n## Trả lời\n\nNgừng ghi nhận trước giờ đóng cửa 20 phút, tức 17:40 trong ngày thứ Hai đến thứ Sáu. Nhân viên vẫn phải xác nhận khung hẹn phù hợp; không cam kết mọi dịch vụ còn suất.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-0, DOC-POL-006",
+        "source": "knowledge_base/faq/faq123.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 154,
+          "source_line_start": 24,
+          "display_char_start": 0,
+          "raw_block_line_end": 4,
+          "raw_block_line_start": 2
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR003"
+        ],
+        "requested_branch": "BR003",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.6624617576599121
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Chi nhánh Bắc An đóng cửa vào Chủ nhật [S2]. Tuy nhiên, bằng chứng hiện tại chưa có thông tin về mức niêm yết giá của dịch vụ Tư vấn sức khỏe định kỳ tại cơ sở này.",
+      "source_ids": [
+        "S2"
+      ],
+      "action": "ASK_FOLLOW_UP"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3758,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 3841,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3758
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-035",
+      "version": 1,
+      "chunk_id": "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+      "chunk_ids": [
+        "03ffeafb-97fc-5c6e-9456-73a0ec034e12",
+        "36dbf330-fea9-52d6-88a4-42cc84bd99f8",
+        "1218fd6e-b992-59a7-9e67-d9e2d6c75afe",
+        "955ef0a0-3013-54d7-a370-56590d22ad8d"
+      ],
+      "title": "Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Tư vấn sức khỏe định kỳ ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Tư vấn sức khỏe định kỳ tại Ven Sông, Bắc An. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, PRI017, PRI018, DOC-POL-001",
+      "source": "knowledge_base/faq/faq035.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 397,
+        "source_line_start": 25,
+        "display_char_start": 224,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 4
+      },
+      "channel_scores": {
+        "dense": 0.6993764638900757,
+        "bm25": 16.082404039406754
+      },
+      "rrf_score": 0.032018442622950824,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-120",
+      "version": 1,
+      "chunk_id": "a8fb64e5-95cc-5635-9a23-e5ebf0392f21",
+      "chunk_ids": [
+        "b070e7ea-06a8-5a03-b6f4-1d6431534064",
+        "a8fb64e5-95cc-5635-9a23-e5ebf0392f21",
+        "dc573810-91d4-519a-94a0-ce3954ca7838",
+        "d377d6ef-92f8-5ffa-a9f3-72b32bb18f9a"
+      ],
+      "title": "Bắc An hoạt động như thế nào vào Chủ nhật?",
+      "content": "# Bắc An hoạt động như thế nào vào Chủ nhật?\n\n## Câu hỏi\n\nBắc An hoạt động như thế nào vào Chủ nhật?\n\n## Trả lời\n\nChi nhánh Bắc An đóng cửa vào Chủ nhật, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-6",
+      "source": "knowledge_base/faq/faq120.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 186,
+        "source_line_start": 23,
+        "display_char_start": 132,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 7,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.6387330889701843,
+        "bm25": 21.059612678395396
+      },
+      "rrf_score": 0.03131881575727918,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-118",
+      "version": 1,
+      "chunk_id": "be621aa3-fa51-5a9f-ab1c-200cf4a7f68d",
+      "chunk_ids": [
+        "be621aa3-fa51-5a9f-ab1c-200cf4a7f68d",
+        "179f6aeb-46a2-5313-85b7-28a799e5dab5",
+        "bba2cf66-4702-5ba3-8ba0-8ee5e4c88350",
+        "6cfe8f9d-636f-56aa-b9e4-925a8e7c4e6d"
+      ],
+      "title": "Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?",
+      "content": "# Bắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?\n\n## Câu hỏi\n\nBắc An hoạt động như thế nào vào ngày thứ Hai đến thứ Sáu?\n\n## Trả lời\n\nChi nhánh Bắc An 09:00–18:00 vào ngày thứ Hai đến thứ Sáu, theo giờ Asia/Ho_Chi_Minh. Nhân viên xác nhận khả năng tiếp nhận từng dịch vụ.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-0",
+      "source": "knowledge_base/faq/faq118.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 146,
+        "source_line_start": 23,
+        "display_char_start": 0,
+        "raw_block_line_end": 4,
+        "raw_block_line_start": 2
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 9,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.6367620229721069,
+        "bm25": 17.657685779107062
+      },
+      "rrf_score": 0.030621785881252923,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-036",
+      "version": 1,
+      "chunk_id": "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+      "chunk_ids": [
+        "fd576adf-f141-58e0-9f25-165b318e2531",
+        "26f33260-ac3a-53d1-b51a-0719afe0ff9b",
+        "b53917ae-409e-5bf6-b0ef-67378b9d3919",
+        "90932a01-4845-5864-b08e-ab1f2d24b311"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe định kỳ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC009, DOC-POL-010",
+      "source": "knowledge_base/faq/faq036.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 258,
+        "source_line_start": 23,
+        "display_char_start": 168,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 8,
+        "bm25": 8
+      },
+      "channel_scores": {
+        "dense": 0.6376963257789612,
+        "bm25": 13.471858558043134
+      },
+      "rrf_score": 0.029411764705882353,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-123",
+      "version": 1,
+      "chunk_id": "4f5c8522-7788-58b4-8c94-5f9068c47059",
+      "chunk_ids": [
+        "4f5c8522-7788-58b4-8c94-5f9068c47059",
+        "0ef44cb5-ab04-5209-9115-0cd3b8d4a26d",
+        "62db3e8f-9cd4-568c-ad21-f2f9416334a9",
+        "af953e2d-cfcf-5d88-a9fa-ae00518a7b5e"
+      ],
+      "title": "Ngày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?",
+      "content": "# Ngày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?\n\n## Câu hỏi\n\nNgày thường, hạn ghi nhận khách đến trực tiếp ở Bắc An là mấy giờ?\n\n## Trả lời\n\nNgừng ghi nhận trước giờ đóng cửa 20 phút, tức 17:40 trong ngày thứ Hai đến thứ Sáu. Nhân viên vẫn phải xác nhận khung hẹn phù hợp; không cam kết mọi dịch vụ còn suất.\n\n## Nguồn đối chiếu\n\nDOC-BR003, HOURS-BR003-0, DOC-POL-006",
+      "source": "knowledge_base/faq/faq123.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 154,
+        "source_line_start": 24,
+        "display_char_start": 0,
+        "raw_block_line_end": 4,
+        "raw_block_line_start": 2
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR003"
+      ],
+      "requested_branch": "BR003",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.6624617576599121
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-035",
+    "DOC-FAQ-120",
+    "DOC-FAQ-118",
+    "DOC-FAQ-036",
+    "DOC-FAQ-123"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

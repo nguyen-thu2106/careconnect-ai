@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-12-12T13:08:04.744525+00:00",
+  "declared_before_validation": true,
+  "validation_or_test_cases_seen": false,
+  "scope": "review only; pipeline first attempts never retried",
+  "maximum_explicit_review_recoveries_per_question": 3,
+  "acceptance": "first review passing frozen original rubric/schema/literal-witness checks; never choose by score",
+  "inputs": "same original outputs, contexts, gold, rubric, temperature and model; no failed grades or evaluator feedback added to prompt",
+  "valid_reviews_never_replaced": true,
+  "all_failed_raw_reviews_and_http_journals_archived": true,
+  "normalization": "information-preserving parser repairs only; never repair substantive grades or quotes",
+  "no_selection_until_all_completed_outputs_reviewed": true,
+  "pacing": "65-second journal-backed cross-session window; reserve 7 requests for next pipeline case, 1 for review; wait outside case timers",
+  "helper_sha256": "236c92e9e7fc688f56b87a4e3583e009e3e78232e8d6c2a2f4655d94c941714e"
+}

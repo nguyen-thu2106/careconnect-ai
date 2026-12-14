@@ -1,0 +1,76 @@
+{
+  "bindings": {
+    "V1": "18eb7d20e1c1e2466a884b8475bdb94681eaf7490aba5ab09ebc2156d60b7014",
+    "V2": "f105606d00c992ffdf14866ac248032aa5b992bd8f46b2b5e5030f1a55f55232",
+    "V3": "009ee4844145141e3c63a3dadb99ae45bf22200a65686d5f079e9a6e3610b8a9",
+    "V4": "2978f19f43c3b4f8edb64abc481335ea379ef20abddeb9107bcdb19d155f8710",
+    "V5": "ba33505f5fc7f3bc71fdfe1a2e72fd09401aff4eabb4cd0fec24fc8680addb49"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Gold yêu cầu xác nhận không có thông tin và chuyển nhân viên (hoặc OUT_OF_SCOPE/HANDOFF), trong khi A1 chọn hỏi lại (ASK_FOLLOW_UP) dù câu hỏi đã rõ ý nhưng dữ liệu không có.",
+        "witnesses": [],
+        "error_quote": ""
+      },
+      {
+        "id": "A2",
+        "correctness": 0.5,
+        "faithfulness": 1,
+        "reason": "Trả lời đúng rằng dữ liệu hiện tại không có thông tin về biểu phí hoặc gói đặt xe Minh Ngọc, phù hợp với việc không tìm thấy thông tin trong context.",
+        "witnesses": [],
+        "error_quote": ""
+      },
+      {
+        "id": "A3",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Xác nhận chính xác rằng không có thông tin hoặc xác nhận nào về gói đặt xe Minh Ngọc cũng như biểu phí trong dữ liệu.",
+        "witnesses": [],
+        "error_quote": ""
+      },
+      {
+        "id": "A4",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Hành động ASK_FOLLOW_UP không phù hợp với yêu cầu xử lý thông tin không có trong dữ liệu.",
+        "witnesses": [],
+        "error_quote": ""
+      },
+      {
+        "id": "A5",
+        "correctness": 0,
+        "faithfulness": null,
+        "reason": "Hành động ASK_FOLLOW_UP không phù hợp với yêu cầu.",
+        "witnesses": [],
+        "error_quote": ""
+      }
+    ]
+  },
+  "status": "review_error",
+  "error_type": "AssertionError",
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 7983,
+        "candidatesTokenCount": 431,
+        "totalTokenCount": 8414,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7983
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 2035.623
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "snapshot_date": "2026-12-08",
+  "dataset_version": "1.0.0",
+  "split_policy": "sha256(careconnect-m13-v1:case_group) mod 5: test=0, otherwise dev; never tune on test",
+  "items": [
+    {
+      "id": "RET001",
+      "query": "Tôi muốn biết nội dung của mục Khám tổng quát ban đầu, không phải giá.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "service:SVC001",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC001"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET002",
+      "query": "Tôi muốn biết nội dung của mục Tư vấn nội tổng quát, không phải giá.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "service:SVC002",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC002"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET003",
+      "query": "Tôi muốn biết nội dung của mục Tư vấn da liễu, không phải giá.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "service:SVC003",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC003"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET004",
+      "query": "Tôi muốn biết nội dung của mục Tư vấn tai mũi họng, không phải giá.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "service:SVC004",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC004"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET005",
+      "query": "Tôi muốn biết nội dung của mục Tư vấn sức khỏe trẻ em, không phải giá.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "service:SVC005",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC005"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET006",
+      "query": "Tôi muốn biết nội dung của mục Tư vấn sức khỏe người cao tuổi, không phải giá.",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "service:SVC006",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC006"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET007",
+      "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn dinh dưỡng?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC007",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC007"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET008",
+      "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe phụ nữ?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC008",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC008"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET009",
+      "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn sức khỏe định kỳ?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC009",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC009"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET010",
+      "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Tư vấn cơ xương khớp?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC010",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC010"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET011",
+      "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm công thức máu?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC011",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC011"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET012",
+      "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm đường huyết?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "duration:SVC012",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-SVC012"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET013",
+      "query": "Tôi mới nhắn giờ muốn đến nhưng chưa nhận mã hẹn, như vậy đã có suất chưa?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:1:confirmation",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-001"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET014",
+      "query": "Nếu không đến được, tôi nên gửi yêu cầu hủy trước giờ hẹn tối thiểu bao lâu?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:2:notice",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-002"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET015",
+      "query": "Chuyển địa điểm hẹn từ Ven Sông sang Bắc An thì cách tính phí có thay đổi không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:3:branch_price",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-003"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET016",
+      "query": "Tôi nghi đã bị trừ tiền hai lần; bot có quyền duyệt trả tiền cho tôi luôn không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:5:approval",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-005"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET017",
+      "query": "Tôi đã kể sự việc và không muốn bị hỏi thêm, hệ thống sẽ làm gì với phản ánh này?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:7:refusal",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-007"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET018",
+      "query": "Khi gửi yêu cầu hẹn, có cần tải ảnh giấy tờ nhận dạng cá nhân lên không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:8:minimum",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-008"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET019",
+      "query": "Tôi có hai mã giảm, muốn trừ cả hai trong cùng lượt dịch vụ được chứ?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:9:stacking",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-009"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET020",
+      "query": "Thứ Bảy có được tính trong thời gian ba ngày xác minh khoản thu không?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "policy:12:business_days",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-POL-012"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET021",
+      "query": "Nhân viên cần thực hiện theo những bước nào khi ghi nhận yêu cầu hẹn?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "procedure:1",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-PROC-001"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET022",
+      "query": "Nhân viên cần thực hiện theo những bước nào khi thay đổi giờ hẹn?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "procedure:2",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-PROC-002"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET023",
+      "query": "Nhân viên cần thực hiện theo những bước nào khi khách đã chờ lâu?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "procedure:4",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-PROC-004"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET024",
+      "query": "Nhân viên cần thực hiện theo những bước nào khi tra cứu kết quả chậm?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "procedure:6",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-PROC-006"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET025",
+      "query": "Nhân viên cần thực hiện theo những bước nào khi nhờ đối soát hoàn khoản thu?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "procedure:8",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-PROC-008"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET026",
+      "query": "Nhân viên cần thực hiện theo những bước nào khi đề nghị xóa dữ liệu?",
+      "as_of": "2026-12-08",
+      "branch_id": null,
+      "case_group": "procedure:9",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-PROC-009"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET027",
+      "query": "Tìm lịch mở cửa thứ Hai cho cơ sở Trung Tâm.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "hours:BR001:0",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "HOURS-BR001-0"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET028",
+      "query": "Khu tiếp nhận của Trung Tâm có đặc điểm hỗ trợ tiếp cận nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "access:BR001",
+      "split": "test",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-BR001"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET029",
+      "query": "Tìm lịch mở cửa thứ Hai cho cơ sở Ven Sông.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "hours:BR002:0",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "HOURS-BR002-0"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET030",
+      "query": "Khu tiếp nhận của Ven Sông có đặc điểm hỗ trợ tiếp cận nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "access:BR002",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-BR002"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET031",
+      "query": "Tìm lịch mở cửa thứ Hai cho cơ sở Bắc An.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR003",
+      "case_group": "hours:BR003:0",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "HOURS-BR003-0"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET032",
+      "query": "Khu tiếp nhận của Bắc An có đặc điểm hỗ trợ tiếp cận nào?",
+      "as_of": "2026-12-08",
+      "branch_id": "BR003",
+      "case_group": "access:BR003",
+      "split": "dev",
+      "route": "vector",
+      "expected_document_ids": [
+        "DOC-BR003"
+      ],
+      "expected_record_ids": [],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET033",
+      "query": "Tra phí Khám tổng quát ban đầu ở Trung Tâm theo bảng đang áp dụng.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC001:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRI001"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET034",
+      "query": "Tra phí Tư vấn nội tổng quát ở Trung Tâm theo bảng đang áp dụng.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC002:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRI003"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET035",
+      "query": "Tra phí Tư vấn da liễu ở Ven Sông theo bảng đang áp dụng.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC003:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRI005"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET036",
+      "query": "Tra phí Tư vấn tai mũi họng ở Trung Tâm theo bảng đang áp dụng.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC004:BR001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRI007"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET037",
+      "query": "Tra phí Tư vấn sức khỏe trẻ em ở Trung Tâm theo bảng đang áp dụng.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "price:SVC005:BR001",
+      "split": "test",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRI009"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET038",
+      "query": "Tra phí Tư vấn sức khỏe người cao tuổi ở Ven Sông theo bảng đang áp dụng.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "price:SVC006:BR002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRI011"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET039",
+      "query": "Cho tôi điều kiện và thời gian của chương trình Buổi sáng Trung Tâm.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR001",
+      "case_group": "promo:PRO001",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRO001"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    },
+    {
+      "id": "RET040",
+      "query": "Cho tôi điều kiện và thời gian của chương trình Dinh dưỡng Ven Sông.",
+      "as_of": "2026-12-08",
+      "branch_id": "BR002",
+      "case_group": "promo:PRO002",
+      "split": "dev",
+      "route": "sql",
+      "expected_document_ids": [],
+      "expected_record_ids": [
+        "PRO002"
+      ],
+      "expected_action": "ANSWER",
+      "answerable": true
+    }
+  ]
+}

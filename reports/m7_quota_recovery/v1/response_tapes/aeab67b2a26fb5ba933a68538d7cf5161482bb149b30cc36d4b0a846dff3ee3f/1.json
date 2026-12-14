@@ -1,0 +1,37 @@
+{
+  "identity": "0e4cdc00841be18b8282d800aab5d8505814aa723883ca1fb536577d5a6def40",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"parts\": [{\"part\": 1, \"relevance\": \"relevant\", \"requirements\": [{\"id\": \"estimated_duration\", \"status\": \"supported\", \"source_ids\": [\"S1\", \"S2\", \"S3\", \"S4\"], \"reason\": \"Nguồn cung cấp chính xác thời lượng dự kiến của Tư vấn sức khỏe phụ nữ là 30 phút và trao đổi trong buổi hẹn.\"}, {\"id\": \"information_timing\", \"status\": \"supported\", \"source_ids\": [\"S1\", \"S2\", \"S3\"], \"reason\": \"Nguồn nêu rõ thông tin được trao đổi trong buổi hẹn, thời gian dự kiến và chatbot không diễn giải kết quả cá nhân.\"}]}]}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sQHWqDF+1qpEs8ZebLcqPQZSgVC6w3X3rBYlkjBztX5IZ0V/PCbLaMtyBEyVwKoZOh0Mx1nZ55D6EaPS9QlA8gC7VZ94ThdLzUeGexzwTEQGbgY05qZWPRnxbU1zL+B2yuazSTt0oKidjHF6qXq397+QswDOSQTcPFY0IgmvqKMpHgTulByFUsLi7Nyi0pDje8DAd5XW0/ir9m/dI="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 4239,
+      "candidatesTokenCount": 151,
+      "totalTokenCount": 4390,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4239
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "mckea5ufM8Wi4t4PsJfYgQg"
+  },
+  "network_seconds": 1.1907652000008966,
+  "ledger_request_id": 54,
+  "envelope_sha256": "aead044f9303970ebfb957ef2b30d3e9c63a7d299545a7c054b0c8af63196ed8"
+}

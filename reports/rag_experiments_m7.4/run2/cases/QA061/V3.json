@@ -1,0 +1,953 @@
+{
+  "id": "QA061",
+  "variant": "V3",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-dfab89acbd562f956d",
+  "identity": "2df934a6ed61e595b2c216e838f6a4174205120a66f40c0bdec968892c79a0e0",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Dịch vụ Tư vấn da liễu có thời lượng dự kiến là 25 phút, các thông tin sẽ được trao đổi trực tiếp trong buổi hẹn và không cam kết kết quả điều trị [S1]. Thời gian này chỉ mang tính dự kiến, mọi thay đổi cần nhân viên xác nhận và chatbot không diễn giải kết quả cá nhân [S2].",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "action": "ANSWER",
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC003",
+        "record_table": "services",
+        "record": {
+          "name": "Tư vấn da liễu",
+          "active": true,
+          "category": "consultation",
+          "service_id": "SVC003",
+          "description": "Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị."
+        },
+        "document_id": "REC-SVC003",
+        "version": 1,
+        "title": "Tư vấn da liễu",
+        "content": "Tư vấn da liễu: Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "branch_id": null,
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-012",
+        "version": 1,
+        "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+        "chunk_ids": [
+          "9d7dc2bb-302a-5de8-938e-23329e553b95",
+          "8de85557-1830-5d57-9d87-a063b1636605",
+          "486de564-2749-53d6-b8aa-aa5914035ad9",
+          "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+        ],
+        "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+        "source": "knowledge_base/faq/faq012.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 240,
+          "source_line_start": 23,
+          "display_char_start": 159,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.8061171770095825,
+          "bm25": 14.481381015062048
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "as_of": "2026-12-12",
+    "branch_id": null,
+    "latency_ms": 2614,
+    "retrieval": [
+      {
+        "document_id": "REC-SVC003",
+        "version": 1,
+        "score": 1.0,
+        "retriever": "sql"
+      },
+      {
+        "document_id": "DOC-FAQ-012",
+        "version": 1,
+        "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+        "score": 0.03252247488101534,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-SVC003",
+        "version": 1,
+        "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "score": 0.032266458495966696,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-009",
+        "version": 1,
+        "chunk_id": "c19a4088-c2be-5511-a178-4235e7a23ac6",
+        "score": 0.03200204813108039,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "score": 0.03076923076923077,
+        "retriever": "rrf"
+      },
+      {
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "score": 0.03055037313432836,
+        "retriever": "rrf"
+      }
+    ],
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi dự trù thời gian cho Tư vấn da liễu; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+      "rewritten_query": "Thời lượng dự kiến của Tư vấn da liễu là bao nhiêu phút?",
+      "intents": [
+        "SERVICE"
+      ],
+      "slots": {
+        "service": {
+          "value": "SVC003",
+          "source_message_id": 1,
+          "origin": "customer_reported"
+        }
+      },
+      "subqueries": [
+        {
+          "intent": "SERVICE",
+          "query": "Thời lượng dự kiến của Tư vấn da liễu là bao nhiêu phút?",
+          "branch_id": null,
+          "service_id": "SVC003",
+          "requested_date": null,
+          "weekday": null,
+          "strategy": "HYBRID"
+        }
+      ],
+      "strategy": "HYBRID",
+      "requested_action": "ANSWER",
+      "missing": [],
+      "clarification": null,
+      "history_message_ids": [],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "b8441e694318a840bb009036a419b52d931f57ee37e249b9c4e37b4ef401f6a7",
+      "analyzer": "rules",
+      "analyzer_metadata": {
+        "retrieval_policy": "multisource-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi dự trù thời gian cho Tư vấn da liễu; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?",
+      "topic_source_message_id": 1
+    },
+    "diagnostics": {
+      "pipeline": "multi-source-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 0,
+      "timings": {
+        "understanding_ms": 13,
+        "corpus_validation_ms": 0,
+        "aggregation_ms": 8,
+        "generation_ms": 1273
+      },
+      "executions": [
+        {
+          "requested_strategy": "HYBRID",
+          "executed_channels": [
+            "SQL",
+            "DENSE",
+            "BM25"
+          ],
+          "sql": {
+            "executed": true,
+            "table": "services",
+            "matched": 1,
+            "parameterized": true
+          },
+          "degraded": [],
+          "channel_counts": {
+            "dense": 10,
+            "bm25": 20
+          },
+          "fusion": "RRF(k=60)",
+          "candidate_count": 19,
+          "timings": {
+            "sql_ms": 265,
+            "dense_ms": 524,
+            "bm25_ms": 48,
+            "fusion_ms": 0,
+            "rerank_ms": 0
+          },
+          "branch_id": null,
+          "service_id": "SVC003",
+          "rrf_documents": [
+            "DOC-FAQ-012",
+            "DOC-SVC003",
+            "DOC-FAQ-009",
+            "DOC-FAQ-032",
+            "DOC-FAQ-016",
+            "DOC-FAQ-036",
+            "DOC-FAQ-028",
+            "DOC-FAQ-020",
+            "DOC-FAQ-010",
+            "DOC-FAQ-005",
+            "DOC-FAQ-040",
+            "DOC-FAQ-024",
+            "DOC-FAQ-008",
+            "DOC-SVC002",
+            "DOC-FAQ-100",
+            "DOC-FAQ-076",
+            "DOC-FAQ-072",
+            "DOC-FAQ-088",
+            "DOC-FAQ-080"
+          ],
+          "rerank": {
+            "executed": false,
+            "reason": "m74_shared_reranker_disabled",
+            "candidates": 0
+          },
+          "ranked_documents": [
+            "DOC-FAQ-012",
+            "DOC-SVC003",
+            "DOC-FAQ-009",
+            "DOC-FAQ-032",
+            "DOC-FAQ-016",
+            "DOC-FAQ-036",
+            "DOC-FAQ-028",
+            "DOC-FAQ-020",
+            "DOC-FAQ-010",
+            "DOC-FAQ-005",
+            "DOC-FAQ-040",
+            "DOC-FAQ-024",
+            "DOC-FAQ-008",
+            "DOC-SVC002",
+            "DOC-FAQ-100",
+            "DOC-FAQ-076",
+            "DOC-FAQ-072",
+            "DOC-FAQ-088",
+            "DOC-FAQ-080"
+          ]
+        }
+      ],
+      "coverage": {
+        "all_required_records_fit": true,
+        "missing_required_lookup": [],
+        "parts": [
+          {
+            "part": 1,
+            "intent": "SERVICE",
+            "sql_records_found": 1,
+            "sql_records_in_context": 1,
+            "text_candidates": 19
+          }
+        ],
+        "omitted": []
+      },
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4317,
+        "candidatesTokenCount": 107,
+        "totalTokenCount": 4424,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4317
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "latency_ms": 2613.936,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4317,
+        "candidatesTokenCount": 107,
+        "totalTokenCount": 4424,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4317
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1268.187
+    }
+  ],
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "services",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 19,
+      "timings": {
+        "sql_ms": 265,
+        "dense_ms": 524,
+        "bm25_ms": 48,
+        "fusion_ms": 0
+      },
+      "branch_id": null,
+      "service_id": "SVC003"
+    }
+  ],
+  "generation": {
+    "query": "{\"original_question\": \"Tôi dự trù thời gian cho Tư vấn da liễu; danh mục ghi thời lượng và dự kiến nhận thông tin ra sao?\", \"interpreted_questions\": [{\"intent\": \"SERVICE\", \"query\": \"Thời lượng dự kiến của Tư vấn da liễu là bao nhiêu phút?\", \"branch_id\": null, \"service_id\": \"SVC003\", \"requested_date\": null, \"weekday\": null, \"strategy\": \"HYBRID\"}]}",
+    "context": [
+      {
+        "kind": "sql",
+        "record_id": "SVC003",
+        "record_table": "services",
+        "record": {
+          "name": "Tư vấn da liễu",
+          "active": true,
+          "category": "consultation",
+          "service_id": "SVC003",
+          "description": "Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị."
+        },
+        "document_id": "REC-SVC003",
+        "version": 1,
+        "title": "Tư vấn da liễu",
+        "content": "Tư vấn da liễu: Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 3,
+          "physical_line_end": 4
+        },
+        "branch_id": null,
+        "as_of": "2026-12-12",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-012",
+        "version": 1,
+        "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+        "chunk_ids": [
+          "9d7dc2bb-302a-5de8-938e-23329e553b95",
+          "8de85557-1830-5d57-9d87-a063b1636605",
+          "486de564-2749-53d6-b8aa-aa5914035ad9",
+          "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+        ],
+        "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+        "source": "knowledge_base/faq/faq012.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 240,
+          "source_line_start": 23,
+          "display_char_start": 159,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.8061171770095825,
+          "bm25": 14.481381015062048
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC003",
+        "version": 1,
+        "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "chunk_ids": [
+          "c252cacf-f0f2-5e5a-b807-09341c44ae01",
+          "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+          "70dc033e-27e4-537f-a87e-bc1b9921197c",
+          "4478f898-ce29-5e45-8389-510d738be708",
+          "1b85d525-569d-5c0f-befc-7eeea95b6c6b"
+        ],
+        "title": "Tư vấn da liễu",
+        "content": "# Tư vấn da liễu\n\n## Dịch vụ\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI005 | Ven Sông | 260.000 đồng |\n| PRI006 | Bắc An | 270.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc003.md",
+        "locator": {
+          "line_end": 65,
+          "line_start": 41,
+          "source_line_end": 65,
+          "display_char_end": 271,
+          "source_line_start": 42,
+          "display_char_start": 104,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7770057916641235,
+          "bm25": 14.806615670538559
+        },
+        "rrf_score": 0.032266458495966696,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-009",
+        "version": 1,
+        "chunk_id": "c19a4088-c2be-5511-a178-4235e7a23ac6",
+        "chunk_ids": [
+          "639f45b3-ed67-5b5c-ae62-e99e993e2458",
+          "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+          "c19a4088-c2be-5511-a178-4235e7a23ac6",
+          "f17fcf8e-d47f-5ff4-8d69-a63f8c156f2f"
+        ],
+        "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, SVC003",
+        "source": "knowledge_base/faq/faq009.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 375,
+          "source_line_start": 23,
+          "display_char_start": 208,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 3
+        },
+        "channel_scores": {
+          "dense": 0.7913711071014404,
+          "bm25": 13.634029823982054
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-032",
+        "version": 1,
+        "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "chunk_ids": [
+          "27133bdf-4f1e-53fa-b670-26152ddd6355",
+          "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+          "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+          "2d01d422-deb1-569d-ac48-048db97834bf"
+        ],
+        "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+        "source": "knowledge_base/faq/faq032.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 256,
+          "source_line_start": 23,
+          "display_char_start": 167,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 5,
+          "bm25": 5
+        },
+        "channel_scores": {
+          "dense": 0.7407482862472534,
+          "bm25": 11.660650348094766
+        },
+        "rrf_score": 0.03076923076923077,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "chunk_ids": [
+          "6116b62b-f6d5-5604-bb92-bf1662adb756",
+          "119b5c74-a091-57bf-9e91-37c96c238f69",
+          "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+          "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+        ],
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+        "source": "knowledge_base/faq/faq016.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 250,
+          "source_line_start": 23,
+          "display_char_start": 164,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.7491674423217773,
+          "bm25": 11.522106554169568
+        },
+        "rrf_score": 0.03055037313432836,
+        "rerank_score": null,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Dịch vụ Tư vấn da liễu có thời lượng dự kiến là 25 phút, các thông tin sẽ được trao đổi trực tiếp trong buổi hẹn và không cam kết kết quả điều trị [S1]. Thời gian này chỉ mang tính dự kiến, mọi thay đổi cần nhân viên xác nhận và chatbot không diễn giải kết quả cá nhân [S2].",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 4317,
+        "candidatesTokenCount": 107,
+        "totalTokenCount": 4424,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4317
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "sql",
+      "record_id": "SVC003",
+      "record_table": "services",
+      "record": {
+        "name": "Tư vấn da liễu",
+        "active": true,
+        "category": "consultation",
+        "service_id": "SVC003",
+        "description": "Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị."
+      },
+      "document_id": "REC-SVC003",
+      "version": 1,
+      "title": "Tư vấn da liễu",
+      "content": "Tư vấn da liễu: Buổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Có trong danh mục: có.",
+      "source": "structured_data/services.csv",
+      "locator": {
+        "record_number": 3,
+        "physical_line_end": 4
+      },
+      "branch_id": null,
+      "as_of": "2026-12-12",
+      "retrievers": [
+        "sql"
+      ],
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-012",
+      "version": 1,
+      "chunk_id": "8de85557-1830-5d57-9d87-a063b1636605",
+      "chunk_ids": [
+        "9d7dc2bb-302a-5de8-938e-23329e553b95",
+        "8de85557-1830-5d57-9d87-a063b1636605",
+        "486de564-2749-53d6-b8aa-aa5914035ad9",
+        "1ee2d2be-7e85-5700-ab12-c6ec397e84e4"
+      ],
+      "title": "Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn da liễu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, DOC-POL-010",
+      "source": "knowledge_base/faq/faq012.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 240,
+        "source_line_start": 23,
+        "display_char_start": 159,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.8061171770095825,
+        "bm25": 14.481381015062048
+      },
+      "rrf_score": 0.03252247488101534,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-SVC003",
+      "version": 1,
+      "chunk_id": "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+      "chunk_ids": [
+        "c252cacf-f0f2-5e5a-b807-09341c44ae01",
+        "e3c165de-a135-52fc-bf47-bf0a10c7d45f",
+        "70dc033e-27e4-537f-a87e-bc1b9921197c",
+        "4478f898-ce29-5e45-8389-510d738be708",
+        "1b85d525-569d-5c0f-befc-7eeea95b6c6b"
+      ],
+      "title": "Tư vấn da liễu",
+      "content": "# Tư vấn da liễu\n\n## Dịch vụ\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI005 | Ven Sông | 260.000 đồng |\n| PRI006 | Bắc An | 270.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+      "source": "knowledge_base/services/svc003.md",
+      "locator": {
+        "line_end": 65,
+        "line_start": 41,
+        "source_line_end": 65,
+        "display_char_end": 271,
+        "source_line_start": 42,
+        "display_char_start": 104,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002",
+        "BR003"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7770057916641235,
+        "bm25": 14.806615670538559
+      },
+      "rrf_score": 0.032266458495966696,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-009",
+      "version": 1,
+      "chunk_id": "c19a4088-c2be-5511-a178-4235e7a23ac6",
+      "chunk_ids": [
+        "639f45b3-ed67-5b5c-ae62-e99e993e2458",
+        "2bd848dc-411c-57b0-8af6-d775e7565bc4",
+        "c19a4088-c2be-5511-a178-4235e7a23ac6",
+        "f17fcf8e-d47f-5ff4-8d69-a63f8c156f2f"
+      ],
+      "title": "Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?",
+      "content": "# Tư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nTư vấn da liễu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nBuổi tư vấn da liễu theo lịch; không bao gồm thủ thuật hoặc sản phẩm. Thời lượng dự kiến: 25 phút. Trao đổi trong buổi hẹn; không cam kết kết quả điều trị.\n\n## Nguồn đối chiếu\n\nDOC-SVC003, SVC003",
+      "source": "knowledge_base/faq/faq009.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 375,
+        "source_line_start": 23,
+        "display_char_start": 208,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 2,
+        "bm25": 3
+      },
+      "channel_scores": {
+        "dense": 0.7913711071014404,
+        "bm25": 13.634029823982054
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-032",
+      "version": 1,
+      "chunk_id": "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+      "chunk_ids": [
+        "27133bdf-4f1e-53fa-b670-26152ddd6355",
+        "ee48b2d5-8773-5526-9c1a-8cbfa3d83f6c",
+        "15ac7198-6dd4-5817-9ea0-bda634b3f140",
+        "2d01d422-deb1-569d-ac48-048db97834bf"
+      ],
+      "title": "Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn sức khỏe phụ nữ mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 30 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC008, DOC-POL-010",
+      "source": "knowledge_base/faq/faq032.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 256,
+        "source_line_start": 23,
+        "display_char_start": 167,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 5,
+        "bm25": 5
+      },
+      "channel_scores": {
+        "dense": 0.7407482862472534,
+        "bm25": 11.660650348094766
+      },
+      "rrf_score": 0.03076923076923077,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-016",
+      "version": 1,
+      "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+      "chunk_ids": [
+        "6116b62b-f6d5-5604-bb92-bf1662adb756",
+        "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+        "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+      ],
+      "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+      "source": "knowledge_base/faq/faq016.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 250,
+        "source_line_start": 23,
+        "display_char_start": 164,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 7
+      },
+      "channel_scores": {
+        "dense": 0.7491674423217773,
+        "bm25": 11.522106554169568
+      },
+      "rrf_score": 0.03055037313432836,
+      "rerank_score": null,
+      "id": "S6",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "SVC003",
+    "DOC-FAQ-012",
+    "DOC-SVC003",
+    "DOC-FAQ-009",
+    "DOC-FAQ-032"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

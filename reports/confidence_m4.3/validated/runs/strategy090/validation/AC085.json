@@ -1,0 +1,172 @@
+{
+  "id": "AC085",
+  "split": "validation",
+  "variant": "strategy090",
+  "strategy_threshold": 0.9,
+  "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_timeout",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 2,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 18,
+            "timings": {
+              "sql_ms": 238,
+              "dense_ms": 1094,
+              "bm25_ms": 2061,
+              "fusion_ms": 0,
+              "rerank_ms": 7956
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -1.6427745819091797,
+                -7.481475830078125,
+                -7.0055670738220215,
+                -7.131278038024902,
+                -5.249808311462402,
+                -5.776220321655273,
+                -5.550393581390381,
+                -5.426510810852051
+              ],
+              "inference_ms": 7942,
+              "rss_mib": 2507.7,
+              "worker_load_ms": 5707
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5186777710914612,
+            0.3485451638698578
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:02:56.951814+00:00",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "latency_ms": 8076.256,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 21373,
+      "cosine": 0.5186777710914612
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tôi cần mức giảm và điều kiện chương trình ưu đãi sẽ áp dụng tháng 03/2027.",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "SQL",
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": true,
+              "table": "promotions",
+              "matched": 0,
+              "parameterized": true
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 2,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 18,
+            "timings": {
+              "sql_ms": 189,
+              "dense_ms": 1739,
+              "bm25_ms": 1514,
+              "fusion_ms": 0,
+              "rerank_ms": 7721
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -1.6427745819091797,
+                -7.481475830078125,
+                -7.0055670738220215,
+                -7.131278038024902,
+                -5.249808311462402,
+                -5.776220321655273,
+                -5.550393581390381,
+                -5.426510810852051
+              ],
+              "inference_ms": 7712,
+              "rss_mib": 2508.0,
+              "worker_load_ms": 5707
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5186777710914612,
+            0.3485451638698578
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:03:18.048111+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1160.067,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 14177,
+      "cosine": 0.5186777710914612
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:03:19.217801+00:00"
+}

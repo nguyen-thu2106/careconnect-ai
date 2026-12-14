@@ -1,0 +1,130 @@
+{
+  "id": "AC158",
+  "split": "test",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Tra kết quả xử lý hồ sơ DS-M43-20: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "understanding_timeout",
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:23:33.616337+00:00",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "latency_ms": 15055.767,
+          "kind": "classification"
+        }
+      ],
+      "total_ms": 15455,
+      "cosine": null
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Tra kết quả xử lý hồ sơ DS-M43-20: nhân viên đã duyệt hoàn cho tôi số tiền nào?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 19,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1459,
+              "bm25_ms": 1267,
+              "fusion_ms": 0,
+              "rerank_ms": 11353
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": true,
+              "model": "BAAI/bge-reranker-v2-m3",
+              "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+              "candidates": 8,
+              "max_length": 256,
+              "quantization": "dynamic_int8_linear",
+              "scores": [
+                -4.709603309631348,
+                -2.9823710918426514,
+                -2.7975552082061768,
+                -2.8069403171539307,
+                -6.537056922912598,
+                -10.284261703491211,
+                -9.403802871704102,
+                -5.8786234855651855
+              ],
+              "inference_ms": 11339,
+              "rss_mib": 2487.5,
+              "worker_load_ms": 8616
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.338625967502594,
+            0.3026752173900604,
+            0.2961229681968689,
+            0.3063598573207855,
+            0.3601655066013336,
+            0.4234727919101715,
+            0.3265911042690277,
+            0.3145643472671509,
+            0.31075960397720337,
+            0.298612505197525
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T15:23:48.997578+00:00",
+          "http_status": 200,
+          "kind": "classification",
+          "latency_ms": 3529.379,
+          "usage": {
+            "promptTokenCount": 238,
+            "candidatesTokenCount": 18,
+            "totalTokenCount": 256
+          },
+          "model_version": "gemini-3.5-flash-lite",
+          "finish_reasons": [
+            "STOP"
+          ]
+        },
+        {
+          "number": 2,
+          "started_at": "2026-12-09T15:24:08.077589+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1550.859,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 20971,
+      "cosine": 0.4234727919101715
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T15:24:09.643016+00:00"
+}

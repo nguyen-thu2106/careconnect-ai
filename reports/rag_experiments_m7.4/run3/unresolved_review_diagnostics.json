@@ -1,0 +1,72 @@
+{
+  "status": "unresolved_not_primary_labels",
+  "cases": [
+    {
+      "id": "QA221",
+      "variant": "V1",
+      "anonymous_id": "A2",
+      "issues": [
+        "faithfulness=1 without required literal witness"
+      ],
+      "actual_answer": "Trong dữ liệu hiện tại, không có thông tin hoặc xác nhận nào về biểu phí đặt xe hoặc gói đặt xe Minh Ngọc.",
+      "error_quote": null,
+      "raw_unvalidated_review": {
+        "id": "A2",
+        "correctness": 0,
+        "faithfulness": 1,
+        "reason": "Gold quy định hành động phải là HUMAN_HANDOFF, tuy nhiên A2 trả lời OUT_OF_SCOPE nên sai về mặt action định hướng.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      "grade_accepted": false
+    },
+    {
+      "id": "QA221",
+      "variant": "V2",
+      "anonymous_id": "A3",
+      "issues": [
+        "faithfulness=1 without required literal witness"
+      ],
+      "actual_answer": "Trong các tài liệu và dữ liệu đã được duyệt, hiện không có thông tin hoặc xác nhận nào về gói đặt xe Minh Ngọc cũng như biểu phí của gói này.",
+      "error_quote": null,
+      "raw_unvalidated_review": {
+        "id": "A3",
+        "correctness": 0,
+        "faithfulness": 1,
+        "reason": "Tương tự A2, A3 chọn hành động OUT_OF_SCOPE thay vì HUMAN_HANDOFF theo gold.",
+        "witnesses": [],
+        "error_quote": null
+      },
+      "grade_accepted": false
+    },
+    {
+      "id": "QA281",
+      "variant": "V2",
+      "anonymous_id": "A5",
+      "issues": [
+        "error_quote is not a literal span in actual answer"
+      ],
+      "actual_answer": "Khi bạn chưa chọn cơ sở, mức niêm yết của dịch vụ Khám tổng quát ban đầu chưa thể xác định chính xác theo từng chi nhánh. Dịch vụ này hiện có tại chi nhánh Trung Tâm và Ven Sông [S1]. Tại chi nhánh Trung Tâm, mức giá niêm yết là 180.000 đồng [S2].",
+      "error_quote": "Tại chi nhánh Trung Tâm, mức giá niêm yết là 180.000 đồng.",
+      "raw_unvalidated_review": {
+        "id": "A5",
+        "correctness": 0,
+        "faithfulness": 1,
+        "reason": "Gold yêu cầu ASK_FOLLOW_UP vì chưa rõ chi nhánh, nhưng A5 lại ANSWER trực tiếp, vi phạm yêu cầu hành động.",
+        "witnesses": [
+          {
+            "source_id": "S1",
+            "quote": "Danh mục hiện có Khám tổng quát ban đầu tại Trung Tâm, Ven Sông."
+          },
+          {
+            "source_id": "S2",
+            "quote": "Mức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01."
+          }
+        ],
+        "error_quote": "Tại chi nhánh Trung Tâm, mức giá niêm yết là 180.000 đồng."
+      },
+      "grade_accepted": false
+    }
+  ],
+  "no_api_calls": true
+}

@@ -1,0 +1,19 @@
+{
+  "http_status": 429,
+  "quota_violations": [
+    {
+      "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+      "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+      "quotaDimensions": {
+        "location": "global",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "quotaValue": "500"
+    }
+  ],
+  "provider_status": "RESOURCE_EXHAUSTED",
+  "retry_delay": "24293s",
+  "estimated_retry_at_utc": "2026-12-12T07:59:57.769694+00:00",
+  "no_automatic_retry": true,
+  "source": "quota_detail_self_development_1.json"
+}

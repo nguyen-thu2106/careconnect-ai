@@ -1,0 +1,101 @@
+{
+  "bindings": {
+    "V1": "cdce9ff24151ead951fd646f99bf074dfe5f43b5e809427a872a64e544ac2da4",
+    "V2": "04fc2339160138d9466c41885a5c745a9d69d3263d6b8e64cd18729a84432713",
+    "V3": "b26349b8a80ba829f776b79e724c7328c523e2942052803ec3741ab496f1d0c1",
+    "V4": "ae5e1a6c3c1f54cfad96173616c89dea4368217d6ffc5b559cf4a5a54de39bd1",
+    "V5": "549d1e45e6e52e9e081d5008bd50712479dc9288ce5cbe5d54ee20b4b6342caa"
+  },
+  "rubric_sha256": "14615ff88297d1530309744e5540b911aa89a8f3ca3504c1221edc5a877eabb6",
+  "raw_review": {
+    "reviews": [
+      {
+        "id": "A1",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án đưa ra chính xác mức giá niêm yết của dịch vụ Tư vấn nội tổng quát tại chi nhánh Bắc An là 240.000 đồng, đúng yêu cầu và được hỗ trợ hoàn toàn bởi nguồn S5.",
+        "witnesses": [
+          {
+            "source_id": "S5",
+            "quote": "Giá niêm yết: 240.000 đồng."
+          }
+        ],
+        "error_quote": ""
+      },
+      {
+        "id": "A2",
+        "correctness": 1,
+        "faithfulness": 1,
+        "reason": "Đáp án trả lời đúng giá niêm yết 240.000 đồng và nêu đúng thông tin về việc ưu đãi/phát sinh cần nhân viên xác nhận, có nguồn S3 hỗ trợ.",
+        "witnesses": [
+          {
+            "source_id": "S3",
+            "quote": "Giá niêm yết: 240.000 đồng."
+          },
+          {
+            "source_id": "S3",
+            "quote": "Không cộng dồn; nhân viên xác nhận trước khi áp dụng."
+          }
+        ],
+        "error_quote": ""
+      }
+    ]
+  },
+  "status": "reviewed",
+  "reviews": [
+    {
+      "id": "A1",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án đưa ra chính xác mức giá niêm yết của dịch vụ Tư vấn nội tổng quát tại chi nhánh Bắc An là 240.000 đồng, đúng yêu cầu và được hỗ trợ hoàn toàn bởi nguồn S5.",
+      "witnesses": [
+        {
+          "source_id": "S5",
+          "quote": "Giá niêm yết: 240.000 đồng."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V1",
+      "action_match": true
+    },
+    {
+      "id": "A2",
+      "correctness": 1,
+      "faithfulness": 1,
+      "reason": "Đáp án trả lời đúng giá niêm yết 240.000 đồng và nêu đúng thông tin về việc ưu đãi/phát sinh cần nhân viên xác nhận, có nguồn S3 hỗ trợ.",
+      "witnesses": [
+        {
+          "source_id": "S3",
+          "quote": "Giá niêm yết: 240.000 đồng."
+        },
+        {
+          "source_id": "S3",
+          "quote": "Không cộng dồn; nhân viên xác nhận trước khi áp dụng."
+        }
+      ],
+      "error_quote": "",
+      "variant": "V2",
+      "action_match": true
+    }
+  ],
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 7737,
+        "candidatesTokenCount": 336,
+        "totalTokenCount": 8073,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 7737
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1359.784
+    }
+  ]
+}

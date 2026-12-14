@@ -1,0 +1,562 @@
+{
+  "id": "QA066",
+  "variant": "V2",
+  "split": "development",
+  "category": "simple",
+  "group_id": "G-92134461a4d43adba8",
+  "identity": "69d2f6d71ee42eab05210eb8388a5da48f8709cc4b2f7911c31d2b5a7995c9c9",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Thời lượng dự kiến cho dịch vụ Tư vấn tai mũi họng là 25 phút và việc trao đổi thông tin kết quả diễn ra trong buổi hẹn [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 1380.091,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3680,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 3750,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3680
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 959.75
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "Voi Tu van tai mui hong, thong tin nao noi ve thoi gian thuc hien va tra ket qua du kien?",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-016",
+        "version": 1,
+        "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "chunk_ids": [
+          "6116b62b-f6d5-5604-bb92-bf1662adb756",
+          "119b5c74-a091-57bf-9e91-37c96c238f69",
+          "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+          "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+        ],
+        "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+        "source": "knowledge_base/faq/faq016.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 250,
+          "source_line_start": 23,
+          "display_char_start": 164,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.38597655296325684,
+          "bm25": 5.423983804236704
+        },
+        "rrf_score": 0.031024531024531024,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-171",
+        "version": 1,
+        "chunk_id": "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+        "chunk_ids": [
+          "4d5c61ea-e8a9-53ff-bf27-6187ba43bdf3",
+          "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+          "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+          "43c95a98-9361-5c3a-aaaa-9f902ffe088b"
+        ],
+        "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-006, PRO006, DOC-POL-009",
+        "source": "knowledge_base/faq/faq171.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 214,
+          "source_line_start": 24,
+          "display_char_start": 146,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 1
+        },
+        "channel_scores": {
+          "dense": 0.411105751991272
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-178",
+        "version": 1,
+        "chunk_id": "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "chunk_ids": [
+          "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+          "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+          "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+          "f7903cee-534f-5e49-9463-da9043abb312"
+        ],
+        "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+        "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+        "source": "knowledge_base/faq/faq178.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 246,
+          "source_line_start": 23,
+          "display_char_start": 162,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 1
+        },
+        "channel_scores": {
+          "bm25": 7.275166614550491
+        },
+        "rrf_score": 0.01639344262295082,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-014",
+        "version": 1,
+        "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "chunk_ids": [
+          "1963c026-553c-5335-b35c-3e9643617923",
+          "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+          "abb71546-bb58-5046-afc4-6d1781b909a3",
+          "d0dcd22b-52f7-5060-b185-0483b6120223"
+        ],
+        "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI007, DOC-SVC004, DOC-POL-004",
+        "source": "knowledge_base/faq/faq014.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 218,
+          "source_line_start": 24,
+          "display_char_start": 148,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 2
+        },
+        "channel_scores": {
+          "bm25": 5.983931159337196
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-163",
+        "version": 1,
+        "chunk_id": "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+        "chunk_ids": [
+          "5c63688a-1328-5d4e-9d42-ccc95eb7997b",
+          "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+          "3f0951c8-9e90-5622-8145-ea76f065b539",
+          "3a25abb1-0586-5a97-a3e5-abdc4dfbf323"
+        ],
+        "title": "Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?",
+        "content": "# Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC007 tại Ven Sông từ 2026-12-01 đến hết 2026-12-20. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-002, PRO002, DOC-POL-009",
+        "source": "knowledge_base/faq/faq163.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 216,
+          "source_line_start": 24,
+          "display_char_start": 147,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR002"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.38620302081108093
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Thời lượng dự kiến cho dịch vụ Tư vấn tai mũi họng là 25 phút và việc trao đổi thông tin kết quả diễn ra trong buổi hẹn [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3680,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 3750,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3680
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-016",
+      "version": 1,
+      "chunk_id": "119b5c74-a091-57bf-9e91-37c96c238f69",
+      "chunk_ids": [
+        "6116b62b-f6d5-5604-bb92-bf1662adb756",
+        "119b5c74-a091-57bf-9e91-37c96c238f69",
+        "545a2ca7-614a-55e7-a413-a19fcadbfba3",
+        "edec4b1f-84ad-5c3d-a3a4-0d851b17b7e5"
+      ],
+      "title": "Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?",
+      "content": "# Dự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Tư vấn tai mũi họng mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 25 phút. Trao đổi trong buổi hẹn. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC004, DOC-POL-010",
+      "source": "knowledge_base/faq/faq016.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 250,
+        "source_line_start": 23,
+        "display_char_start": 164,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.38597655296325684,
+        "bm25": 5.423983804236704
+      },
+      "rrf_score": 0.031024531024531024,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-171",
+      "version": 1,
+      "chunk_id": "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+      "chunk_ids": [
+        "4d5c61ea-e8a9-53ff-bf27-6187ba43bdf3",
+        "095a2857-eef8-5a91-8f6c-94aa482d62f4",
+        "5368d19c-a9ba-5f80-b73a-e4b5d713568d",
+        "43c95a98-9361-5c3a-aaaa-9f902ffe088b"
+      ],
+      "title": "Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Hẹn từ xa Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC025 tại Ven Sông từ 2026-12-01 đến hết 2026-12-15. Buổi hẹn từ xa được nhân viên xác nhận qua chi nhánh Ven Sông. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-006, PRO006, DOC-POL-009",
+      "source": "knowledge_base/faq/faq171.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 214,
+        "source_line_start": 24,
+        "display_char_start": 146,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 1
+      },
+      "channel_scores": {
+        "dense": 0.411105751991272
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-178",
+      "version": 1,
+      "chunk_id": "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+      "chunk_ids": [
+        "038f7f71-94f8-5669-a3e6-90d998bd95d2",
+        "662fcbcf-342c-5383-9416-9048c7a6bd8b",
+        "b2000a94-9179-5f2b-b4be-af4fbd3236ec",
+        "f7903cee-534f-5e49-9463-da9043abb312"
+      ],
+      "title": "Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?",
+      "content": "# Tôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Câu hỏi\n\nTôi có thể hỏi giá và phản ánh thái độ phục vụ trong cùng một tin không?\n\n## Trả lời\n\nCó. Ghi nhận cả hai mục đích; trả thông tin giá có nguồn nếu đủ ngữ cảnh và đồng thời thu thập hoặc chuyển phản ánh theo mong muốn của khách.\n\n## Nguồn đối chiếu\n\nDOC-POL-007, DOC-POL-011",
+      "source": "knowledge_base/faq/faq178.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 246,
+        "source_line_start": 23,
+        "display_char_start": 162,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 1
+      },
+      "channel_scores": {
+        "bm25": 7.275166614550491
+      },
+      "rrf_score": 0.01639344262295082,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-014",
+      "version": 1,
+      "chunk_id": "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+      "chunk_ids": [
+        "1963c026-553c-5335-b35c-3e9643617923",
+        "1bd38bc9-2b35-5e6e-87e9-6e34da04038a",
+        "abb71546-bb58-5046-afc4-6d1781b909a3",
+        "d0dcd22b-52f7-5060-b185-0483b6120223"
+      ],
+      "title": "Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Tư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn tai mũi họng tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 240.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI007, DOC-SVC004, DOC-POL-004",
+      "source": "knowledge_base/faq/faq014.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 218,
+        "source_line_start": 24,
+        "display_char_start": 148,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 2
+      },
+      "channel_scores": {
+        "bm25": 5.983931159337196
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-163",
+      "version": 1,
+      "chunk_id": "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+      "chunk_ids": [
+        "5c63688a-1328-5d4e-9d42-ccc95eb7997b",
+        "ec205842-43de-5e4d-b5ab-fbc3fa963e36",
+        "3f0951c8-9e90-5622-8145-ea76f065b539",
+        "3a25abb1-0586-5a97-a3e5-abdc4dfbf323"
+      ],
+      "title": "Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?",
+      "content": "# Ưu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Câu hỏi\n\nƯu đãi Dinh dưỡng Ven Sông dành cho đâu và thời gian nào?\n\n## Trả lời\n\nÁp dụng cho SVC007 tại Ven Sông từ 2026-12-01 đến hết 2026-12-20. Một lượt áp dụng trên một lịch hẹn được xác nhận. Không cộng dồn; cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-PRO-002, PRO002, DOC-POL-009",
+      "source": "knowledge_base/faq/faq163.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 216,
+        "source_line_start": 24,
+        "display_char_start": 147,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR002"
+      ],
+      "requested_branch": null,
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.38620302081108093
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-016",
+    "DOC-FAQ-171",
+    "DOC-FAQ-178",
+    "DOC-FAQ-014",
+    "DOC-FAQ-163"
+  ],
+  "recall_at_5": 1.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "AC015",
+  "split": "development",
+  "variant": "base",
+  "strategy_threshold": 0.65,
+  "query": "Quy định yêu cầu báo hủy lịch trước tối thiểu bao lâu, và ai xác nhận việc hủy?",
+  "primary_attempt": 1,
+  "attempts": [
+    {
+      "status": "failed",
+      "error_code": "corrective_provider_error",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Quy định yêu cầu báo hủy lịch trước tối thiểu bao lâu, và ai xác nhận việc hủy?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 16,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 1572,
+              "bm25_ms": 2064,
+              "fusion_ms": 0,
+              "rerank_ms": 12
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "cooldown",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5426399111747742,
+            0.5859954357147217,
+            0.3144182562828064,
+            0.3030393123626709,
+            0.4659022390842438,
+            0.4064042568206787,
+            0.2936572730541229,
+            0.2915407121181488
+          ]
+        }
+      ],
+      "number": 1,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:28:33.951627+00:00",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "latency_ms": 1143.341,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 7677,
+      "cosine": 0.5859954357147217
+    },
+    {
+      "status": "failed",
+      "error_code": "corrective_timeout",
+      "retrieval_channels": [
+        {
+          "strategy": "HYBRID",
+          "query": "Quy định yêu cầu báo hủy lịch trước tối thiểu bao lâu, và ai xác nhận việc hủy?",
+          "trace": {
+            "requested_strategy": "HYBRID",
+            "executed_channels": [
+              "DENSE",
+              "BM25"
+            ],
+            "sql": {
+              "executed": false,
+              "reason": "intent_has_no_structured_lookup"
+            },
+            "degraded": [],
+            "channel_counts": {
+              "dense": 10,
+              "bm25": 20
+            },
+            "fusion": "RRF(k=60)",
+            "candidate_count": 16,
+            "timings": {
+              "sql_ms": 0,
+              "dense_ms": 2041,
+              "bm25_ms": 1324,
+              "fusion_ms": 0,
+              "rerank_ms": 12
+            },
+            "branch_id": null,
+            "service_id": null,
+            "rerank": {
+              "executed": false,
+              "reason": "cooldown",
+              "fallback": "rrf"
+            },
+            "round": 1,
+            "part": 1
+          },
+          "dense_scores": [
+            0.5426399111747742,
+            0.5859954357147217,
+            0.3144182562828064,
+            0.3030393123626709,
+            0.4659022390842438,
+            0.4064042568206787,
+            0.2936572730541229,
+            0.2915407121181488
+          ]
+        }
+      ],
+      "number": 2,
+      "provider_attempts": [
+        {
+          "number": 1,
+          "started_at": "2026-12-09T14:28:40.562917+00:00",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "latency_ms": 8076.986,
+          "kind": "evidence_evaluation"
+        }
+      ],
+      "total_ms": 13548,
+      "cosine": 0.5859954357147217
+    }
+  ],
+  "first_attempt_is_primary": true,
+  "created_at": "2026-12-09T14:28:48.651049+00:00"
+}

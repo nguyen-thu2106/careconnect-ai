@@ -1,0 +1,37 @@
+{
+  "identity": "bc2c0e5a33898ac1369711b8461b889090df2d9b0b85570558ec3c4c37f0ffa5",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "[\n  {\n    \"id\": \"A1\",\n    \"correctness\": 0,\n    \"faithfulness\": null,\n    \"reason\": \"Mẫu A1 chọn hành động ASK_FOLLOW_UP trong khi câu hỏi đã có đủ thông tin từ lịch sử (Tư vấn da liễu tại chi nhánh Ven Sông), gold yêu cầu ANSWER.\",\n    \"witnesses\": [],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A2\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Mẫu A2 trả lời đúng giá niêm yết 260.000 đồng cho Tư vấn da liễu tại Ven Sông, sử dụng chính xác thông tin từ context S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A3\",\n    \"correctness\": 1,\n    \"faithfulness\": 1,\n    \"reason\": \"Mẫu A3 trả lời chính xác và đầy đủ yêu cầu, trích dẫn đúng nguồn hỗ trợ từ S1.\",\n    \"witnesses\": [\n      {\n        \"source_id\": \"S1\",\n        \"quote\": \"Mức giá là 260.000 đồng tại chi nhánh Ven Sông, áp dụng từ 2026-12-01.\"\n      }\n    ],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A4\",\n    \"correctness\": 0,\n    \"faithfulness\": null,\n    \"reason\": \"Mẫu A4 chọn ASK_FOLLOW_UP thay vì ANSWER, không đáp ứng yêu cầu của gold.\",\n    \"witnesses\": [],\n    \"error_quote\": null\n  },\n  {\n    \"id\": \"A5\",\n    \"correctness\": 0,\n    \"faithfulness\": null,\n    \"reason\": \"Mẫu A5 chọn ASK_FOLLOW_UP thay vì ANSWER, không đáp ứng yêu cầu của gold.\",\n    \"witnesses\": [],\n    \"error_quote\": null\n  }\n]",
+              "thoughtSignature": "EqQBCqEBAVjVB3s64tiKqsOaZ9Rp2a1nqH8bsnxMBLvCPj6hZeZ4WbbwgK/Uqh+T30nVRbcvPtxnxT86S2YSnjL9Z60eb/SwkAQU8h7fnOqzKFDnNw37YV+OoYT0u0TIqgkdus9BEceo51yjCri8tvNUxxo3wWkTwszQ5P9cFZ1+aj42gpazmBNxDcxhInnVoz3U9QkDML2yHhrCBmyeWBKzet/iFxA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 7503,
+      "candidatesTokenCount": 549,
+      "totalTokenCount": 8052,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7503
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "P9Uea-uKIebh694PvIK0iAU"
+  },
+  "network_seconds": 1.7672166999982437,
+  "ledger_request_id": 209,
+  "envelope_sha256": "cfc1bfd094474ddefb6de8552288e38947adf9bb168f2605975c3a7b7c37a665"
+}

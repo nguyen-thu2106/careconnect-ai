@@ -1,0 +1,125 @@
+{
+  "id": "QA165",
+  "variant": "V4",
+  "split": "development",
+  "category": "multi_turn",
+  "group_id": "G-2b142dca2fdd9c7329",
+  "identity": "8135335bd51d20f4c40b420b1ab87720bced415fb7ad96057d7e0b4a764f1005",
+  "phase_started": "development",
+  "status": "completed",
+  "result": {
+    "answer": "Bạn muốn hỏi giá dịch vụ nào?",
+    "action": "ASK_FOLLOW_UP",
+    "source_ids": [],
+    "sources": [],
+    "retrieval": [],
+    "knowledge_gap_type": null,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": "BR002",
+    "as_of": "2026-12-12",
+    "latency_ms": 816,
+    "understanding": {
+      "version": "query-understanding-v1",
+      "original_query": "Tôi vẫn giữ cơ sở và dịch vụ ở tin trước. Khoản niêm yết tương ứng là bao nhiêu?",
+      "rewritten_query": "Tôi vẫn giữ cơ sở và dịch vụ ở tin trước. Khoản niêm yết tương ứng là bao nhiêu?",
+      "intents": [
+        "PRICE"
+      ],
+      "slots": {
+        "branch": {
+          "value": "BR002",
+          "source_message_id": 3,
+          "origin": "catalog_reference"
+        }
+      },
+      "subqueries": [],
+      "strategy": "CLARIFY",
+      "requested_action": "ASK_FOLLOW_UP",
+      "missing": [
+        "service"
+      ],
+      "clarification": "Bạn muốn hỏi giá dịch vụ nào?",
+      "history_message_ids": [
+        1,
+        2
+      ],
+      "history_truncated": false,
+      "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+      "history_fingerprint": "8d727dc3e91efccd44bf6317b6e838ac2c9f28cc9ce1d9d24861de498e24aaa1",
+      "analyzer": "gemini_intents",
+      "analyzer_metadata": {
+        "model": "gemini-3.5-flash-lite",
+        "model_version": "gemini-3.5-flash-lite",
+        "usage": {
+          "promptTokenCount": 267,
+          "candidatesTokenCount": 18,
+          "totalTokenCount": 285,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 267
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "latency_ms": 643,
+        "http_attempts": 1,
+        "retrieval_policy": "corrective-router-v1"
+      },
+      "anchor_date": "2026-12-12",
+      "topic_query": "Tôi vẫn giữ cơ sở và dịch vụ ở tin trước. Khoản niêm yết tương ứng là bao nhiêu?",
+      "topic_source_message_id": 3
+    },
+    "diagnostics": {
+      "pipeline": "corrective-v1",
+      "analysis_reused": false,
+      "analyzer_http_calls": 1,
+      "timings": {
+        "understanding_ms": 647
+      },
+      "corrective": {
+        "rounds": [],
+        "stop_reason": "direct_action",
+        "semantic_http_calls": 0
+      },
+      "coverage": {},
+      "executions": []
+    }
+  },
+  "latency_ms": 816.289,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 267,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 285,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 267
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 639.612,
+      "actual_http_sent": 1,
+      "response_tape_reused": false
+    }
+  ],
+  "executions": [],
+  "generation": null,
+  "context": [],
+  "retrieval_top_5": [],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": true,
+    "sql_capable": true,
+    "corrective": true,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 0
+  }
+}

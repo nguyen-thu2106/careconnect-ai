@@ -1,0 +1,580 @@
+{
+  "id": "QA151",
+  "variant": "V2",
+  "split": "development",
+  "category": "multi_turn",
+  "group_id": "G-17c02ac468932284bd",
+  "identity": "9a903d1b1d130afe097d081db76c292a0c85ad656ba4ddcd986ca89ebe521152",
+  "phase_started": "pilot",
+  "status": "completed",
+  "result": {
+    "answer": "Khám tổng quát ban đầu tại chi nhánh Trung Tâm có mức giá niêm yết là 180.000 đồng [S1].",
+    "source_ids": [
+      "S1"
+    ],
+    "action": "ANSWER"
+  },
+  "latency_ms": 2638.554,
+  "http": [
+    {
+      "request": 1,
+      "status": "ok",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3895,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 3962,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3895
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_ms": 1225.249
+    }
+  ],
+  "executions": [
+    {
+      "executed_channels": [
+        "dense",
+        "bm25"
+      ],
+      "reranker": false
+    }
+  ],
+  "generation": {
+    "query": "{\"question\": \"Với lựa chọn vừa trao đổi, giá niêm yết cho dịch vụ đó là bao nhiêu?\", \"history\": [{\"id\": \"H1\", \"role\": \"customer\", \"content\": \"Tôi đang cân nhắc Khám tổng quát ban đầu tại chi nhánh Trung Tâm.\"}, {\"id\": \"H2\", \"role\": \"assistant\", \"content\": \"Bạn muốn đối chiếu thông tin nào về lựa chọn vừa nêu?\"}]}",
+    "context": [
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-002",
+        "version": 1,
+        "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "chunk_ids": [
+          "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+          "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+          "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+          "f84f30b3-82d0-596c-8ca5-4b5e80dd0227"
+        ],
+        "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI001, DOC-SVC001, DOC-POL-004",
+        "source": "knowledge_base/faq/faq002.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 224,
+          "source_line_start": 24,
+          "display_char_start": 151,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.7433843612670898,
+          "bm25": 28.920128215803643
+        },
+        "rrf_score": 0.03278688524590164,
+        "rerank_score": null,
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-003",
+        "version": 1,
+        "chunk_id": "5c2532e0-c96d-54d2-a9c2-5d11b8d0a6b4",
+        "chunk_ids": [
+          "b700c91d-3294-5d53-a57e-e6e246154acf",
+          "599d52ec-f60a-58de-b656-a2c24aca7821",
+          "5c2532e0-c96d-54d2-a9c2-5d11b8d0a6b4",
+          "dd1fef4c-b60a-51d1-8a4a-6fb559322f68"
+        ],
+        "title": "Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+        "content": "# Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Khám tổng quát ban đầu tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, PRI001, PRI002, DOC-POL-001",
+        "source": "knowledge_base/faq/faq003.md",
+        "locator": {
+          "line_end": 39,
+          "line_start": 24,
+          "source_line_end": 39,
+          "display_char_end": 397,
+          "source_line_start": 25,
+          "display_char_start": 222,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR002"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.709097146987915,
+          "bm25": 22.394371632449136
+        },
+        "rrf_score": 0.03200204813108039,
+        "rerank_score": null,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-006",
+        "version": 1,
+        "chunk_id": "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+        "chunk_ids": [
+          "1e44dba0-3f6e-522f-bbb3-17024b67adfc",
+          "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+          "6199fe08-b5f6-5dbb-b9a0-f51695128092",
+          "96d3b0c3-f4fd-51d9-980d-cb4ac4fccd3b"
+        ],
+        "title": "Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?",
+        "content": "# Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI003, DOC-SVC002, DOC-POL-004",
+        "source": "knowledge_base/faq/faq006.md",
+        "locator": {
+          "line_end": 38,
+          "line_start": 23,
+          "source_line_end": 38,
+          "display_char_end": 220,
+          "source_line_start": 24,
+          "display_char_start": 149,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 4,
+          "bm25": 6
+        },
+        "channel_scores": {
+          "dense": 0.6994603276252747,
+          "bm25": 17.45749165422276
+        },
+        "rrf_score": 0.030776515151515152,
+        "rerank_score": null,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-175",
+        "version": 1,
+        "chunk_id": "b7fffc86-a992-5b47-850b-1b09ac081288",
+        "chunk_ids": [
+          "d5bae9c5-9996-5172-8e51-6f7e7b6b55b5",
+          "42ad5309-d28c-59d6-a43c-b04de2da92fc",
+          "b7fffc86-a992-5b47-850b-1b09ac081288",
+          "bd570134-d1b5-501e-8a42-0cd800e28ef8"
+        ],
+        "title": "Tại sao khi hỏi giá cần nêu chi nhánh?",
+        "content": "# Tại sao khi hỏi giá cần nêu chi nhánh?\n\n## Câu hỏi\n\nTại sao khi hỏi giá cần nêu chi nhánh?\n\n## Trả lời\n\nGiá được niêm yết theo cặp dịch vụ và chi nhánh. Nếu chưa nêu rõ chi nhánh, cần hỏi làm rõ hoặc liệt kê các mức có nguồn, không tùy chọn một giá.\n\n## Nguồn đối chiếu\n\nDOC-CLINIC, DOC-POL-003",
+        "source": "knowledge_base/faq/faq175.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 337,
+          "source_line_start": 23,
+          "display_char_start": 180,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-12",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "dense"
+        ],
+        "channel_ranks": {
+          "dense": 2
+        },
+        "channel_scores": {
+          "dense": 0.7424170970916748
+        },
+        "rrf_score": 0.016129032258064516,
+        "rerank_score": null,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-PRO-001",
+        "version": 1,
+        "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+        "chunk_ids": [
+          "9a0303f5-5db4-5f7b-9f1e-22b9b1ba3654",
+          "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+          "8d375e00-ffe2-5e8a-8ec4-6d16956336e7",
+          "3004d38a-eb34-5678-ac82-e952a8ff97c2"
+        ],
+        "title": "Buổi sáng Trung Tâm",
+        "content": "# Buổi sáng Trung Tâm\n\n## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+        "source": "knowledge_base/promotions/pro001.md",
+        "locator": {
+          "line_end": 50,
+          "line_start": 33,
+          "source_line_end": 50,
+          "display_char_end": 217,
+          "source_line_start": 34,
+          "display_char_start": 109,
+          "raw_block_line_end": 8,
+          "raw_block_line_start": 6
+        },
+        "as_of": "2026-12-12",
+        "branch_id": "BR001",
+        "branch_scope": "declared",
+        "inferred_branch_ids": [
+          "BR001"
+        ],
+        "requested_branch": "BR001",
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 3
+        },
+        "channel_scores": {
+          "bm25": 22.259575524674037
+        },
+        "rrf_score": 0.015873015873015872,
+        "rerank_score": null,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "draft": {
+      "answer": "Khám tổng quát ban đầu tại chi nhánh Trung Tâm có mức giá niêm yết là 180.000 đồng [S1].",
+      "source_ids": [
+        "S1"
+      ],
+      "action": "ANSWER"
+    },
+    "metadata": {
+      "model": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3895,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 3962,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3895
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "prompt_version": "baseline-rag-v1"
+    }
+  },
+  "context": [
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-002",
+      "version": 1,
+      "chunk_id": "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+      "chunk_ids": [
+        "39f830dd-0a08-5cd6-a565-d3d540873fb1",
+        "6a752ff9-557e-51e2-baf3-6cd392a8e4af",
+        "4cbd7a96-70e0-5cda-8ba1-fa296f9d860f",
+        "f84f30b3-82d0-596c-8ca5-4b5e80dd0227"
+      ],
+      "title": "Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Khám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nKhám tổng quát ban đầu tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 180.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI001, DOC-SVC001, DOC-POL-004",
+      "source": "knowledge_base/faq/faq002.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 224,
+        "source_line_start": 24,
+        "display_char_start": 151,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "channel_scores": {
+        "dense": 0.7433843612670898,
+        "bm25": 28.920128215803643
+      },
+      "rrf_score": 0.03278688524590164,
+      "rerank_score": null,
+      "id": "S1",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-003",
+      "version": 1,
+      "chunk_id": "5c2532e0-c96d-54d2-a9c2-5d11b8d0a6b4",
+      "chunk_ids": [
+        "b700c91d-3294-5d53-a57e-e6e246154acf",
+        "599d52ec-f60a-58de-b656-a2c24aca7821",
+        "5c2532e0-c96d-54d2-a9c2-5d11b8d0a6b4",
+        "dd1fef4c-b60a-51d1-8a4a-6fb559322f68"
+      ],
+      "title": "Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?",
+      "content": "# Tôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?\n\n## Câu hỏi\n\nTôi có thể hỏi lịch Khám tổng quát ban đầu ở chi nhánh nào?\n\n## Trả lời\n\nDanh mục hiện có Khám tổng quát ban đầu tại Trung Tâm, Ven Sông. Có dịch vụ trong bảng giá không đồng nghĩa còn suất; gửi ngày giờ mong muốn để nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC001, PRI001, PRI002, DOC-POL-001",
+      "source": "knowledge_base/faq/faq003.md",
+      "locator": {
+        "line_end": 39,
+        "line_start": 24,
+        "source_line_end": 39,
+        "display_char_end": 397,
+        "source_line_start": 25,
+        "display_char_start": 222,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001",
+        "BR002"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 3,
+        "bm25": 2
+      },
+      "channel_scores": {
+        "dense": 0.709097146987915,
+        "bm25": 22.394371632449136
+      },
+      "rrf_score": 0.03200204813108039,
+      "rerank_score": null,
+      "id": "S2",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-006",
+      "version": 1,
+      "chunk_id": "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+      "chunk_ids": [
+        "1e44dba0-3f6e-522f-bbb3-17024b67adfc",
+        "b279aa24-3fad-557b-acfe-a9ef81a23d48",
+        "6199fe08-b5f6-5dbb-b9a0-f51695128092",
+        "96d3b0c3-f4fd-51d9-980d-cb4ac4fccd3b"
+      ],
+      "title": "Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?",
+      "content": "# Tư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Câu hỏi\n\nTư vấn nội tổng quát tại Trung Tâm được niêm yết bao nhiêu?\n\n## Trả lời\n\nMức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01. Chỉ tính đúng dịch vụ trong danh mục; ưu đãi hoặc phát sinh cần nhân viên xác nhận.\n\n## Nguồn đối chiếu\n\nPRI003, DOC-SVC002, DOC-POL-004",
+      "source": "knowledge_base/faq/faq006.md",
+      "locator": {
+        "line_end": 38,
+        "line_start": 23,
+        "source_line_end": 38,
+        "display_char_end": 220,
+        "source_line_start": 24,
+        "display_char_start": 149,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "inferred_text",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense",
+        "bm25"
+      ],
+      "channel_ranks": {
+        "dense": 4,
+        "bm25": 6
+      },
+      "channel_scores": {
+        "dense": 0.6994603276252747,
+        "bm25": 17.45749165422276
+      },
+      "rrf_score": 0.030776515151515152,
+      "rerank_score": null,
+      "id": "S3",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-FAQ-175",
+      "version": 1,
+      "chunk_id": "b7fffc86-a992-5b47-850b-1b09ac081288",
+      "chunk_ids": [
+        "d5bae9c5-9996-5172-8e51-6f7e7b6b55b5",
+        "42ad5309-d28c-59d6-a43c-b04de2da92fc",
+        "b7fffc86-a992-5b47-850b-1b09ac081288",
+        "bd570134-d1b5-501e-8a42-0cd800e28ef8"
+      ],
+      "title": "Tại sao khi hỏi giá cần nêu chi nhánh?",
+      "content": "# Tại sao khi hỏi giá cần nêu chi nhánh?\n\n## Câu hỏi\n\nTại sao khi hỏi giá cần nêu chi nhánh?\n\n## Trả lời\n\nGiá được niêm yết theo cặp dịch vụ và chi nhánh. Nếu chưa nêu rõ chi nhánh, cần hỏi làm rõ hoặc liệt kê các mức có nguồn, không tùy chọn một giá.\n\n## Nguồn đối chiếu\n\nDOC-CLINIC, DOC-POL-003",
+      "source": "knowledge_base/faq/faq175.md",
+      "locator": {
+        "line_end": 37,
+        "line_start": 22,
+        "source_line_end": 37,
+        "display_char_end": 337,
+        "source_line_start": 23,
+        "display_char_start": 180,
+        "raw_block_line_end": 12,
+        "raw_block_line_start": 10
+      },
+      "as_of": "2026-12-12",
+      "branch_id": null,
+      "branch_scope": "unspecified",
+      "inferred_branch_ids": [],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "dense"
+      ],
+      "channel_ranks": {
+        "dense": 2
+      },
+      "channel_scores": {
+        "dense": 0.7424170970916748
+      },
+      "rrf_score": 0.016129032258064516,
+      "rerank_score": null,
+      "id": "S4",
+      "subquestion_ids": [
+        1
+      ]
+    },
+    {
+      "kind": "document",
+      "document_id": "DOC-PRO-001",
+      "version": 1,
+      "chunk_id": "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+      "chunk_ids": [
+        "9a0303f5-5db4-5f7b-9f1e-22b9b1ba3654",
+        "2097e201-26c2-5a70-b337-8a34b5a86b4f",
+        "8d375e00-ffe2-5e8a-8ec4-6d16956336e7",
+        "3004d38a-eb34-5678-ac82-e952a8ff97c2"
+      ],
+      "title": "Buổi sáng Trung Tâm",
+      "content": "# Buổi sáng Trung Tâm\n\n## Phạm vi áp dụng\n\nChương trình PRO001 cho Khám tổng quát ban đầu (SVC001) tại chi nhánh Trung Tâm (BR001).\n\n## Thời hạn\n\nTừ 2026-12-01 đến hết 2026-12-31, theo giờ Asia/Ho_Chi_Minh, gồm cả ngày đầu và ngày cuối.\n\n## Mức giảm và điều kiện\n\nDịch vụ SVC001; giảm 10.000 đồng trên giá niêm yết. Khung giờ hẹn được xác nhận trước 10:00. Không cộng dồn; nhân viên xác nhận trước khi áp dụng.\n\nGiá niêm yết: 180.000 đồng. Nếu được nhân viên xác nhận đủ điều kiện và chỉ áp dụng chương trình này, số tiền tính theo dữ liệu là 170.000 đồng. Không khẳng định khách cụ thể đã được giảm khi chưa kiểm tra điều kiện.",
+      "source": "knowledge_base/promotions/pro001.md",
+      "locator": {
+        "line_end": 50,
+        "line_start": 33,
+        "source_line_end": 50,
+        "display_char_end": 217,
+        "source_line_start": 34,
+        "display_char_start": 109,
+        "raw_block_line_end": 8,
+        "raw_block_line_start": 6
+      },
+      "as_of": "2026-12-12",
+      "branch_id": "BR001",
+      "branch_scope": "declared",
+      "inferred_branch_ids": [
+        "BR001"
+      ],
+      "requested_branch": "BR001",
+      "retrievers": [
+        "bm25"
+      ],
+      "channel_ranks": {
+        "bm25": 3
+      },
+      "channel_scores": {
+        "bm25": 22.259575524674037
+      },
+      "rrf_score": 0.015873015873015872,
+      "rerank_score": null,
+      "id": "S5",
+      "subquestion_ids": [
+        1
+      ]
+    }
+  ],
+  "retrieval_top_5": [
+    "DOC-FAQ-002",
+    "DOC-FAQ-003",
+    "DOC-FAQ-006",
+    "DOC-FAQ-175",
+    "DOC-PRO-001"
+  ],
+  "recall_at_5": 0.0,
+  "trace_components": {
+    "understanding": false,
+    "sql_capable": false,
+    "corrective": false,
+    "confidence_decision": false,
+    "reranker": false,
+    "drafts": 1
+  }
+}

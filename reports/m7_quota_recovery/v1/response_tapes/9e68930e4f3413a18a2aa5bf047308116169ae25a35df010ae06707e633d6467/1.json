@@ -1,0 +1,37 @@
+{
+  "identity": "6aa490d5b9b0f165e7f297dfe1363d71092f45f841f6325f24e8b42871a3f0bc",
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"reviews\": [\n    {\n      \"id\": \"A1\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án trả lời đúng mức giá niêm yết 220.000 VND cho dịch vụ Tư vấn nội tổng quát tại chi nhánh Trung Tâm dựa trên dữ liệu sql.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A2\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án trả lời chính xác mức giá niêm yết 220.000 VND dựa trên nguồn S1.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A3\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án cung cấp chính xác mức giá 220.000 đồng và thời điểm áp dụng từ nguồn S1.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A4\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án chính xác, cung cấp đúng mức giá niêm yết 220.000 VND theo S1.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Giá Tư vấn nội tổng quát — Trung Tâm: 220.000 VND.\"\n        }\n      ],\n      \"error_quote\": null\n    },\n    {\n      \"id\": \"A5\",\n      \"correctness\": 1,\n      \"faithfulness\": 1,\n      \"reason\": \"Đáp án đưa ra đầy đủ thông tin về dịch vụ, mức giá 220.000 đồng và ngày áp dụng dựa trên nguồn S1.\",\n      \"witnesses\": [\n        {\n          \"source_id\": \"S1\",\n          \"quote\": \"Mức giá là 220.000 đồng tại chi nhánh Trung Tâm, áp dụng từ 2026-12-01.\"\n        }\n      ],\n      \"error_quote\": null\n    }\n  ]\n}",
+              "thoughtSignature": "EqQBCqEBAVjVB3sWe4aRVVtnG2wL2wfd+0o1v/3G4evVObBaDsoLV9hI0qxc9caq8jzb1F4K3BSlkSZRIGRcu4CPZidwFhmcquDw79e6X8g6mDWL8TTeghEAB6Awrs+RCNhuSyhpeFNQ0h9KGGWh0PXqmbG5CVtBC+JxDRJrD2WYb54saqZoefJ3VtXqL0/jEZxVwWCBBDtG2lJHHy4kTqy4O8UJmLk="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 8382,
+      "candidatesTokenCount": 693,
+      "totalTokenCount": 9075,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8382
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "eMYea9GQOtLcqfkPyoKKsAY"
+  },
+  "network_seconds": 1.9626476999983424,
+  "ledger_request_id": 8,
+  "envelope_sha256": "954a49e40c97fbecb2da2ca1f2c67d9c4503c306e8edd2faa3b4f965a1959fed"
+}

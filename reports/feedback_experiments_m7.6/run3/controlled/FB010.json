@@ -1,0 +1,1444 @@
+{
+  "id": "FB010",
+  "group_id": "G-d55dbf40c14ff7dc70",
+  "split": "validation",
+  "category": "waiting_time",
+  "behavior": "mixed",
+  "arms": {
+    "baseline": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 4,
+        "slot_denominator": 5,
+        "slot_completion_rate": 0.8,
+        "summary_supported_clauses": 5,
+        "summary_clause_count": 5,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.7058823529411765,
+        "gold_weighted_coverage": 0.7058823529411765,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+          "categories": [
+            "waiting_time",
+            "staff_attitude"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Ven Song",
+                "catalog_id": "BR002",
+                "name": "Ven Sông"
+              },
+              "quote": "Ven Song",
+              "start": 112,
+              "end": 120,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-07",
+                "date": "2026-12-07"
+              },
+              "quote": "2026-12-07",
+              "start": 122,
+              "end": 132,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "booking_type": {
+              "status": "provided",
+              "value": {
+                "text": "Toi da dat lich truoc",
+                "kind": "pre_booked"
+              },
+              "quote": "Toi da dat lich truoc",
+              "start": 134,
+              "end": 155,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "waiting_duration": {
+              "status": "provided",
+              "value": {
+                "text": "41 phut",
+                "minutes": 41.0,
+                "approximate": false
+              },
+              "quote": "41 phut",
+              "start": 157,
+              "end": 164,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+              },
+              "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+              "start": 166,
+              "end": 284,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "NEEDS_HUMAN",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "07d8447a-a7af-52e6-b554-5cc0ea41ec14",
+          "case_revision": 1,
+          "case_report_sha256": "29d89fd915ca6ad7b84adb28231dc2edcfd095080b980cb20d565e70fa6365c2"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-07\nTình trạng đặt lịch theo khách: Toi da dat lich truoc\nThời gian chờ theo khách: 41 phut\nNội dung phản hồi theo khách: Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+          "slot_refs": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "incident_time": 1.0,
+            "booking_type": 0.15,
+            "waiting_duration": 0.25,
+            "description": 1.0
+          },
+          "numerator": 3.4,
+          "denominator": 3.4,
+          "filled_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "waiting_time",
+            "staff_attitude"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+            "status": "NEEDS_HUMAN",
+            "categories": [
+              "waiting_time",
+              "staff_attitude"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+                "categories": [
+                  "waiting_time",
+                  "staff_attitude"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Ven Song",
+                      "catalog_id": "BR002",
+                      "name": "Ven Sông"
+                    },
+                    "quote": "Ven Song",
+                    "start": 112,
+                    "end": 120,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-07",
+                      "date": "2026-12-07"
+                    },
+                    "quote": "2026-12-07",
+                    "start": 122,
+                    "end": 132,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "booking_type": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi da dat lich truoc",
+                      "kind": "pre_booked"
+                    },
+                    "quote": "Toi da dat lich truoc",
+                    "start": 134,
+                    "end": 155,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "waiting_duration": {
+                    "status": "provided",
+                    "value": {
+                      "text": "41 phut",
+                      "minutes": 41.0,
+                      "approximate": false
+                    },
+                    "quote": "41 phut",
+                    "start": 157,
+                    "end": 164,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                    },
+                    "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                    "start": 166,
+                    "end": 284,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "NEEDS_HUMAN",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "07d8447a-a7af-52e6-b554-5cc0ea41ec14",
+                "case_revision": 1,
+                "case_report_sha256": "29d89fd915ca6ad7b84adb28231dc2edcfd095080b980cb20d565e70fa6365c2"
+              }
+            ],
+            "active_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "not_checked",
+          "sources": [],
+          "reason": "not_required",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 5.4172000018297695,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+          }
+        ],
+        "baseline_policy_override": true,
+        "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 4,
+          "slot_denominator": 5,
+          "slot_completion_rate": 0.8,
+          "summary_supported_clauses": 5,
+          "summary_clause_count": 5,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.7058823529411765,
+          "gold_weighted_coverage": 0.7058823529411765,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+            "categories": [
+              "waiting_time",
+              "staff_attitude"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Ven Song",
+                  "catalog_id": "BR002",
+                  "name": "Ven Sông"
+                },
+                "quote": "Ven Song",
+                "start": 112,
+                "end": 120,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-07",
+                  "date": "2026-12-07"
+                },
+                "quote": "2026-12-07",
+                "start": 122,
+                "end": 132,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi da dat lich truoc",
+                  "kind": "pre_booked"
+                },
+                "quote": "Toi da dat lich truoc",
+                "start": 134,
+                "end": 155,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "waiting_duration": {
+                "status": "provided",
+                "value": {
+                  "text": "41 phut",
+                  "minutes": 41.0,
+                  "approximate": false
+                },
+                "quote": "41 phut",
+                "start": 157,
+                "end": 164,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                },
+                "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                "start": 166,
+                "end": 284,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "NEEDS_HUMAN",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "07d8447a-a7af-52e6-b554-5cc0ea41ec14",
+            "case_revision": 1,
+            "case_report_sha256": "29d89fd915ca6ad7b84adb28231dc2edcfd095080b980cb20d565e70fa6365c2"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-07\nTình trạng đặt lịch theo khách: Toi da dat lich truoc\nThời gian chờ theo khách: 41 phut\nNội dung phản hồi theo khách: Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+            "slot_refs": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 1.0,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25,
+              "description": 1.0
+            },
+            "numerator": 3.4,
+            "denominator": 3.4,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time",
+              "staff_attitude"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+              "status": "NEEDS_HUMAN",
+              "categories": [
+                "waiting_time",
+                "staff_attitude"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+                  "categories": [
+                    "waiting_time",
+                    "staff_attitude"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Ven Song",
+                        "catalog_id": "BR002",
+                        "name": "Ven Sông"
+                      },
+                      "quote": "Ven Song",
+                      "start": 112,
+                      "end": 120,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-07",
+                        "date": "2026-12-07"
+                      },
+                      "quote": "2026-12-07",
+                      "start": 122,
+                      "end": 132,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi da dat lich truoc",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Toi da dat lich truoc",
+                      "start": 134,
+                      "end": 155,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "waiting_duration": {
+                      "status": "provided",
+                      "value": {
+                        "text": "41 phut",
+                        "minutes": 41.0,
+                        "approximate": false
+                      },
+                      "quote": "41 phut",
+                      "start": 157,
+                      "end": 164,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                      },
+                      "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                      "start": 166,
+                      "end": 284,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "NEEDS_HUMAN",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "07d8447a-a7af-52e6-b554-5cc0ea41ec14",
+                  "case_revision": 1,
+                  "case_report_sha256": "29d89fd915ca6ad7b84adb28231dc2edcfd095080b980cb20d565e70fa6365c2"
+                }
+              ],
+              "active_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "not_checked",
+            "sources": [],
+            "reason": "not_required",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 5.4172000018297695,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+            }
+          ],
+          "baseline_policy_override": true,
+          "baseline_customer_receipt": "Đề nghị nhân viên kiểm tra thông tin khách cung cấp chưa xác minh; chưa có xác nhận tiếp quản.",
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 4,
+            "slot_denominator": 5,
+            "slot_completion_rate": 0.8,
+            "summary_supported_clauses": 5,
+            "summary_clause_count": 5,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.7058823529411765,
+            "gold_weighted_coverage": 0.7058823529411765,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    },
+    "proposed": {
+      "status": "terminal",
+      "metrics": {
+        "required_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration",
+          "description"
+        ],
+        "excluded_not_applicable": [],
+        "correct_slots": [
+          "branch",
+          "incident_time",
+          "booking_type",
+          "waiting_duration"
+        ],
+        "missing_or_incorrect_slots": [
+          "description"
+        ],
+        "slot_correct": 4,
+        "slot_denominator": 5,
+        "slot_completion_rate": 0.8,
+        "summary_supported_clauses": 5,
+        "summary_clause_count": 5,
+        "summary_faithfulness": 1.0,
+        "summary_extraneous_text": false,
+        "stale_or_unsupported_summary_slots": [],
+        "source_supported_but_strict_gold_mismatch": [
+          "description"
+        ],
+        "summary_coverage_of_correct_required_slots": 1.0,
+        "handoff_information_completeness": 0.7058823529411765,
+        "gold_weighted_coverage": 0.7058823529411765,
+        "agent_additional_questions": null,
+        "agent_additional_questions_status": "not_observed_no_employee_study",
+        "missing_fields_proxy": 1,
+        "customer_information_gap_proxy": 0,
+        "unstructured_but_customer_provided_fields": [
+          "description"
+        ],
+        "observed_ai_collection_questions": 0,
+        "actual_handoff": true,
+        "required_handoff_scenario": true,
+        "customer_reported_not_verified": true,
+        "technically_degraded": false
+      },
+      "first_terminal": {
+        "source_message_id": "M1",
+        "query": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+        "action": "HUMAN_HANDOFF",
+        "decision": "HUMAN_REVIEW",
+        "question": null,
+        "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+        "draft": {
+          "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+          "categories": [
+            "waiting_time",
+            "staff_attitude"
+          ],
+          "slots": {
+            "branch": {
+              "status": "provided",
+              "value": {
+                "text": "Ven Song",
+                "catalog_id": "BR002",
+                "name": "Ven Sông"
+              },
+              "quote": "Ven Song",
+              "start": 112,
+              "end": 120,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "incident_time": {
+              "status": "provided",
+              "value": {
+                "text": "2026-12-07",
+                "date": "2026-12-07"
+              },
+              "quote": "2026-12-07",
+              "start": 122,
+              "end": 132,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "booking_type": {
+              "status": "provided",
+              "value": {
+                "text": "Toi da dat lich truoc",
+                "kind": "pre_booked"
+              },
+              "quote": "Toi da dat lich truoc",
+              "start": 134,
+              "end": 155,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "waiting_duration": {
+              "status": "provided",
+              "value": {
+                "text": "41 phut",
+                "minutes": 41.0,
+                "approximate": false
+              },
+              "quote": "41 phut",
+              "start": 157,
+              "end": 164,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            },
+            "description": {
+              "status": "provided",
+              "value": {
+                "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+              },
+              "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+              "start": 166,
+              "end": 284,
+              "source_message_id": 1,
+              "provenance": "customer_reported",
+              "verified": false
+            }
+          },
+          "changes": [],
+          "asked_slots": [],
+          "pending_slot": null,
+          "collection_turns": 0,
+          "status": "READY_FOR_REVIEW",
+          "created_message_id": 1,
+          "missing_slots": [],
+          "case_id": "133a679e-5e89-5fc9-8dc9-deb1125c27e7",
+          "case_revision": 1,
+          "case_report_sha256": "117b315b7b3e2e0e83026c82262cf30175c79e5e29bf4e6ea94c0db8d0f4a073"
+        },
+        "summary": {
+          "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-07\nTình trạng đặt lịch theo khách: Toi da dat lich truoc\nThời gian chờ theo khách: 41 phut\nNội dung phản hồi theo khách: Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+          "slot_refs": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "description"
+          ],
+          "verification_status": "customer_reported_unverified"
+        },
+        "native_ics": {
+          "score": 1.0,
+          "threshold": 0.85,
+          "threshold_status": "provisional_not_validated",
+          "weights": {
+            "branch": 1.0,
+            "incident_time": 1.0,
+            "booking_type": 0.15,
+            "waiting_duration": 0.25,
+            "description": 1.0
+          },
+          "numerator": 3.4,
+          "denominator": 3.4,
+          "filled_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "description"
+          ],
+          "missing_required": [],
+          "excluded_not_applicable": [],
+          "optional_present": [],
+          "validation_errors": [],
+          "ready": true,
+          "interpretation": "information_coverage_not_truth_or_confidence",
+          "policy_version": "feedback-decision-m53-v1"
+        },
+        "classification": {
+          "status": "classified",
+          "categories": [
+            "waiting_time",
+            "staff_attitude"
+          ],
+          "route": "MIXED",
+          "qa_question_count": 1,
+          "policy_version": "feedback-classification-m51-v1",
+          "provenance": "customer_reported",
+          "verification_status": "unverified",
+          "source_message_id": 1
+        },
+        "collection_audit": {
+          "summary": {
+            "version": "information-collection-m52-v1",
+            "draft_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+            "status": "READY_FOR_REVIEW",
+            "categories": [
+              "waiting_time",
+              "staff_attitude"
+            ],
+            "missing_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "max_followup_turns": 4,
+            "extraction_status": "valid",
+            "case_created": true
+          },
+          "next_state": {
+            "version": "information-collection-m52-v1",
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+            "drafts": [
+              {
+                "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+                "categories": [
+                  "waiting_time",
+                  "staff_attitude"
+                ],
+                "slots": {
+                  "branch": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Ven Song",
+                      "catalog_id": "BR002",
+                      "name": "Ven Sông"
+                    },
+                    "quote": "Ven Song",
+                    "start": 112,
+                    "end": 120,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "incident_time": {
+                    "status": "provided",
+                    "value": {
+                      "text": "2026-12-07",
+                      "date": "2026-12-07"
+                    },
+                    "quote": "2026-12-07",
+                    "start": 122,
+                    "end": 132,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "booking_type": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi da dat lich truoc",
+                      "kind": "pre_booked"
+                    },
+                    "quote": "Toi da dat lich truoc",
+                    "start": 134,
+                    "end": 155,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "waiting_duration": {
+                    "status": "provided",
+                    "value": {
+                      "text": "41 phut",
+                      "minutes": 41.0,
+                      "approximate": false
+                    },
+                    "quote": "41 phut",
+                    "start": 157,
+                    "end": 164,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  },
+                  "description": {
+                    "status": "provided",
+                    "value": {
+                      "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                    },
+                    "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                    "start": 166,
+                    "end": 284,
+                    "source_message_id": 1,
+                    "provenance": "customer_reported",
+                    "verified": false
+                  }
+                },
+                "changes": [],
+                "asked_slots": [],
+                "pending_slot": null,
+                "collection_turns": 0,
+                "status": "READY_FOR_REVIEW",
+                "created_message_id": 1,
+                "missing_slots": [],
+                "case_id": "133a679e-5e89-5fc9-8dc9-deb1125c27e7",
+                "case_revision": 1,
+                "case_report_sha256": "117b315b7b3e2e0e83026c82262cf30175c79e5e29bf4e6ea94c0db8d0f4a073"
+              }
+            ],
+            "active_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+            "max_followup_turns": 4
+          },
+          "audit": {
+            "extraction": {
+              "http_attempts": 0,
+              "method": "oracle_current_message_updates",
+              "status": "valid"
+            },
+            "question": {
+              "http_attempts": 0,
+              "method": "none"
+            },
+            "rejected_updates": []
+          },
+          "question": null,
+          "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+        },
+        "policy": {
+          "status": "deferred",
+          "sources": [],
+          "reason": "single_turn_qa_budget",
+          "http_calls": 0
+        },
+        "http": [],
+        "native_turn_ms": 5.044300000008661,
+        "persistence": "dry_run_not_executed",
+        "employee_takeover_confirmed": false,
+        "handoff_raw_customer_messages": [
+          {
+            "sequence": 1,
+            "content": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+          }
+        ],
+        "baseline_policy_override": false,
+        "baseline_customer_receipt": null,
+        "metrics": {
+          "required_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration",
+            "description"
+          ],
+          "excluded_not_applicable": [],
+          "correct_slots": [
+            "branch",
+            "incident_time",
+            "booking_type",
+            "waiting_duration"
+          ],
+          "missing_or_incorrect_slots": [
+            "description"
+          ],
+          "slot_correct": 4,
+          "slot_denominator": 5,
+          "slot_completion_rate": 0.8,
+          "summary_supported_clauses": 5,
+          "summary_clause_count": 5,
+          "summary_faithfulness": 1.0,
+          "summary_extraneous_text": false,
+          "stale_or_unsupported_summary_slots": [],
+          "source_supported_but_strict_gold_mismatch": [
+            "description"
+          ],
+          "summary_coverage_of_correct_required_slots": 1.0,
+          "handoff_information_completeness": 0.7058823529411765,
+          "gold_weighted_coverage": 0.7058823529411765,
+          "agent_additional_questions": null,
+          "agent_additional_questions_status": "not_observed_no_employee_study",
+          "missing_fields_proxy": 1,
+          "customer_information_gap_proxy": 0,
+          "unstructured_but_customer_provided_fields": [
+            "description"
+          ],
+          "observed_ai_collection_questions": 0,
+          "actual_handoff": true,
+          "required_handoff_scenario": true,
+          "customer_reported_not_verified": true,
+          "technically_degraded": false
+        }
+      },
+      "post_handoff_diagnostic": null,
+      "turns": [
+        {
+          "source_message_id": "M1",
+          "query": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?",
+          "action": "HUMAN_HANDOFF",
+          "decision": "HUMAN_REVIEW",
+          "question": null,
+          "native_answer_not_published": "Tôi đã nhận ý kiến bạn chia sẻ về thời gian chờ, thái độ nhân viên trong cuộc trò chuyện này.\n\nChưa kiểm tra xong phần hỏi đáp do dịch vụ tạm gián đoạn. Bạn vui lòng nhờ nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản.\n\nHồ sơ phản hồi đã được lưu với phần thông tin bạn cung cấp; nội dung chưa được xác minh. Tình huống cần nhân viên kiểm tra; tôi chưa xác nhận có người tiếp quản hoặc kết quả xử lý.",
+          "draft": {
+            "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+            "categories": [
+              "waiting_time",
+              "staff_attitude"
+            ],
+            "slots": {
+              "branch": {
+                "status": "provided",
+                "value": {
+                  "text": "Ven Song",
+                  "catalog_id": "BR002",
+                  "name": "Ven Sông"
+                },
+                "quote": "Ven Song",
+                "start": 112,
+                "end": 120,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "incident_time": {
+                "status": "provided",
+                "value": {
+                  "text": "2026-12-07",
+                  "date": "2026-12-07"
+                },
+                "quote": "2026-12-07",
+                "start": 122,
+                "end": 132,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "booking_type": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi da dat lich truoc",
+                  "kind": "pre_booked"
+                },
+                "quote": "Toi da dat lich truoc",
+                "start": 134,
+                "end": 155,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "waiting_duration": {
+                "status": "provided",
+                "value": {
+                  "text": "41 phut",
+                  "minutes": 41.0,
+                  "approximate": false
+                },
+                "quote": "41 phut",
+                "start": 157,
+                "end": 164,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              },
+              "description": {
+                "status": "provided",
+                "value": {
+                  "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                },
+                "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                "start": 166,
+                "end": 284,
+                "source_message_id": 1,
+                "provenance": "customer_reported",
+                "verified": false
+              }
+            },
+            "changes": [],
+            "asked_slots": [],
+            "pending_slot": null,
+            "collection_turns": 0,
+            "status": "READY_FOR_REVIEW",
+            "created_message_id": 1,
+            "missing_slots": [],
+            "case_id": "133a679e-5e89-5fc9-8dc9-deb1125c27e7",
+            "case_revision": 1,
+            "case_report_sha256": "117b315b7b3e2e0e83026c82262cf30175c79e5e29bf4e6ea94c0db8d0f4a073"
+          },
+          "summary": {
+            "text": "Khách hàng cung cấp thông tin chưa xác minh:\nChi nhánh theo khách: Ven Song\nThời điểm sự việc theo khách: 2026-12-07\nTình trạng đặt lịch theo khách: Toi da dat lich truoc\nThời gian chờ theo khách: 41 phut\nNội dung phản hồi theo khách: Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+            "slot_refs": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration",
+              "description"
+            ],
+            "verification_status": "customer_reported_unverified"
+          },
+          "native_ics": {
+            "score": 1.0,
+            "threshold": 0.85,
+            "threshold_status": "provisional_not_validated",
+            "weights": {
+              "branch": 1.0,
+              "incident_time": 1.0,
+              "booking_type": 0.15,
+              "waiting_duration": 0.25,
+              "description": 1.0
+            },
+            "numerator": 3.4,
+            "denominator": 3.4,
+            "filled_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration",
+              "description"
+            ],
+            "missing_required": [],
+            "excluded_not_applicable": [],
+            "optional_present": [],
+            "validation_errors": [],
+            "ready": true,
+            "interpretation": "information_coverage_not_truth_or_confidence",
+            "policy_version": "feedback-decision-m53-v1"
+          },
+          "classification": {
+            "status": "classified",
+            "categories": [
+              "waiting_time",
+              "staff_attitude"
+            ],
+            "route": "MIXED",
+            "qa_question_count": 1,
+            "policy_version": "feedback-classification-m51-v1",
+            "provenance": "customer_reported",
+            "verification_status": "unverified",
+            "source_message_id": 1
+          },
+          "collection_audit": {
+            "summary": {
+              "version": "information-collection-m52-v1",
+              "draft_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+              "status": "READY_FOR_REVIEW",
+              "categories": [
+                "waiting_time",
+                "staff_attitude"
+              ],
+              "missing_slots": [],
+              "pending_slot": null,
+              "collection_turns": 0,
+              "max_followup_turns": 4,
+              "extraction_status": "valid",
+              "case_created": true
+            },
+            "next_state": {
+              "version": "information-collection-m52-v1",
+              "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e",
+              "drafts": [
+                {
+                  "id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+                  "categories": [
+                    "waiting_time",
+                    "staff_attitude"
+                  ],
+                  "slots": {
+                    "branch": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Ven Song",
+                        "catalog_id": "BR002",
+                        "name": "Ven Sông"
+                      },
+                      "quote": "Ven Song",
+                      "start": 112,
+                      "end": 120,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "incident_time": {
+                      "status": "provided",
+                      "value": {
+                        "text": "2026-12-07",
+                        "date": "2026-12-07"
+                      },
+                      "quote": "2026-12-07",
+                      "start": 122,
+                      "end": 132,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "booking_type": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi da dat lich truoc",
+                        "kind": "pre_booked"
+                      },
+                      "quote": "Toi da dat lich truoc",
+                      "start": 134,
+                      "end": 155,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "waiting_duration": {
+                      "status": "provided",
+                      "value": {
+                        "text": "41 phut",
+                        "minutes": 41.0,
+                        "approximate": false
+                      },
+                      "quote": "41 phut",
+                      "start": 157,
+                      "end": 164,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    },
+                    "description": {
+                      "status": "provided",
+                      "value": {
+                        "text": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan"
+                      },
+                      "quote": "Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan",
+                      "start": 166,
+                      "end": 284,
+                      "source_message_id": 1,
+                      "provenance": "customer_reported",
+                      "verified": false
+                    }
+                  },
+                  "changes": [],
+                  "asked_slots": [],
+                  "pending_slot": null,
+                  "collection_turns": 0,
+                  "status": "READY_FOR_REVIEW",
+                  "created_message_id": 1,
+                  "missing_slots": [],
+                  "case_id": "133a679e-5e89-5fc9-8dc9-deb1125c27e7",
+                  "case_revision": 1,
+                  "case_report_sha256": "117b315b7b3e2e0e83026c82262cf30175c79e5e29bf4e6ea94c0db8d0f4a073"
+                }
+              ],
+              "active_id": "e38f3ac4-b4b2-5965-9afb-fb7e3185c1d9",
+              "max_followup_turns": 4
+            },
+            "audit": {
+              "extraction": {
+                "http_attempts": 0,
+                "method": "oracle_current_message_updates",
+                "status": "valid"
+              },
+              "question": {
+                "http_attempts": 0,
+                "method": "none"
+              },
+              "rejected_updates": []
+            },
+            "question": null,
+            "policy_sha256": "8e1ea1ee390f00f129ea207f1d3738dc32b0e6534e1fa6a5f1469ec7025f415e"
+          },
+          "policy": {
+            "status": "deferred",
+            "sources": [],
+            "reason": "single_turn_qa_budget",
+            "http_calls": 0
+          },
+          "http": [],
+          "native_turn_ms": 5.044300000008661,
+          "persistence": "dry_run_not_executed",
+          "employee_takeover_confirmed": false,
+          "handoff_raw_customer_messages": [
+            {
+              "sequence": 1,
+              "content": "Toi phan anh viec tiep nhan bi cham va phai cho lau. Toi phan anh cach giao tiep thieu ton trong cua nhan vien. Ven Song; 2026-12-07; Toi da dat lich truoc; 41 phut; Toi cho toi luot ma chua duoc giai thich thu tu tiep nhan; Nhan vien ngat loi va tra loi coc loc khi toi hoi huong dan. Nhan tien, Muc niem yet Tu van da lieu tai Bac An la bao nhieu?"
+            }
+          ],
+          "baseline_policy_override": false,
+          "baseline_customer_receipt": null,
+          "metrics": {
+            "required_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration",
+              "description"
+            ],
+            "excluded_not_applicable": [],
+            "correct_slots": [
+              "branch",
+              "incident_time",
+              "booking_type",
+              "waiting_duration"
+            ],
+            "missing_or_incorrect_slots": [
+              "description"
+            ],
+            "slot_correct": 4,
+            "slot_denominator": 5,
+            "slot_completion_rate": 0.8,
+            "summary_supported_clauses": 5,
+            "summary_clause_count": 5,
+            "summary_faithfulness": 1.0,
+            "summary_extraneous_text": false,
+            "stale_or_unsupported_summary_slots": [],
+            "source_supported_but_strict_gold_mismatch": [
+              "description"
+            ],
+            "summary_coverage_of_correct_required_slots": 1.0,
+            "handoff_information_completeness": 0.7058823529411765,
+            "gold_weighted_coverage": 0.7058823529411765,
+            "agent_additional_questions": null,
+            "agent_additional_questions_status": "not_observed_no_employee_study",
+            "missing_fields_proxy": 1,
+            "customer_information_gap_proxy": 0,
+            "unstructured_but_customer_provided_fields": [
+              "description"
+            ],
+            "observed_ai_collection_questions": 0,
+            "actual_handoff": true,
+            "required_handoff_scenario": true,
+            "customer_reported_not_verified": true,
+            "technically_degraded": false
+          }
+        }
+      ],
+      "dry_run": true
+    }
+  },
+  "mode": "controlled",
+  "case_sha256": "55ec9dc691a9bbadaccd2c51a3d17d6b91684320dd3e41d963e73a09093cc231",
+  "protocol_sha256": "b8e15935125f872425b03b33b917eba5fec8b75bdf4827dfa9a21d23c3b457e1"
+}

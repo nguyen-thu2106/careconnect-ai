@@ -1,0 +1,89 @@
+{
+  "version": "m7-compact-recovery-v1",
+  "project_label": "AI Clinic Project",
+  "model": "gemini-3.5-flash-lite",
+  "parent_runs": {
+    "m74": "run3",
+    "m75": "run2",
+    "m76": "run5"
+  },
+  "cohorts": {
+    "qa": {
+      "cases": 60,
+      "groups": 36,
+      "splits": {
+        "development": 30,
+        "validation": 15,
+        "test": 15
+      },
+      "categories": {
+        "services_prices": 8,
+        "simple": 10,
+        "policy": 8,
+        "multi_turn": 8,
+        "multi_request": 6,
+        "missing": 8,
+        "temporal_conflict": 6,
+        "ambiguous": 6
+      }
+    },
+    "feedback": {
+      "cases": 40,
+      "groups": 20,
+      "splits": {
+        "development": 20,
+        "validation": 10,
+        "test": 10
+      },
+      "categories": {
+        "waiting_time": 4,
+        "staff_attitude": 2,
+        "pricing_issue": 4,
+        "service_quality": 4,
+        "booking_issue": 6,
+        "refund_issue": 4,
+        "website_issue": 6,
+        "suggestion": 2,
+        "positive_feedback": 4,
+        "other": 4
+      }
+    }
+  },
+  "quota": {
+    "rpm": 5,
+    "input_tpm_reserve": 100000,
+    "rpd": 500,
+    "daily_study_cap": 300,
+    "daily_reserve": 100,
+    "window_seconds": 65,
+    "spacing_seconds": 12,
+    "usage_confirmation_required": true
+  },
+  "reused_confidence_drafts": 0,
+  "fresh_blind_test": false,
+  "latency_scope": "worker active clock excludes quota waits; replay restores original network duration; wall time separately journaled, not a production SLA",
+  "agent_additional_questions": "N/A until real employee observations; no proxy substitution",
+  "source_hashes": {
+    "scripts/m7q/quota.py": "01add0891938abf6533cd0b6689c63be2b86ecb0dfdab0606ec33ee81f3a5f8f",
+    "scripts/m7q/study.py": "3741afed20e31f9f88453682de59275aa8bdbc2d400ee33bfc2153ddbb5f5898",
+    "scripts/m7q/worker.py": "c77c316d9618c5cc29cad2ba57245c91a873d950c7582bf49cb4bde9a0bf5420",
+    "scripts/m7q/__init__.py": "aa15e8fcf63c6f1a8468284f53507fc07de02cf95caf02fe9c7718587a140aab",
+    "scripts/m7_quota_recovery.py": "fe2d730893aec547395b08e2ce157feb62061514f4849927a332bdd200061efa"
+  },
+  "artifacts": {
+    "qa.json": "08667fea6c612b372f2a240fa06e842f6d6e1f6b75a5cf29c3f62792bf337dda",
+    "feedback.json": "fd626c155c572c3cc7b84be3fc41f95ee70ddb76aa0ece1e579d86faeb96c461",
+    "m74/protocol.json": "0814fcf7dac343d4d50248751a0eafa0a07704f126a39182347960693ae3bc33",
+    "m75/protocol.json": "e24f5bed13983f100d6b6b075a1891248986060734a72e9802355bd55c3c69e7",
+    "m76/protocol.json": "db19ec93130dbab4760748e1b554dc254a421df14007323d8ec553c05135f29c",
+    "pilot_protocol.json": "e7b8e39a7782d5753ef01cf33a2b34102638f80aebda319517f8897fd65ddf26"
+  },
+  "environment_sha256": "a6ee186743865072630205144495e957bcdfebef76ba5253cecc53b31214b61e",
+  "selection": "whole groups, original splits, annotation category/behavior coverage; deterministic seed; no model outcome lookup",
+  "status": "prepared_waiting_for_today_usage",
+  "live_requests_sent": 0,
+  "review_recovery": {
+    "maximum_total_attempts": 3,
+    "policy": "retry provider/schema/witness failures only; first valid review; archive invalid reviews and raw HTTP; never select by score"
+  }
+}

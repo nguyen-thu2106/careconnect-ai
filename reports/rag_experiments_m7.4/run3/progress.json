@@ -1,0 +1,27 @@
+{
+  "status": "blocked_provider",
+  "attempted": 345,
+  "completed": 330,
+  "errors": 15,
+  "planned": 1500,
+  "reviewed_outputs": 43,
+  "review_errors": [
+    "QA221",
+    "QA281"
+  ],
+  "test_attempts": 0,
+  "stop": {
+    "phase": "development",
+    "id": "QA118",
+    "variant": "V2",
+    "reason": "http_429",
+    "no_further_requests": true
+  },
+  "previous_stop": {
+    "phase": "development",
+    "id": "QA118",
+    "variant": "V2",
+    "reason": "http_429",
+    "no_further_requests": true
+  }
+}

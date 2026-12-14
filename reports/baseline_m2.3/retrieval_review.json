@@ -1,0 +1,19 @@
+{
+  "method": "Assistant qualitative inspection of context for 14 strict labeled-document misses; diagnostic only, no relabeling or metric adjustment",
+  "items": [
+    {"id":"RET001","finding":"alternative_evidence","reason":"DOC-SVC001 không ở ranking; SQL REC-SVC001 tại S3 có mô tả/thời lượng đúng, được mở rộng từ FAQ."},
+    {"id":"RET003","finding":"alternative_evidence_with_noise","reason":"S3 REC-SVC003 trả đúng mô tả, nhưng context cũng chứa dịch vụ phụ nữ/cơ xương khớp không liên quan."},
+    {"id":"RET004","finding":"alternative_evidence","reason":"S3 REC-SVC004 có nội dung tai mũi họng dù top chunks phần lớn là tiêu đề/câu hỏi FAQ và lệch DOC-SVC004."},
+    {"id":"RET005","finding":"alternative_evidence","reason":"S3 REC-SVC005 có mô tả đúng, thay cho document nguồn chính trong nhãn."},
+    {"id":"RET006","finding":"missing_answer_evidence","reason":"Hỏi người cao tuổi SVC006 nhưng context trộn SVC008/SVC010/SVC005, không có mô tả dịch vụ cần tìm."},
+    {"id":"RET007","finding":"alternative_evidence_with_noise","reason":"S8 REC-SVC007 có 30 phút đúng; ranking đứng đầu lại là tư vấn người cao tuổi 35 phút."},
+    {"id":"RET009","finding":"alternative_evidence_with_noise","reason":"S8 REC-SVC009 có 30 phút đúng, dù DOC-SVC009 không được lấy và đầu context là SVC006 35 phút."},
+    {"id":"RET013","finding":"alternative_evidence_partial","reason":"S1/S2/S6 hỗ trợ không suy ra có suất từ việc nhắn/giờ mở cửa. FAQ125 chỉ lấy đoạn câu hỏi, thiếu phần trả lời và điều kiện mã xác nhận đầy đủ."},
+    {"id":"RET015","finding":"partial_wrong_direction","reason":"Hỏi chuyển Ven Sông sang Bắc An; S10 FAQ116 mô tả chuyển sang Ven Sông, không phải đích Bắc An. Bảy dòng giờ mở cửa chiếm context không cần thiết."},
+    {"id":"RET024","finding":"missing_answer_evidence","reason":"Hỏi quy trình kết quả chậm nhưng lấy quy trình chờ lâu/đến muộn; FAQ153 chỉ có câu hỏi, không có các bước tra cứu kết quả."},
+    {"id":"RET026","finding":"partial_evidence","reason":"POL008 có nguyên tắc yêu cầu xóa và xác minh, PROC010 có chuyển nhân viên; thiếu quy trình riêng tư PROC009 đúng nhãn."},
+    {"id":"RET028","finding":"mixed_branch_evidence","reason":"S10 FAQ105 có hỗ trợ tiếp cận Trung Tâm đúng, nhưng S1 FAQ113 mô tả Ven Sông cũng lọt vào context BR001 vì scope không được khai báo rõ. Chưa sinh đáp án ở bộ retrieval này."},
+    {"id":"RET030","finding":"missing_answer_evidence","reason":"Context Ven Sông ưu tiên bảy dòng giờ mở cửa và FAQ lịch hoạt động; không có nội dung hỗ trợ tiếp cận cần hỏi."},
+    {"id":"RET032","finding":"mixed_branch_missing_answer","reason":"Hỏi Bắc An nhưng S1 FAQ105/S2 FAQ113 nói tiếp cận Trung Tâm/Ven Sông, không có đoạn mô tả tiếp cận Bắc An. Cần lọc scope và chọn đoạn có đáp án."}
+  ]
+}

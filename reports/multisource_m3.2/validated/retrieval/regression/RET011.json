@@ -1,0 +1,463 @@
+{
+  "id": "RET011",
+  "split": "dev",
+  "dataset": "regression",
+  "query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm công thức máu?",
+  "as_of": "2026-12-08",
+  "plan": {
+    "version": "query-understanding-v1",
+    "original_query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm công thức máu?",
+    "rewritten_query": "Thời lượng dự kiến của Xét nghiệm công thức máu là bao nhiêu phút?",
+    "intents": [
+      "SERVICE"
+    ],
+    "slots": {
+      "service": {
+        "value": "SVC011",
+        "source_message_id": 1,
+        "origin": "customer_reported"
+      }
+    },
+    "subqueries": [
+      {
+        "intent": "SERVICE",
+        "query": "Thời lượng dự kiến của Xét nghiệm công thức máu là bao nhiêu phút?",
+        "branch_id": null,
+        "service_id": "SVC011",
+        "requested_date": null,
+        "weekday": null,
+        "strategy": "HYBRID"
+      }
+    ],
+    "strategy": "HYBRID",
+    "requested_action": "ANSWER",
+    "missing": [],
+    "clarification": null,
+    "history_message_ids": [],
+    "history_truncated": false,
+    "catalog_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "history_fingerprint": "81379e700241c14b409e7e6e30274965ea8377bda6f8813616ef817af2ae92c8",
+    "analyzer": "rules",
+    "analyzer_metadata": {
+      "retrieval_policy": "multisource-router-v1",
+      "administrative_disambiguation": true
+    },
+    "anchor_date": "2026-12-08",
+    "topic_query": "Cần dành khoảng thời gian bao nhiêu cho một lượt Xét nghiệm công thức máu?",
+    "topic_source_message_id": 1
+  },
+  "context": {
+    "sources": [
+      {
+        "kind": "sql",
+        "record_id": "SVC011",
+        "record_table": "services",
+        "record": {
+          "service_id": "SVC011",
+          "name": "Xét nghiệm công thức máu",
+          "description": "Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.",
+          "category": "laboratory",
+          "active": true
+        },
+        "document_id": "REC-SVC011",
+        "version": 1,
+        "title": "Xét nghiệm công thức máu",
+        "content": "Xét nghiệm công thức máu: Dịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Có trong danh mục: có.",
+        "source": "structured_data/services.csv",
+        "locator": {
+          "record_number": 11,
+          "physical_line_end": 12
+        },
+        "branch_id": null,
+        "as_of": "2026-12-08",
+        "retrievers": [
+          "sql"
+        ],
+        "id": "S1",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-044",
+        "version": 1,
+        "chunk_id": "813a2f24-4333-5bf0-a30d-d3db0973a2b6",
+        "chunk_ids": [
+          "6f9b519b-cb4f-5a1f-b7a1-223d8dadcc66",
+          "6c2b53b7-2365-524f-9db7-e51165b99948",
+          "813a2f24-4333-5bf0-a30d-d3db0973a2b6",
+          "9bdc3a18-f4a4-5a3f-8258-d3784550415f"
+        ],
+        "title": "Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Xét nghiệm công thức máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC011, DOC-POL-010",
+        "source": "knowledge_base/faq/faq044.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 485,
+          "source_line_start": 23,
+          "display_char_start": 262,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 4
+        },
+        "channel_scores": {
+          "bm25": 17.049042
+        },
+        "rrf_score": 0.015625,
+        "rerank_score": 6.046360015869141,
+        "id": "S2",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-041",
+        "version": 1,
+        "chunk_id": "516f6a3a-1436-5deb-b2da-7e094cf80736",
+        "chunk_ids": [
+          "c102043e-9af3-5b09-8172-c5bbb4096e06",
+          "aa5fb344-b022-58d6-8ee7-b7e8ceb4f7e5",
+          "516f6a3a-1436-5deb-b2da-7e094cf80736",
+          "8156df53-ee4e-5964-b0b2-432ad7fd6eac"
+        ],
+        "title": "Xét nghiệm công thức máu trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Xét nghiệm công thức máu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nXét nghiệm công thức máu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nDịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.\n\n## Nguồn đối chiếu\n\nDOC-SVC011, SVC011",
+        "source": "knowledge_base/faq/faq041.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 228,
+          "display_char_end": 443,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "channel_scores": {
+          "dense": 0.650239884853363,
+          "bm25": 18.057003
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 5.5097761154174805,
+        "id": "S3",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-SVC011",
+        "version": 1,
+        "chunk_id": "1ff12abc-c093-557c-a29b-f97ff64ab8ad",
+        "chunk_ids": [
+          "f915add9-96f5-5c08-8b70-4d2193326c76",
+          "1ff12abc-c093-557c-a29b-f97ff64ab8ad",
+          "366aff4b-e5c9-5c03-a029-03259334628e",
+          "64c19568-557b-5255-a822-f96ee0e7828d",
+          "2ffba325-23e0-5e4c-9f03-ec303ed44343"
+        ],
+        "title": "Xét nghiệm công thức máu",
+        "content": "# Xét nghiệm công thức máu\n\n## Dịch vụ\n\nDịch vụ xét nghiệm công thức máu trong bảng danh mục; yêu cầu chuẩn bị do nhân viên xác nhận. Thời lượng dự kiến: 15 phút. Dự kiến 1 ngày làm việc sau tiếp nhận; nhân viên thông báo khi kết quả sẵn sàng.\n\n## Bảng giá có hiệu lực\n\nGiá theo VND, áp dụng từ 01/12/2026; không mặc định mọi dịch vụ đều có ở mọi chi nhánh.\n\n| Mã giá | Chi nhánh | Giá |\n| --- | --- | --- |\n| PRI021 | Trung Tâm | 120.000 đồng |\n| PRI022 | Bắc An | 140.000 đồng |\n\n## Đặt lịch và thông tin phát sinh\n\nYêu cầu gửi qua chat/email chưa phải lịch đã xác nhận. Mức giá áp dụng cho đúng dịch vụ trong danh mục; dịch vụ ngoài gói hoặc phát sinh phải được nhân viên báo và xác nhận riêng.\n\n## Phạm vi hỗ trợ\n\nChatbot không đưa ra chỉ định, hướng dẫn chuẩn bị chuyên môn, chẩn đoán hoặc diễn giải kết quả cá nhân. Khi cần thông tin chuyên môn, nhờ nhân viên phù hợp xác nhận.",
+        "source": "knowledge_base/services/svc011.md",
+        "locator": {
+          "line_start": 41,
+          "line_end": 65,
+          "display_char_start": 114,
+          "display_char_end": 329,
+          "raw_block_line_start": 6,
+          "raw_block_line_end": 8,
+          "source_line_start": 42,
+          "source_line_end": 65
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "inferred_text",
+        "inferred_branch_ids": [
+          "BR001",
+          "BR003"
+        ],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 2,
+          "bm25": 1
+        },
+        "channel_scores": {
+          "dense": 0.6247084140777588,
+          "bm25": 19.376663
+        },
+        "rrf_score": 0.03252247488101534,
+        "rerank_score": 5.276373863220215,
+        "id": "S4",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-060",
+        "version": 1,
+        "chunk_id": "5a8a7f04-baed-5199-ac3c-60168f411f72",
+        "chunk_ids": [
+          "465922e4-2a00-5fff-9eea-f0c8370c63fc",
+          "449e20c7-1c78-58a7-8358-03ea372026e2",
+          "5a8a7f04-baed-5199-ac3c-60168f411f72",
+          "cba45ed3-30de-5b4a-bc39-dd4d055850de"
+        ],
+        "title": "Dự kiến Xét nghiệm lipid máu mất bao lâu và nhận thông tin kết quả khi nào?",
+        "content": "# Dự kiến Xét nghiệm lipid máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Câu hỏi\n\nDự kiến Xét nghiệm lipid máu mất bao lâu và nhận thông tin kết quả khi nào?\n\n## Trả lời\n\nThời lượng dự kiến là 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận. Thời gian là dự kiến; nếu thay đổi cần nhân viên xác nhận, chatbot không diễn giải kết quả cá nhân.\n\n## Nguồn đối chiếu\n\nDOC-SVC015, DOC-POL-010",
+        "source": "knowledge_base/faq/faq060.md",
+        "locator": {
+          "line_end": 37,
+          "line_start": 22,
+          "source_line_end": 37,
+          "display_char_end": 435,
+          "source_line_start": 23,
+          "display_char_start": 254,
+          "raw_block_line_end": 12,
+          "raw_block_line_start": 10
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "bm25"
+        ],
+        "channel_ranks": {
+          "bm25": 6
+        },
+        "channel_scores": {
+          "bm25": 14.819988
+        },
+        "rrf_score": 0.015151515151515152,
+        "rerank_score": 3.094362735748291,
+        "id": "S5",
+        "subquestion_ids": [
+          1
+        ]
+      },
+      {
+        "kind": "document",
+        "document_id": "DOC-FAQ-057",
+        "version": 1,
+        "chunk_id": "45e44069-2b90-524c-b43a-5e2d9e73278f",
+        "chunk_ids": [
+          "cc4ef10b-10f2-5273-91c6-5c94a23f16cd",
+          "056d9471-124a-5a66-8f58-04ee08736a2d",
+          "45e44069-2b90-524c-b43a-5e2d9e73278f",
+          "bc997754-d13b-5ebf-a3c5-a1af450ad5dd"
+        ],
+        "title": "Xét nghiệm lipid máu trong danh mục giả lập là dịch vụ gì?",
+        "content": "# Xét nghiệm lipid máu trong danh mục giả lập là dịch vụ gì?\n\n## Câu hỏi\n\nXét nghiệm lipid máu trong danh mục giả lập là dịch vụ gì?\n\n## Trả lời\n\nDịch vụ xét nghiệm lipid máu; thông tin chuẩn bị cần hỏi nhân viên chuyên môn. Thời lượng dự kiến: 15 phút. Dự kiến 2 ngày làm việc sau tiếp nhận.\n\n## Nguồn đối chiếu\n\nDOC-SVC015, SVC015",
+        "source": "knowledge_base/faq/faq057.md",
+        "locator": {
+          "line_start": 22,
+          "line_end": 37,
+          "display_char_start": 220,
+          "display_char_end": 378,
+          "raw_block_line_start": 10,
+          "raw_block_line_end": 12,
+          "source_line_start": 23,
+          "source_line_end": 37
+        },
+        "as_of": "2026-12-08",
+        "branch_id": null,
+        "branch_scope": "unspecified",
+        "inferred_branch_ids": [],
+        "requested_branch": null,
+        "retrievers": [
+          "dense",
+          "bm25"
+        ],
+        "channel_ranks": {
+          "dense": 3,
+          "bm25": 7
+        },
+        "channel_scores": {
+          "dense": 0.5603274703025818,
+          "bm25": 14.375916
+        },
+        "rrf_score": 0.030798389007344232,
+        "rerank_score": 1.9342405796051025,
+        "id": "S6",
+        "subquestion_ids": [
+          1
+        ]
+      }
+    ],
+    "rejected": [],
+    "characters": 8400,
+    "corpus_job_id": "db0d8398d9c4ced79d6e4dff3344b7d419f2504e80a5192fc162abbee91bce7c",
+    "branch_id": null
+  },
+  "executions": [
+    {
+      "requested_strategy": "HYBRID",
+      "executed_channels": [
+        "SQL",
+        "DENSE",
+        "BM25"
+      ],
+      "sql": {
+        "executed": true,
+        "table": "services",
+        "matched": 1,
+        "parameterized": true
+      },
+      "degraded": [],
+      "channel_counts": {
+        "dense": 10,
+        "bm25": 20
+      },
+      "fusion": "RRF(k=60)",
+      "candidate_count": 17,
+      "timings": {
+        "sql_ms": 207,
+        "dense_ms": 1070,
+        "bm25_ms": 1106,
+        "fusion_ms": 0,
+        "rerank_ms": 8274
+      },
+      "branch_id": null,
+      "service_id": "SVC011",
+      "rrf_documents": [
+        "DOC-SVC011",
+        "DOC-FAQ-041",
+        "DOC-SVC015",
+        "DOC-FAQ-057",
+        "DOC-FAQ-042",
+        "DOC-FAQ-044",
+        "DOC-FAQ-049",
+        "DOC-FAQ-060",
+        "DOC-SVC013",
+        "DOC-FAQ-008",
+        "DOC-FAQ-043",
+        "DOC-FAQ-053",
+        "DOC-SVC014",
+        "DOC-FAQ-048",
+        "DOC-FAQ-064",
+        "DOC-FAQ-085",
+        "DOC-FAQ-052"
+      ],
+      "rerank": {
+        "executed": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "candidates": 8,
+        "max_length": 256,
+        "quantization": "dynamic_int8_linear",
+        "scores": [
+          5.276373863220215,
+          5.5097761154174805,
+          1.6128566265106201,
+          1.9342405796051025,
+          -3.88726544380188,
+          6.046360015869141,
+          -0.35483846068382263,
+          3.094362735748291
+        ],
+        "inference_ms": 8268,
+        "rss_mib": 2506.2,
+        "worker_load_ms": 4924
+      },
+      "ranked_documents": [
+        "DOC-FAQ-044",
+        "DOC-FAQ-041",
+        "DOC-SVC011",
+        "DOC-FAQ-060",
+        "DOC-FAQ-057",
+        "DOC-SVC015",
+        "DOC-FAQ-049",
+        "DOC-FAQ-042",
+        "DOC-SVC013",
+        "DOC-FAQ-008",
+        "DOC-FAQ-043",
+        "DOC-FAQ-053",
+        "DOC-SVC014",
+        "DOC-FAQ-048",
+        "DOC-FAQ-064",
+        "DOC-FAQ-085",
+        "DOC-FAQ-052"
+      ]
+    }
+  ],
+  "coverage": {
+    "all_required_records_fit": true,
+    "missing_required_lookup": [],
+    "parts": [
+      {
+        "part": 1,
+        "intent": "SERVICE",
+        "sql_records_found": 1,
+        "sql_records_in_context": 1,
+        "text_candidates": 17
+      }
+    ],
+    "omitted": []
+  },
+  "timings": {
+    "corpus_validation_ms": 1667,
+    "aggregation_ms": 10
+  },
+  "status": "succeeded",
+  "total_ms": 12616,
+  "ranked_documents": [
+    "DOC-FAQ-044",
+    "DOC-FAQ-041",
+    "DOC-SVC011",
+    "DOC-FAQ-060",
+    "DOC-FAQ-057"
+  ],
+  "rrf_documents": [
+    "DOC-SVC011",
+    "DOC-FAQ-041",
+    "DOC-SVC015",
+    "DOC-FAQ-057",
+    "DOC-FAQ-042"
+  ],
+  "document_metrics": {
+    "recall_at_1": 0.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.3333333333333333
+  },
+  "rrf_document_metrics": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0
+  },
+  "sql_context_coverage": null
+}
