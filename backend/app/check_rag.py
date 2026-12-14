@@ -11,7 +11,7 @@ from app.rag.engine import rag_engine
 def main():
     root=Path(__file__).resolve().parents[2]
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--report',type=Path,default=root/'reports/rag_smoke_m2.2.json')
+    parser.add_argument('--report',type=Path,default=root/'.run/reports/rag_smoke_m2.2.json')
     parser.add_argument('--query',action='append')
     args=parser.parse_args()
     if args.report.resolve().is_relative_to(root/'datasets'):

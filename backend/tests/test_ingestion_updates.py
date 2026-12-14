@@ -36,7 +36,7 @@ class UpdateIntegrationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.root=Path(__file__).resolve().parents[2]
         cls.settings=EmbeddingSettings.from_environment()
-        previous=json.loads((cls.root/'reports/ingestion_embedding_m2.1.06.json').read_text(encoding='utf-8'))
+        previous=json.loads((cls.root/'.run/deployment/embedding-report.json').read_text(encoding='utf-8'))
         cls.base_folder=Path(previous['artifact_dir'])
         cls.base=read_snapshot_artifact(cls.base_folder,cls.settings)
         cls.temp=tempfile.TemporaryDirectory()

@@ -1,7 +1,7 @@
 // Explicitly labeled fixture tour of the production build; no provider calls or live mutations.
 const {chromium}=require('playwright');const fs=require('node:fs'),path=require('node:path');
 const {employee,document,feedback,gap,overview,pack}=require('./admin-dashboard-e2e.cjs');
-const output=path.resolve(__dirname,'../../reports/deployment_m8/portfolio');
+const output=path.resolve(__dirname,'../../.run/portfolio');
 async function main(){
  fs.mkdirSync(output,{recursive:true});const browser=await chromium.launch({channel:'chrome',headless:true});
  const context=await browser.newContext({viewport:{width:1280,height:800},recordVideo:{dir:output,size:{width:1280,height:800}}});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -15,7 +15,7 @@ async function main(){
    if(p.endsWith('/admin/feedbacks'))return r.fulfill({json:pack([feedback])});
    if(p.endsWith('/admin/gaps'))return r.fulfill({json:pack([gap])});
    if(p.endsWith('/admin/approvals'))return r.fulfill({json:pack([{candidate_id:gap.gap_id,gap_id:gap.gap_id,revision:2,approval_status:'draft',title:'Quy trình tiếp nhận phản hồi',category:'policy',preview:'Bản đề xuất chờ rà soát nguồn và thông tin cá nhân',publication_status:null}])});
-   if(p.endsWith('/admin/evaluations')){const actual=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../reports/deployment_m8/measurement-analysis.json'),'utf8'));return r.fulfill({json:{items:actual.evaluations}});}
+   if(p.endsWith('/admin/evaluations')){const {execFileSync}=require('node:child_process');const backend=path.resolve(__dirname,'../../backend');const python=path.join(backend,'.venv','Scripts','python.exe');const items=JSON.parse(execFileSync(python,['-c','import json; from app.admin.evaluations import evaluations; print(json.dumps(evaluations(), ensure_ascii=True))'],{cwd:backend,encoding:'utf8'}));return r.fulfill({json:{items}});}
    return r.fulfill({status:404,json:{}});
   });
   await page.goto('http://127.0.0.1:5173/#/admin');await page.getByText('246',{exact:true}).waitFor();await page.waitForTimeout(1800);

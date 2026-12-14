@@ -26,6 +26,6 @@ def main():
             if code==200:samples.append(ms)
         except (URLError,TimeoutError,OSError):pass
     report=dict(status='passed' if all(x['passed'] for x in checks) and len(samples)==20 else 'failed',scope='native production static server + same-origin API proxy; no Gemini calls',checks=checks,catalog_latency={'samples':len(samples),'p50_ms':round(statistics.median(samples),2) if samples else None,'p95_ms':round(sorted(samples)[int((len(samples)-1)*.95)],2) if samples else None,'scope':'local warm catalog transport only, not RAG latency'})
-    output=ROOT/'reports/deployment_m8';output.mkdir(parents=True,exist_ok=True);(output/'deployment-smoke.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
+    output=ROOT/'.run/deployment';output.mkdir(parents=True,exist_ok=True);(output/'deployment-smoke.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(report,indent=2));return 0 if report['status']=='passed' else 1
 if __name__=='__main__':sys.exit(main())

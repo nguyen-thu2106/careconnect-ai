@@ -18,7 +18,7 @@ def main():
     root = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dataset-root', type=Path, default=root / 'datasets')
-    parser.add_argument('--report', type=Path, default=root / 'reports/ingestion_metadata_m2.1.05.json')
+    parser.add_argument('--report', type=Path, default=root / '.run/reports/ingestion_metadata_m2.1.05.json')
     parser.add_argument('--output', type=Path, default=root / '.run/ingestion/metadata_bundle.json')
     parser.add_argument('--as-of', help='ISO date; defaults to dataset snapshot, never the machine date.')
     args = parser.parse_args()

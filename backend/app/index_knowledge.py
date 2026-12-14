@@ -51,7 +51,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dataset-root', type=Path, default=root / 'datasets')
     parser.add_argument('--artifact-dir', type=Path)
-    parser.add_argument('--report', type=Path, default=root / 'reports/ingestion_indexing_m2.1.07.json')
+    parser.add_argument('--report', type=Path, default=root / '.run/reports/ingestion_indexing_m2.1.07.json')
     parser.add_argument('--checkpoint', type=Path, default=root / '.run/ingestion/indexing_checkpoint.json')
     args = parser.parse_args()
     dataset, report_path, checkpoint = args.dataset_root.resolve(), args.report.resolve(), args.checkpoint.resolve()
@@ -61,7 +61,7 @@ def main():
     engine = None
     try:
         if args.artifact_dir is None:
-            previous = json.loads((root / 'reports/ingestion_embedding_m2.1.06.json').read_text(encoding='utf-8'))
+            previous = json.loads((root / '.run/deployment/embedding-report.json').read_text(encoding='utf-8'))
             if previous.get('status') != 'passed':
                 raise IndexingError('No successful embedding report; supply a verified artifact directory.')
             args.artifact_dir = Path(previous['artifact_dir'])

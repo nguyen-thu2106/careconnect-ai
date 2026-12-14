@@ -6,17 +6,19 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 REGISTRY={
  'dataset':('M7.2 · Bộ dữ liệu','v1','evaluation/m7.2/v1/manifest.json'),
- 'embedding':('M7.3 · Embedding','BKAI / BGE-M3','reports/embedding_experiments_m7.3/summary.json'),
- 'rag':('M7.4 · RAG','run3','reports/rag_experiments_m7.4/run3/summary.json'),
- 'confidence':('M7.5 · Confidence','run2','reports/confidence_experiments_m7.5/run2/summary.json'),
- 'feedback':('M7.6 · Feedback','run5','reports/feedback_experiments_m7.6/run5/summary.json'),
+ 'embedding':('M7.3 · Embedding','BKAI / BGE-M3','backend/app/admin/evaluation_data.json#embedding'),
+ 'rag':('M7.4 · RAG','run3','backend/app/admin/evaluation_data.json#rag'),
+ 'confidence':('M7.5 · Confidence','run2','backend/app/admin/evaluation_data.json#confidence'),
+ 'feedback':('M7.6 · Feedback','run5','backend/app/admin/evaluation_data.json#feedback'),
 }
 
 def load(relative):
+    relative, _, key = relative.partition('#')
     path=(ROOT/relative).resolve()
     if not path.is_relative_to(ROOT) or path.stat().st_size>4*1024*1024:raise ValueError('Invalid summary')
     def invalid(value):raise ValueError('Non-finite JSON')
-    return json.loads(path.read_text(encoding='utf-8'),parse_constant=invalid)
+    data=json.loads(path.read_text(encoding='utf-8'),parse_constant=invalid)
+    return data[key] if key else data
 
 def number(value):return value if type(value) in {int,float} and math.isfinite(value) else None
 
@@ -27,7 +29,7 @@ def evaluation(key):
         rows.append({'name':name,'value':number(value),'variant':variant,'split':split,'scope':scope,'unit':unit,'denominator':number(denominator)})
     def count(label,value,total=None):progress.append({'label':label,'value':number(value),'total':number(total)})
     try:
-        data=load(relative);item['updated_at']=datetime.fromtimestamp((ROOT/relative).stat().st_mtime,timezone.utc).isoformat()
+        data=load(relative);item['updated_at']=datetime.fromtimestamp((ROOT/relative.split('#')[0]).stat().st_mtime,timezone.utc).isoformat()
         parent=str(Path(relative).parent).replace('\\','/')
         if key=='dataset':
             item['status']='prepared'
@@ -45,7 +47,7 @@ def evaluation(key):
             item['status']='completed' if complete else 'incomplete'
             notes.append('Chỉ BKAI và BGE-M3. Kết quả trên tập giả lập có nhóm và corpus chung; không thay model production từ màn hình này.')
         elif key=='rag':
-            p=load(parent+'/progress.json');item['status']=p.get('status') if p.get('status') in {'complete','blocked_provider','in_progress'} else 'incomplete'
+            p=load('backend/app/admin/evaluation_data.json#rag_progress');item['status']=p.get('status') if p.get('status') in {'complete','blocked_provider','in_progress'} else 'incomplete'
             count('Lượt đo',p.get('attempted'),p.get('planned'));count('Output hoàn tất',p.get('completed'));count('Lỗi pipeline',p.get('errors'));count('Output hậu kiểm',p.get('reviewed_outputs'))
             for split in ['development','validation','test']:
                 for variant in ['V1','V2','V3','V4','V5']:
@@ -57,7 +59,7 @@ def evaluation(key):
             notes.append('Điểm dựa trên output đã có hậu kiểm, không gán 0 cho lượt chưa chạy. Judge cùng họ Gemini, chưa phải người duyệt độc lập.')
         elif key=='confidence':
             item['status']='incomplete' if data.get('status')=='incomplete' else 'measured'
-            if (ROOT/parent/'provider_stop.json').exists() and item['status']=='incomplete':item['status']='blocked_provider'
+            if load('backend/app/admin/evaluation_data.json#confidence_stop') and item['status']=='incomplete':item['status']='blocked_provider'
             count('Draft có căn cứ',data.get('canonical_drafts'),data.get('registered_cases'));count('Draft có nhãn',data.get('labeled_drafts'));count('Giao đủ 4 phương pháp',data.get('paired_four_method_cases'))
             for method in ['cosine','reranker','llm_self','weighted']:
                 r=data.get('methods',{}).get(method,{})
@@ -68,7 +70,7 @@ def evaluation(key):
             live=data.get('modes',{}).get('live',{});control=data.get('modes',{}).get('controlled',{})
             item['status']='incomplete' if data.get('status')=='incomplete_live_benchmark' else 'measured'
             try:
-                if load(parent+'/provider_gate.json').get('status')=='blocked_known_daily_quota':item['status']='blocked_provider'
+                if load('backend/app/admin/evaluation_data.json#feedback_gate').get('status')=='blocked_known_daily_quota':item['status']='blocked_provider'
             except (OSError,ValueError):pass
             count('Hội thoại Gemini',live.get('pairs_attempted'),data.get('planned_pairs'));count('Hội thoại kiểm soát',control.get('pairs_attempted'),data.get('planned_pairs'))
             for mode in ['live','controlled']:

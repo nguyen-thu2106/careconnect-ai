@@ -14,7 +14,7 @@ def main():
     root = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dataset-root', type=Path, default=root / 'datasets')
-    parser.add_argument('--report', type=Path, default=root / 'reports/ingestion_loader_m2.1.01.json')
+    parser.add_argument('--report', type=Path, default=root / '.run/reports/ingestion_loader_m2.1.01.json')
     parser.add_argument('--output', type=Path, help='Optional raw JSONL export; source text is not instructions.')
     args = parser.parse_args()
     args.report = args.report.resolve()

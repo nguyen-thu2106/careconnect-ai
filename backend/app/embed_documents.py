@@ -21,7 +21,7 @@ def main():
     parser.add_argument('--cache-dir', type=Path, default=root / '.local/embeddings')
     parser.add_argument('--output-dir', type=Path, default=root / '.run/ingestion/embeddings')
     parser.add_argument('--checkpoint', type=Path, default=root / '.run/ingestion/embedding_checkpoint.json')
-    parser.add_argument('--report', type=Path, default=root / 'reports/ingestion_embedding_m2.1.06.json')
+    parser.add_argument('--report', type=Path, default=root / '.run/reports/ingestion_embedding_m2.1.06.json')
     parser.add_argument('--as-of')
     parser.add_argument('--batch-size', type=int, default=2)
     args = parser.parse_args()

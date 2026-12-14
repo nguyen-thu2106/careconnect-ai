@@ -23,7 +23,7 @@ def main():
     parser.add_argument('--artifact-dir',type=Path)
     parser.add_argument('--baseline-artifact-dir',type=Path)
     parser.add_argument('--apply',action='store_true',help='Apply verified plan; default is read-only planning.')
-    parser.add_argument('--report',type=Path,default=root/'reports/ingestion_updates_m2.1.08.json')
+    parser.add_argument('--report',type=Path,default=root/'.run/reports/ingestion_updates_m2.1.08.json')
     parser.add_argument('--checkpoint',type=Path,default=root/'.run/ingestion/update_checkpoint.json')
     args=parser.parse_args()
     if args.report.resolve()==args.checkpoint.resolve() or any(path.resolve().is_relative_to(args.dataset_root.resolve()) for path in (args.report,args.checkpoint)):
@@ -32,7 +32,7 @@ def main():
     try:
         folder=args.artifact_dir
         if folder is None:
-            default=json.loads((root/'reports/ingestion_embedding_m2.1.06.json').read_text(encoding='utf-8'))
+            default=json.loads((root/'.run/deployment/embedding-report.json').read_text(encoding='utf-8'))
             folder=Path(default['artifact_dir'])
         settings=EmbeddingSettings.from_environment()
         with job_lock(root/'.local/ingestion/indexing.lock'):

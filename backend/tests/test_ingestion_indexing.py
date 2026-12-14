@@ -78,7 +78,7 @@ class IndexingIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.root = Path(__file__).resolve().parents[2]
-        report = json.loads((cls.root / 'reports/ingestion_embedding_m2.1.06.json').read_text(encoding='utf-8'))
+        report = json.loads((cls.root / '.run/deployment/embedding-report.json').read_text(encoding='utf-8'))
         cls.settings = EmbeddingSettings.from_environment()
         cls.artifact = load_index_artifact(Path(report['artifact_dir']), cls.root / 'datasets', cls.settings)
         url = environment_value('TEST_DATABASE_URL')

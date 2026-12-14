@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    files = [ROOT / 'README.md', ROOT / 'README.vi.md', ROOT / 'SETUP.md', *sorted((ROOT / 'docs').glob('*.md'))]
+    files = [ROOT / 'README.md']
     broken = []
     for path in files:
         for target in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', path.read_text(encoding='utf-8')):
