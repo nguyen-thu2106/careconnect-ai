@@ -1,7 +1,7 @@
 # M2.1 — Knowledge Ingestion
 
 Trạng thái ngày 08/12/2026: **hoàn thành M2.1.01–08 — Knowledge Ingestion** theo phê duyệt.
-Xem [checklist tổng](m2.1-checklist.md). Baseline RAG Engine đã hoàn thành ở [M2.2](rag-setup.md); các ghi chú dưới đây mô tả thời điểm bàn giao từng bước M2.1.
+Xem checklist tổng. Baseline RAG Engine đã hoàn thành ở [M2.2](rag-setup.md); các ghi chú dưới đây mô tả thời điểm bàn giao từng bước M2.1.
 Chạy native Windows; frontend/backend vẫn riêng, không cần Docker.
 
 ## M2.1.01 đã thực hiện
@@ -125,7 +125,7 @@ bao gồm chạy lại không làm biến đổi tiếp nội dung, bảo toàn 
 giữ raw/metadata và không xuất một phần khi có lỗi. Bộ M1.3 vẫn đạt validator/checksum.
 
 Báo cáo: [ingestion_cleaning_m2.1.02.json](../reports/ingestion_cleaning_m2.1.02.json).
-Mẫu trước–sau: [ingestion_cleaning_review_m2.1.02.md](../reports/ingestion_cleaning_review_m2.1.02.md).
+Mẫu trước–sau: ingestion_cleaning_review_m2.1.02.md.
 Toàn bộ raw/cleaned export tại `.run/ingestion/cleaned_documents.jsonl` (Git bỏ qua).
 
 ## M2.1.03 — Text Normalization đã thực hiện
@@ -183,7 +183,7 @@ chạy lại từ cleaned input cho kết quả giống nhau và từ chối nor
 Các cảnh báo từ loader/cleaning vẫn được giữ. Không chunking, encode, indexing hoặc dùng RAG.
 
 Báo cáo: [ingestion_normalization_m2.1.03.json](../reports/ingestion_normalization_m2.1.03.json).
-Mẫu: [ingestion_normalization_review_m2.1.03.md](../reports/ingestion_normalization_review_m2.1.03.md).
+Mẫu: ingestion_normalization_review_m2.1.03.md.
 Export đầy đủ: `.run/ingestion/normalized_documents.jsonl` (Git bỏ qua).
 
 ## M2.1.04 — Recursive Chunking đã thực hiện
@@ -251,7 +251,7 @@ heading/code/table, fallback từ dài, record atomic, bảo vệ dataset và kh
 ID duy nhất và core coverage của toàn bộ 337 block đều đúng.
 
 Báo cáo: [ingestion_chunking_m2.1.04.json](../reports/ingestion_chunking_m2.1.04.json).
-Mẫu: [ingestion_chunking_review_m2.1.04.md](../reports/ingestion_chunking_review_m2.1.04.md).
+Mẫu: ingestion_chunking_review_m2.1.04.md.
 Export đầy đủ: `.run/ingestion/chunks.jsonl` (Git bỏ qua).
 Không tạo vector, ghi PostgreSQL/Qdrant, thay giao diện hoặc bật RAG trong bước này.
 
@@ -345,7 +345,7 @@ source/reference/record/model sai, corpus thiếu chunk, schema/type, promotion 
 sidecar PDF/DOCX/JSON, ID/index ổn định và bảo vệ dữ liệu gốc.
 
 Báo cáo: [ingestion_metadata_m2.1.05.json](../reports/ingestion_metadata_m2.1.05.json).
-Mẫu: [ingestion_metadata_review_m2.1.05.md](../reports/ingestion_metadata_review_m2.1.05.md).
+Mẫu: ingestion_metadata_review_m2.1.05.md.
 Kế hoạch đầy đủ: `.run/ingestion/metadata_bundle.json` (Git bỏ qua).
 Không ghi PostgreSQL/Qdrant, tạo embedding hoặc thay luồng chat.
 
@@ -425,7 +425,7 @@ Kết quả thực tế:
 
 Báo cáo [lần hoàn tất](../reports/ingestion_embedding_m2.1.06.json),
 [lần dùng lại cache](../reports/ingestion_embedding_resume_m2.1.06.json),
-[mẫu và kiểm tra artifact](../reports/ingestion_embedding_review_m2.1.06.md).
+mẫu và kiểm tra artifact.
 Các vector/cache ở `.run/` và `.local/` được Git bỏ qua.
 Đây là kiểm tra tạo/lưu vector, chưa phải đánh giá retrieval hoặc chatbot.
 **Chưa ghi PostgreSQL/Qdrant, chưa bật RAG.**
@@ -527,7 +527,7 @@ lại cùng artifact. Job không tự xóa rows/points hoặc thay dữ liệu �
 Báo cáo: [lần import](../reports/ingestion_indexing_m2.1.07.json),
 [chạy lại](../reports/ingestion_indexing_rerun_m2.1.07.json),
 [đối soát đầy đủ chỉ đọc và dọn test](../reports/ingestion_indexing_verification_m2.1.07.json),
-[mẫu truy vấn và kết quả](../reports/ingestion_indexing_review_m2.1.07.md).
+mẫu truy vấn và kết quả.
 Chat vẫn là SCM demo, **chưa nối Baseline RAG Engine/Gemini**.
 
 ## M2.1.08 — Document Update & Re-indexing đã thực hiện
@@ -634,6 +634,6 @@ Báo cáo [plan](../reports/ingestion_updates_plan_m2.1.08.json),
 [apply](../reports/ingestion_updates_m2.1.08.json),
 [rerun](../reports/ingestion_updates_rerun_m2.1.08.json),
 [đối soát](../reports/ingestion_updates_verification_m2.1.08.json),
-[bàn giao](../reports/ingestion_updates_review_m2.1.08.md).
+bàn giao.
 
-**M2.1 Knowledge Ingestion hoàn tất cả 8 bước.** M2.2 đã hoàn thành sau đó, nối retrieval/context/Gemini/citation vào chat; xem [checklist M2.2](m2.2-checklist.md).
+**M2.1 Knowledge Ingestion hoàn tất cả 8 bước.** M2.2 đã hoàn thành sau đó, nối retrieval/context/Gemini/citation vào chat; xem checklist M2.2.

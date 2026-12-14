@@ -4,7 +4,7 @@
 
 Dự án mô phỏng quy trình từ website khách hàng đến hộp thư nhân viên và trang quản trị. Phạm vi tập trung vào thông tin hành chính; hệ thống không chẩn đoán bệnh hay xác nhận đặt lịch/hoàn tiền thực tế.
 
-[Video demo giao diện](reports/deployment_m8/portfolio/careconnect-admin-tour.webm) · [Hướng dẫn chạy](SETUP.md) · [Kiến trúc](docs/system_architecture.md) · [Báo cáo đánh giá](docs/evaluation_report.md) · [Tài liệu portfolio](docs/portfolio.md)
+[Video demo giao diện](reports/deployment_m8/portfolio/careconnect-admin-tour.webm) · [Hướng dẫn chạy](SETUP.md) · [Kiến trúc](docs/system_architecture.md)
 
 ![Giao diện quản trị CareConnect AI với dữ liệu minh họa](reports/deployment_m8/portfolio/admin-overview.png)
 
@@ -43,7 +43,7 @@ Sau khi chạy, mở:
 
 ## Kiểm thử và giới hạn
 
-Bản kiểm tra native ngày **14/12/2026** ghi nhận 741/741 bài kiểm thử backend đạt; frontend build và lint đạt. Kiểm thử dùng provider giả lập không chứng minh chất lượng Gemini thực tế. Trong demo live, luồng phản hồi còn lỗi hỏi sai thông tin ở lượt tiếp theo; chi tiết trong [báo cáo demo](reports/demo_live_2026_12_14/README.md).
+Bản kiểm tra native ngày **14/12/2026** ghi nhận 741/741 bài kiểm thử backend đạt; frontend build và lint đạt. Kiểm thử dùng provider giả lập không chứng minh chất lượng Gemini thực tế. Trong demo live, luồng phản hồi còn lỗi hỏi sai thông tin ở lượt tiếp theo; cần tiếp tục khắc phục.
 
 | Đánh giá | Trạng thái và phạm vi |
 | --- | --- |
@@ -51,8 +51,8 @@ Bản kiểm tra native ngày **14/12/2026** ghi nhận 741/741 bài kiểm th�
 | Confidence M7.5 | 52 bản nháp, 6 bản có nhãn; chưa đủ dữ liệu để khẳng định xác suất đã được hiệu chỉnh. |
 | Feedback M7.6 | 120/120 lượt replay có kiểm soát; 0/120 lượt Gemini live. Replay không đo chất lượng mô hình live. |
 
-[Báo cáo đánh giá](docs/evaluation_report.md) lưu phương pháp, mẫu số và các trường hợp lỗi; [kế hoạch tiếp tục thí nghiệm](docs/m7-quota-recovery.md) mô tả cách xử lý giới hạn quota. Dự án mới được kiểm tra triển khai local, chưa xác nhận hiệu quả lâm sàng hay triển khai cho bệnh nhân.
+Dự án mới được kiểm tra triển khai local, chưa xác nhận hiệu quả lâm sàng hay triển khai cho bệnh nhân.
 
 ## Tài liệu
 
-[Thiết kế database](docs/database_design.md) · [API](docs/api_documentation.md) · [Quản lý hội thoại](docs/conversation_management.md) · [Quy trình feedback](docs/feedback_pipeline.md) · [Triển khai](docs/deployment_guide.md) · [Lịch sử milestone](README.vi.md)
+[Thiết kế database](docs/database_design.md) · [API](docs/api_documentation.md) · [Quản lý hội thoại](docs/conversation_management.md) · [Quy trình feedback](docs/feedback_pipeline.md) · [Triển khai](docs/deployment_guide.md)

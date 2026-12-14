@@ -149,7 +149,7 @@ Trả tài khoản về quyền nhân viên khi kết thúc việc cấp quyền
 & .\backend\.venv\Scripts\python.exe .\scripts\set_employee_role.py --email admin@careconnect.local --role employee
 ```
 
-Quyền truy cập được backend kiểm tra lại ở request tiếp theo. Không ghi mật khẩu thật vào tài liệu hoặc tự nâng quyền trong script khởi động. Xem thêm [nhân viên/handoff](docs/m6.3-m6.4-setup.md), [Admin](docs/m7.7-setup.md), [duyệt tri thức](docs/m7.1-setup.md).
+Quyền truy cập được backend kiểm tra lại ở request tiếp theo. Không ghi mật khẩu thật vào tài liệu hoặc tự nâng quyền trong script khởi động.
 
 ### 7. Đặt lại mật khẩu tài khoản nội bộ
 
@@ -179,7 +179,7 @@ Invoke-RestMethod http://127.0.0.1:8000/health/ready
 
 `/health/ready` xác minh các dependency, không chứng minh Gemini còn quota. `scripts/check_deployment.py` kiểm tra thêm proxy và chặn tệp bí mật, đồng thời cập nhật báo cáo `reports/deployment_m8/deployment-smoke.json`. Video/ảnh portfolio phía trên dùng fixture có nhãn, không thay cho kiểm thử live.
 
-Kết quả kiểm tra trực tiếp trên máy ngày 14/12/2026 được lưu trong [báo cáo demo](reports/demo_live_2026_12_14/README.md), gồm phạm vi đã thử và vấn đề feedback live còn cần xử lý.
+Trong lần demo trực tiếp ngày 14/12/2026, luồng feedback còn lỗi hỏi sai thông tin ở lượt tiếp theo.
 
 ### 9. Dừng và khắc phục lỗi thường gặp
 
@@ -219,9 +219,8 @@ node scripts/admin-dashboard-e2e.cjs
 node --test scripts/test_frontend_server.cjs
 ```
 
-Release tests cover isolated DB/index lifecycle, authorization, conversation-state races, injection/schema/citation contracts and UI transport faults. Contract tests do not measure live-model attack success. [M8 checklist](docs/m8-checklist.md) records checks and limits.
+Release tests cover isolated DB/index lifecycle, authorization, conversation-state races, injection/schema/citation contracts and UI transport faults. Contract tests do not measure live-model attack success.
 
-[CV/interview material](docs/portfolio.md) · [Vietnamese history and milestone links](README.vi.md).
 
 Local deployment is tested. Public hosting/TLS/domain, a second-machine installation, a backup restore drill and completion of quota-blocked experiments remain separate work.
 

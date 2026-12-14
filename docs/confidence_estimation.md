@@ -6,4 +6,4 @@ These scores are heuristics, not calibrated probabilities or medical confidence.
 
 M7.5 compares cosine, reranker, LLM self-evaluation and weighted methods on common canonical drafts. The latest curated run2 is incomplete: 52/300 canonical drafts, six labeled drafts and zero cases shared by all four methods. One-class or insufficient AUROC remains N/A. Different cohorts must not be compared as a fair ranking.
 
-See `config/` policy files and [M4.1 setup](m4.1-setup.md), [M4.2 setup](m4.2-setup.md), [M7.5 run2 summary](../reports/confidence_experiments_m7.5/run2/summary.json). The M8 release does not change thresholds or model selection.
+See `config/` policy files and [M7.5 run2 summary](../reports/confidence_experiments_m7.5/run2/summary.json). The M8 release does not change thresholds or model selection.

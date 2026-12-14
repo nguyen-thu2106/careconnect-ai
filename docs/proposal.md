@@ -8,4 +8,4 @@ The core research questions concern multi-source retrieval, corrective retrieval
 
 Delivered surfaces: customer website/chat, employee inbox, M7.1 knowledge workflow, M7.7 admin workspace. Staff verify incident details before taking action; admin publication requires revision checks, provenance/PII review and audit.
 
-Provider quota limited RAG, confidence and feedback experiments. These limitations are retained in [evaluation_report.md](evaluation_report.md). This is a portfolio/development system on loopback; public hosting, domain/TLS and independent live validation remain separate operational work.
+Provider quota limited RAG, confidence and feedback experiments. These limitations are retained in evaluation_report.md. This is a portfolio/development system on loopback; public hosting, domain/TLS and independent live validation remain separate operational work.

@@ -2,7 +2,7 @@
 
 Hoàn thành ngày 08/12/2026. Chạy native Windows với frontend/backend riêng, PostgreSQL 5433 và Qdrant 6333. Dữ liệu phòng khám là giả lập.
 
-Luồng chat mặc định đã nâng cấp ở [M3.1 Query Understanding](m3.1-setup.md) ngày 09/12/2026. Các chi tiết dưới đây mô tả baseline V1; xem M3.1 cho history, lease, frontend timeout và engine selector hiện tại.
+Luồng chat mặc định đã nâng cấp ở M3.1 Query Understanding ngày 09/12/2026. Các chi tiết dưới đây mô tả baseline V1; xem M3.1 cho history, lease, frontend timeout và engine selector hiện tại.
 
 ## Chạy và sử dụng
 
@@ -85,6 +85,6 @@ Từ thư mục gốc, `backend/.venv/Scripts/python.exe scripts/check_rag_retri
 
 Lần smoke đầu có hai câu đạt và một câu timeout; giữ nguyên [báo cáo ban đầu](../reports/rag_smoke_m2.2.json). Câu về xóa dữ liệu đã [thử lại thành công](../reports/rag_retry_smoke_m2.2.json); hệ thống chỉ hướng dẫn quy trình, không thực hiện xóa. Đã tăng timeout và thêm retry 5xx có giới hạn sau quan sát lỗi thật.
 
-Đây là baseline dùng câu hỏi độc lập. Chưa viết lại câu hỏi theo lịch sử, chưa hybrid/BM25/rerank/routing nâng cao. Trích dẫn hợp lệ và kiểm số tiền không chứng minh toàn bộ câu trả lời đúng ngữ nghĩa. **M2.3 đã đánh giá baseline ngày 09/12/2026**; xem [báo cáo kết quả và hạn chế](../reports/baseline_m2.3/README.md). Chưa có SLA hoặc đánh giá quy mô đầy đủ M7. Xem [checklist M2.2](m2.2-checklist.md).
+Đây là baseline dùng câu hỏi độc lập. Chưa viết lại câu hỏi theo lịch sử, chưa hybrid/BM25/rerank/routing nâng cao. Trích dẫn hợp lệ và kiểm số tiền không chứng minh toàn bộ câu trả lời đúng ngữ nghĩa. **M2.3 đã đánh giá baseline ngày 09/12/2026**; xem báo cáo kết quả và hạn chế. Chưa có SLA hoặc đánh giá quy mô đầy đủ M7. Xem checklist M2.2.
 
 Tài liệu API chính thức: [generateContent](https://ai.google.dev/api/generate-content), [structured output](https://ai.google.dev/gemini-api/docs/structured-output).

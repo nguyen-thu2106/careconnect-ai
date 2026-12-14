@@ -22,4 +22,4 @@ ICS measures information coverage, not truth, diagnosis or issue resolution. Cas
 
 M7.6 run5 includes 120 controlled pairs and no completed live Gemini pairs. Oracle/template replay measures deterministic workflow behavior; it does not establish provider quality. Agent additional questions are unobserved and remain N/A. Handoff means require matching denominators and cohorts.
 
-See [conversation management](conversation_management.md), [evaluation](evaluation_report.md), [M5.3 setup](m5.3-setup.md).
+See [conversation management](conversation_management.md), evaluation, M5.3 setup.
